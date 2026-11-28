@@ -7,20 +7,20 @@
     "max_age_hours": 30,
     "state": "fresh"
   },
-  "generated_at": "2026-11-27T22:08:05.031289Z",
-  "last_attempt_at": "2026-11-27T22:08:05.031289Z",
-  "last_success_at": "2026-11-27T22:08:05.031289Z",
-  "latest_report_generated_at": "2026-11-27T22:08:05.031289Z",
+  "generated_at": "2026-11-28T21:04:44.401365Z",
+  "last_attempt_at": "2026-11-28T21:04:44.401365Z",
+  "last_success_at": "2026-11-28T21:04:44.401365Z",
+  "latest_report_generated_at": "2026-11-28T21:04:44.401365Z",
   "latest_report_stale": false,
   "reason": "success",
   "schema_url": "schemas/status.v1.schema.json",
   "schema_version": 1,
   "source": {
-    "commit": "7602289eba565a4990683ecb118734f10b6a7e7e",
+    "commit": "f1dfb76a4224650e785456b3fde88a4cd97ba1c5",
     "repository": "AZMadeEZ/MS-Repo-Tracker",
     "workflow": "Microsoft Repo Change Digest",
-    "workflow_run_id": "46074635389",
-    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/46074635389"
+    "workflow_run_id": "46189636665",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/46189636665"
   },
   "status": "complete"
 }

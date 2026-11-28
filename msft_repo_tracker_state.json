@@ -665,26 +665,26 @@
     }
   },
   "last_digest": {
-    "candidate_repos": 118,
-    "completed_at": "2026-11-27T22:08:05.031289Z",
+    "candidate_repos": 50,
+    "completed_at": "2026-11-28T21:04:44.401365Z",
     "digest_overlap_hours": 2,
     "events_calibration_enabled": false,
     "events_prefilter_mode": "off",
     "filtered_repos": 2526,
     "graphql_batch_size": 35,
-    "graphql_detail_batches": 3,
+    "graphql_detail_batches": 1,
     "graphql_enrichment_mode": "two-stage",
     "hours_requested": 24,
-    "inventory_repos": 16826,
+    "inventory_repos": 16827,
     "max_lookback_hours": 168,
-    "pushed_at_candidate_repos": 118,
+    "pushed_at_candidate_repos": 50,
     "release_mode": "candidates-and-watched",
     "repos_checked_for_releases": 150,
-    "repos_with_movement": 72,
-    "repos_with_releases": 4,
-    "since": "2026-11-26T20:27:15.864534Z",
+    "repos_with_movement": 19,
+    "repos_with_releases": 0,
+    "since": "2026-11-27T20:08:05.031289Z",
     "state_window_enabled": true,
-    "until": "2026-11-27T22:08:05.031289Z"
+    "until": "2026-11-28T21:04:44.401365Z"
   },
   "last_events_calibration": {
     "completed_at": "2026-11-24T01:55:13.454129Z",
@@ -1021,7 +1021,7 @@
     "archived_changed": [],
     "available": true,
     "category_changed": [],
-    "completed_at": "2026-11-27T22:07:33.079318Z",
+    "completed_at": "2026-11-28T21:04:13.341489Z",
     "counts": {
       "archived_changed": 0,
       "category_changed": 0,
@@ -1035,16 +1035,16 @@
     "mode": "incremental",
     "new_repos": [
       {
-        "archived": false,
+        "archived": true,
         "category": "other",
-        "created_at": "2026-10-16T07:50:50Z",
+        "created_at": "2026-02-11T18:04:14Z",
         "default_branch": "main",
         "fork": false,
-        "full_name": "microsoft/HarnessMinusMinus",
-        "html_url": "https://github.com/microsoft/HarnessMinusMinus",
-        "name": "HarnessMinusMinus",
+        "full_name": "microsoft/analog-diffusion",
+        "html_url": "https://github.com/microsoft/analog-diffusion",
+        "name": "analog-diffusion",
         "org": "microsoft",
-        "pushed_at": "2026-11-27T08:02:47Z"
+        "pushed_at": "2026-11-27T14:52:08Z"
       }
     ],
     "orgs_completed": [
@@ -1063,19 +1063,19 @@
     "removed_repos": []
   },
   "last_release_scan": {
-    "completed_at": "2026-11-27T22:08:44.166227Z",
+    "completed_at": "2026-11-28T21:05:22.471190Z",
     "enabled": true,
     "error_count": 0,
     "errors": [],
     "max_releases_per_repo": 5,
     "repos_checked": 150,
-    "repos_with_releases": 4,
+    "repos_with_releases": 0,
     "requests_changed": 150,
     "requests_checked": 150,
     "requests_not_modified": 0
   },
   "last_run": {
-    "completed_at": "2026-11-27T22:07:33.079318Z",
+    "completed_at": "2026-11-28T21:04:13.341489Z",
     "include_other_baseline": true,
     "mode": "incremental",
     "orgs_completed": [
@@ -1104,107 +1104,107 @@
       "microsoft",
       "aspnet"
     ],
-    "repos_written": 16826
+    "repos_written": 16827
   },
   "orgs": {
     "Azure": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 5,
       "last_repo_count": 2760,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T22:05:09Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T20:59:07Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "Azure-Samples": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 2,
       "last_repo_count": 3345,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T18:21:01Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T19:01:36Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "MicrosoftDocs": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 2,
       "last_repo_count": 707,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T22:07:07Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T18:10:37Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "MicrosoftLearning": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 2,
       "last_repo_count": 374,
       "last_scan_mode": "incremental",
       "last_seen_pushed_at": "2026-11-27T12:19:48Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "OfficeDev": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 2,
       "last_repo_count": 371,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T11:12:29Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T10:10:32Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "PowerShell": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 2,
       "last_repo_count": 105,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T20:42:48Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T06:01:46Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "SharePoint": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 1,
       "last_repo_count": 30,
       "last_scan_mode": "incremental",
       "last_seen_pushed_at": "2026-11-24T23:54:35Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "aspnet": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 1,
       "last_repo_count": 112,
       "last_scan_mode": "incremental",
       "last_seen_pushed_at": "2026-11-25T04:57:56Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "dotnet": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 2,
       "last_repo_count": 281,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T22:03:10Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T20:59:22Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "microsoft": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
-      "last_pages_scanned": 6,
-      "last_repo_count": 8508,
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
+      "last_pages_scanned": 5,
+      "last_repo_count": 8509,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T22:07:45Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T21:03:17Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     },
     "microsoftgraph": {
       "last_full_scan_at": "2026-11-22T07:59:29.940784Z",
-      "last_incremental_scan_at": "2026-11-27T22:07:33.079318Z",
+      "last_incremental_scan_at": "2026-11-28T21:04:13.341489Z",
       "last_pages_scanned": 2,
       "last_repo_count": 233,
       "last_scan_mode": "incremental",
-      "last_seen_pushed_at": "2026-11-27T21:33:50Z",
-      "last_successful_scan_at": "2026-11-27T22:07:33.079318Z"
+      "last_seen_pushed_at": "2026-11-28T06:32:33Z",
+      "last_successful_scan_at": "2026-11-28T21:04:13.341489Z"
     }
   },
   "release_request_cache": {
@@ -2593,8 +2593,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure-Samples/azd-functions-sharepoint-webhooks/releases?per_page=5": {
-      "cached_at": "2026-10-03T17:27:40.722604Z",
-      "etag": "\"7782b3403bfe6e6e2ff39fa5f4f2ec9dcdbb8b7ef683a88092dfa662e362fbb0\"",
+      "cached_at": "2026-11-28T21:04:54.288877Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -3773,11 +3773,20 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure-Samples/azuresandbox/releases?per_page=5": {
-      "cached_at": "2026-11-24T01:02:10.778420Z",
-      "etag": "W/\"d4ca259ff9e3be6b28112beb6122b3b353fef86ce93f177c38613232b6af7863\"",
+      "cached_at": "2026-11-28T21:04:47.299881Z",
+      "etag": "W/\"49d2ed01f889941ea274df6cd8a9a3d6a306aa0b1adbb367404c93d7a0b5b721\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
+        {
+          "draft": false,
+          "html_url": "https://github.com/Azure-Samples/azuresandbox/releases/tag/v6.3.0",
+          "name": "Azure Sandbox v6.3.0",
+          "prerelease": false,
+          "published_at": "2026-11-24T02:36:40Z",
+          "repo_full_name": "Azure-Samples/azuresandbox",
+          "tag_name": "v6.3.0"
+        },
         {
           "draft": false,
           "html_url": "https://github.com/Azure-Samples/azuresandbox/releases/tag/v6.2.0",
@@ -3813,15 +3822,6 @@
           "published_at": "2026-11-12T01:43:32Z",
           "repo_full_name": "Azure-Samples/azuresandbox",
           "tag_name": "v6.0.8"
-        },
-        {
-          "draft": false,
-          "html_url": "https://github.com/Azure-Samples/azuresandbox/releases/tag/v6.0.7",
-          "name": "AzureSandbox v6.0.7",
-          "prerelease": false,
-          "published_at": "2026-11-09T20:44:44Z",
-          "repo_full_name": "Azure-Samples/azuresandbox",
-          "tag_name": "v6.0.7"
         }
       ]
     },
@@ -4436,8 +4436,8 @@
       ]
     },
     "https://api.github.com/repos/Azure-Samples/explore-iot-operations/releases?per_page=5": {
-      "cached_at": "2026-11-14T18:47:14.946376Z",
-      "etag": "W/\"1a2c8f96151891f2107f06c1a847f99fb17676d789119bb5732fdae335ed50b0\"",
+      "cached_at": "2026-11-28T21:04:56.292454Z",
+      "etag": "W/\"8cec4f524baea2d30a914dd81c9e3c0d9bbbbb92fe2fb8e8eed720ebc8e3e736\"",
       "has_next": false,
       "item_count": 2,
       "releases": [
@@ -6068,8 +6068,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure-Samples/openai-secure-ui-js/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:22.160663Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:51.437779Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -6614,8 +6614,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/AI-Landing-Zones/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:33.058336Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:54.520245Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -6681,8 +6681,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/ALZ-Bicep/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:40.523589Z",
-      "etag": "W/\"0d369e7d49fcd0b4773c6b8fd43ee24675aa931cf924bf1baa306ed6881899e3\"",
+      "cached_at": "2026-11-28T21:05:13.066641Z",
+      "etag": "W/\"7a24455b47222378e32e591c0427edf65df1462007b369a83b788ddbb4857936\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -6814,8 +6814,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/Azure-Landing-Zones/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:08:17.578655Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:19.592943Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -6934,15 +6934,15 @@
       ]
     },
     "https://api.github.com/repos/Azure/Connectors-NET-Samples/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:07:53.944901Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:18.185319Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/Azure/EdgeActionsSamples/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:39.569998Z",
-      "etag": "\"24aa923912ee59f222a80f7886c2142fa87761d7c9730acfa479edfbfdcebefb\"",
+      "cached_at": "2026-11-28T21:05:17.490095Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -7001,8 +7001,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/LogicAppsUX/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:09.846182Z",
-      "etag": "W/\"da1772fe8f7a204279fa56b5d0ba84b240d4f3b5eeca3b21e616dbad9fa7bc1c\"",
+      "cached_at": "2026-11-28T21:04:53.795404Z",
+      "etag": "W/\"3ff7351d5fa80f9658d197dc8fa7494a827fb6ffe9e5708a3c89737d178954ba\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -7061,15 +7061,15 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/PSDocs.Azure-quickstart/releases?per_page=5": {
-      "cached_at": "2026-11-24T01:02:46.476830Z",
-      "etag": "\"95f282cc026d572f13af3533889c94e6b3994ac1f8c68feed42544e1cf25f537\"",
+      "cached_at": "2026-11-28T21:05:20.500440Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/Azure/PSDocs.Azure/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:08:14.036895Z",
-      "etag": "W/\"177940cf588c94852d6806e2eb8d1a09b3afeaa8f4159f55f219ec809405073b\"",
+      "cached_at": "2026-11-28T21:05:19.381887Z",
+      "etag": "W/\"90d08d6d4f17e040099e7f76ade26e457c28a8cb7a5b6c41147125a559d84105\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -7121,8 +7121,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/PSRule.Rules.Azure-quickstart/releases?per_page=5": {
-      "cached_at": "2026-11-24T01:02:07.849029Z",
-      "etag": "\"95f282cc026d572f13af3533889c94e6b3994ac1f8c68feed42544e1cf25f537\"",
+      "cached_at": "2026-11-28T21:05:21.851308Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -7156,8 +7156,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/accelerator-bootstrap-modules/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:40.762594Z",
-      "etag": "W/\"62abdd7adba584827eb6161a897624ab6fa09bcc1442a2b5d1545b6cba28fc0f\"",
+      "cached_at": "2026-11-28T21:05:13.304626Z",
+      "etag": "W/\"b30e1c91cbed2af9c1af9517b96c2193abe317b33d98c355d9d665a0b246a810\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -7209,8 +7209,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/acr/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:08:19.990651Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:19.803708Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -7313,8 +7313,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/agentops/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:17.224075Z",
-      "etag": "W/\"badb7714f3a547b73f178994af9971bb8ca55d5322317275703a47fe87944a37\"",
+      "cached_at": "2026-11-28T21:05:01.369689Z",
+      "etag": "W/\"f17ae75109db4120a095a6244459fbe1fbfa8cc016682a24c913025d23df7549\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -7567,8 +7567,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/alz-bicep-accelerator/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:31.418611Z",
-      "etag": "W/\"1f449d8d25ba3a80af389c7568342d79aa0c697ea1d417f1fe4225790f67f199\"",
+      "cached_at": "2026-11-28T21:05:06.578123Z",
+      "etag": "W/\"721c1011f03aed52486842016a9f43199150ecb7fc5b56581f3732fd325419df\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -7759,8 +7759,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/arc_jumpstart_docs/releases?per_page=5": {
-      "cached_at": "2026-11-11T20:16:07.488279Z",
-      "etag": "\"c14ad82e614d5c325004e05fd433e6073e25e30720e6e8f98ee8c90e2bfb9c48\"",
+      "cached_at": "2026-11-28T21:05:20.720708Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -7773,8 +7773,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/awesome-azd/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:42.174612Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:14.565290Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -7801,8 +7801,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/azure-cli-extensions/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:28.318523Z",
-      "etag": "W/\"75577b2a5fa1ebe5bf0e691b273624e5567593d7e57ae086642b6a95d169829d\"",
+      "cached_at": "2026-11-28T21:05:04.717155Z",
+      "etag": "W/\"90df84b918d3e0a6bb832ad594b1fe18bb905f4595ae8dab54cd5280963e4768\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -7868,11 +7868,20 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/azure-cosmos-db-emulator-docker/releases?per_page=5": {
-      "cached_at": "2026-11-22T20:25:25.625998Z",
-      "etag": "W/\"ee953a11056cc051e7c4e6d033e9c69a7eea0e7549c88c01352ba156b710b52d\"",
+      "cached_at": "2026-11-28T21:05:21.218410Z",
+      "etag": "W/\"11df9e462fe094285f2582f1aaa01994682dade1aadc5c244ca90c6636387cff\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
+        {
+          "draft": false,
+          "html_url": "https://github.com/Azure/azure-cosmos-db-emulator-docker/releases/tag/EN20261123",
+          "name": "azure-cosmos-emulator:vnext-EN20261123",
+          "prerelease": false,
+          "published_at": "2026-11-24T02:24:20Z",
+          "repo_full_name": "Azure/azure-cosmos-db-emulator-docker",
+          "tag_name": "EN20261123"
+        },
         {
           "draft": false,
           "html_url": "https://github.com/Azure/azure-cosmos-db-emulator-docker/releases/tag/EN20261008",
@@ -7908,21 +7917,12 @@
           "published_at": "2026-08-10T23:33:33Z",
           "repo_full_name": "Azure/azure-cosmos-db-emulator-docker",
           "tag_name": "EN20260810"
-        },
-        {
-          "draft": false,
-          "html_url": "https://github.com/Azure/azure-cosmos-db-emulator-docker/releases/tag/EN20260706",
-          "name": "azure-cosmos-emulator:vnext-EN20260706",
-          "prerelease": false,
-          "published_at": "2026-07-10T17:33:56Z",
-          "repo_full_name": "Azure/azure-cosmos-db-emulator-docker",
-          "tag_name": "EN20260706"
         }
       ]
     },
     "https://api.github.com/repos/Azure/azure-dev/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:06.500461Z",
-      "etag": "W/\"f79154a2b3a0dc59ef197e7a0731609b0ba925ab38496f1ff72ac3a61cd412dd\"",
+      "cached_at": "2026-11-28T21:04:56.837707Z",
+      "etag": "W/\"3c52c1f615d9d86e4c13d6b6e01e847fa3ce18e287a8d95b2792dec21a5a9f41\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -7974,8 +7974,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-devops-cli-extension/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:30.237018Z",
-      "etag": "W/\"899c4c251c9614b70217ea94453d38f4c827c076a59ada25bafac65e481f6b09\"",
+      "cached_at": "2026-11-28T21:04:47.005375Z",
+      "etag": "W/\"f2f7e21b0c3fda33f354286558d01e4e835c201958d0f1b109466c2e22a57de9\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8048,8 +8048,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/azure-functions-openai-extension/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:42.618564Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:15.052080Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -8122,8 +8122,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/azure-managed-grafana/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:36.586715Z",
-      "etag": "W/\"376832fc8c241bdcabc395286b5b032944933a2b6d90900a3b4f222a5c4666ab\"",
+      "cached_at": "2026-11-28T21:05:09.252492Z",
+      "etag": "W/\"a4991646c21eaad18773a7b3f3c67c0cc1405ace5a3b4e443953abd00ad4561f\"",
       "has_next": false,
       "item_count": 3,
       "releases": [
@@ -8157,8 +8157,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-policy/releases?per_page=5": {
-      "cached_at": "2026-11-24T01:02:13.820321Z",
-      "etag": "\"95f282cc026d572f13af3533889c94e6b3994ac1f8c68feed42544e1cf25f537\"",
+      "cached_at": "2026-11-28T21:05:22.257083Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -8347,8 +8347,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk-for-cpp/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:27.324544Z",
-      "etag": "W/\"ee470ae3c0b45489ceea9075b6b9cad9fd6b801d49edd0706ac8297565c55e4b\"",
+      "cached_at": "2026-11-28T21:04:55.004468Z",
+      "etag": "W/\"8bcfac4a8c4b804afa69a4d842ecb21b2cec51914da7de13eaf04ad9a48cc462\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8400,8 +8400,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk-for-go/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:28.908286Z",
-      "etag": "W/\"1278b29fc26aaff9ca68744cf6220526fcd68705dc374fc39b0d42c72eeced4c\"",
+      "cached_at": "2026-11-28T21:05:05.026959Z",
+      "etag": "W/\"264802d3462547500b8e9ca503052502d02a70f579183bc90f0dd837ca66c1fb\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8453,8 +8453,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk-for-java/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:15.608556Z",
-      "etag": "W/\"fe0257a2c537cc5c662a5f64ae374e7fc0c3555ce81e508862c06d8f6f563a77\"",
+      "cached_at": "2026-11-28T21:04:45.130056Z",
+      "etag": "W/\"bef3a02d978bf576171ada7954c373e0ea987cb1e0358c85b9eb88687c63bcd3\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8506,8 +8506,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk-for-js/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:25.459250Z",
-      "etag": "W/\"9e0daa3da6cae036df306c8846b542730bb082d030fae267ad2dcc2a0eca5d14\"",
+      "cached_at": "2026-11-28T21:04:56.009380Z",
+      "etag": "W/\"3856473aa31e56446579def15fdce168e8f695bd985b75cb8886d2967977b368\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8559,8 +8559,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk-for-net/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:14.399193Z",
-      "etag": "W/\"883ea18a24d0e6e5100e00bb3df16a1b8259369fdbab513116a7db71d28180ba\"",
+      "cached_at": "2026-11-28T21:04:50.652590Z",
+      "etag": "W/\"e9ea2f01599e2f2836b69f1fc96b75d9a38dc7110ee9ba25626632944c30e069\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8612,8 +8612,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk-for-python/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:10.105871Z",
-      "etag": "W/\"29d3183fa450c23845a2894479c28dd4cd1b27ab8d7a1164c62613c78c28a6bc\"",
+      "cached_at": "2026-11-28T21:04:50.367076Z",
+      "etag": "W/\"43980783a702956c71116f700cbbed40d9433cd3d70ffcaf56a65dd46dda588f\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8665,8 +8665,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk-for-rust/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:30.538451Z",
-      "etag": "W/\"878353f37ae9cb77f1162a0f6a4db4cd3aca4bc67b5b39a2106fb7c7bfc76dcf\"",
+      "cached_at": "2026-11-28T21:05:05.757330Z",
+      "etag": "W/\"ef64046ee3a0d42ed8ca448ed29f0ad9ca0fe4a190b4290ef29687ddb25cd143\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -8718,8 +8718,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/azure-sdk/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:09.470491Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:49.198470Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -8919,8 +8919,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/dacs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:15.923815Z",
-      "etag": "W/\"1577ed544aa94f5dbc2d18fe9af2d0069c8379983e90201d3fcc29fa92fb0b1a\"",
+      "cached_at": "2026-11-28T21:05:00.532972Z",
+      "etag": "W/\"2915f0d647c515b237cb23da8947c61bf4d0981746b51d0c8d2c36e9753d41ae\"",
       "has_next": false,
       "item_count": 5,
       "releases": [
@@ -8972,8 +8972,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/data-api-builder/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:34.613478Z",
-      "etag": "W/\"10a628c4f350b09c2d7702a8d3afc3bf406e11de421a753ef368728852894aae\"",
+      "cached_at": "2026-11-28T21:05:08.709480Z",
+      "etag": "W/\"4b7464722c80b7ca7f6a5bd4005b99063336846197ba4b4926832dbd271754bd\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -9025,8 +9025,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/deployment-environments/releases?per_page=5": {
-      "cached_at": "2026-11-22T20:25:24.761383Z",
-      "etag": "W/\"bccbd4f53ececde41abe258949a5de6604e52ce55bcf8df920df0321d4159dd8\"",
+      "cached_at": "2026-11-28T21:05:21.472917Z",
+      "etag": "W/\"d9a108f28d48e37394c6f08a37789d1db5e7061b75120975a7f2e1b4b7ec2b35\"",
       "has_next": false,
       "item_count": 1,
       "releases": [
@@ -9042,8 +9042,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/homebrew-azd/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:43.083361Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:15.457539Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -9091,8 +9091,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/iot-operations-sdks/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:34.803294Z",
-      "etag": "W/\"3cad1ef19177321ac668848a13d532cbc0efddf5b80aaaf8a3d93880b00e287f\"",
+      "cached_at": "2026-11-28T21:05:17.306368Z",
+      "etag": "W/\"88776bbf81f55583e45111a5c374500e75f69234f407132087018913d4553e27\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -9204,8 +9204,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/kars/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:20.646479Z",
-      "etag": "W/\"4b23d9fe283d597e665aa6ffed395ad68373b17fd13a83681fe5427f045337ea\"",
+      "cached_at": "2026-11-28T21:04:53.482431Z",
+      "etag": "W/\"532d272f3eadd8a926809e4ec51a1916d72eb95dc53a3fe783c8681bc897c46d\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -9271,8 +9271,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/logicapps/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:41.962961Z",
-      "etag": "W/\"c02094f4f165c7ced70836ba36cd265d386f47f56b9b9827475c0d64797a1dc2\"",
+      "cached_at": "2026-11-28T21:04:45.418679Z",
+      "etag": "W/\"bb694738098f2c8d545a01be975b9946509153e9c1363c97b5fd2bff9f442497\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -9397,8 +9397,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/sap-automation-qa/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:43.735733Z",
-      "etag": "W/\"ed8c26eb7d44fb2fc006c3a8c9260b26627ff70cc095400df9372ca717e69016\"",
+      "cached_at": "2026-11-28T21:05:15.932846Z",
+      "etag": "W/\"05f6006b0841780aa424158687d0d270f737e28e2615290453f82abb931b0569\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -9450,8 +9450,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/sap-automation/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:08.966260Z",
-      "etag": "W/\"afbf60ec2f46bdede679b8ca2044a4bb8420a9fabdd64e6c2b9061fc45e3991a\"",
+      "cached_at": "2026-11-28T21:04:57.574167Z",
+      "etag": "W/\"ed8d42f474ae5825ddb32306a282a968f69cec01ade4e7495664efc62d44c221\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -9510,8 +9510,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/setup-azd/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:19.754398Z",
-      "etag": "W/\"98e6dcb8ab70b254dd988054c186e019301755e57cf8499d1e59b0bad4d8c348\"",
+      "cached_at": "2026-11-28T21:05:01.636012Z",
+      "etag": "W/\"afc3c3de46ae3a0b65899c3c473f5937190c6e3a0d1df7594ea30f1d9f9f5c09\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -9570,8 +9570,8 @@
       "releases": []
     },
     "https://api.github.com/repos/Azure/terraform-ai-gateway-landing-zone/releases?per_page=5": {
-      "cached_at": "2026-11-22T20:25:26.803418Z",
-      "etag": "W/\"89aa1d05a5f670cfe2a25176d404dc4fc4850ea979acf04f78f26b5679498e46\"",
+      "cached_at": "2026-11-28T21:05:20.319641Z",
+      "etag": "W/\"8fc094d6fc50408dc2d02660103f1c7d44be4cb49259d9403bb57161458b8689\"",
       "has_next": false,
       "item_count": 1,
       "releases": [
@@ -9587,8 +9587,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:15.291724Z",
-      "etag": "W/\"7db40b4302ac3fc9656acf8788d69e622fa59232834c9ca6ba2797b3d2a1862d\"",
+      "cached_at": "2026-11-28T21:05:00.237765Z",
+      "etag": "W/\"6e9a7510854776dca723250a3fea7899d067f4d563c99f62b86642a0cb98b800\"",
       "has_next": false,
       "item_count": 2,
       "releases": [
@@ -9613,8 +9613,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:16.167557Z",
-      "etag": "W/\"4e6db9c8185642421ec7f5aadab1d3289c1ddc1e13706d44a50e2b95d2e5f032\"",
+      "cached_at": "2026-11-28T21:05:00.796606Z",
+      "etag": "W/\"3f85c9f4e00e3ebc5305cc79f63e41e9dc873d593940afd7e8e45f527feb1644\"",
       "has_next": false,
       "item_count": 3,
       "releases": [
@@ -9648,8 +9648,8 @@
       ]
     },
     "https://api.github.com/repos/Azure/terraform-azurerm-avm-res-devtestlab-lab/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:13.802070Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:59.968048Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -9833,8 +9833,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/SupportArticles-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:05.439005Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:56.533840Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -9954,8 +9954,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/ai-builder/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:12.429271Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:59.108137Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10017,8 +10017,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-compute-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:22.988280Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:02.838234Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10031,8 +10031,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-dev-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:13.329857Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:59.529798Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10066,36 +10066,36 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs-cli/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:32.127679Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:07.314649Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs-powershell/releases?per_page=5": {
-      "cached_at": "2026-11-24T01:02:09.832473Z",
-      "etag": "\"95f282cc026d572f13af3533889c94e6b3994ac1f8c68feed42544e1cf25f537\"",
+      "cached_at": "2026-11-28T21:05:22.045317Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs-sdk-cpp/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:22.770640Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:55.224032Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs-sdk-dotnet/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:05.685456Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:47.767890Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs-sdk-java/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:06.214356Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:51.642955Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10108,8 +10108,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs-sdk-node/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:06.007131Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:52.831177Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10122,15 +10122,15 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs-sdk-python/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:06.973527Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:49.719892Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:13.141560Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:47.519805Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10143,8 +10143,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-monitor-docs/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:08:13.149205Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:19.087104Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10171,8 +10171,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/azure-stack-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:39.520890Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:12.057784Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10227,22 +10227,22 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/customer-insights/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:29.560048Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:05.490962Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/customer-voice/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:38.537157Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:11.092309Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/data-api-builder-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:33.285290Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:07.954162Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10262,8 +10262,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dataexplorer-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:13.557417Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:59.743146Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10276,15 +10276,15 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics-365-contact-center/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:37.043751Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:09.747943Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics-365-customer-engagement/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:21.100937Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:01.861521Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10297,43 +10297,43 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics-365-intelligent-order-management/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:38.755738Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:11.340088Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics-365-mixed-reality/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:37.781946Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:10.473432Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics-365-project-operations/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:38.300454Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:10.866771Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics-365-unified-operations-public/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:36.854374Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:09.520718Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics365-guidance/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:40.024312Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:12.544842Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics365smb-devitpro-pb/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:21.379680Z",
-      "etag": "W/\"7b9c0bcefd5ccc8e4b967b35ff9628e459d1ae44bd1f754a179700153f8fe64b\"",
+      "cached_at": "2026-11-28T21:05:02.113089Z",
+      "etag": "W/\"f42e4bed3309aef023b8ba5c07abdf6175682cd04c5a9f9a6ebabd5ee871b36d\"",
       "has_next": false,
       "item_count": 1,
       "releases": [
@@ -10349,8 +10349,8 @@
       ]
     },
     "https://api.github.com/repos/MicrosoftDocs/dynamics365smb-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:37.318191Z",
-      "etag": "W/\"5de33111acd85c9a8806ac9b03ece8089ed6c103b5473c603e2655306e9f7a0e\"",
+      "cached_at": "2026-11-28T21:05:10.037611Z",
+      "etag": "W/\"1f58fe1593048a97c334ad2532613156ecb09540fbf24f04fdc1dd96da57539f\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -10402,8 +10402,8 @@
       ]
     },
     "https://api.github.com/repos/MicrosoftDocs/edge-developer/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:41.180131Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:13.852750Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10416,8 +10416,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/entra-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:42.417373Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:14.793024Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10483,8 +10483,8 @@
       ]
     },
     "https://api.github.com/repos/MicrosoftDocs/fabric-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:22.586103Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:55.475235Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10504,8 +10504,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/learn/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:27.725620Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:50.900426Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10518,8 +10518,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/m365copilot-docs/releases?per_page=5": {
-      "cached_at": "2026-11-22T20:24:58.346931Z",
-      "etag": "\"0273523a03b4818668ac3ca810ee7ea9ade36f661097a2b747565a8cf0ea0c84\"",
+      "cached_at": "2026-11-28T21:05:21.651781Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10602,15 +10602,15 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/microsoft-salescopilot-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:37.551996Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:10.273616Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/microsoftgraph-docs-powershell/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:31.086548Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:06.020875Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10630,8 +10630,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/msftdynamicsgpdocs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:38.929868Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:11.566730Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10644,8 +10644,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/msteams-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:24.273738Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:03.462145Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10719,15 +10719,15 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/office-docs-powershell/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:30.967707Z",
-      "etag": "\"24aa923912ee59f222a80f7886c2142fa87761d7c9730acfa479edfbfdcebefb\"",
+      "cached_at": "2026-11-28T21:05:16.993391Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/openapi-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:44.166218Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:16.412678Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10740,36 +10740,36 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/playfab-docs/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:07:45.064577Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:17.725635Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/power-automate-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:11.963224Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:58.652923Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/power-pages-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:12.178351Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:58.896564Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/power-platform/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:11.733900Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:58.352009Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/powerapps-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:11.507793Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:58.102427Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10796,8 +10796,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/quantum-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:39.163761Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:11.820372Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10845,8 +10845,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/sql-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:12.662666Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:59.330953Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10936,8 +10936,8 @@
       ]
     },
     "https://api.github.com/repos/MicrosoftDocs/visualstudio-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:39.803038Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:12.288876Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10971,8 +10971,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/win32/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:42.875174Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:15.269935Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -10985,15 +10985,15 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/windows-ai-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:43.941710Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:16.166217Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/windows-dev-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:40.237075Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:12.788414Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -11006,22 +11006,22 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/windows-driver-docs/releases?per_page=5": {
-      "cached_at": "2026-11-24T01:02:24.455398Z",
-      "etag": "\"95f282cc026d572f13af3533889c94e6b3994ac1f8c68feed42544e1cf25f537\"",
+      "cached_at": "2026-11-28T21:05:22.471184Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/windows-iot-public/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:35.139604Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:08.975612Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftDocs/windows-powershell-docs/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:29.946030Z",
-      "etag": "\"24aa923912ee59f222a80f7886c2142fa87761d7c9730acfa479edfbfdcebefb\"",
+      "cached_at": "2026-11-28T21:05:16.811927Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -11991,8 +11991,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftLearning/mslearn-ai-agents/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:23.187115Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:03.050555Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12047,8 +12047,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftLearning/mslearn-ai-studio/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:22.375814Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:02.628141Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12096,8 +12096,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftLearning/mslearn-copilotstudio/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:08:05.212022Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:18.845879Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12124,8 +12124,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftLearning/mslearn-devops/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:41.726461Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:14.406392Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12145,8 +12145,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftLearning/mslearn-foundry-toolkit/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:07:58.044699Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:18.664207Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12173,8 +12173,8 @@
       "releases": []
     },
     "https://api.github.com/repos/MicrosoftLearning/mslearn-github-labs/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:16.680066Z",
-      "etag": "\"24aa923912ee59f222a80f7886c2142fa87761d7c9730acfa479edfbfdcebefb\"",
+      "cached_at": "2026-11-28T21:05:16.616455Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12492,8 +12492,8 @@
       "releases": []
     },
     "https://api.github.com/repos/PowerShell/DSC-Samples/releases?per_page=5": {
-      "cached_at": "2026-10-12T21:47:21.533341Z",
-      "etag": "\"e577f3890294d50b17cbbe02ebd5a5f22d874da38a203f61189321852aafb414\"",
+      "cached_at": "2026-11-28T21:05:20.019043Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12661,8 +12661,8 @@
       "releases": []
     },
     "https://api.github.com/repos/dotnet/android-api-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:07.737673Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:44.820485Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12865,8 +12865,8 @@
       ]
     },
     "https://api.github.com/repos/dotnet/docs-maui/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:11.279948Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:45.649431Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -12896,8 +12896,8 @@
       ]
     },
     "https://api.github.com/repos/dotnet/docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:08.572748Z",
-      "etag": "W/\"4de028dbd505ef08844e6d0ccbe91b0261341505e792ffc5d0361020f545909a\"",
+      "cached_at": "2026-11-28T21:04:48.387606Z",
+      "etag": "W/\"047c401802ae026d1aff4757855becedf47386676603bf43bc061f7640d28f88\"",
       "has_next": false,
       "item_count": 1,
       "releases": [
@@ -13025,8 +13025,8 @@
       ]
     },
     "https://api.github.com/repos/dotnet/efcore/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:14.711950Z",
-      "etag": "W/\"1f965aca8043ba976337761417f85083c3ef902c1326df762931717e8f28b50d\"",
+      "cached_at": "2026-11-28T21:04:48.685276Z",
+      "etag": "W/\"35a912c62b68b935c352433eb85f8d92f73ae3d29be99241441c61b25bb66d3e\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -13145,8 +13145,8 @@
       "releases": []
     },
     "https://api.github.com/repos/dotnet/maui-samples/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:09.228399Z",
-      "etag": "W/\"064eb7a3034b90f39d34623550887430207cf9e9c61eb22b8651104e1373cb0c\"",
+      "cached_at": "2026-11-28T21:04:46.452572Z",
+      "etag": "W/\"5a89f421191e7855c9aed41b28b5076994a1f5a72de93f18f8b30e4e4a7d8e24\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -13325,8 +13325,8 @@
       "releases": []
     },
     "https://api.github.com/repos/dotnet/roslyn/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:21.661909Z",
-      "etag": "W/\"7263c2b7e083e9789da1bab837226ab4ef13bdecac5cf711a9fa1c62a6f885b0\"",
+      "cached_at": "2026-11-28T21:04:54.073234Z",
+      "etag": "W/\"f3678a59d3ee2765e206f4d6ae8c780948858a8e6cae815633d2b561a6bdd052\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -13431,8 +13431,8 @@
       ]
     },
     "https://api.github.com/repos/dotnet/runtime/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:07.497938Z",
-      "etag": "W/\"ba872edd93ee3ddd809900ada221a5e399375ec7c000344fa3a455dd29762d26\"",
+      "cached_at": "2026-11-28T21:04:48.961272Z",
+      "etag": "W/\"c2941f482ececd188464d12534d618c085ab19eca3978f6145e13467c2530cc9\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -13537,8 +13537,8 @@
       ]
     },
     "https://api.github.com/repos/dotnet/templating/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:29.916191Z",
-      "etag": "W/\"248b3777c90908fe3281ad00fd2c3419b61c7bdd1cec9be3df15e3c5b5a15588\"",
+      "cached_at": "2026-11-28T21:04:53.112357Z",
+      "etag": "W/\"e3ca9a6e89dd245f2d741ab385e08a2c9ed30cef0d89817a8fc974eb492a6840\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -14559,8 +14559,8 @@
       ]
     },
     "https://api.github.com/repos/microsoft/Documentarian/releases?per_page=5": {
-      "cached_at": "2026-10-19T19:23:21.666333Z",
-      "etag": "\"4516fa924c6cb713a71ccdabc71e0abd641d8e9fdfca5c5f99cf4320bc467c35\"",
+      "cached_at": "2026-11-28T21:04:49.889232Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -16305,8 +16305,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/amplifier-module-provider-anthropic/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:10.837012Z",
-      "etag": "\"24aa923912ee59f222a80f7886c2142fa87761d7c9730acfa479edfbfdcebefb\"",
+      "cached_at": "2026-11-28T21:04:46.157046Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -16319,8 +16319,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/amplifier-module-provider-gemini/releases?per_page=5": {
-      "cached_at": "2026-11-25T22:38:31.814550Z",
-      "etag": "\"24aa923912ee59f222a80f7886c2142fa87761d7c9730acfa479edfbfdcebefb\"",
+      "cached_at": "2026-11-28T21:04:50.105033Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -16340,8 +16340,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/amplifier-module-provider-openai/releases?per_page=5": {
-      "cached_at": "2026-11-26T22:28:06.553961Z",
-      "etag": "\"1854260cb06014882d8cf137f3e2e0bc8d55484d0bbf649572dc6c5d73761fb5\"",
+      "cached_at": "2026-11-28T21:04:45.895925Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -16354,8 +16354,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/amplifier-module-tool-bash/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:07.217536Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:52.608092Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -16853,8 +16853,8 @@
       ]
     },
     "https://api.github.com/repos/microsoft/bcsamples-bingmaps.appsource/releases?per_page=5": {
-      "cached_at": "2026-10-25T17:06:39.352877Z",
-      "etag": "W/\"4dedefec16fe41259b10948117c08d31317528a1d6bf6f84caf50e0924aaa727\"",
+      "cached_at": "2026-11-28T21:04:48.065011Z",
+      "etag": "W/\"170b34b6401b0dad5400248621551976e97adbe6edd2ca66b8ee95b7682f6d5b\"",
       "has_next": false,
       "item_count": 4,
       "releases": [
@@ -17199,8 +17199,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/copilot-extensibility/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:08:12.712997Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:04:51.902001Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -18602,8 +18602,8 @@
       ]
     },
     "https://api.github.com/repos/microsoft/kiota-java/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:18.333476Z",
-      "etag": "W/\"4d162adde5c5758a7f32701543145ac232a5d4d742949ef5d4e9cf710c7a8437\"",
+      "cached_at": "2026-11-28T21:04:54.759846Z",
+      "etag": "W/\"f16012e9574f661f8b63384c0bd31cd43613c158845ce76414a55319c52311ac\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -18761,8 +18761,8 @@
       ]
     },
     "https://api.github.com/repos/microsoft/kiota-samples/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:07.960085Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:57.288210Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -19245,8 +19245,8 @@
       ]
     },
     "https://api.github.com/repos/microsoft/kiota/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:27.059904Z",
-      "etag": "W/\"678df238cba34904bdf5a247cf8b0a176a95fec48addd88852a74d2376e162e1\"",
+      "cached_at": "2026-11-28T21:05:04.449733Z",
+      "etag": "W/\"1d07233f8db1d191b29195913ca59f14c311463f654fe8e3a5f34369e203b8e5\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -19410,8 +19410,8 @@
       ]
     },
     "https://api.github.com/repos/microsoft/moaw/releases?per_page=5": {
-      "cached_at": "2026-11-14T18:46:57.034996Z",
-      "etag": "W/\"0c2c3f63054154676edc1213943ef42f97109d63de217e8145404aebdf17eb4b\"",
+      "cached_at": "2026-11-28T21:04:51.202463Z",
+      "etag": "W/\"5ab9950a930fbe5a64ec677761f48b9cb8d20564fbed5a82474e7228ba48952b\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -19843,8 +19843,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/power-pages-samples/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:34.145717Z",
-      "etag": "W/\"137c8883863ce493a800c2ef5270636f6f627a34c623de0653d32f14b220982e\"",
+      "cached_at": "2026-11-28T21:04:55.744123Z",
+      "etag": "W/\"a3d74f0f7867dfb9d28e7fe27813d088cb05e276ac8b5c0b6768020f391f7ea7\"",
       "has_next": false,
       "item_count": 5,
       "releases": [
@@ -20155,8 +20155,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/simplechat/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:08.294410Z",
-      "etag": "W/\"7b06b5394ded0bf60ebfbf256c33052b23db1e32f439efa21587229d57bb99f4\"",
+      "cached_at": "2026-11-28T21:04:49.477942Z",
+      "etag": "W/\"0161a5627c709c92560bb1967a62dbda38da27fcc15355e6d2fd3475e45ff1ff\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -20698,8 +20698,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/vscode-docs/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:17.756801Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:46.701748Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -20712,8 +20712,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoft/vscode-extension-samples/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:29.113910Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:52.186569Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -21039,8 +21039,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/java-spring-webhooks-sample/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:06.732767Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:04:57.070109Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -21053,8 +21053,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/microsoft-graph-docs-contrib/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:32.361752Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:07.516398Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -21113,8 +21113,8 @@
       ]
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-beta-sdk-go/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:11.059515Z",
-      "etag": "W/\"625c872eadf1c160fef8bc152b3b96dc28a91097676bd2a99e0826b1a775f187\"",
+      "cached_at": "2026-11-28T21:04:57.872307Z",
+      "etag": "W/\"047ebfe76ea0f0d4665cb57f42de355aebdf5fde16717252003535abc2b06bdd\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -21166,8 +21166,8 @@
       ]
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-beta-sdk-java/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:26.501194Z",
-      "etag": "W/\"e288f8ce3d416f31843e31d3f29717486b00d95b30c674c1c0964dd15ed15727\"",
+      "cached_at": "2026-11-28T21:05:04.087635Z",
+      "etag": "W/\"a6dfdf35b6246e9b20188e714dcfbd4066a6e31dc528d48992a7b32e7390308e\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -21226,8 +21226,8 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sample-android/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:07:55.058646Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:18.426870Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -21289,15 +21289,15 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sample-github-connector-typescript/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:32.833729Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:07.753777Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sample-maui/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:31.683905Z",
-      "etag": "W/\"181f77ab45dc7558fa2539f9ff87492e6a3ac23d48958b1ef262157a8c0969e2\"",
+      "cached_at": "2026-11-28T21:05:06.842932Z",
+      "etag": "W/\"4daafa365e8f5b9d0d5df1627c7101c5a4b41bc1c42652d03e6f7267d46bc445\"",
       "has_next": false,
       "item_count": 1,
       "releases": [
@@ -21313,15 +21313,15 @@
       ]
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sample-pythondjangoapp/releases?per_page=5": {
-      "cached_at": "2026-11-08T18:24:39.780439Z",
-      "etag": "\"84f16fcdf99a8ee6384dbadee632f88932bef20a7a47c5491eed20d0f16378b6\"",
+      "cached_at": "2026-11-28T21:04:52.405713Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sample-react-native/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:38.076696Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:10.688053Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -21344,15 +21344,15 @@
       ]
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sample-rubyrailsapp/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:31.897050Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:07.100795Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sdk-go-core/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:25.157737Z",
-      "etag": "W/\"36332f3f93cf94b7b12832dd72816a8e35c63833285f31d44c30efa06259a522\"",
+      "cached_at": "2026-11-28T21:05:03.777893Z",
+      "etag": "W/\"8e44108edcbd47afad3d7a4401d400194a273000295af330dcbd7d82cda77b04\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -21404,8 +21404,8 @@
       ]
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sdk-go/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:40.988427Z",
-      "etag": "W/\"b5d2aeece1af677c4ac61c90e19c73b542b4289003aeef614512518f4141b6e4\"",
+      "cached_at": "2026-11-28T21:05:13.579531Z",
+      "etag": "W/\"25f2ca0878e1c28fe27c99d156e123369f9952779686e97451e6ded8ac9062e2\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -21457,8 +21457,8 @@
       ]
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-sdk-java-core/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:41.539257Z",
-      "etag": "W/\"ad11c04eeed0f4c7f79e8d85e4283d93085d408a78cff8e345b9251b8341b852\"",
+      "cached_at": "2026-11-28T21:05:14.180827Z",
+      "etag": "W/\"d6b646db6dc1600044b4819128562412d06ccd0f3c32658bde243813a72166a3\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -21563,36 +21563,36 @@
       ]
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-search-connector-sample/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:23.415634Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:03.279747Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-snippets-dotnet/releases?per_page=5": {
-      "cached_at": "2026-11-24T23:07:49.494448Z",
-      "etag": "\"28320f788325b32304c20204d7ae1f2780999bd48ba9e7679f9c68bcc4ea972c\"",
+      "cached_at": "2026-11-28T21:05:17.918957Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-snippets-go/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:16.941725Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:01.023818Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-snippets-java/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:29.305420Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:05.239406Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-snippets-php/releases?per_page=5": {
-      "cached_at": "2026-11-22T20:25:29.437079Z",
-      "etag": "\"0273523a03b4818668ac3ca810ee7ea9ade36f661097a2b747565a8cf0ea0c84\"",
+      "cached_at": "2026-11-28T21:05:20.931222Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
@@ -21605,15 +21605,15 @@
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/msgraph-snippets-typescript/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:43.335320Z",
-      "etag": "\"91151f7b8120f169dd997e85e987d8c7dbd6c72edfb5c468f85d3667364561e5\"",
+      "cached_at": "2026-11-28T21:05:15.649044Z",
+      "etag": "\"c2538388d00ce509fd436151ff7a1f5673d3a0f67407fe328f23ec9fe2f861a9\"",
       "has_next": false,
       "item_count": 0,
       "releases": []
     },
     "https://api.github.com/repos/microsoftgraph/nodejs-webhooks-sample/releases?per_page=5": {
-      "cached_at": "2026-11-27T22:08:21.937030Z",
-      "etag": "W/\"3f158e74cc2d5a8b288a767ceff335f4ecfafe63eed04cd362494fc5b2ff5896\"",
+      "cached_at": "2026-11-28T21:05:02.388345Z",
+      "etag": "W/\"77c50c52ba7270a507fa2ab6f1435858c91d0d504d45364ac5d11431f6b443ed\"",
       "has_next": true,
       "item_count": 5,
       "releases": [
@@ -21775,14 +21775,17 @@
       ]
     },
     "https://api.github.com/orgs/Azure-Samples/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:48.919675Z",
-      "etag": "W/\"14a6d991cc8838d893374811a25c2ce29b42e9fa5f7b519227bd9b83c8d738a3\"",
+      "cached_at": "2026-11-28T21:04:29.248219Z",
+      "etag": "W/\"fdc86cffcb6c0a47c75f9f9fb2cf964a79968c2b75016986d28705a715137e23\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "Azure-Samples/azuresandbox",
+        "Azure-Samples/openai-secure-ui-js",
+        "Azure-Samples/azd-functions-sharepoint-webhooks",
+        "Azure-Samples/explore-iot-operations",
         "Azure-Samples/Apim-Samples",
         "Azure-Samples/azure-spring-boot-samples",
-        "Azure-Samples/openai-secure-ui-js",
         "Azure-Samples/Spec2Cloud",
         "Azure-Samples/azure-monitor-lab",
         "Azure-Samples/transactional-outbox-pattern",
@@ -21794,9 +21797,9 @@
         "Azure-Samples/azure-search-openai-demo",
         "Azure-Samples/python-openai-demos",
         "Azure-Samples/interview-coach-agent-framework",
-        "Azure-Samples/functions-connectors-typescript",
-        "Azure-Samples/functions-connectors-net",
         "Azure-Samples/functions-connectors-python",
+        "Azure-Samples/functions-connectors-net",
+        "Azure-Samples/functions-connectors-typescript",
         "Azure-Samples/DoubleKeyEncryptionService",
         "Azure-Samples/Legacy-Modernization-Agents",
         "Azure-Samples/functions-quickstart-javascript-azd",
@@ -21814,12 +21817,12 @@
         "Azure-Samples/cosmos-aks-samples",
         "Azure-Samples/modernize-bootcamp",
         "Azure-Samples/ms-identity-extid-cors-proxy-function",
+        "Azure-Samples/functions-quickstart-go-azd-sql",
+        "Azure-Samples/functions-quickstart-go-azd-eventhub",
         "Azure-Samples/functions-quickstart-go-azd-eventgrid-blob",
         "Azure-Samples/functions-quickstart-go-azd-service-bus",
-        "Azure-Samples/functions-quickstart-go-azd-eventhub",
-        "Azure-Samples/functions-quickstart-go-azd-sql",
-        "Azure-Samples/durable-functions-order-processing-go",
         "Azure-Samples/functions-quickstart-go-azd-timer",
+        "Azure-Samples/durable-functions-order-processing-go",
         "Azure-Samples/durable-functions-quickstart-typescript-azd",
         "Azure-Samples/durable-functions-order-processing-python",
         "Azure-Samples/durable-functions-quickstart-python-azd",
@@ -21852,7 +21855,6 @@
         "Azure-Samples/azure-ai-travel-agents",
         "Azure-Samples/bring-your-own-agent-to-m365-accelerator",
         "Azure-Samples/app-service-javascript-sap-cap-quickstart",
-        "Azure-Samples/azuresandbox",
         "Azure-Samples/functions-quickstart-java-azd-cosmosdb",
         "Azure-Samples/azure-functions-hosted-skills-samples",
         "Azure-Samples/azure-search-dotnet-samples",
@@ -21877,9 +21879,7 @@
         "Azure-Samples/active-directory-verifiable-credentials-dotnet",
         "Azure-Samples/pizza-mcp-agents",
         "Azure-Samples/AzureLocal",
-        "Azure-Samples/github-copilot-hands-on",
-        "Azure-Samples/serverless-chat-langchainjs-purview",
-        "Azure-Samples/spring-petclinic-java-mysql"
+        "Azure-Samples/github-copilot-hands-on"
       ]
     },
     "https://api.github.com/orgs/Azure-Samples/repos?type=public&per_page=100&page=10&sort=full_name&direction=asc": {
@@ -23071,11 +23071,13 @@
       ]
     },
     "https://api.github.com/orgs/Azure-Samples/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:50.020538Z",
-      "etag": "W/\"a437130bc05013346de653ee40d266be9bdf5991566228b425a73cc1a6506533\"",
+      "cached_at": "2026-11-28T21:04:30.371741Z",
+      "etag": "W/\"4ae8e2fad074e76f2d628fc4be1917f6475559edf0242f9a35baf9e82eb8ec54\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "Azure-Samples/serverless-chat-langchainjs-purview",
+        "Azure-Samples/spring-petclinic-java-mysql",
         "Azure-Samples/azure-sdk-for-c-swift",
         "Azure-Samples/cognitive-services-speech-sdk",
         "Azure-Samples/3DGS-accelerator",
@@ -23088,8 +23090,8 @@
         "Azure-Samples/functions-quickstart-dotnet-azd-sql",
         "Azure-Samples/functions-connectors",
         "Azure-Samples/ai-gateway-foundry-terraform",
-        "Azure-Samples/simple-foundry-hosted-agent-python-aigateway",
         "Azure-Samples/simple-foundry-hosted-agent-dotnet-aigateway",
+        "Azure-Samples/simple-foundry-hosted-agent-python-aigateway",
         "Azure-Samples/azure-iot-accelerator-workload-for-fabric-rti",
         "Azure-Samples/AI-Gateway",
         "Azure-Samples/ms-events-session-guide",
@@ -23124,7 +23126,6 @@
         "Azure-Samples/functions-quickstart-dotnet-azd-eventhub",
         "Azure-Samples/functions-quickstart-dotnet-azd-eventgrid-blob",
         "Azure-Samples/python-ai-agent-frameworks-demos",
-        "Azure-Samples/explore-iot-operations",
         "Azure-Samples/azure-cosmos-rust-nosql-api-samples",
         "Azure-Samples/rag-evaluator",
         "Azure-Samples/ai-policy-engine",
@@ -23174,8 +23175,7 @@
         "Azure-Samples/azure-genesys-audiohook",
         "Azure-Samples/pycon2026-labs",
         "Azure-Samples/call-center-voice-agent-accelerator",
-        "Azure-Samples/java-on-aca-quarkus",
-        "Azure-Samples/ollama-javascript-playground"
+        "Azure-Samples/java-on-aca-quarkus"
       ]
     },
     "https://api.github.com/orgs/Azure-Samples/repos?type=public&per_page=100&page=20&sort=full_name&direction=asc": {
@@ -25716,45 +25716,80 @@
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:51.187093Z",
-      "etag": "W/\"800a10f503345072db865b75ef1124be2d9b3d95e639b351a5d0fd838b3247f8\"",
+      "cached_at": "2026-11-28T21:04:31.560147Z",
+      "etag": "W/\"78a40f6c7b4768e68e89c69df1ac86a95ca9bf3202a1073df8b15c0ffd5d470c\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
-        "Azure/ARO-HCP",
-        "Azure/azure-dev",
+        "Azure/azure-sdk-for-java",
+        "Azure/logicapps",
+        "Azure/azure-devops-cli-extension",
+        "Azure/bicep",
+        "Azure/azure-rest-api-specs",
+        "Azure/agent-landing-zone",
+        "Azure/agent-app-mcp",
+        "Azure/agent-app-ingestion",
+        "Azure/agent-app-orchestrator",
+        "Azure/agent-app-ui",
+        "Azure/macro-utils-c",
+        "Azure/AzureLocal-Supportability",
+        "Azure/AgentBaker",
+        "Azure/telescope",
+        "Azure/azure-sdk",
+        "Azure/c-util",
+        "Azure/sonic-buildimage-msft",
+        "Azure/aks-canipull",
         "Azure/Azure-Verified-Modules",
+        "Azure/FederalAVD",
+        "Azure/azure-rest-api-specs-examples",
+        "Azure/azure-verified-modules-tools",
+        "Azure/azure-sdk-for-python",
+        "Azure/azure-storage-fuse",
+        "Azure/azure-sdk-for-net",
+        "Azure/mpf",
+        "Azure/iot-sdks-e2e-fx",
+        "Azure/azure-messaging-ai-context",
+        "Azure/ARO-Tools",
+        "Azure/cetirun",
+        "Azure/azure-functions-core-tools",
+        "Azure/ARO-RP",
+        "Azure/Azure-Sentinel",
+        "Azure/kars",
+        "Azure/LogicAppsUX",
+        "Azure/sonic-utilities.msft",
+        "Azure/AI-Landing-Zones",
+        "Azure/osdu-spi-file",
+        "Azure/ARO-HCP",
+        "Azure/osdu-spi-indexer-queue",
+        "Azure/c-build-tools",
+        "Azure/osdu-spi-crs-conversion",
+        "Azure/osdu-spi-crs-catalog",
+        "Azure/osdu-spi-unit",
+        "Azure/osdu-spi-search",
+        "Azure/AppService",
+        "Azure/osdu-spi-workflow",
+        "Azure/osdu-spi-indexer",
+        "Azure/osdu-spi-storage",
+        "Azure/GuestProxyAgent",
+        "Azure/azure-sdk-for-cpp",
+        "Azure/azure-sdk-for-js",
+        "Azure/aigateway",
+        "Azure/azure-dev",
         "Azure/azure-functions-skills",
         "Azure/azure-powershell",
         "Azure/osdu-spi-schema",
         "Azure/osdu-spi-legal",
         "Azure/osdu-spi-entitlements",
-        "Azure/cetirun",
         "Azure/osdu-spi-partition",
-        "Azure/osdu-spi-file",
-        "Azure/mpf",
         "Azure/osdu-spi",
         "Azure/clds",
-        "Azure/Azure-Sentinel",
         "Azure/documentdb-agent-kit",
-        "Azure/agent-app-orchestrator",
         "Azure/osdu-spi-stack",
-        "Azure/agent-app-mcp",
-        "Azure/agent-app-ingestion",
-        "Azure/agent-app-ui",
-        "Azure/agent-landing-zone",
         "Azure/typespec-azure",
         "Azure/cosmos-agentic-retrieval",
         "Azure/sap-automation",
         "Azure/azure-iot-sdk",
-        "Azure/azure-sdk",
-        "Azure/AgentBaker",
-        "Azure/sonic-buildimage-msft",
-        "Azure/LogicAppsUX",
-        "Azure/azure-sdk-for-python",
-        "Azure/osdu-spi-workflow",
         "Azure/terraform-azurerm-avm-res-web-site",
-        "Azure/azure-verified-modules-tools",
         "Azure/terraform-azapi-avm-utl-sku-finder",
         "Azure/terraform-azurerm-avm-res-storage-storageaccount",
         "Azure/terraform-azurerm-avm-res-web-staticsite",
@@ -25777,7 +25812,6 @@
         "Azure/terraform-azurerm-avm-res-network-networksecuritygroup",
         "Azure/terraform-azure-avm-utl-naming",
         "Azure/terraform-azurerm-avm-res-network-networkmanager",
-        "Azure/azure-rest-api-specs",
         "Azure/terraform-azurerm-avm-res-network-firewallpolicy",
         "Azure/terraform-azurerm-avm-res-network-ipgroup",
         "Azure/terraform-azurerm-avm-utl-regions",
@@ -25786,41 +25820,7 @@
         "Azure/terraform-azurerm-avm-res-web-serverfarm",
         "Azure/terraform-azurerm-avm-res-network-bastionhost",
         "Azure/terraform-azurerm-avm-res-network-dnszone",
-        "Azure/terraform-azurerm-avm-res-web-hostingenvironment",
-        "Azure/terraform-azurerm-avm-res-network-dnsresolver",
-        "Azure/terraform-azurerm-avm-res-machinelearningservices-workspace",
-        "Azure/terraform-azurerm-avm-res-network-ddosprotectionplan",
-        "Azure/terraform-azurerm-avm-res-synapse-workspace",
-        "Azure/terraform-azurerm-avm-res-virtualmachineimages-imagetemplate",
-        "Azure/terraform-azurerm-avm-res-netapp-netappaccount",
-        "Azure/terraform-azurerm-avm-res-network-applicationgatewaywebapplicationfirewallpolicy",
-        "Azure/terraform-azurerm-avm-res-sqlvirtualmachine-sqlvirtualmachine",
-        "Azure/terraform-azurerm-avm-res-network-applicationsecuritygroup",
-        "Azure/terraform-azurerm-avm-res-sql-managedinstance",
-        "Azure/terraform-azapi-avm-res-sql-instancepool",
-        "Azure/terraform-azure-avm-res-signalrservice-webpubsub",
-        "Azure/terraform-azurerm-avm-res-servicenetworking-trafficcontroller",
-        "Azure/terraform-azure-avm-res-signalrservice-signalr",
-        "Azure/telescope",
-        "Azure/terraform-azure-avm-res-resources-feature",
-        "Azure/terraform-azurerm-avm-res-relay-namespace",
-        "Azure/terraform-azurerm-avm-res-redhatopenshift-openshiftcluster",
-        "Azure/terraform-azurerm-avm-res-managedidentity-userassignedidentity",
-        "Azure/terraform-azurerm-avm-res-keyvault-vault",
-        "Azure/terraform-azurerm-avm-res-network-virtualnetwork",
-        "Azure/terraform-azurerm-avm-res-logic-workflow",
-        "Azure/terraform-azure-avm-res-purview-account",
-        "Azure/terraform-azure-avm-res-powerbidedicated-capacity",
-        "Azure/terraform-azurerm-avm-res-oracledatabase-cloudvmcluster",
-        "Azure/terraform-azurerm-avm-res-oracledatabase-autonomous",
-        "Azure/terraform-azurerm-avm-res-insights-datacollectionrule",
-        "Azure/terraform-azurerm-avm-res-oracledatabase-cloudexadatainfrastructure",
-        "Azure/terraform-azurerm-avm-res-operationalinsights-workspace",
-        "Azure/terraform-azure-avm-res-operationsmanagement-solution",
-        "Azure/terraform-azure-avm-res-network-virtualrouter",
-        "Azure/terraform-azapi-avm-res-network-virtualnetworkgateway",
-        "Azure/terraform-azurerm-avm-res-insights-activitylogalert",
-        "Azure/terraform-azurerm-avm-res-network-serviceendpointpolicy"
+        "Azure/terraform-azurerm-avm-res-web-hostingenvironment"
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=10&sort=full_name&direction=asc": {
@@ -27012,11 +27012,44 @@
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:52.292068Z",
-      "etag": "W/\"c78425c7df87f33d80955658f743368962d3b376eda1d1c06fccd0727705f82a\"",
+      "cached_at": "2026-11-28T21:04:32.892539Z",
+      "etag": "W/\"874d70592d76dd7063408e28e1740c366f2a37d9262809a4841a05cb0c12f46f\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "Azure/terraform-azurerm-avm-res-network-dnsresolver",
+        "Azure/terraform-azurerm-avm-res-machinelearningservices-workspace",
+        "Azure/terraform-azurerm-avm-res-network-ddosprotectionplan",
+        "Azure/terraform-azurerm-avm-res-synapse-workspace",
+        "Azure/terraform-azurerm-avm-res-virtualmachineimages-imagetemplate",
+        "Azure/terraform-azurerm-avm-res-netapp-netappaccount",
+        "Azure/terraform-azurerm-avm-res-network-applicationgatewaywebapplicationfirewallpolicy",
+        "Azure/terraform-azurerm-avm-res-sqlvirtualmachine-sqlvirtualmachine",
+        "Azure/terraform-azurerm-avm-res-network-applicationsecuritygroup",
+        "Azure/terraform-azurerm-avm-res-sql-managedinstance",
+        "Azure/terraform-azapi-avm-res-sql-instancepool",
+        "Azure/terraform-azure-avm-res-signalrservice-webpubsub",
+        "Azure/terraform-azurerm-avm-res-servicenetworking-trafficcontroller",
+        "Azure/terraform-azure-avm-res-signalrservice-signalr",
+        "Azure/terraform-azure-avm-res-resources-feature",
+        "Azure/terraform-azurerm-avm-res-relay-namespace",
+        "Azure/terraform-azurerm-avm-res-redhatopenshift-openshiftcluster",
+        "Azure/terraform-azurerm-avm-res-managedidentity-userassignedidentity",
+        "Azure/terraform-azurerm-avm-res-keyvault-vault",
+        "Azure/terraform-azurerm-avm-res-network-virtualnetwork",
+        "Azure/terraform-azurerm-avm-res-logic-workflow",
+        "Azure/terraform-azure-avm-res-purview-account",
+        "Azure/terraform-azure-avm-res-powerbidedicated-capacity",
+        "Azure/terraform-azurerm-avm-res-oracledatabase-cloudvmcluster",
+        "Azure/terraform-azurerm-avm-res-oracledatabase-autonomous",
+        "Azure/terraform-azurerm-avm-res-insights-datacollectionrule",
+        "Azure/terraform-azurerm-avm-res-oracledatabase-cloudexadatainfrastructure",
+        "Azure/terraform-azurerm-avm-res-operationalinsights-workspace",
+        "Azure/terraform-azure-avm-res-operationsmanagement-solution",
+        "Azure/terraform-azure-avm-res-network-virtualrouter",
+        "Azure/terraform-azapi-avm-res-network-virtualnetworkgateway",
+        "Azure/terraform-azurerm-avm-res-insights-activitylogalert",
+        "Azure/terraform-azurerm-avm-res-network-serviceendpointpolicy",
         "Azure/terraform-azurerm-avm-res-eventhub-namespace",
         "Azure/terraform-azurerm-avm-res-network-privatelinkservice",
         "Azure/terraform-azurerm-avm-res-network-publicipprefix",
@@ -27025,12 +27058,10 @@
         "Azure/terraform-azurerm-avm-res-documentdb-databaseaccount",
         "Azure/terraform-azurerm-avm-res-network-networkinterface",
         "Azure/terraform-azurerm-avm-res-network-loadbalancer",
-        "Azure/c-util",
         "Azure/terraform-azurerm-avm-res-network-natgateway",
         "Azure/terraform-azurerm-avm-res-compute-virtualmachine",
         "Azure/terraform-azurerm-avm-res-network-localnetworkgateway",
         "Azure/terraform-azurerm-avm-res-devopsinfrastructure-pool",
-        "Azure/osdu-spi-indexer",
         "Azure/terraform-azure-avm-res-network-expressrouteport",
         "Azure/terraform-azurerm-avm-res-devcenter-devcenter",
         "Azure/terraform-azurerm-avm-res-network-expressroutecircuit",
@@ -27060,7 +27091,6 @@
         "Azure/terraform-azurerm-avm-res-compute-gallery",
         "Azure/terraform-azure-avm-res-kubernetesconfiguration-extension",
         "Azure/terraform-azurerm-avm-res-compute-sshpublickey",
-        "Azure/ARO-RP",
         "Azure/terraform-azure-avm-res-keyvault-managedhsm",
         "Azure/terraform-azurerm-avm-res-iotoperations-instance",
         "Azure/terraform-azurerm-avm-res-insights-scheduledqueryrule",
@@ -27086,37 +27116,7 @@
         "Azure/terraform-azurerm-avm-res-eventgrid-namespace",
         "Azure/terraform-azure-avm-res-appconfiguration-configurationstore",
         "Azure/terraform-azurerm-avm-res-app-managedenvironment",
-        "Azure/terraform-azurerm-avm-res-eventgrid-systemtopic",
-        "Azure/terraform-azurerm-avm-res-documentdb-mongocluster",
-        "Azure/terraform-azurerm-avm-res-authorization-roleassignment",
-        "Azure/terraform-azurerm-avm-res-eventgrid-domain",
-        "Azure/terraform-azure-avm-ptn-unified-data-platform",
-        "Azure/terraform-azurerm-avm-res-edge-site",
-        "Azure/terraform-azure-avm-ptn-app-service-landing-zone",
-        "Azure/aigateway",
-        "Azure/terraform-azurerm-avm-res-digitaltwins-digitaltwinsinstance",
-        "Azure/aks-desktop",
-        "Azure/terraform-azurerm-avm-res-desktopvirtualization-workspace",
-        "Azure/terraform-azurerm-avm-res-devtestlab-lab",
-        "Azure/terraform-azure-avm-res-deviceregistry-assetendpointprofile",
-        "Azure/terraform-azurerm-avm-ptn-subscription-service-health-alerts",
-        "Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones",
-        "Azure/terraform-azurerm-avm-res-dbformysql-flexibleserver",
-        "Azure/terraform-azurerm-avm-res-desktopvirtualization-hostpool",
-        "Azure/terraform-azurerm-avm-res-dataprotection-backupvault",
-        "Azure/azure-sdk-for-net",
-        "Azure/terraform-azurerm-avm-res-containerservice-managedcluster",
-        "Azure/terraform-azurerm-avm-res-dataprotection-resourceguard",
-        "Azure/terraform-azurerm-avm-ptn-cicd-agents-and-runners",
-        "Azure/bicep-registry-modules",
-        "Azure/terraform-azurerm-avm-res-databricks-workspace",
-        "Azure/osdu-spi-search",
-        "Azure/terraform-azurerm-avm-res-compute-virtualmachinescaleset",
-        "Azure/terraform-azurerm-avm-ptn-hci-ad-provisioner",
-        "Azure/terraform-azurerm-avm-res-containerservice-fleet",
-        "Azure/terraform-azurerm-avm-ptn-alz-connectivity-virtual-wan",
-        "Azure/terraform-azurerm-avm-res-containerinstance-containergroup",
-        "Azure/terraform-azurerm-avm-res-consumption-budget"
+        "Azure/terraform-azurerm-avm-res-eventgrid-systemtopic"
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=20&sort=full_name&direction=asc": {
@@ -28160,11 +28160,38 @@
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=3&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:53.424327Z",
-      "etag": "W/\"158aa82c9287e38a6fac6ab4745e7d7eccd268c37ba4e6d98bbed29075c8e76d\"",
+      "cached_at": "2026-11-28T21:04:33.944875Z",
+      "etag": "W/\"c78b509fd92f522b3fc68de28ac406e23a3a8d0072b321206387fb9a2a84836c\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "Azure/terraform-azurerm-avm-res-documentdb-mongocluster",
+        "Azure/terraform-azurerm-avm-res-authorization-roleassignment",
+        "Azure/terraform-azurerm-avm-res-eventgrid-domain",
+        "Azure/terraform-azure-avm-ptn-unified-data-platform",
+        "Azure/terraform-azurerm-avm-res-edge-site",
+        "Azure/terraform-azure-avm-ptn-app-service-landing-zone",
+        "Azure/terraform-azurerm-avm-res-digitaltwins-digitaltwinsinstance",
+        "Azure/aks-desktop",
+        "Azure/terraform-azurerm-avm-res-desktopvirtualization-workspace",
+        "Azure/terraform-azurerm-avm-res-devtestlab-lab",
+        "Azure/terraform-azure-avm-res-deviceregistry-assetendpointprofile",
+        "Azure/terraform-azurerm-avm-ptn-subscription-service-health-alerts",
+        "Azure/terraform-azurerm-avm-ptn-network-private-link-private-dns-zones",
+        "Azure/terraform-azurerm-avm-res-dbformysql-flexibleserver",
+        "Azure/terraform-azurerm-avm-res-desktopvirtualization-hostpool",
+        "Azure/terraform-azurerm-avm-res-dataprotection-backupvault",
+        "Azure/terraform-azurerm-avm-res-containerservice-managedcluster",
+        "Azure/terraform-azurerm-avm-res-dataprotection-resourceguard",
+        "Azure/terraform-azurerm-avm-ptn-cicd-agents-and-runners",
+        "Azure/bicep-registry-modules",
+        "Azure/terraform-azurerm-avm-res-databricks-workspace",
+        "Azure/terraform-azurerm-avm-res-compute-virtualmachinescaleset",
+        "Azure/terraform-azurerm-avm-ptn-hci-ad-provisioner",
+        "Azure/terraform-azurerm-avm-res-containerservice-fleet",
+        "Azure/terraform-azurerm-avm-ptn-alz-connectivity-virtual-wan",
+        "Azure/terraform-azurerm-avm-res-containerinstance-containergroup",
+        "Azure/terraform-azurerm-avm-res-consumption-budget",
         "Azure/terraform-azurerm-avm-res-compute-proximityplacementgroup",
         "Azure/terraform-azurerm-avm-ptn-alz-connectivity-hub-and-spoke-vnet",
         "Azure/terraform-azurerm-avm-res-compute-capacityreservationgroup",
@@ -28179,14 +28206,13 @@
         "Azure/terraform-azurerm-avm-res-azurestackhci-logicalnetwork",
         "Azure/terraform-azure-avm-ptn-alz-sub-vending",
         "Azure/terraform-azurerm-avm-res-azurestackhci-cluster",
-        "Azure/AzureLocal-Supportability",
         "Azure/Industrial-IoT",
         "Azure/terraform-azurerm-avm-res-app-job",
         "Azure/terraform-azure-avm-res-app-agent",
         "Azure/terraform-azurerm-avm-res-alertsmanagement-actionrule",
         "Azure/terraform-azurerm-avm-res-analysisservices-server",
-        "Azure/terraform-azure-avm-ptn-alz-application-landing-zone-cicd-bootstrap-azure-devops",
         "Azure/terraform-azure-avm-ptn-alz-policy-exemptions",
+        "Azure/terraform-azure-avm-ptn-alz-application-landing-zone-cicd-bootstrap-azure-devops",
         "Azure/terraform-azurerm-avm-res-aad-domainservice",
         "Azure/terraform-azurerm-avm-ptn-alz-management",
         "Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment",
@@ -28206,7 +28232,6 @@
         "Azure/terraform-azurerm-avm-ptn-odaa",
         "Azure/terraform-azurerm-avm-ptn-network-routeserver",
         "Azure/terraform-azurerm-avm-ptn-monitoring-amba-alz",
-        "Azure/azure-sdk-for-java",
         "Azure/terraform-azurerm-avm-ptn-aks-enterprise",
         "Azure/terraform-azurerm-avm-ptn-function-app-storage-private-endpoints",
         "Azure/terraform-azure-avm-ptn-monitor-private-link-scope",
@@ -28239,32 +28264,7 @@
         "Azure/terraform-azurerm-avm-ptn-app-iaas-vm-cosmosdb-tier-four",
         "Azure/terraform-azure-avm-ptn-alz-application-landing-zone-cicd-bootstrap-github",
         "Azure/terraform-azure-avm-ptn-alz-identity",
-        "Azure/azure-verified-modules-managed-files",
-        "Azure/communication-ui-library",
-        "Azure/osdu-spi-indexer-queue",
-        "Azure/azureml-assets",
-        "Azure/agentops",
-        "Azure/alzlib",
-        "Azure/azure-sdk-assets",
-        "Azure/guard",
-        "Azure/local-csi-driver",
-        "Azure/setup-azd",
-        "Azure/AppService",
-        "Azure/FederalAVD",
-        "Azure/kars",
-        "Azure/macro-utils-c",
-        "Azure/azure-rest-api-specs-examples",
-        "Azure/ARO-Tools",
-        "Azure/taugrid",
-        "Azure/azure-storage-fuse",
-        "Azure/azure-linux-extensions",
-        "Azure/azure-sdk-for-js",
-        "Azure/azure-sdk-tools",
-        "Azure/bicep",
-        "Azure/azure-sdk-for-cpp",
-        "Azure/aztfexport",
-        "Azure/azure-kusto-go",
-        "Azure/azure-kusto-node"
+        "Azure/azure-verified-modules-managed-files"
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=4&sort=full_name&direction=asc": {
@@ -28376,11 +28376,25 @@
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=4&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:54.532078Z",
-      "etag": "W/\"37decbf0c20e61609fe7abf9effd58417457899ed59e4e2fdd5f9082a8b17be6\"",
+      "cached_at": "2026-11-28T21:04:35.087337Z",
+      "etag": "W/\"4cbabf2849c674f5235e01287128671a832b6e42e1b7109eddc0802a0ce9b940\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "Azure/communication-ui-library",
+        "Azure/azureml-assets",
+        "Azure/agentops",
+        "Azure/alzlib",
+        "Azure/azure-sdk-assets",
+        "Azure/guard",
+        "Azure/local-csi-driver",
+        "Azure/setup-azd",
+        "Azure/taugrid",
+        "Azure/azure-linux-extensions",
+        "Azure/azure-sdk-tools",
+        "Azure/aztfexport",
+        "Azure/azure-kusto-go",
+        "Azure/azure-kusto-node",
         "Azure/logicapps-migration-agent",
         "Azure/azure-cli-extensions",
         "Azure/sf-c-util",
@@ -28393,8 +28407,6 @@
         "Azure/azure-sdk-for-go",
         "Azure/azclips",
         "Azure/azure-powershell-common",
-        "Azure/azure-messaging-ai-context",
-        "Azure/c-build-tools",
         "Azure/service-fabric-rs",
         "Azure/autorest.powershell",
         "Azure/azure-cli",
@@ -28408,7 +28420,6 @@
         "Azure/Enterprise-Scale",
         "Azure/azqr",
         "Azure/azure-signalr-e2e",
-        "Azure/AI-Landing-Zones",
         "Azure/azhpc-images",
         "Azure/karpenter-provider-azure",
         "Azure/aaz",
@@ -28426,13 +28437,9 @@
         "Azure/azure-netapp-files",
         "Azure/unbounded",
         "Azure/c-testrunnerswitcher",
-        "Azure/osdu-spi-crs-conversion",
         "Azure/armstrong",
-        "Azure/osdu-spi-crs-catalog",
         "Azure/azure-kusto-java",
-        "Azure/osdu-spi-unit",
         "Azure/azure-kusto-python",
-        "Azure/osdu-spi-storage",
         "Azure/azure-api-mcp",
         "Azure/go-ansiterm",
         "Azure/blip",
@@ -28447,11 +28454,8 @@
         "Azure/sap-automation-gh-bootstrap",
         "Azure/kubeflow-aks",
         "Azure/azure-resource-manager-schemas",
-        "Azure/azure-functions-core-tools",
         "Azure/sonic-build-web",
         "Azure/azure-functions-connector-extension",
-        "Azure/logicapps",
-        "Azure/sonic-utilities.msft",
         "Azure/aaz-dev-tools",
         "Azure/azure-webpubsub",
         "Azure/azure-cosmos-dotnet-v3",
@@ -28476,11 +28480,7 @@
         "Azure/azure-functions-nodejs-worker",
         "Azure/homebrew-azd",
         "Azure/operation-cache-controller",
-        "Azure/Logic-Apps-Automation",
-        "Azure/run-command-extension-linux",
-        "Azure/cluster-health-monitor",
-        "Azure/azure-functions-sql-extension",
-        "Azure/sap-automation-qa"
+        "Azure/Logic-Apps-Automation"
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=5&sort=full_name&direction=asc": {
@@ -28592,11 +28592,15 @@
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=5&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:55.841640Z",
-      "etag": "W/\"db750671ebd26888a42c8fce9c1d2d6affc3323aae7d6f522b9e11eddacbddcf\"",
+      "cached_at": "2026-11-28T21:04:36.371005Z",
+      "etag": "W/\"5e692799832fb9ed6589053b94e819020e84dea1754c5f049cf7a71c796ea669\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "Azure/run-command-extension-linux",
+        "Azure/cluster-health-monitor",
+        "Azure/azure-functions-sql-extension",
+        "Azure/sap-automation-qa",
         "Azure/substrate-aks",
         "Azure/avocado",
         "Azure/Well-Architected-Reliability-Assessment",
@@ -28616,7 +28620,6 @@
         "Azure/bmc-composite-eat-sdk",
         "Azure/iotedge",
         "Azure/git-ape",
-        "Azure/azure-devops-cli-extension",
         "Azure/VMApplication-Extension",
         "Azure/aks-engine-azurestack",
         "Azure/terraform-provider-azapi",
@@ -28639,7 +28642,6 @@
         "Azure/azure-functions-durable-python",
         "Azure/EdgeActionsSamples",
         "Azure/typespec-rust",
-        "Azure/iot-sdks-e2e-fx",
         "Azure/arn-sdk",
         "Azure/bicep-ptn-aiml-landing-zone",
         "Azure/openapi-diff",
@@ -28694,9 +28696,7 @@
         "Azure/applicationhealth-extension-linux",
         "Azure/Azure-Proactive-Resiliency-Library-v2",
         "Azure/sap-edge-integration-cell-on-azure-accelerator",
-        "Azure/setup-kubectl",
-        "Azure/acr-cli",
-        "Azure/otel-lib"
+        "Azure/setup-kubectl"
       ]
     },
     "https://api.github.com/orgs/Azure/repos?type=public&per_page=100&page=6&sort=full_name&direction=asc": {
@@ -29348,32 +29348,32 @@
       ]
     },
     "https://api.github.com/orgs/MicrosoftDocs/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:34.661437Z",
-      "etag": "W/\"a8356de532d8c9fb0f2f5bdd22580af5c03b81d6bc5a90711d7c0104bcafc79c\"",
+      "cached_at": "2026-11-28T21:04:14.727828Z",
+      "etag": "W/\"12e1d7ad17c83b011d79da9b0372742d478138d9f10162861b629558038500a3\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
-        "MicrosoftDocs/SupportArticles-docs",
+        "MicrosoftDocs/azure-docs",
         "MicrosoftDocs/azure-docs-sdk-dotnet",
-        "MicrosoftDocs/azure-docs-sdk-node",
-        "MicrosoftDocs/azure-docs-sdk-java",
         "MicrosoftDocs/azure-docs-sdk-python",
+        "MicrosoftDocs/learn",
+        "MicrosoftDocs/azure-docs-sdk-java",
+        "MicrosoftDocs/azure-docs-sdk-node",
+        "MicrosoftDocs/azure-docs-sdk-cpp",
+        "MicrosoftDocs/fabric-docs",
+        "MicrosoftDocs/SupportArticles-docs",
         "MicrosoftDocs/powerapps-docs",
         "MicrosoftDocs/power-platform",
         "MicrosoftDocs/power-automate-docs",
         "MicrosoftDocs/power-pages-docs",
         "MicrosoftDocs/ai-builder",
         "MicrosoftDocs/sql-docs",
-        "MicrosoftDocs/azure-docs",
         "MicrosoftDocs/azure-dev-docs",
         "MicrosoftDocs/dataexplorer-docs",
         "MicrosoftDocs/dynamics-365-customer-engagement",
         "MicrosoftDocs/dynamics365smb-devitpro-pb",
-        "MicrosoftDocs/fabric-docs",
-        "MicrosoftDocs/azure-docs-sdk-cpp",
         "MicrosoftDocs/azure-compute-docs",
         "MicrosoftDocs/msteams-docs",
-        "MicrosoftDocs/learn",
         "MicrosoftDocs/customer-insights",
         "MicrosoftDocs/microsoftgraph-docs-powershell",
         "MicrosoftDocs/azure-docs-cli",
@@ -29564,8 +29564,8 @@
       ]
     },
     "https://api.github.com/orgs/MicrosoftDocs/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:35.932233Z",
-      "etag": "W/\"c32d15972d6fe0be4fbecb25f9206d0e198d19eefb30d69a6f21af8cdb3e55d6\"",
+      "cached_at": "2026-11-28T21:04:15.968438Z",
+      "etag": "W/\"231a90766f567f2a4fb695282395776339e4216124dcc31bae7e6ed1ef24141d\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
@@ -30352,8 +30352,8 @@
       ]
     },
     "https://api.github.com/orgs/MicrosoftLearning/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:36.983373Z",
-      "etag": "W/\"e18ac6fad6892ac4c15d6cba16c54236d3065bb4c1fa5df8f1838492cd4bd165\"",
+      "cached_at": "2026-11-28T21:04:17.045108Z",
+      "etag": "W/\"52f6a30c4b1a6a161eef7878550235a3ff2e47ae65f568a3cc2ada2a7d0cd406\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
@@ -30568,8 +30568,8 @@
       ]
     },
     "https://api.github.com/orgs/MicrosoftLearning/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:38.102169Z",
-      "etag": "W/\"53137ba6fca38ef104a0b61f8bb5a5252f48f3c4a5b0a3384816234afcf7538d\"",
+      "cached_at": "2026-11-28T21:04:18.282732Z",
+      "etag": "W/\"9ff357b599c483d9db9c354f34105c8b8f7863d60f66fc994342b00ebfcb3d98\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
@@ -30973,13 +30973,13 @@
       ]
     },
     "https://api.github.com/orgs/OfficeDev/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:44.152587Z",
-      "etag": "W/\"e200a3b903a15af77522cf2aaad15225eab35e017b369e2f891584e12d8a296b\"",
+      "cached_at": "2026-11-28T21:04:24.399832Z",
+      "etag": "W/\"454ec15f439b984c6cb4bc209a6e9e186ba326a6a91c2ef74e45653b94efd1b9\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
-        "OfficeDev/Microsoft-Teams-Samples",
         "OfficeDev/microsoft-365-agents-toolkit",
+        "OfficeDev/Microsoft-Teams-Samples",
         "OfficeDev/Office-Inspectors-for-Fiddler",
         "OfficeDev/office-js-docs-reference",
         "OfficeDev/office-scripts-docs-reference",
@@ -31189,8 +31189,8 @@
       ]
     },
     "https://api.github.com/orgs/OfficeDev/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:45.252405Z",
-      "etag": "W/\"cb10ad521c59a5e152ff49927ccff0e4bbe3be939d0e7d8f4499c252fd4ec9a5\"",
+      "cached_at": "2026-11-28T21:04:25.543919Z",
+      "etag": "W/\"526bb74d642623cedc731e5ebd236eac7d8c999b446a166f18223a85ad64ea67\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
@@ -31622,14 +31622,14 @@
       ]
     },
     "https://api.github.com/orgs/PowerShell/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:46.298944Z",
-      "etag": "W/\"c1c30a6723a8a969ebb91682da2393e95fc408b1bdb9aaee2a3c1d953a37e28d\"",
+      "cached_at": "2026-11-28T21:04:26.921176Z",
+      "etag": "W/\"d8391502667cfb5bf1972b749d280462e3d6be58306ca3acc8edee0395a6483c\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
-        "PowerShell/Win32-OpenSSH",
         "PowerShell/DSC",
         "PowerShell/PowerShell",
+        "PowerShell/Win32-OpenSSH",
         "PowerShell/PSResourceGet",
         "PowerShell/DSC-Samples",
         "PowerShell/PSScriptAnalyzer",
@@ -31743,8 +31743,8 @@
       ]
     },
     "https://api.github.com/orgs/PowerShell/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:46.670927Z",
-      "etag": "W/\"2097bf33fcc16ab8c162da33a655cbb5977cfd330f2282e7df0df50b8401427c\"",
+      "cached_at": "2026-11-28T21:04:27.230332Z",
+      "etag": "W/\"d5345a8e9b34cab92a29788456f99c71f63ab6ff2cd5c3893605063ec88c88cc\"",
       "has_next": false,
       "item_count": 5,
       "repo_full_names": [
@@ -31794,8 +31794,8 @@
       ]
     },
     "https://api.github.com/orgs/SharePoint/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:47.272962Z",
-      "etag": "W/\"72d39d0e53087e46325faa054a07a3f1ff93efc2290fb9f89414e972f0c2b10d\"",
+      "cached_at": "2026-11-28T21:04:27.825784Z",
+      "etag": "W/\"99c4098a6936f00e1d7319644d8e61e250c5233e14a87907354de9f8996fd2b5\"",
       "has_next": false,
       "item_count": 30,
       "repo_full_names": [
@@ -31940,8 +31940,8 @@
       ]
     },
     "https://api.github.com/orgs/aspnet/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:08:04.386320Z",
-      "etag": "W/\"f8e544cb113b66e9c655a48802731289835133859d75d35d8ea4a28b6a308edc\"",
+      "cached_at": "2026-11-28T21:04:43.901885Z",
+      "etag": "W/\"68e3f6f4cbc9082efb08569ecfe180809aa1318fa4a23c32b971e54ae2f28bcc\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
@@ -32196,66 +32196,68 @@
       ]
     },
     "https://api.github.com/orgs/dotnet/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:41.687678Z",
-      "etag": "W/\"0df1df11ccaa7802b1f9601b40e664dfe73007eb70743cd3520c874bc8e79372\"",
+      "cached_at": "2026-11-28T21:04:21.646433Z",
+      "etag": "W/\"6fde6500b90eb2fe0edd4b300504900eaaf9cbcbbc42eaad0be699453f5e4258\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
-        "dotnet/macios",
-        "dotnet/maui",
-        "dotnet/dotnet",
-        "dotnet/BenchmarkDotNet",
-        "dotnet/android",
-        "dotnet/runtime",
         "dotnet/android-api-docs",
-        "dotnet/docs",
-        "dotnet/skills",
-        "dotnet/skills-data",
-        "dotnet/maui-samples",
+        "dotnet/maui",
+        "dotnet/android",
         "dotnet/docs-maui",
-        "dotnet/SqlClient",
+        "dotnet/macios",
+        "dotnet/maui-samples",
+        "dotnet/maui-labs",
+        "dotnet/fsharp",
         "dotnet/aspnetcore",
-        "dotnet/llvm-project",
+        "dotnet/dotNext",
         "dotnet/winforms",
-        "dotnet/workload-versions",
-        "dotnet/efcore",
+        "dotnet/docs",
         "dotnet/windowsdesktop",
-        "dotnet/msbuild",
-        "dotnet/arcade",
         "dotnet/sourcelink",
+        "dotnet/efcore",
         "dotnet/command-line-api",
         "dotnet/xdt",
         "dotnet/wpf",
         "dotnet/symreader",
         "dotnet/emsdk",
         "dotnet/performance",
-        "dotnet/apisof.net",
-        "dotnet/fsharp",
-        "dotnet/dotnet-buildtools-prereqs-docker",
+        "dotnet/runtime",
         "dotnet/orleans",
-        "dotnet/maui-labs",
         "dotnet/dotnet-operator-sdk",
+        "dotnet/Nerdbank.Streams",
+        "dotnet/dev-proxy",
         "dotnet/diagnostics",
+        "dotnet/dotnet",
+        "dotnet/sdk",
+        "dotnet/templating",
+        "dotnet/Silk.NET",
+        "dotnet/csharpstandard",
+        "dotnet/roslyn",
+        "dotnet/source-build-assets",
+        "dotnet/arcade",
+        "dotnet/razor",
+        "dotnet/dotnet-monitor",
+        "dotnet/NuGet.BuildTasks",
+        "dotnet/install-scripts",
+        "dotnet/wcf",
+        "dotnet/BenchmarkDotNet",
+        "dotnet/skills",
+        "dotnet/skills-data",
+        "dotnet/SqlClient",
+        "dotnet/llvm-project",
+        "dotnet/workload-versions",
+        "dotnet/msbuild",
+        "dotnet/apisof.net",
+        "dotnet/dotnet-buildtools-prereqs-docker",
         "dotnet/homebrew-dev-proxy",
         "dotnet/machinelearning",
-        "dotnet/sdk",
-        "dotnet/dev-proxy",
         "dotnet/MQTTnet",
         "dotnet/dotnet-api-docs",
         "dotnet/dotnet-docker",
         "dotnet/docs-desktop",
-        "dotnet/roslyn",
-        "dotnet/dotNext",
-        "dotnet/csharpstandard",
-        "dotnet/templating",
         "dotnet/docfx",
-        "dotnet/Silk.NET",
-        "dotnet/razor",
-        "dotnet/source-build-assets",
         "dotnet/nbgv",
-        "dotnet/dotnet-monitor",
-        "dotnet/install-scripts",
-        "dotnet/Nerdbank.Streams",
         "dotnet/macios-devtools",
         "dotnet/docs-tools",
         "dotnet/blazor-samples",
@@ -32267,11 +32269,9 @@
         "dotnet/core",
         "dotnet/crank",
         "dotnet/iot",
-        "dotnet/wcf",
         "dotnet/issue-labeler",
         "dotnet/arcade-services",
         "dotnet/AspNetCore.Docs",
-        "dotnet/NuGet.BuildTasks",
         "dotnet/sign",
         "dotnet/csharplang",
         "dotnet/wasi-sdk",
@@ -32412,8 +32412,8 @@
       ]
     },
     "https://api.github.com/orgs/dotnet/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:42.872128Z",
-      "etag": "W/\"87ba1020717830acf3e28b8cf4d6bc8959fde4d704c8ba1a7070a500829bb09f\"",
+      "cached_at": "2026-11-28T21:04:23.131681Z",
+      "etag": "W/\"bb555e74a9cf1154a70ee440e3f48e841911d231d918b5e3e936e38fa896e628\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
@@ -32803,111 +32803,111 @@
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:56.971627Z",
-      "etag": "W/\"f6c471347cbc8099095f4fde063d05e9e7873de6b0e6fffed137927e1d23c0de\"",
+      "cached_at": "2026-11-28T21:04:37.564077Z",
+      "etag": "W/\"4e81a9b87daeab77da579d92213e81bba5d1b007af2f3b556ce86c624a49de76\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
-        "microsoft/CCF",
-        "microsoft/frontier-fabric-governance-rvas",
-        "microsoft/ctsTraffic",
-        "microsoft/oxidizer",
-        "microsoft/amplifier-unified",
         "microsoft/vscode",
+        "microsoft/amplifier-unified",
         "microsoft/nvx",
-        "microsoft/windows-networking-tools",
-        "microsoft/winget-pkgs",
-        "microsoft/openvmm",
-        "microsoft/RulesEngine",
-        "microsoft/vscode-documentdb",
-        "microsoft/jpeg2000_rs",
-        "microsoft/vscode-textmate",
-        "microsoft/durabletask-python",
-        "microsoft/amplifier-module-tool-bash",
-        "microsoft/xbox-multiplayer-analysis-tool",
-        "microsoft/vscode-languageserver-node",
-        "microsoft/aspire.dev",
-        "microsoft/OpenAPI.NET",
-        "microsoft/Analytics-Hub",
-        "microsoft/FeatureManagement-Dotnet",
-        "microsoft/MIDI",
-        "microsoft/neuro-formal-verification",
-        "microsoft/kiota-samples",
-        "microsoft/BCApps",
-        "microsoft/mcp",
-        "microsoft/edge-ai",
-        "microsoft/qdk",
         "microsoft/azure-solution-hub",
-        "microsoft/litebox",
-        "microsoft/qdk-ec",
-        "microsoft/brewlet",
-        "microsoft/PilotSwarm",
-        "microsoft/fluentui",
-        "microsoft/BotFramework-WebChat",
-        "microsoft/microsoft-ui-reactor",
-        "microsoft/o365-moodle",
-        "microsoft/simplechat",
-        "microsoft/service-fabric-dotnet",
-        "microsoft/azure-devops-mcp",
-        "microsoft/copilot-sdk",
-        "microsoft/dev-tunnels",
-        "microsoft/microsoft-ui-xaml",
-        "microsoft/kompli",
-        "microsoft/fluentui-system-icons",
-        "microsoft/service-fabric-explorer",
-        "microsoft/IssueLens",
-        "microsoft/terraform-provider-power-platform",
-        "microsoft/Agents-for-js",
-        "microsoft/kiota-serialization-form-go",
-        "microsoft/java-debug",
-        "microsoft/hve-squad",
-        "microsoft/trident",
-        "microsoft/PowerToys",
-        "microsoft/graphitation",
-        "microsoft/PyRIT",
-        "microsoft/ox-tools",
-        "microsoft/didx509cpp",
-        "microsoft/jbig2_rs",
-        "microsoft/testfx",
-        "microsoft/DirectX-Specs",
-        "microsoft/mssql-rs",
-        "microsoft/FLAML",
-        "microsoft/windows-rs",
-        "microsoft/ApplicationInsights-dotnet",
-        "microsoft/roosterjs",
-        "microsoft/agentic-loops",
-        "microsoft/vscode-cosmosdb",
-        "microsoft/go-crypto-openssl",
+        "microsoft/amplifier-module-loop-live",
+        "microsoft/amplifier-bundle-context-managed",
+        "microsoft/amplifier-module-provider-openai",
+        "microsoft/amplifier-module-provider-anthropic",
         "microsoft/aspire",
-        "microsoft/kiota-authentication-azure-go",
-        "microsoft/azure-privacy-sandbox-kms",
+        "microsoft/power-platform-skills",
+        "microsoft/PilotSwarm",
+        "microsoft/Analytics-Hub",
+        "microsoft/vscode-docs",
+        "microsoft/node-native-keymap",
+        "microsoft/FoundryLocalAndroid",
+        "microsoft/hve-squad",
+        "microsoft/mcp-azure-security-guide",
+        "microsoft/vscode-cosmosdb",
+        "microsoft/git",
+        "microsoft/trident",
+        "microsoft/PyRIT",
+        "microsoft/webui",
+        "microsoft/oxidizer",
+        "microsoft/winget-pkgs",
+        "microsoft/windows-rs",
+        "microsoft/go-crypto-openssl",
+        "microsoft/MIDI",
+        "microsoft/azure-pipelines-agent",
+        "microsoft/microsoft-ui-xaml",
+        "microsoft/graphitation",
+        "microsoft/FLAML",
+        "microsoft/BCApps",
+        "microsoft/XmlNotepad",
+        "microsoft/mssql-rs",
+        "microsoft/xbox-multiplayer-analysis-tool",
+        "microsoft/tui-test",
+        "microsoft/vscode-js-debug",
         "microsoft/azurelinux",
-        "microsoft/mfcmapi",
-        "microsoft/TextWorld",
-        "microsoft/MLOS",
-        "microsoft/frontiertour27-ILL392-build-agentic-ai-postgres-apps-on-azure-horizondb",
-        "microsoft/vsmarketplace",
-        "microsoft/fluentui-blazor",
-        "microsoft/agent-host-protocol",
-        "microsoft/Templates-For-Dynamics-365-Supply-Chain-Management-Demand-Forecasting-With-Azure-Machine-Learning",
+        "microsoft/bcsamples-bingmaps.appsource",
+        "microsoft/vscode-markdown-languageservice",
+        "microsoft/vscode-json-languageservice",
         "microsoft/msquic",
         "microsoft/kognition",
-        "microsoft/git",
-        "microsoft/kiota-python",
-        "microsoft/vscode-java-pack",
-        "microsoft/frontier-agentic-cobuild-rvas",
-        "microsoft/preflate-rs",
-        "microsoft/mcs-labs",
-        "microsoft/TypeScript",
-        "microsoft/amplifier-client-web",
-        "microsoft/rushstack",
+        "microsoft/vscode-textmate",
+        "microsoft/simplechat",
         "microsoft/quicreach",
         "microsoft/fluentui-charting-contrib",
-        "microsoft/foundry-dev-tools",
-        "microsoft/fhir-server",
-        "microsoft/vs-renovate-presets",
-        "microsoft/go",
-        "microsoft/copilot-agentic-business-process"
+        "microsoft/AI-Engineering-Coach",
+        "microsoft/amplifier-bundle-computer-use",
+        "microsoft/fluentui",
+        "microsoft/powerbi-visuals-utils-onobjectutils",
+        "microsoft/mscclpp",
+        "microsoft/TypeScript",
+        "microsoft/amplifier-module-provider-openai-chatgpt",
+        "microsoft/mcs-labs",
+        "microsoft/snmalloc",
+        "microsoft/edit",
+        "microsoft/simpoly",
+        "microsoft/AzureLinuxVulnerabilityData",
+        "microsoft/mssql-python",
+        "microsoft/PowerToys",
+        "microsoft/garnet",
+        "microsoft/folx",
+        "microsoft/Documentarian",
+        "microsoft/ox-tools",
+        "microsoft/amplifier-module-provider-gemini",
+        "microsoft/CmdPal-Extensions",
+        "microsoft/ResearchStudio",
+        "microsoft/waza",
+        "microsoft/AzureLocal-Network-Switch-Validation",
+        "microsoft/SkillOpt",
+        "microsoft/vscode-documentdb",
+        "microsoft/mcp",
+        "microsoft/vscode-generator-code",
+        "microsoft/CCF",
+        "microsoft/neuro-formal-verification",
+        "microsoft/python-environment-tools",
+        "microsoft/vscode-jupyter-hub",
+        "microsoft/vscode-test",
+        "microsoft/fluentui-react-native",
+        "microsoft/moaw",
+        "microsoft/vscode-python-environments",
+        "microsoft/typescript-bot-test-triggerer",
+        "microsoft/vscode-python-debugger",
+        "microsoft/vsmarketplace",
+        "microsoft/copilot-extensibility",
+        "microsoft/monaco-editor",
+        "microsoft/ctsTraffic",
+        "microsoft/apm-action",
+        "microsoft/qdk-ec",
+        "microsoft/windows-networking-tools",
+        "microsoft/vscode-extension-samples",
+        "microsoft/openjdk-jdk",
+        "microsoft/STL",
+        "microsoft/sarif-vscode-extension",
+        "microsoft/zeromq-prebuilt",
+        "microsoft/vscode-data-analysis-for-copilot",
+        "microsoft/vscode-extension-test-runner",
+        "microsoft/sbi",
+        "microsoft/Huabu"
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=10&sort=full_name&direction=asc": {
@@ -34207,111 +34207,111 @@
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:58.176289Z",
-      "etag": "W/\"499338de4241379e4a05174a96d9aef2098f7503c3b6f6162259654282273b99\"",
+      "cached_at": "2026-11-28T21:04:39.004441Z",
+      "etag": "W/\"fc1b7cd4966c73a2331838e7eebf35127d9f664aa4240e4831e4ab123e9b969e\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "microsoft/sarif-sdk",
+        "microsoft/python-lsp-compare",
+        "microsoft/amplifier-module-tool-bash",
+        "microsoft/FastTrack",
+        "microsoft/GitHub-Copilot-for-Azure",
+        "microsoft/aibast-agents-library",
+        "microsoft/copilot-studio-gallery",
+        "microsoft/Zoomit-Mac",
+        "microsoft/SEAL",
+        "microsoft/win-net-test",
+        "microsoft/qdk-chemistry",
+        "microsoft/omnichannel-chat-widget",
+        "microsoft/jpeg2000_rs",
+        "microsoft/amplifier-smart-tools-catalog",
+        "microsoft/OHCL-Linux-Kernel",
+        "microsoft/jbig2_rs",
+        "microsoft/ntosebpfext",
+        "microsoft/terminal",
+        "microsoft/frontier-fabric-governance-rvas",
+        "microsoft/usersim",
+        "microsoft/go-images",
+        "microsoft/testfx",
+        "microsoft/mimalloc",
+        "microsoft/healthcare-shared-components",
+        "microsoft/rushstack",
+        "microsoft/copilot-sdk",
+        "microsoft/pxt-arcade",
+        "microsoft/amplifier-client-web",
+        "microsoft/qdk",
+        "microsoft/GitHub-Copilot-BYOK-with-APIM",
+        "microsoft/ebpf-for-windows",
+        "microsoft/Agent365-dotnet",
+        "microsoft/kata-containers",
+        "microsoft/superbenchmark",
+        "microsoft/awesome-rayfin",
+        "microsoft/vscode-pylint",
+        "microsoft/vcpkg",
+        "microsoft/vscode-windows-process-tree",
+        "microsoft/kiota-java",
+        "microsoft/OpenAPI.NET",
+        "microsoft/litebox",
+        "microsoft/go-crypto-winnative",
+        "microsoft/power-pages-samples",
+        "microsoft/playwright-mcp",
+        "microsoft/edge-ai",
+        "microsoft/avml",
+        "microsoft/aspire.dev",
+        "microsoft/openvmm",
+        "microsoft/RulesEngine",
+        "microsoft/durabletask-python",
+        "microsoft/vscode-languageserver-node",
+        "microsoft/FeatureManagement-Dotnet",
+        "microsoft/kiota-samples",
+        "microsoft/brewlet",
+        "microsoft/BotFramework-WebChat",
+        "microsoft/microsoft-ui-reactor",
+        "microsoft/o365-moodle",
+        "microsoft/service-fabric-dotnet",
+        "microsoft/azure-devops-mcp",
+        "microsoft/dev-tunnels",
+        "microsoft/kompli",
+        "microsoft/fluentui-system-icons",
+        "microsoft/service-fabric-explorer",
+        "microsoft/IssueLens",
+        "microsoft/terraform-provider-power-platform",
+        "microsoft/Agents-for-js",
+        "microsoft/kiota-serialization-form-go",
+        "microsoft/java-debug",
+        "microsoft/didx509cpp",
+        "microsoft/DirectX-Specs",
+        "microsoft/ApplicationInsights-dotnet",
+        "microsoft/roosterjs",
+        "microsoft/agentic-loops",
+        "microsoft/kiota-authentication-azure-go",
+        "microsoft/azure-privacy-sandbox-kms",
+        "microsoft/mfcmapi",
+        "microsoft/TextWorld",
+        "microsoft/MLOS",
+        "microsoft/frontiertour27-ILL392-build-agentic-ai-postgres-apps-on-azure-horizondb",
+        "microsoft/fluentui-blazor",
+        "microsoft/agent-host-protocol",
+        "microsoft/Templates-For-Dynamics-365-Supply-Chain-Management-Demand-Forecasting-With-Azure-Machine-Learning",
+        "microsoft/kiota-python",
+        "microsoft/vscode-java-pack",
+        "microsoft/frontier-agentic-cobuild-rvas",
+        "microsoft/preflate-rs",
+        "microsoft/foundry-dev-tools",
+        "microsoft/fhir-server",
+        "microsoft/vs-renovate-presets",
+        "microsoft/go",
+        "microsoft/copilot-agentic-business-process",
         "microsoft/amplifier-smart-tool-digital-twin-universe",
         "microsoft/lisa",
         "microsoft/FixLab",
         "microsoft/setup-kiota",
         "microsoft/azure-pipelines-tasks",
-        "microsoft/mssql-python",
         "microsoft/json-schemas",
         "microsoft/semantic-kernel",
         "microsoft/vscode-js-profile-visualizer",
-        "microsoft/vscode-docs",
-        "microsoft/kiota-typescript",
-        "microsoft/kiota-java",
-        "microsoft/vscode-flake8",
-        "microsoft/AzureTRE-Deployment",
-        "microsoft/rust-guidelines",
-        "microsoft/AzureTRE",
-        "microsoft/powerquery-language-services",
-        "microsoft/vscode-black-formatter",
-        "microsoft/voice-agent",
-        "microsoft/LangChain4j-for-Beginners",
-        "microsoft/FastTrack",
-        "microsoft/kiota-serialization-json-go",
-        "microsoft/AzureLinuxVulnerabilityData",
-        "microsoft/retina",
-        "microsoft/aspire-samples",
-        "microsoft/vscode-pull-request-github",
-        "microsoft/dev-tunnels-ssh",
-        "microsoft/graphrag",
-        "microsoft/vscode-data-analysis-for-copilot",
-        "microsoft/MicroHack",
-        "microsoft/tabster",
-        "microsoft/vscode-extension-test-runner",
-        "microsoft/TEE-Attestation-Verification",
-        "microsoft/accessibility-insights-action",
-        "microsoft/kiota-bundle-go",
-        "microsoft/pyright",
-        "microsoft/zeromq-prebuilt",
-        "microsoft/MNW",
-        "microsoft/vscode-notebook-renderers",
-        "microsoft/vscode-python-tools-extension-template",
-        "microsoft/azure-databases-aspire",
-        "microsoft/vscode-wasm",
-        "microsoft/AI-Engineering-Coach",
-        "microsoft/tas-client",
-        "microsoft/vscode-gather",
-        "microsoft/vscode-win32-app-container-tokens",
-        "microsoft/vscode-copilot-vision",
-        "microsoft/node-pty",
-        "microsoft/vscode-ripgrep",
-        "microsoft/python-environment-tools",
-        "microsoft/vscode-jupyter-powertoys",
-        "microsoft/node-speech",
-        "microsoft/esm-url-bundler-plugins",
-        "microsoft/BC-Bench",
-        "microsoft/inno-updater",
-        "microsoft/garnet",
-        "microsoft/azure-pipelines-agent",
-        "microsoft/aspire-skills",
-        "microsoft/vscode-jupyter",
-        "microsoft/kiota-ruby",
-        "microsoft/vscode-tensorboard",
-        "microsoft/vscode-platform-specific-sample",
-        "microsoft/vscode-markdown-tm-grammar",
-        "microsoft/vcpkg",
-        "microsoft/go-infra",
-        "microsoft/mssql-jdbc",
-        "microsoft/skills",
-        "microsoft/azure-skills",
-        "microsoft/vscode-wiki",
-        "microsoft/vscode-team-kit",
-        "microsoft/healthcare-shared-components",
-        "microsoft/Qcodes",
-        "microsoft/DiskANN",
-        "microsoft/power-platform-skills",
-        "microsoft/google-play-vsts-extension",
-        "microsoft/vscode-vsce",
-        "microsoft/vscode-policy-watcher",
-        "microsoft/playwright-java",
-        "microsoft/playwright-python",
-        "microsoft/vscode-theme-tester",
-        "microsoft/vscode-test-adapter-converter",
-        "microsoft/vscode-test-cli",
-        "microsoft/vscode-windows-process-tree",
-        "microsoft/vscode-zeromq",
-        "microsoft/vscode-websearchforcopilot",
-        "microsoft/vscode-ts-customized-language-service",
-        "microsoft/vscode-ts-file-path-support",
-        "microsoft/vscode-textbuffer",
-        "microsoft/vscode-test-web",
-        "microsoft/vscode-jupyter-slideshow",
-        "microsoft/playwright",
-        "microsoft/fabric-jumpstart",
-        "microsoft/vscode-smoketest-check",
-        "microsoft/vscode-markdown-notebook",
-        "microsoft/fabric-toolbox",
-        "microsoft/codecoverage",
-        "microsoft/vscode-python-web-wasm",
-        "microsoft/agent-framework-go",
-        "microsoft/vscode-test",
-        "microsoft/node-native-keymap"
+        "microsoft/kiota-typescript"
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=20&sort=full_name&direction=asc": {
@@ -35503,28 +35503,95 @@
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=3&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:59.411992Z",
-      "etag": "W/\"419857b34c67b03cfaf09289cf8dad6320a5cdd140794dc0713c6f32e4bc1a9e\"",
+      "cached_at": "2026-11-28T21:04:40.230840Z",
+      "etag": "W/\"a4be571e75f9a807d3c0e63085bf45d5e5c4881e3ec31b6f015575b7f810afa6\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "microsoft/vscode-flake8",
+        "microsoft/AzureTRE-Deployment",
+        "microsoft/analog-diffusion",
+        "microsoft/rust-guidelines",
+        "microsoft/AzureTRE",
+        "microsoft/powerquery-language-services",
+        "microsoft/vscode-black-formatter",
+        "microsoft/voice-agent",
+        "microsoft/LangChain4j-for-Beginners",
+        "microsoft/kiota-serialization-json-go",
+        "microsoft/retina",
+        "microsoft/aspire-samples",
+        "microsoft/vscode-pull-request-github",
+        "microsoft/dev-tunnels-ssh",
+        "microsoft/graphrag",
+        "microsoft/MicroHack",
+        "microsoft/tabster",
+        "microsoft/TEE-Attestation-Verification",
+        "microsoft/accessibility-insights-action",
+        "microsoft/kiota-bundle-go",
+        "microsoft/pyright",
+        "microsoft/MNW",
+        "microsoft/vscode-notebook-renderers",
+        "microsoft/vscode-python-tools-extension-template",
+        "microsoft/azure-databases-aspire",
+        "microsoft/vscode-wasm",
+        "microsoft/tas-client",
+        "microsoft/vscode-gather",
+        "microsoft/vscode-copilot-vision",
+        "microsoft/vscode-win32-app-container-tokens",
+        "microsoft/node-pty",
+        "microsoft/vscode-ripgrep",
+        "microsoft/vscode-jupyter-powertoys",
+        "microsoft/node-speech",
+        "microsoft/esm-url-bundler-plugins",
+        "microsoft/BC-Bench",
+        "microsoft/inno-updater",
+        "microsoft/aspire-skills",
+        "microsoft/vscode-jupyter",
+        "microsoft/kiota-ruby",
+        "microsoft/vscode-tensorboard",
+        "microsoft/vscode-platform-specific-sample",
+        "microsoft/vscode-markdown-tm-grammar",
+        "microsoft/go-infra",
+        "microsoft/mssql-jdbc",
+        "microsoft/skills",
+        "microsoft/azure-skills",
+        "microsoft/vscode-wiki",
+        "microsoft/vscode-team-kit",
+        "microsoft/Qcodes",
+        "microsoft/DiskANN",
+        "microsoft/google-play-vsts-extension",
+        "microsoft/vscode-vsce",
+        "microsoft/vscode-policy-watcher",
+        "microsoft/playwright-java",
+        "microsoft/playwright-python",
+        "microsoft/vscode-theme-tester",
+        "microsoft/vscode-test-adapter-converter",
+        "microsoft/vscode-test-cli",
+        "microsoft/vscode-zeromq",
+        "microsoft/vscode-websearchforcopilot",
+        "microsoft/vscode-ts-customized-language-service",
+        "microsoft/vscode-ts-file-path-support",
+        "microsoft/vscode-textbuffer",
+        "microsoft/vscode-test-web",
+        "microsoft/vscode-jupyter-slideshow",
+        "microsoft/playwright",
+        "microsoft/fabric-jumpstart",
+        "microsoft/vscode-smoketest-check",
+        "microsoft/vscode-markdown-notebook",
+        "microsoft/fabric-toolbox",
+        "microsoft/codecoverage",
+        "microsoft/vscode-python-web-wasm",
+        "microsoft/agent-framework-go",
         "microsoft/mobile-use",
         "microsoft/winml-cli",
         "microsoft/kiota",
         "microsoft/vscode-mock-debug",
-        "microsoft/vscode-python-debugger",
-        "microsoft/Huabu",
-        "microsoft/vscode-python-environments",
-        "microsoft/vscode-markdown-languageservice",
         "microsoft/vscode-loc",
-        "microsoft/OHCL-Linux-Kernel",
         "microsoft/mechanisms_matter",
-        "microsoft/monaco-editor",
         "microsoft/HarnessMinusMinus",
         "microsoft/azure-devops-extension-cascading-picklist",
         "microsoft/duroxide-pg",
         "microsoft/vscode-livepreview",
-        "microsoft/webui",
         "microsoft/navcontainerhelper",
         "microsoft/vscode-l10n",
         "microsoft/vscode-jupyter-ipywidgets",
@@ -35533,81 +35600,14 @@
         "microsoft/vscode-loader",
         "microsoft/vscode-lsif-extension",
         "microsoft/Conversation-Knowledge-Mining-Solution-Accelerator",
-        "microsoft/apm-action",
-        "microsoft/vscode-jupyter-hub",
         "microsoft/ApplicationInsights-JS",
         "microsoft/vscode-linux-build-agent",
         "microsoft/vscode-eslint",
         "microsoft/vscode-js-debug-companion",
         "microsoft/AdaptiveCards",
         "microsoft/Power-CAT-Copilot-Studio-Kit",
-        "microsoft/openjdk-jdk",
         "microsoft/openjdk-jdk11u",
-        "microsoft/mwkorea",
-        "microsoft/STL",
-        "microsoft/fluentui-android",
-        "microsoft/vscode-hexeditor",
-        "microsoft/vscode-extension-samples",
-        "microsoft/CmdPal-Extensions",
-        "microsoft/vstest",
-        "microsoft/python-lsp-compare",
-        "microsoft/vscode-java-test",
-        "microsoft/vscode-python",
-        "microsoft/terraform-provider-azuredevops",
-        "microsoft/azure-linux-image-tools",
-        "microsoft/azure-pipelines-tasks-common-packages",
-        "microsoft/mxc",
-        "microsoft/aibast-agents-library",
-        "microsoft/sbi",
-        "microsoft/WSL",
-        "microsoft/copilot-studio-gallery",
-        "microsoft/vscode-github-issue-notebooks",
-        "microsoft/wiqd",
-        "microsoft/vscode-js-debug",
-        "microsoft/vscode-winsta11er",
-        "microsoft/side-channel-fuzzer",
-        "microsoft/PackageUploader",
-        "microsoft/vscode-java-dependency",
-        "microsoft/dotnet-modernization-for-beginners",
-        "microsoft/vscode-maven",
-        "microsoft/vscode-java-debug",
-        "microsoft/build-server-for-gradle",
-        "microsoft/vscode-gradle",
-        "microsoft/amplifier-smart-tools-catalog",
-        "microsoft/vscode-gulp-electron",
-        "microsoft/GitHub-Copilot-for-Azure",
-        "microsoft/Generative-AI-for-beginners-dotnet",
-        "microsoft/terminal",
-        "microsoft/SynapseML",
-        "microsoft/typespec",
-        "microsoft/moc-sdk-for-go",
-        "microsoft/qdk-chemistry",
-        "microsoft/azure-container-linux",
-        "microsoft/vscode-mypy",
-        "microsoft/rayfin-fabricator",
-        "microsoft/vscode-generator-code",
-        "microsoft/vscode-react-native",
-        "microsoft/SPTAG",
-        "microsoft/terraform-provider-fabric",
-        "microsoft/opensource-management-portal",
-        "microsoft/CopilotAnalyticsLabs",
-        "microsoft/fluentui-react-native",
-        "microsoft/PSRule-pipelines",
-        "microsoft/superbenchmark",
-        "microsoft/vscode-emmet-helper",
-        "microsoft/cognitive-services-speech-sdk-js",
-        "microsoft/vscode-debug-value-editor",
-        "microsoft/vscode-custom-data",
-        "microsoft/vscode-css",
-        "microsoft/vscode-anycode",
-        "microsoft/SharePoint-Embedded-VS-Code-Extension",
-        "microsoft/kata-containers",
-        "microsoft/cheriot-kudu",
-        "microsoft/AKS-Lab-GitHubCopilot",
-        "microsoft/coyote",
-        "microsoft/playwright-vscode",
-        "microsoft/windows-drivers-rs",
-        "microsoft/power-pages-samples"
+        "microsoft/mwkorea"
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=30&sort=full_name&direction=asc": {
@@ -36799,16 +36799,61 @@
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=4&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:08:00.606490Z",
-      "etag": "W/\"f1d2a411be7f54ea6e6d64df860a45db17c600821551ae3d67d8fd1a697ab1ad\"",
+      "cached_at": "2026-11-28T21:04:41.653798Z",
+      "etag": "W/\"7ff333e878bbde4c432cdcc8939bfa66e4bae047c0e7677681f0bfd907312b55\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "microsoft/fluentui-android",
+        "microsoft/vscode-hexeditor",
+        "microsoft/vstest",
+        "microsoft/vscode-java-test",
+        "microsoft/vscode-python",
+        "microsoft/terraform-provider-azuredevops",
+        "microsoft/azure-linux-image-tools",
+        "microsoft/azure-pipelines-tasks-common-packages",
+        "microsoft/mxc",
+        "microsoft/WSL",
+        "microsoft/vscode-github-issue-notebooks",
+        "microsoft/wiqd",
+        "microsoft/vscode-winsta11er",
+        "microsoft/side-channel-fuzzer",
+        "microsoft/PackageUploader",
+        "microsoft/vscode-java-dependency",
+        "microsoft/dotnet-modernization-for-beginners",
+        "microsoft/vscode-maven",
+        "microsoft/vscode-java-debug",
+        "microsoft/build-server-for-gradle",
+        "microsoft/vscode-gradle",
+        "microsoft/vscode-gulp-electron",
+        "microsoft/Generative-AI-for-beginners-dotnet",
+        "microsoft/SynapseML",
+        "microsoft/typespec",
+        "microsoft/moc-sdk-for-go",
+        "microsoft/azure-container-linux",
+        "microsoft/vscode-mypy",
+        "microsoft/rayfin-fabricator",
+        "microsoft/vscode-react-native",
+        "microsoft/SPTAG",
+        "microsoft/terraform-provider-fabric",
+        "microsoft/opensource-management-portal",
+        "microsoft/CopilotAnalyticsLabs",
+        "microsoft/PSRule-pipelines",
+        "microsoft/vscode-emmet-helper",
+        "microsoft/cognitive-services-speech-sdk-js",
+        "microsoft/vscode-debug-value-editor",
+        "microsoft/vscode-custom-data",
+        "microsoft/vscode-css",
+        "microsoft/vscode-anycode",
+        "microsoft/SharePoint-Embedded-VS-Code-Extension",
+        "microsoft/cheriot-kudu",
+        "microsoft/AKS-Lab-GitHubCopilot",
+        "microsoft/coyote",
+        "microsoft/playwright-vscode",
+        "microsoft/windows-drivers-rs",
         "microsoft/Windows-rust-driver-samples",
-        "microsoft/mscclpp",
         "microsoft/finops-toolkit",
         "microsoft/dbt-fabricspark",
-        "microsoft/mimalloc",
         "microsoft/playwright-dotnet",
         "microsoft/kiota-dart",
         "microsoft/atlas-design",
@@ -36838,12 +36883,10 @@
         "microsoft/frontiertour27-ILL224-see-how-far-one-agent-goes-in-copilot-studio",
         "microsoft/kiota-dotnet",
         "microsoft/kiota-php",
-        "microsoft/edit",
         "microsoft/kiota-http-go",
         "microsoft/kiota-abstractions-go",
         "microsoft/FrogNano",
         "microsoft/powerbi-visuals-utils-localizationutils",
-        "microsoft/powerbi-visuals-utils-onobjectutils",
         "microsoft/dcp",
         "microsoft/vscode-codicons",
         "microsoft/OpenApi.ApiManifest",
@@ -36860,50 +36903,7 @@
         "microsoft/ConsumptionCentral-for-Microsoft-Copilot",
         "microsoft/WinUI-Gallery",
         "microsoft/PageTour-SDK",
-        "microsoft/lsif-node",
-        "microsoft/node-fast-plist",
-        "microsoft/debug-adapter-protocol",
-        "microsoft/language-server-protocol",
-        "microsoft/kiota-serialization-text-go",
-        "microsoft/Modernize-your-code-solution-accelerator",
-        "microsoft/nav-docker",
-        "microsoft/go-images-versions",
-        "microsoft/docfind",
-        "microsoft/vscode-isort",
-        "microsoft/vscode-pylint",
-        "microsoft/vscode-autopep8",
-        "microsoft/tui-test",
-        "microsoft/playwright-pytest",
-        "microsoft/MHA",
-        "microsoft/intelligent-terminal",
-        "microsoft/msstore-cli",
-        "microsoft/beachball",
-        "microsoft/repoclassbench",
-        "microsoft/Azure-Ledger-Explorer",
-        "microsoft/skills-for-copilot-studio",
-        "microsoft/azure-devops-extension-tasks",
-        "microsoft/azure-pipelines-task-lib",
-        "microsoft/debugpy",
-        "microsoft/frontiertour27-LTG291-turn-your-data-into-production-apps-with-rayfin",
-        "microsoft/openjdk-docker",
-        "microsoft/RAMPART",
-        "microsoft/responsible-ai-toolbox",
-        "microsoft/agent-academy",
-        "microsoft/low-latency-audio",
-        "microsoft/hve-core",
-        "microsoft/openjdk-jdk25u",
-        "microsoft/openjdk-jdk21u",
-        "microsoft/openjdk-jdk17u",
-        "microsoft/Hybrid-Computer-Use",
-        "microsoft/ltp-platform",
-        "microsoft/ContactCenterMessagingSDK-ios",
-        "microsoft/agent-lightning",
-        "microsoft/CsWinRT",
-        "microsoft/Sico",
-        "microsoft/Token-Wars",
-        "microsoft/durabletask-go",
-        "microsoft/pxt",
-        "microsoft/fast"
+        "microsoft/lsif-node"
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=40&sort=full_name&direction=asc": {
@@ -38095,11 +38095,52 @@
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=5&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:08:01.897657Z",
-      "etag": "W/\"199135593d2e6fe0378efd8e7a2f0a1a61c2385eb4e4ba762a3fa3686abf8c05\"",
+      "cached_at": "2026-11-28T21:04:42.898229Z",
+      "etag": "W/\"8f02c8d1f4610792be049a55158c2d336589b5bea03780f74ddff0a00f862b80\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "microsoft/node-fast-plist",
+        "microsoft/debug-adapter-protocol",
+        "microsoft/language-server-protocol",
+        "microsoft/kiota-serialization-text-go",
+        "microsoft/Modernize-your-code-solution-accelerator",
+        "microsoft/nav-docker",
+        "microsoft/go-images-versions",
+        "microsoft/docfind",
+        "microsoft/vscode-isort",
+        "microsoft/vscode-autopep8",
+        "microsoft/playwright-pytest",
+        "microsoft/MHA",
+        "microsoft/intelligent-terminal",
+        "microsoft/msstore-cli",
+        "microsoft/beachball",
+        "microsoft/repoclassbench",
+        "microsoft/Azure-Ledger-Explorer",
+        "microsoft/skills-for-copilot-studio",
+        "microsoft/azure-devops-extension-tasks",
+        "microsoft/azure-pipelines-task-lib",
+        "microsoft/debugpy",
+        "microsoft/frontiertour27-LTG291-turn-your-data-into-production-apps-with-rayfin",
+        "microsoft/openjdk-docker",
+        "microsoft/RAMPART",
+        "microsoft/responsible-ai-toolbox",
+        "microsoft/agent-academy",
+        "microsoft/low-latency-audio",
+        "microsoft/hve-core",
+        "microsoft/openjdk-jdk25u",
+        "microsoft/openjdk-jdk21u",
+        "microsoft/openjdk-jdk17u",
+        "microsoft/Hybrid-Computer-Use",
+        "microsoft/ltp-platform",
+        "microsoft/ContactCenterMessagingSDK-ios",
+        "microsoft/agent-lightning",
+        "microsoft/CsWinRT",
+        "microsoft/Sico",
+        "microsoft/Token-Wars",
+        "microsoft/durabletask-go",
+        "microsoft/pxt",
+        "microsoft/fast",
         "microsoft/vscode-cpptools",
         "microsoft/ASRDFD",
         "microsoft/winappCli",
@@ -38128,7 +38169,6 @@
         "microsoft/mu_feature_dfci",
         "microsoft/mu_feature_debugger",
         "microsoft/kiota-serialization-multipart-go",
-        "microsoft/ebpf-for-windows",
         "microsoft/winget-cli",
         "microsoft/amplifier-smart-tools",
         "microsoft/Autoruns-for-Linux",
@@ -38146,14 +38186,12 @@
         "microsoft/WindowsAppSDK",
         "microsoft/Agent365-Samples",
         "microsoft/fabric-user-data-functions-samples",
-        "microsoft/pxt-arcade",
         "microsoft/PowerPlatform-EnterprisePolicies",
         "microsoft/VisualTrueType",
         "microsoft/rust-mqtt-client",
         "microsoft/FluidFramework",
         "microsoft/TokenEconomizer",
         "microsoft/kafka-connect-cosmosdb",
-        "microsoft/amplifier-module-provider-openai",
         "microsoft/amplifier-bundle-context-intelligence",
         "microsoft/VSSDK-Analyzers",
         "microsoft/vs-validation",
@@ -38161,45 +38199,7 @@
         "microsoft/vs-mef",
         "microsoft/applicationinsights-angularplugin-js",
         "microsoft/mu_msvm",
-        "microsoft/vs-servicehub",
-        "microsoft/one-collect",
-        "microsoft/usersim",
-        "microsoft/Employee-Self-Service-Agent-Developer-Kit",
-        "microsoft/amplifier-module-provider-anthropic",
-        "microsoft/Microsoft-AI-Decision-Framework",
-        "microsoft/SimpleL7Proxy",
-        "microsoft/SecureDesignStudio",
-        "microsoft/amplifier-module-provider-openai-chatgpt",
-        "microsoft/azure-dev-tools",
-        "microsoft/SPARROW-Fine-Tune",
-        "microsoft/teams-sdk",
-        "microsoft/power-cat-skills",
-        "microsoft/Agent365-python",
-        "microsoft/Agent365-nodejs",
-        "microsoft/Agent365-dotnet",
-        "microsoft/injectorppforrust",
-        "microsoft/fluentui-apple",
-        "microsoft/sarif-visualstudio-extension",
-        "microsoft/OpenAPI.NET.OData",
-        "microsoft/vscode-python-ci",
-        "microsoft/Dynamics-365-FastTrack-Implementation-Assets",
-        "microsoft/GitHub-Copilot-BYOK-with-APIM",
-        "microsoft/frontier-sre-agent-rvas",
-        "microsoft/homebrew-mssql-release",
-        "microsoft/amplifier-app-cli",
-        "microsoft/waza",
-        "microsoft/WinAppVSCE",
-        "microsoft/vscode-powerquery-sdk",
-        "microsoft/vscode-azuretools",
-        "microsoft/tgrep",
-        "microsoft/DacFx",
-        "microsoft/vscode-powerquery",
-        "microsoft/Application-Insights-Workbooks",
-        "microsoft/scitt-ccf-ledger",
-        "microsoft/wssd-sdk-for-go",
-        "microsoft/ignite26-LAB673",
-        "microsoft/TypeScript-Website",
-        "microsoft/agent365-skills"
+        "microsoft/vs-servicehub"
       ]
     },
     "https://api.github.com/orgs/microsoft/repos?type=public&per_page=100&page=50&sort=full_name&direction=asc": {
@@ -43062,11 +43062,13 @@
       ]
     },
     "https://api.github.com/orgs/microsoftgraph/repos?type=public&per_page=100&page=1&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:39.293610Z",
-      "etag": "W/\"a999cded6415b49854436ec3923eb2f3d6ef42844925ec6d395058dbb7333f14\"",
+      "cached_at": "2026-11-28T21:04:19.437376Z",
+      "etag": "W/\"6a7e47c5410eddfe40a293c736d8102e28779529a29618781a5ed6a1199e0001\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
+        "microsoftgraph/msgraph-sample-pythondjangoapp",
+        "microsoftgraph/microsoft-graph-devx-content",
         "microsoftgraph/java-spring-webhooks-sample",
         "microsoftgraph/msgraph-beta-sdk-dotnet",
         "microsoftgraph/msgraph-sdk-dotnet-core",
@@ -43085,7 +43087,6 @@
         "microsoftgraph/msgraph-sample-maui",
         "microsoftgraph/msgraph-metadata",
         "microsoftgraph/msgraph-sample-rubyrailsapp",
-        "microsoftgraph/microsoft-graph-devx-content",
         "microsoftgraph/microsoft-graph-docs-contrib",
         "microsoftgraph/msgraph-sample-github-connector-typescript",
         "microsoftgraph/msgraph-sample-react-native",
@@ -43126,7 +43127,6 @@
         "microsoftgraph/kiota-dom-export-diff-tool",
         "microsoftgraph/aspnetcore-webhooks-sample",
         "microsoftgraph/dotnet-aad-query-sample",
-        "microsoftgraph/msgraph-sample-pythondjangoapp",
         "microsoftgraph/msgraph-permissions-scraper",
         "microsoftgraph/eol-blocker",
         "microsoftgraph/msgraph-snippets-python",
@@ -43278,8 +43278,8 @@
       ]
     },
     "https://api.github.com/orgs/microsoftgraph/repos?type=public&per_page=100&page=2&sort=pushed&direction=desc": {
-      "cached_at": "2026-11-27T22:07:40.375577Z",
-      "etag": "W/\"df0596b1e4366afd3ea1ab1d1bb6479ce67a0a8d5219dd8e7d21ac52f67b6d4d\"",
+      "cached_at": "2026-11-28T21:04:20.638215Z",
+      "etag": "W/\"699b8a59ee9f447c2fe9cfa532b2bdcaad07d963f249d90f6805d47b49df6811\"",
       "has_next": true,
       "item_count": 100,
       "repo_full_names": [
@@ -43428,5 +43428,5 @@
     }
   },
   "schema_version": 1,
-  "updated_at": "2026-11-27T22:07:33.079318Z"
+  "updated_at": "2026-11-28T21:04:13.341489Z"
 }

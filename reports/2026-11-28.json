@@ -1,0 +1,3806 @@
+{
+  "activities": [
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:api;org:dotnet;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 64,
+      "commits": [
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:57:53Z",
+          "headline": "Fix Android.App documentation errors (R128, pass 3) (#2008)",
+          "oid": "fc9db8264d47f485f4825a51b54dc3217c94d06b",
+          "pr_number": 2008,
+          "pr_title": "Fix Android.App documentation errors (R128, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2008",
+          "url": "https://github.com/dotnet/android-api-docs/commit/fc9db8264d47f485f4825a51b54dc3217c94d06b"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:54:24Z",
+          "headline": "Fix documentation errors in Android.Content (R132, pass 3) (#2012)",
+          "oid": "cb0ccb288377b38ed48aeb36c57f144f3402d8b0",
+          "pr_number": 2012,
+          "pr_title": "Fix documentation errors in Android.Content (R132, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2012",
+          "url": "https://github.com/dotnet/android-api-docs/commit/cb0ccb288377b38ed48aeb36c57f144f3402d8b0"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:39:35Z",
+          "headline": "Fix raw Parcelable link text in FallbackOption.InterfaceConsts docs (\u2026",
+          "oid": "bd62963144ea2afd2f4b46ab0ea11662cb59dc57",
+          "pr_number": 2010,
+          "pr_title": "Fix documentation errors in Android.Hardware.Biometrics (R133, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2010",
+          "url": "https://github.com/dotnet/android-api-docs/commit/bd62963144ea2afd2f4b46ab0ea11662cb59dc57"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:08:17Z",
+          "headline": "Fix Vibrator.FromContext returns documentation (R131, pass 3) (#2007)",
+          "oid": "fd914ad847abc5830b400284218351e3bb72d81e",
+          "pr_number": 2007,
+          "pr_title": "Fix documentation errors in Android.OS (R131, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2007",
+          "url": "https://github.com/dotnet/android-api-docs/commit/fd914ad847abc5830b400284218351e3bb72d81e"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T19:53:05Z",
+          "headline": "Fix documentation errors in Android.App (R126, pass 3) (#2006)",
+          "oid": "935491269a8d9a8cce33c31827397ab15d086320",
+          "pr_number": 2006,
+          "pr_title": "Fix documentation errors in Android.App (R126, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2006",
+          "url": "https://github.com/dotnet/android-api-docs/commit/935491269a8d9a8cce33c31827397ab15d086320"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/android-api-docs",
+      "name": "android-api-docs",
+      "newest_commit_date": "2026-11-28T20:57:53Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 65,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 11,
+      "commits": [
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-11-28T15:44:22Z",
+          "headline": "JIT: reduce SSA-related throughput costs around RBO (#138444)",
+          "oid": "9f065143243c1aa014e9a56efdf86f9260acc5b2",
+          "pr_number": 138444,
+          "pr_title": "JIT: reduce SSA-related throughput costs around RBO",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138444",
+          "url": "https://github.com/dotnet/runtime/commit/9f065143243c1aa014e9a56efdf86f9260acc5b2"
+        },
+        {
+          "author": "Nino Floris (@NinoFloris)",
+          "committed_date": "2026-11-28T15:09:59Z",
+          "headline": "JIT: Choose the x64 object null-check width during lowering (#138453)",
+          "oid": "7b50e1b540beef76f14115d1a47f6f615559933b",
+          "pr_number": 138453,
+          "pr_title": "JIT: Choose the x64 object null-check width during lowering",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138453",
+          "url": "https://github.com/dotnet/runtime/commit/7b50e1b540beef76f14115d1a47f6f615559933b"
+        },
+        {
+          "author": "Adeel Mujahid (@am11)",
+          "committed_date": "2026-11-28T08:35:46Z",
+          "headline": "Implement GetCommandLineArgs fallback on Unix (#131431)",
+          "oid": "198cfafdecfcb66f0bbecb410feb5ab89d28afd0",
+          "pr_number": 131431,
+          "pr_title": "Implement GetCommandLineArgs fallback on Unix",
+          "pr_url": "https://github.com/dotnet/runtime/pull/131431",
+          "url": "https://github.com/dotnet/runtime/commit/198cfafdecfcb66f0bbecb410feb5ab89d28afd0"
+        },
+        {
+          "author": "David Wrighton (@davidwrighton)",
+          "committed_date": "2026-11-28T05:32:22Z",
+          "headline": "Fix CollectibleTLSStaticCollection GCStress timeout and make its star\u2026",
+          "oid": "9a5a66958a710d1c399b82a00bbe8f4328c43e65",
+          "pr_number": 138149,
+          "pr_title": "Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138149",
+          "url": "https://github.com/dotnet/runtime/commit/9a5a66958a710d1c399b82a00bbe8f4328c43e65"
+        },
+        {
+          "author": "Piotr Kubaj (@pkubaj)",
+          "committed_date": "2026-11-28T04:25:09Z",
+          "headline": "Add freebsd-ppc64le to the RID graphs (#138440)",
+          "oid": "e0cb620797ae8a54ba5a75e40fd3f698cded2eca",
+          "pr_number": 138440,
+          "pr_title": "Add freebsd-ppc64le to the RID graphs",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138440",
+          "url": "https://github.com/dotnet/runtime/commit/e0cb620797ae8a54ba5a75e40fd3f698cded2eca"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-11-28T15:44:22Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 86,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Microsoft Graph",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 7,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T18:10:02Z",
+          "headline": "Merge pull request #323270 from MicrosoftDocs/main",
+          "oid": "736123a480a4c7f50b944b0e013409dac158e69a",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/736123a480a4c7f50b944b0e013409dac158e69a"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-28T17:59:22Z",
+          "headline": "Replace invalid ownership aliases (#323256)",
+          "oid": "64c0854a1a849312b84ff0fde4c0721cac44b05a",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T11:00:20Z",
+          "headline": "Merge pull request #322524 from MicrosoftDocs/autoheal-brokenlink-0-2\u2026",
+          "oid": "3d0f6b82bd7340d982e29a3f7dac981d0df2a4a9",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3d0f6b82bd7340d982e29a3f7dac981d0df2a4a9"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T06:08:57Z",
+          "headline": "Merge pull request #323269 from MicrosoftDocs/main",
+          "oid": "aad23fc1db5ad5d85927a37480561ca2f1f4c806",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/aad23fc1db5ad5d85927a37480561ca2f1f4c806"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-27T23:59:14Z",
+          "headline": "Replace invalid ownership aliases (#323268)",
+          "oid": "279ab96036f6fffa8f479501733696f6531cc527",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/279ab96036f6fffa8f479501733696f6531cc527"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-11-28T18:10:02Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 82,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.93",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-28T08:28:49Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/learn-pr\u2026",
+          "oid": "a6041acb5871ab2abfa1a641f85c6c4edfb78331",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T08:19:43Z",
+          "headline": "Merge pull request #56997 from MicrosoftDocs/main",
+          "oid": "33d6f6343048287351c9b2d2e9358a1d29272f48",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/learn/commit/33d6f6343048287351c9b2d2e9358a1d29272f48"
+        },
+        {
+          "author": "Orin Thomas (@Orin-Thomas)",
+          "committed_date": "2026-11-27T23:05:13Z",
+          "headline": "Module freshness & technical review (#56992)",
+          "oid": "e49745c0ca4daf8e56502e78da5a57f427335255",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/learn/commit/e49745c0ca4daf8e56502e78da5a57f427335255"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/learn",
+      "name": "learn",
+      "newest_commit_date": "2026-11-28T08:28:49Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 2,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Paolo Pialorsi (@PaoloPia)",
+          "committed_date": "2026-11-28T07:45:10Z",
+          "headline": "Added Pamela Fox to the team",
+          "oid": "76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f"
+        },
+        {
+          "author": "Paolo Pialorsi (@PaoloPia)",
+          "committed_date": "2026-11-28T07:42:10Z",
+          "headline": "Updated events",
+          "oid": "23293b6ce1116fb3d5f8cbe0554827c928d67bd8",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8"
+        },
+        {
+          "author": "Paolo Pialorsi (@PaoloPia)",
+          "committed_date": "2026-11-28T07:39:41Z",
+          "headline": "Copilot UX components in Cowork video",
+          "oid": "d622435e916e9b462f46d7ae8ca474ac6881139b",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/d622435e916e9b462f46d7ae8ca474ac6881139b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/copilot-extensibility",
+      "name": "copilot-extensibility",
+      "newest_commit_date": "2026-11-28T07:45:10Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "copilot"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:tool;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T06:08:19Z",
+          "headline": "fix(windows): a time limit or a Stop ends the command's whole tree (#30)",
+          "oid": "3ca72d04386d2035a4a0f163f1421fa39be8e02e",
+          "pr_number": 30,
+          "pr_title": "fix(windows): end timed-out command trees without a process-table walk",
+          "pr_url": "https://github.com/microsoft/amplifier-module-tool-bash/pull/30",
+          "url": "https://github.com/microsoft/amplifier-module-tool-bash/commit/3ca72d04386d2035a4a0f163f1421fa39be8e02e"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T06:07:05Z",
+          "headline": "test: collect the whole readiness line in the managed-process lifecyc\u2026",
+          "oid": "81f47f3ccdef83df2323185d5d1a98c8ffe1e269",
+          "pr_number": 31,
+          "pr_title": "test: handle split readiness output in managed-process lifecycle check",
+          "pr_url": "https://github.com/microsoft/amplifier-module-tool-bash/pull/31",
+          "url": "https://github.com/microsoft/amplifier-module-tool-bash/commit/81f47f3ccdef83df2323185d5d1a98c8ffe1e269"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T00:58:23Z",
+          "headline": "fix(windows): a command is in the job before it runs; remove the proc\u2026",
+          "oid": "bf36c12bd3833a8b1020eed460fbcb82b4e2a4a9",
+          "pr_number": 29,
+          "pr_title": "fix(windows): a command is in the job before it runs; remove the process-table walk",
+          "pr_url": "https://github.com/microsoft/amplifier-module-tool-bash/pull/29",
+          "url": "https://github.com/microsoft/amplifier-module-tool-bash/commit/bf36c12bd3833a8b1020eed460fbcb82b4e2a4a9"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-tool-bash",
+      "name": "amplifier-module-tool-bash",
+      "newest_commit_date": "2026-11-28T06:08:19Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 43,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-27T23:11:27Z",
+          "headline": "Merge pull request #3551 from MicrosoftDocs/main639314178671675962syn\u2026",
+          "oid": "e4589b8151ac5f203cb03ccee46382f90ee3258b",
+          "pr_number": 3551,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/e4589b8151ac5f203cb03ccee46382f90ee3258b"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-27T23:11:03Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "4d5308d048b93651e63bd3719d201f21d3b11ce7",
+          "pr_number": 3551,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/4d5308d048b93651e63bd3719d201f21d3b11ce7"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-27T23:07:16Z",
+          "headline": "Merge pull request #17585 from MicrosoftDocs/main",
+          "oid": "5532f1f23f88e286c10fecd5b8edfbbb5c3b31e3",
+          "pr_number": 3551,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/5532f1f23f88e286c10fecd5b8edfbbb5c3b31e3"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-11-27T23:11:27Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 1,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;keyword:platform;org:dotnet;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Gerald Versluis (@jfversluis)",
+          "committed_date": "2026-11-27T20:28:05Z",
+          "headline": "Redesign PlatformIntegrationDemos with the gallery design system and \u2026",
+          "oid": "bd087df382be290ffeabb7fcb574cc8270802966",
+          "pr_number": 792,
+          "pr_title": "Redesign PlatformIntegrationDemos with the gallery design system and fix demo bugs",
+          "pr_url": "https://github.com/dotnet/maui-samples/pull/792",
+          "url": "https://github.com/dotnet/maui-samples/commit/bd087df382be290ffeabb7fcb574cc8270802966"
+        },
+        {
+          "author": "Gerald Versluis (@jfversluis)",
+          "committed_date": "2026-11-27T20:27:50Z",
+          "headline": "Redesign CollectionViewDemos with the gallery design system (#793)",
+          "oid": "87649eaa88b7a15790147e678f0ce02a34efc266",
+          "pr_number": 793,
+          "pr_title": "Redesign CollectionViewDemos with the gallery design system",
+          "pr_url": "https://github.com/dotnet/maui-samples/pull/793",
+          "url": "https://github.com/dotnet/maui-samples/commit/87649eaa88b7a15790147e678f0ce02a34efc266"
+        },
+        {
+          "author": "Gerald Versluis (@jfversluis)",
+          "committed_date": "2026-11-27T20:27:34Z",
+          "headline": "Add light and dark screenshots to the ControlGallery README (#794)",
+          "oid": "f494629dc1062a40fb4a994cd74c1356c48fa2bd",
+          "pr_number": 794,
+          "pr_title": "Add light and dark screenshots to the ControlGallery README",
+          "pr_url": "https://github.com/dotnet/maui-samples/pull/794",
+          "url": "https://github.com/dotnet/maui-samples/commit/f494629dc1062a40fb4a994cd74c1356c48fa2bd"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/maui-samples",
+      "name": "maui-samples",
+      "newest_commit_date": "2026-11-27T20:28:05Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 43,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "docsreference@microsoft.com",
+          "committed_date": "2026-11-28T02:16:09Z",
+          "headline": "CI Update",
+          "oid": "18cdfa1c7e3b656a7b0107929705e5fe675d3743",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743"
+        },
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:47:09Z",
+          "headline": "Update docs CI configuration",
+          "oid": "9b048e86f054d314c0ec2dc1df4216f87ef4f82a",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/9b048e86f054d314c0ec2dc1df4216f87ef4f82a"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
+      "name": "azure-docs-sdk-dotnet",
+      "newest_commit_date": "2026-11-28T02:16:09Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "docsreference@microsoft.com",
+          "committed_date": "2026-11-28T01:49:08Z",
+          "headline": "CI Update",
+          "oid": "05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39"
+        },
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:37:22Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "ead5cf17f2e82d903a3637b0821480df986c4e00",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/ead5cf17f2e82d903a3637b0821480df986c4e00"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-java",
+      "name": "azure-docs-sdk-java",
+      "newest_commit_date": "2026-11-28T01:49:08Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:kiota;keyword:kiota;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "release-please-token-provider[bot] (@release-please-token-provider[bot])",
+          "committed_date": "2026-11-27T23:15:30Z",
+          "headline": "Merge pull request #2268 from microsoft/dependabot/github_actions/cod\u2026",
+          "oid": "f6782c3a9e67e5e87249c91869573969af6a67f2",
+          "pr_number": 2268,
+          "pr_title": "chore(deps): bump the codeql group with 3 updates",
+          "pr_url": "https://github.com/microsoft/kiota-java/pull/2268",
+          "url": "https://github.com/microsoft/kiota-java/commit/f6782c3a9e67e5e87249c91869573969af6a67f2"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-11-27T22:32:31Z",
+          "headline": "chore(deps): bump the codeql group with 3 updates",
+          "oid": "9b21f010ed3ee425ec2a61560235a834b0b79518",
+          "pr_number": 2268,
+          "pr_title": "chore(deps): bump the codeql group with 3 updates",
+          "pr_url": "https://github.com/microsoft/kiota-java/pull/2268",
+          "url": "https://github.com/microsoft/kiota-java/commit/9b21f010ed3ee425ec2a61560235a834b0b79518"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/kiota-java",
+      "name": "kiota-java",
+      "newest_commit_date": "2026-11-27T23:15:30Z",
+      "org": "microsoft",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 0,
+        "score": 27,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "product:Azure SDK",
+          "product:Microsoft Graph",
+          "release-language",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph",
+            "kiota",
+            "release",
+            "sdk"
+          ],
+          "products": [
+            "Microsoft Graph",
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-27T22:07:04Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/SupportA\u2026",
+          "oid": "bedd3136ddb9e3592d6d6d056666dd4176286df3",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/bedd3136ddb9e3592d6d6d056666dd4176286df3"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-27T22:05:14Z",
+          "headline": "Merge pull request #12980 from MicrosoftDocs/main",
+          "oid": "9cf35a1e5c06d9e6563943cd0fccc2b8b60af391",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/9cf35a1e5c06d9e6563943cd0fccc2b8b60af391"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/SupportArticles-docs",
+      "name": "SupportArticles-docs",
+      "newest_commit_date": "2026-11-27T22:07:04Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "0.2",
+      "classification_reason": "keyword:training;keyword:tool;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-11-28T08:04:01Z",
+          "headline": "chore(deps): bump actions/setup-node (#194)",
+          "oid": "ca6ebc1bd88abdb23c03b08121f8c0b12e394ec2",
+          "pr_number": 194,
+          "pr_title": "chore(deps): bump actions/setup-node from 7.0.0 to 7.1.0 in the github-actions group across 1 directory",
+          "pr_url": "https://github.com/microsoft/moaw/pull/194",
+          "url": "https://github.com/microsoft/moaw/commit/ca6ebc1bd88abdb23c03b08121f8c0b12e394ec2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/moaw",
+      "name": "moaw",
+      "newest_commit_date": "2026-11-28T08:04:01Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "training"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;keyword:infrastructure;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-11-28T08:03:15Z",
+          "headline": "build(deps): bump github/codeql-action/upload-sarif (#24)",
+          "oid": "9c32196bb08a5e2f632648d94fc0ca85d71725d0",
+          "pr_number": 24,
+          "pr_title": "build(deps): bump github/codeql-action/upload-sarif from 4.39.3 to 4.39.4 in the github-actions group",
+          "pr_url": "https://github.com/Azure-Samples/openai-secure-ui-js/pull/24",
+          "url": "https://github.com/Azure-Samples/openai-secure-ui-js/commit/9c32196bb08a5e2f632648d94fc0ca85d71725d0"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/openai-secure-ui-js",
+      "name": "openai-secure-ui-js",
+      "newest_commit_date": "2026-11-28T08:03:15Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "product:Azure AI",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "openai"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:sdk;org:dotnet;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dotnet-maestro[bot] (@dotnet-maestro[bot])",
+          "committed_date": "2026-11-28T03:32:35Z",
+          "headline": "[main] Update dependencies from dotnet/arcade (#86647)",
+          "oid": "e164690274becbc5c503382ad1897efc21012bf2",
+          "pr_number": 86647,
+          "pr_title": "[main] Update dependencies from dotnet/arcade",
+          "pr_url": "https://github.com/dotnet/roslyn/pull/86647",
+          "url": "https://github.com/dotnet/roslyn/commit/e164690274becbc5c503382ad1897efc21012bf2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/roslyn",
+      "name": "roslyn",
+      "newest_commit_date": "2026-11-28T03:32:35Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-11-28T00:33:16Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "00270d67480f2f340700761179e698f424ecd654",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/00270d67480f2f340700761179e698f424ecd654"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-11-28T00:33:16Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 26,
+        "tags": [
+          "bot-only",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:18:15Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "17cd1a03361e9d815e0713778df1489ac1b27254",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-cpp",
+      "name": "azure-docs-sdk-cpp",
+      "newest_commit_date": "2026-11-27T23:18:15Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:05:04Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "69bb3407ec97cde2767fe15abe4e839598b6c60b",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/69bb3407ec97cde2767fe15abe4e839598b6c60b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-python",
+      "name": "azure-docs-sdk-python",
+      "newest_commit_date": "2026-11-27T23:05:04Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:03:21Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "8ccc4c2f0c3b3dd556bbedd994d2e845d7870de6",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/8ccc4c2f0c3b3dd556bbedd994d2e845d7870de6"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-node",
+      "name": "azure-docs-sdk-node",
+      "newest_commit_date": "2026-11-27T23:03:21Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    }
+  ],
+  "artifact_type": "tracker-report",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 45,
+    "dated_path": "reports/2026-11-28.events.ndjson",
+    "event_count": 45,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 0,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "events_calibration": {},
+  "events_prefilter": {
+    "enabled": false,
+    "mode": "off"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "generated_at": "2026-11-28T21:04:44.401365Z",
+  "graphql": {
+    "batch_size": 35,
+    "candidate_repos": 50,
+    "count_batches": 2,
+    "detail_batches": 1,
+    "max_commits": 5,
+    "mode": "two-stage",
+    "remaining_at_start": 5000,
+    "repos_counted": 50,
+    "repos_enriched": 19,
+    "repos_with_count": 19,
+    "repos_with_movement": 19,
+    "requested_batch_size": 0,
+    "stage_one_total_commits": 112,
+    "strategy": "balanced"
+  },
+  "lifecycle": {
+    "archived_changed": [],
+    "available": true,
+    "category_changed": [],
+    "completed_at": "2026-11-28T21:04:13.341489Z",
+    "counts": {
+      "archived_changed": 0,
+      "category_changed": 0,
+      "default_branch_changed": 0,
+      "fork_changed": 0,
+      "new_repos": 1,
+      "removed_repos": 0
+    },
+    "default_branch_changed": [],
+    "fork_changed": [],
+    "mode": "incremental",
+    "new_repos": [
+      {
+        "archived": true,
+        "category": "other",
+        "created_at": "2026-02-11T18:04:14Z",
+        "default_branch": "main",
+        "fork": false,
+        "full_name": "microsoft/analog-diffusion",
+        "html_url": "https://github.com/microsoft/analog-diffusion",
+        "name": "analog-diffusion",
+        "org": "microsoft",
+        "pushed_at": "2026-11-27T14:52:08Z"
+      }
+    ],
+    "orgs_completed": [
+      "Azure",
+      "Azure-Samples",
+      "MicrosoftDocs",
+      "MicrosoftLearning",
+      "OfficeDev",
+      "PowerShell",
+      "SharePoint",
+      "aspnet",
+      "dotnet",
+      "microsoft",
+      "microsoftgraph"
+    ],
+    "removed_repos": []
+  },
+  "noise_summary": {
+    "actor_types": {
+      "automation": 8,
+      "bot": 5
+    },
+    "change_types": {
+      "dependency_update": 5,
+      "docs_update": 8
+    },
+    "event_count": 13,
+    "top_repos": [
+      {
+        "event_count": 3,
+        "repo": "MicrosoftDocs/azure-docs"
+      },
+      {
+        "event_count": 2,
+        "repo": "microsoft/kiota-java"
+      },
+      {
+        "event_count": 2,
+        "repo": "MicrosoftDocs/fabric-docs"
+      },
+      {
+        "event_count": 1,
+        "repo": "MicrosoftDocs/learn"
+      },
+      {
+        "event_count": 1,
+        "repo": "microsoft/moaw"
+      }
+    ]
+  },
+  "notable_changes": [
+    {
+      "actor_type": "human",
+      "author": "Piotr Kubaj (@pkubaj)",
+      "category": "docs",
+      "change_type": "feature",
+      "commit_url": "https://github.com/dotnet/runtime/commit/e0cb620797ae8a54ba5a75e40fd3f698cded2eca",
+      "committed_at": "2026-11-28T04:25:09Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:e0cb620797ae8a54ba5a75e40fd3f698cded2eca",
+      "headline": "Add freebsd-ppc64le to the RID graphs (#138440)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 138440,
+      "pr_title": "Add freebsd-ppc64le to the RID graphs",
+      "pr_url": "https://github.com/dotnet/runtime/pull/138440",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "David Wrighton (@davidwrighton)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/runtime/commit/9a5a66958a710d1c399b82a00bbe8f4328c43e65",
+      "committed_at": "2026-11-28T05:32:22Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:9a5a66958a710d1c399b82a00bbe8f4328c43e65",
+      "headline": "Fix CollectibleTLSStaticCollection GCStress timeout and make its star\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 138149,
+      "pr_title": "Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible",
+      "pr_url": "https://github.com/dotnet/runtime/pull/138149",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Dina Berry (MSFT) (@diberry)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a",
+      "committed_at": "2026-11-28T17:59:22Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:64c0854a1a849312b84ff0fde4c0721cac44b05a",
+      "headline": "Replace invalid ownership aliases (#323256)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Andy Ayers (@AndyAyersMS)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/dotnet/runtime/commit/9f065143243c1aa014e9a56efdf86f9260acc5b2",
+      "committed_at": "2026-11-28T15:44:22Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:9f065143243c1aa014e9a56efdf86f9260acc5b2",
+      "headline": "JIT: reduce SSA-related throughput costs around RBO (#138444)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 138444,
+      "pr_title": "JIT: reduce SSA-related throughput costs around RBO",
+      "pr_url": "https://github.com/dotnet/runtime/pull/138444",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Nino Floris (@NinoFloris)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/dotnet/runtime/commit/7b50e1b540beef76f14115d1a47f6f615559933b",
+      "committed_at": "2026-11-28T15:09:59Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:7b50e1b540beef76f14115d1a47f6f615559933b",
+      "headline": "JIT: Choose the x64 object null-check width during lowering (#138453)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 138453,
+      "pr_title": "JIT: Choose the x64 object null-check width during lowering",
+      "pr_url": "https://github.com/dotnet/runtime/pull/138453",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331",
+      "committed_at": "2026-11-28T08:28:49Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/learn:a6041acb5871ab2abfa1a641f85c6c4edfb78331",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/learn-pr\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/learn"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paolo Pialorsi (@PaoloPia)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f",
+      "committed_at": "2026-11-28T07:45:10Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/copilot-extensibility:76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f",
+      "headline": "Added Pamela Fox to the team",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "microsoft/copilot-extensibility"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paolo Pialorsi (@PaoloPia)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8",
+      "committed_at": "2026-11-28T07:42:10Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/copilot-extensibility:23293b6ce1116fb3d5f8cbe0554827c928d67bd8",
+      "headline": "Updated events",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "microsoft/copilot-extensibility"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paolo Pialorsi (@PaoloPia)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/microsoft/copilot-extensibility/commit/d622435e916e9b462f46d7ae8ca474ac6881139b",
+      "committed_at": "2026-11-28T07:39:41Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/copilot-extensibility:d622435e916e9b462f46d7ae8ca474ac6881139b",
+      "headline": "Copilot UX components in Cowork video",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "microsoft/copilot-extensibility"
+    },
+    {
+      "actor_type": "human",
+      "author": "docsreference@microsoft.com",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743",
+      "committed_at": "2026-11-28T02:16:09Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs-sdk-dotnet:18cdfa1c7e3b656a7b0107929705e5fe675d3743",
+      "headline": "CI Update",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
+    },
+    {
+      "actor_type": "human",
+      "author": "docsreference@microsoft.com",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39",
+      "committed_at": "2026-11-28T01:49:08Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs-sdk-java:05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39",
+      "headline": "CI Update",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs-sdk-java"
+    },
+    {
+      "actor_type": "human",
+      "author": "Dina Berry (MSFT) (@diberry)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/279ab96036f6fffa8f479501733696f6531cc527",
+      "committed_at": "2026-11-27T23:59:14Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:279ab96036f6fffa8f479501733696f6531cc527",
+      "headline": "Replace invalid ownership aliases (#323268)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "azure-sdk (@azure-sdk)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/9b048e86f054d314c0ec2dc1df4216f87ef4f82a",
+      "committed_at": "2026-11-27T23:47:09Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs-sdk-dotnet:9b048e86f054d314c0ec2dc1df4216f87ef4f82a",
+      "headline": "Update docs CI configuration",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
+    },
+    {
+      "actor_type": "human",
+      "author": "azure-sdk (@azure-sdk)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/ead5cf17f2e82d903a3637b0821480df986c4e00",
+      "committed_at": "2026-11-27T23:37:22Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs-sdk-java:ead5cf17f2e82d903a3637b0821480df986c4e00",
+      "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs-sdk-java"
+    },
+    {
+      "actor_type": "human",
+      "author": "azure-sdk (@azure-sdk)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254",
+      "committed_at": "2026-11-27T23:18:15Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs-sdk-cpp:17cd1a03361e9d815e0713778df1489ac1b27254",
+      "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs-sdk-cpp"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/fabric-docs/commit/4d5308d048b93651e63bd3719d201f21d3b11ce7",
+      "committed_at": "2026-11-27T23:11:03Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/fabric-docs:4d5308d048b93651e63bd3719d201f21d3b11ce7",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 3551,
+      "pr_title": "Repo sync for protected branch",
+      "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/fabric-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Orin Thomas (@Orin-Thomas)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/learn/commit/e49745c0ca4daf8e56502e78da5a57f427335255",
+      "committed_at": "2026-11-27T23:05:13Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/learn:e49745c0ca4daf8e56502e78da5a57f427335255",
+      "headline": "Module freshness & technical review (#56992)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/learn"
+    },
+    {
+      "actor_type": "human",
+      "author": "azure-sdk (@azure-sdk)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/69bb3407ec97cde2767fe15abe4e839598b6c60b",
+      "committed_at": "2026-11-27T23:05:04Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs-sdk-python:69bb3407ec97cde2767fe15abe4e839598b6c60b",
+      "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs-sdk-python"
+    },
+    {
+      "actor_type": "human",
+      "author": "azure-sdk (@azure-sdk)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/8ccc4c2f0c3b3dd556bbedd994d2e845d7870de6",
+      "committed_at": "2026-11-27T23:03:21Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs-sdk-node:8ccc4c2f0c3b3dd556bbedd994d2e845d7870de6",
+      "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs-sdk-node"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/bedd3136ddb9e3592d6d6d056666dd4176286df3",
+      "committed_at": "2026-11-27T22:07:04Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/SupportArticles-docs:bedd3136ddb9e3592d6d6d056666dd4176286df3",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/SupportA\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/SupportArticles-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/fc9db8264d47f485f4825a51b54dc3217c94d06b",
+      "committed_at": "2026-11-28T20:57:53Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:fc9db8264d47f485f4825a51b54dc3217c94d06b",
+      "headline": "Fix Android.App documentation errors (R128, pass 3) (#2008)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2008,
+      "pr_title": "Fix Android.App documentation errors (R128, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2008",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/cb0ccb288377b38ed48aeb36c57f144f3402d8b0",
+      "committed_at": "2026-11-28T20:54:24Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:cb0ccb288377b38ed48aeb36c57f144f3402d8b0",
+      "headline": "Fix documentation errors in Android.Content (R132, pass 3) (#2012)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2012,
+      "pr_title": "Fix documentation errors in Android.Content (R132, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2012",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/bd62963144ea2afd2f4b46ab0ea11662cb59dc57",
+      "committed_at": "2026-11-28T20:39:35Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:bd62963144ea2afd2f4b46ab0ea11662cb59dc57",
+      "headline": "Fix raw Parcelable link text in FallbackOption.InterfaceConsts docs (\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2010,
+      "pr_title": "Fix documentation errors in Android.Hardware.Biometrics (R133, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2010",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/fd914ad847abc5830b400284218351e3bb72d81e",
+      "committed_at": "2026-11-28T20:08:17Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:fd914ad847abc5830b400284218351e3bb72d81e",
+      "headline": "Fix Vibrator.FromContext returns documentation (R131, pass 3) (#2007)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2007,
+      "pr_title": "Fix documentation errors in Android.OS (R131, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2007",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "automation",
+      "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/736123a480a4c7f50b944b0e013409dac158e69a",
+      "committed_at": "2026-11-28T18:10:02Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:736123a480a4c7f50b944b0e013409dac158e69a",
+      "headline": "Merge pull request #323270 from MicrosoftDocs/main",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    }
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 14,
+      "noisy_event_count": 5,
+      "notable_event_count": 12,
+      "product_area": "Azure",
+      "release_count": 0,
+      "repo_count": 8,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-28T17:59:22Z",
+          "headline": "Replace invalid ownership aliases (#323256)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-28T02:16:09Z",
+          "headline": "CI Update",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs-sdk-dotnet",
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-28T01:49:08Z",
+          "headline": "CI Update",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs-sdk-java",
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/azure-docs-sdk-java"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure-Samples/openai-secure-ui-js"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure/AI-Landing-Zones"
+        }
+      ]
+    },
+    {
+      "event_count": 15,
+      "noisy_event_count": 5,
+      "notable_event_count": 11,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 6,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-28T08:28:49Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/learn-pr\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/learn",
+          "url": "https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-28T07:45:10Z",
+          "headline": "Added Pamela Fox to the team",
+          "notability_score": 90,
+          "repo": "microsoft/copilot-extensibility",
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-28T07:42:10Z",
+          "headline": "Updated events",
+          "notability_score": 90,
+          "repo": "microsoft/copilot-extensibility",
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/learn"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoft/copilot-extensibility"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoft/amplifier-module-tool-bash"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/SupportArticles-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 14,
+      "noisy_event_count": 1,
+      "notable_event_count": 10,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 4,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-11-28T04:25:09Z",
+          "headline": "Add freebsd-ppc64le to the RID graphs",
+          "notability_score": 90,
+          "repo": "dotnet/runtime",
+          "url": "https://github.com/dotnet/runtime/pull/138440"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-11-28T05:32:22Z",
+          "headline": "Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible",
+          "notability_score": 90,
+          "repo": "dotnet/runtime",
+          "url": "https://github.com/dotnet/runtime/pull/138149"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-28T15:44:22Z",
+          "headline": "JIT: reduce SSA-related throughput costs around RBO",
+          "notability_score": 90,
+          "repo": "dotnet/runtime",
+          "url": "https://github.com/dotnet/runtime/pull/138444"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/android-api-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/runtime"
+        },
+        {
+          "event_count": 3,
+          "repo": "dotnet/maui-samples"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/roslyn"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 2,
+      "notable_event_count": 0,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "microsoft/kiota-java"
+        }
+      ]
+    }
+  ],
+  "recent_repo_creations": [],
+  "releases": {
+    "items": [],
+    "summary": {
+      "candidate_repo_cap": 150,
+      "enabled": true,
+      "error_count": 0,
+      "errors": [],
+      "max_releases_per_repo": 5,
+      "mode": "candidates-and-watched",
+      "repos_checked": 150,
+      "repos_with_releases": 0,
+      "requests_changed": 150,
+      "requests_checked": 150,
+      "requests_not_modified": 0
+    }
+  },
+  "schema_url": "schemas/report.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "f1dfb76a4224650e785456b3fde88a4cd97ba1c5",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "46189636665",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/46189636665"
+  },
+  "summaries": {
+    "by_category": {
+      "docs": 16,
+      "samples": 2,
+      "training": 1
+    },
+    "by_org": {
+      "Azure": 1,
+      "Azure-Samples": 1,
+      "MicrosoftDocs": 9,
+      "dotnet": 4,
+      "microsoft": 4
+    },
+    "signals": {
+      "bot_or_dependency_noise": [
+        {
+          "full_name": "microsoft/kiota-java",
+          "score": 27,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "product:Azure SDK",
+            "product:Microsoft Graph",
+            "release-language",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph",
+              "kiota",
+              "release",
+              "sdk"
+            ],
+            "products": [
+              "Microsoft Graph",
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 26,
+          "tags": [
+            "bot-only",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "dotnet/roslyn",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/openai-secure-ui-js",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "product:Azure AI",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "openai"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/moaw",
+          "score": 0,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "training"
+          ],
+          "watchlist_matches": {}
+        }
+      ],
+      "high_signal": [
+        {
+          "full_name": "dotnet/runtime",
+          "score": 86,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Microsoft Graph",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 82,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/copilot-extensibility",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "copilot"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/learn",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-java",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/SupportArticles-docs",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-python",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-node",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-cpp",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "dotnet/android-api-docs",
+          "score": 65,
+          "tags": [
+            "docs",
+            "human-authored"
+          ],
+          "watchlist_matches": {}
+        }
+      ],
+      "tag_counts": {
+        "bot-only": 5,
+        "dependency-noise": 4,
+        "docs": 16,
+        "human-authored": 14,
+        "product:Azure AI": 1,
+        "product:Azure SDK": 7,
+        "product:Microsoft Graph": 2,
+        "release-language": 1,
+        "samples": 2,
+        "training": 1,
+        "watchlist": 15
+      },
+      "watched": [
+        {
+          "full_name": "dotnet/runtime",
+          "score": 86,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Microsoft Graph",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 82,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/copilot-extensibility",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "copilot"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/learn",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-java",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/SupportArticles-docs",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-python",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-node",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs-sdk-cpp",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/kiota-java",
+          "score": 27,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "product:Azure SDK",
+            "product:Microsoft Graph",
+            "release-language",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph",
+              "kiota",
+              "release",
+              "sdk"
+            ],
+            "products": [
+              "Microsoft Graph",
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 26,
+          "tags": [
+            "bot-only",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "dotnet/roslyn",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "sdk"
+            ],
+            "products": [
+              "Azure SDK"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/openai-secure-ui-js",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "product:Azure AI",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "openai"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "dotnet/runtime",
+      "url": "https://github.com/dotnet/runtime/pull/138440",
+      "why": "Feature or capability signal: Add freebsd-ppc64le to the RID graphs"
+    },
+    {
+      "priority": 2,
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a",
+      "why": "Docs update: Replace invalid ownership aliases (#323256)"
+    },
+    {
+      "priority": 3,
+      "repo": "MicrosoftDocs/learn",
+      "url": "https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331",
+      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/learn-pr\u2026"
+    },
+    {
+      "priority": 4,
+      "repo": "microsoft/copilot-extensibility",
+      "url": "https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f",
+      "why": "Docs update: Added Pamela Fox to the team"
+    },
+    {
+      "priority": 5,
+      "repo": "MicrosoftDocs/azure-docs-sdk-dotnet",
+      "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743",
+      "why": "Docs update: CI Update"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftDocs/azure-docs-sdk-java",
+      "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39",
+      "why": "Docs update: CI Update"
+    },
+    {
+      "priority": 7,
+      "repo": "MicrosoftDocs/azure-docs-sdk-cpp",
+      "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254",
+      "why": "Docs update: Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026"
+    },
+    {
+      "priority": 8,
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+      "why": "Docs update: Repo sync for protected branch"
+    }
+  ],
+  "top_repos": [
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 11,
+      "commits": [
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-11-28T15:44:22Z",
+          "headline": "JIT: reduce SSA-related throughput costs around RBO (#138444)",
+          "oid": "9f065143243c1aa014e9a56efdf86f9260acc5b2",
+          "pr_number": 138444,
+          "pr_title": "JIT: reduce SSA-related throughput costs around RBO",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138444",
+          "url": "https://github.com/dotnet/runtime/commit/9f065143243c1aa014e9a56efdf86f9260acc5b2"
+        },
+        {
+          "author": "Nino Floris (@NinoFloris)",
+          "committed_date": "2026-11-28T15:09:59Z",
+          "headline": "JIT: Choose the x64 object null-check width during lowering (#138453)",
+          "oid": "7b50e1b540beef76f14115d1a47f6f615559933b",
+          "pr_number": 138453,
+          "pr_title": "JIT: Choose the x64 object null-check width during lowering",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138453",
+          "url": "https://github.com/dotnet/runtime/commit/7b50e1b540beef76f14115d1a47f6f615559933b"
+        },
+        {
+          "author": "Adeel Mujahid (@am11)",
+          "committed_date": "2026-11-28T08:35:46Z",
+          "headline": "Implement GetCommandLineArgs fallback on Unix (#131431)",
+          "oid": "198cfafdecfcb66f0bbecb410feb5ab89d28afd0",
+          "pr_number": 131431,
+          "pr_title": "Implement GetCommandLineArgs fallback on Unix",
+          "pr_url": "https://github.com/dotnet/runtime/pull/131431",
+          "url": "https://github.com/dotnet/runtime/commit/198cfafdecfcb66f0bbecb410feb5ab89d28afd0"
+        },
+        {
+          "author": "David Wrighton (@davidwrighton)",
+          "committed_date": "2026-11-28T05:32:22Z",
+          "headline": "Fix CollectibleTLSStaticCollection GCStress timeout and make its star\u2026",
+          "oid": "9a5a66958a710d1c399b82a00bbe8f4328c43e65",
+          "pr_number": 138149,
+          "pr_title": "Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138149",
+          "url": "https://github.com/dotnet/runtime/commit/9a5a66958a710d1c399b82a00bbe8f4328c43e65"
+        },
+        {
+          "author": "Piotr Kubaj (@pkubaj)",
+          "committed_date": "2026-11-28T04:25:09Z",
+          "headline": "Add freebsd-ppc64le to the RID graphs (#138440)",
+          "oid": "e0cb620797ae8a54ba5a75e40fd3f698cded2eca",
+          "pr_number": 138440,
+          "pr_title": "Add freebsd-ppc64le to the RID graphs",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138440",
+          "url": "https://github.com/dotnet/runtime/commit/e0cb620797ae8a54ba5a75e40fd3f698cded2eca"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-11-28T15:44:22Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 86,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Microsoft Graph",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 7,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T18:10:02Z",
+          "headline": "Merge pull request #323270 from MicrosoftDocs/main",
+          "oid": "736123a480a4c7f50b944b0e013409dac158e69a",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/736123a480a4c7f50b944b0e013409dac158e69a"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-28T17:59:22Z",
+          "headline": "Replace invalid ownership aliases (#323256)",
+          "oid": "64c0854a1a849312b84ff0fde4c0721cac44b05a",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T11:00:20Z",
+          "headline": "Merge pull request #322524 from MicrosoftDocs/autoheal-brokenlink-0-2\u2026",
+          "oid": "3d0f6b82bd7340d982e29a3f7dac981d0df2a4a9",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3d0f6b82bd7340d982e29a3f7dac981d0df2a4a9"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T06:08:57Z",
+          "headline": "Merge pull request #323269 from MicrosoftDocs/main",
+          "oid": "aad23fc1db5ad5d85927a37480561ca2f1f4c806",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/aad23fc1db5ad5d85927a37480561ca2f1f4c806"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-27T23:59:14Z",
+          "headline": "Replace invalid ownership aliases (#323268)",
+          "oid": "279ab96036f6fffa8f479501733696f6531cc527",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/279ab96036f6fffa8f479501733696f6531cc527"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-11-28T18:10:02Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 82,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.93",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-28T08:28:49Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/learn-pr\u2026",
+          "oid": "a6041acb5871ab2abfa1a641f85c6c4edfb78331",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-28T08:19:43Z",
+          "headline": "Merge pull request #56997 from MicrosoftDocs/main",
+          "oid": "33d6f6343048287351c9b2d2e9358a1d29272f48",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/learn/commit/33d6f6343048287351c9b2d2e9358a1d29272f48"
+        },
+        {
+          "author": "Orin Thomas (@Orin-Thomas)",
+          "committed_date": "2026-11-27T23:05:13Z",
+          "headline": "Module freshness & technical review (#56992)",
+          "oid": "e49745c0ca4daf8e56502e78da5a57f427335255",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/learn/commit/e49745c0ca4daf8e56502e78da5a57f427335255"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/learn",
+      "name": "learn",
+      "newest_commit_date": "2026-11-28T08:28:49Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 2,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Paolo Pialorsi (@PaoloPia)",
+          "committed_date": "2026-11-28T07:45:10Z",
+          "headline": "Added Pamela Fox to the team",
+          "oid": "76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f"
+        },
+        {
+          "author": "Paolo Pialorsi (@PaoloPia)",
+          "committed_date": "2026-11-28T07:42:10Z",
+          "headline": "Updated events",
+          "oid": "23293b6ce1116fb3d5f8cbe0554827c928d67bd8",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8"
+        },
+        {
+          "author": "Paolo Pialorsi (@PaoloPia)",
+          "committed_date": "2026-11-28T07:39:41Z",
+          "headline": "Copilot UX components in Cowork video",
+          "oid": "d622435e916e9b462f46d7ae8ca474ac6881139b",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/microsoft/copilot-extensibility/commit/d622435e916e9b462f46d7ae8ca474ac6881139b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/copilot-extensibility",
+      "name": "copilot-extensibility",
+      "newest_commit_date": "2026-11-28T07:45:10Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "copilot"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-27T23:11:27Z",
+          "headline": "Merge pull request #3551 from MicrosoftDocs/main639314178671675962syn\u2026",
+          "oid": "e4589b8151ac5f203cb03ccee46382f90ee3258b",
+          "pr_number": 3551,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/e4589b8151ac5f203cb03ccee46382f90ee3258b"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-27T23:11:03Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "4d5308d048b93651e63bd3719d201f21d3b11ce7",
+          "pr_number": 3551,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/4d5308d048b93651e63bd3719d201f21d3b11ce7"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-27T23:07:16Z",
+          "headline": "Merge pull request #17585 from MicrosoftDocs/main",
+          "oid": "5532f1f23f88e286c10fecd5b8edfbbb5c3b31e3",
+          "pr_number": 3551,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/5532f1f23f88e286c10fecd5b8edfbbb5c3b31e3"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-11-27T23:11:27Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 1,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "docsreference@microsoft.com",
+          "committed_date": "2026-11-28T02:16:09Z",
+          "headline": "CI Update",
+          "oid": "18cdfa1c7e3b656a7b0107929705e5fe675d3743",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743"
+        },
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:47:09Z",
+          "headline": "Update docs CI configuration",
+          "oid": "9b048e86f054d314c0ec2dc1df4216f87ef4f82a",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/9b048e86f054d314c0ec2dc1df4216f87ef4f82a"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
+      "name": "azure-docs-sdk-dotnet",
+      "newest_commit_date": "2026-11-28T02:16:09Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "docsreference@microsoft.com",
+          "committed_date": "2026-11-28T01:49:08Z",
+          "headline": "CI Update",
+          "oid": "05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39"
+        },
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:37:22Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "ead5cf17f2e82d903a3637b0821480df986c4e00",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/ead5cf17f2e82d903a3637b0821480df986c4e00"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-java",
+      "name": "azure-docs-sdk-java",
+      "newest_commit_date": "2026-11-28T01:49:08Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-27T22:07:04Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/SupportA\u2026",
+          "oid": "bedd3136ddb9e3592d6d6d056666dd4176286df3",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/bedd3136ddb9e3592d6d6d056666dd4176286df3"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-27T22:05:14Z",
+          "headline": "Merge pull request #12980 from MicrosoftDocs/main",
+          "oid": "9cf35a1e5c06d9e6563943cd0fccc2b8b60af391",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/9cf35a1e5c06d9e6563943cd0fccc2b8b60af391"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/SupportArticles-docs",
+      "name": "SupportArticles-docs",
+      "newest_commit_date": "2026-11-27T22:07:04Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:18:15Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "17cd1a03361e9d815e0713778df1489ac1b27254",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-cpp",
+      "name": "azure-docs-sdk-cpp",
+      "newest_commit_date": "2026-11-27T23:18:15Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:05:04Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "69bb3407ec97cde2767fe15abe4e839598b6c60b",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/69bb3407ec97cde2767fe15abe4e839598b6c60b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-python",
+      "name": "azure-docs-sdk-python",
+      "newest_commit_date": "2026-11-27T23:05:04Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;keyword:sdk;keyword:azure;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "azure-sdk (@azure-sdk)",
+          "committed_date": "2026-11-27T23:03:21Z",
+          "headline": "Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026",
+          "oid": "8ccc4c2f0c3b3dd556bbedd994d2e845d7870de6",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/8ccc4c2f0c3b3dd556bbedd994d2e845d7870de6"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-node",
+      "name": "azure-docs-sdk-node",
+      "newest_commit_date": "2026-11-27T23:03:21Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:api;org:dotnet;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 64,
+      "commits": [
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:57:53Z",
+          "headline": "Fix Android.App documentation errors (R128, pass 3) (#2008)",
+          "oid": "fc9db8264d47f485f4825a51b54dc3217c94d06b",
+          "pr_number": 2008,
+          "pr_title": "Fix Android.App documentation errors (R128, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2008",
+          "url": "https://github.com/dotnet/android-api-docs/commit/fc9db8264d47f485f4825a51b54dc3217c94d06b"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:54:24Z",
+          "headline": "Fix documentation errors in Android.Content (R132, pass 3) (#2012)",
+          "oid": "cb0ccb288377b38ed48aeb36c57f144f3402d8b0",
+          "pr_number": 2012,
+          "pr_title": "Fix documentation errors in Android.Content (R132, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2012",
+          "url": "https://github.com/dotnet/android-api-docs/commit/cb0ccb288377b38ed48aeb36c57f144f3402d8b0"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:39:35Z",
+          "headline": "Fix raw Parcelable link text in FallbackOption.InterfaceConsts docs (\u2026",
+          "oid": "bd62963144ea2afd2f4b46ab0ea11662cb59dc57",
+          "pr_number": 2010,
+          "pr_title": "Fix documentation errors in Android.Hardware.Biometrics (R133, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2010",
+          "url": "https://github.com/dotnet/android-api-docs/commit/bd62963144ea2afd2f4b46ab0ea11662cb59dc57"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T20:08:17Z",
+          "headline": "Fix Vibrator.FromContext returns documentation (R131, pass 3) (#2007)",
+          "oid": "fd914ad847abc5830b400284218351e3bb72d81e",
+          "pr_number": 2007,
+          "pr_title": "Fix documentation errors in Android.OS (R131, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2007",
+          "url": "https://github.com/dotnet/android-api-docs/commit/fd914ad847abc5830b400284218351e3bb72d81e"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-28T19:53:05Z",
+          "headline": "Fix documentation errors in Android.App (R126, pass 3) (#2006)",
+          "oid": "935491269a8d9a8cce33c31827397ab15d086320",
+          "pr_number": 2006,
+          "pr_title": "Fix documentation errors in Android.App (R126, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2006",
+          "url": "https://github.com/dotnet/android-api-docs/commit/935491269a8d9a8cce33c31827397ab15d086320"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/android-api-docs",
+      "name": "android-api-docs",
+      "newest_commit_date": "2026-11-28T20:57:53Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 65,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:tool;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T06:08:19Z",
+          "headline": "fix(windows): a time limit or a Stop ends the command's whole tree (#30)",
+          "oid": "3ca72d04386d2035a4a0f163f1421fa39be8e02e",
+          "pr_number": 30,
+          "pr_title": "fix(windows): end timed-out command trees without a process-table walk",
+          "pr_url": "https://github.com/microsoft/amplifier-module-tool-bash/pull/30",
+          "url": "https://github.com/microsoft/amplifier-module-tool-bash/commit/3ca72d04386d2035a4a0f163f1421fa39be8e02e"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T06:07:05Z",
+          "headline": "test: collect the whole readiness line in the managed-process lifecyc\u2026",
+          "oid": "81f47f3ccdef83df2323185d5d1a98c8ffe1e269",
+          "pr_number": 31,
+          "pr_title": "test: handle split readiness output in managed-process lifecycle check",
+          "pr_url": "https://github.com/microsoft/amplifier-module-tool-bash/pull/31",
+          "url": "https://github.com/microsoft/amplifier-module-tool-bash/commit/81f47f3ccdef83df2323185d5d1a98c8ffe1e269"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T00:58:23Z",
+          "headline": "fix(windows): a command is in the job before it runs; remove the proc\u2026",
+          "oid": "bf36c12bd3833a8b1020eed460fbcb82b4e2a4a9",
+          "pr_number": 29,
+          "pr_title": "fix(windows): a command is in the job before it runs; remove the process-table walk",
+          "pr_url": "https://github.com/microsoft/amplifier-module-tool-bash/pull/29",
+          "url": "https://github.com/microsoft/amplifier-module-tool-bash/commit/bf36c12bd3833a8b1020eed460fbcb82b4e2a4a9"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-tool-bash",
+      "name": "amplifier-module-tool-bash",
+      "newest_commit_date": "2026-11-28T06:08:19Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 43,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;keyword:platform;org:dotnet;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Gerald Versluis (@jfversluis)",
+          "committed_date": "2026-11-27T20:28:05Z",
+          "headline": "Redesign PlatformIntegrationDemos with the gallery design system and \u2026",
+          "oid": "bd087df382be290ffeabb7fcb574cc8270802966",
+          "pr_number": 792,
+          "pr_title": "Redesign PlatformIntegrationDemos with the gallery design system and fix demo bugs",
+          "pr_url": "https://github.com/dotnet/maui-samples/pull/792",
+          "url": "https://github.com/dotnet/maui-samples/commit/bd087df382be290ffeabb7fcb574cc8270802966"
+        },
+        {
+          "author": "Gerald Versluis (@jfversluis)",
+          "committed_date": "2026-11-27T20:27:50Z",
+          "headline": "Redesign CollectionViewDemos with the gallery design system (#793)",
+          "oid": "87649eaa88b7a15790147e678f0ce02a34efc266",
+          "pr_number": 793,
+          "pr_title": "Redesign CollectionViewDemos with the gallery design system",
+          "pr_url": "https://github.com/dotnet/maui-samples/pull/793",
+          "url": "https://github.com/dotnet/maui-samples/commit/87649eaa88b7a15790147e678f0ce02a34efc266"
+        },
+        {
+          "author": "Gerald Versluis (@jfversluis)",
+          "committed_date": "2026-11-27T20:27:34Z",
+          "headline": "Add light and dark screenshots to the ControlGallery README (#794)",
+          "oid": "f494629dc1062a40fb4a994cd74c1356c48fa2bd",
+          "pr_number": 794,
+          "pr_title": "Add light and dark screenshots to the ControlGallery README",
+          "pr_url": "https://github.com/dotnet/maui-samples/pull/794",
+          "url": "https://github.com/dotnet/maui-samples/commit/f494629dc1062a40fb4a994cd74c1356c48fa2bd"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/maui-samples",
+      "name": "maui-samples",
+      "newest_commit_date": "2026-11-27T20:28:05Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 43,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:kiota;keyword:kiota;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "release-please-token-provider[bot] (@release-please-token-provider[bot])",
+          "committed_date": "2026-11-27T23:15:30Z",
+          "headline": "Merge pull request #2268 from microsoft/dependabot/github_actions/cod\u2026",
+          "oid": "f6782c3a9e67e5e87249c91869573969af6a67f2",
+          "pr_number": 2268,
+          "pr_title": "chore(deps): bump the codeql group with 3 updates",
+          "pr_url": "https://github.com/microsoft/kiota-java/pull/2268",
+          "url": "https://github.com/microsoft/kiota-java/commit/f6782c3a9e67e5e87249c91869573969af6a67f2"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-11-27T22:32:31Z",
+          "headline": "chore(deps): bump the codeql group with 3 updates",
+          "oid": "9b21f010ed3ee425ec2a61560235a834b0b79518",
+          "pr_number": 2268,
+          "pr_title": "chore(deps): bump the codeql group with 3 updates",
+          "pr_url": "https://github.com/microsoft/kiota-java/pull/2268",
+          "url": "https://github.com/microsoft/kiota-java/commit/9b21f010ed3ee425ec2a61560235a834b0b79518"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/kiota-java",
+      "name": "kiota-java",
+      "newest_commit_date": "2026-11-27T23:15:30Z",
+      "org": "microsoft",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 0,
+        "score": 27,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "product:Azure SDK",
+          "product:Microsoft Graph",
+          "release-language",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph",
+            "kiota",
+            "release",
+            "sdk"
+          ],
+          "products": [
+            "Microsoft Graph",
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-11-28T00:33:16Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "00270d67480f2f340700761179e698f424ecd654",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/00270d67480f2f340700761179e698f424ecd654"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-11-28T00:33:16Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 26,
+        "tags": [
+          "bot-only",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;keyword:infrastructure;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-11-28T08:03:15Z",
+          "headline": "build(deps): bump github/codeql-action/upload-sarif (#24)",
+          "oid": "9c32196bb08a5e2f632648d94fc0ca85d71725d0",
+          "pr_number": 24,
+          "pr_title": "build(deps): bump github/codeql-action/upload-sarif from 4.39.3 to 4.39.4 in the github-actions group",
+          "pr_url": "https://github.com/Azure-Samples/openai-secure-ui-js/pull/24",
+          "url": "https://github.com/Azure-Samples/openai-secure-ui-js/commit/9c32196bb08a5e2f632648d94fc0ca85d71725d0"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/openai-secure-ui-js",
+      "name": "openai-secure-ui-js",
+      "newest_commit_date": "2026-11-28T08:03:15Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "product:Azure AI",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "openai"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:sdk;org:dotnet;keyword:sdk",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dotnet-maestro[bot] (@dotnet-maestro[bot])",
+          "committed_date": "2026-11-28T03:32:35Z",
+          "headline": "[main] Update dependencies from dotnet/arcade (#86647)",
+          "oid": "e164690274becbc5c503382ad1897efc21012bf2",
+          "pr_number": 86647,
+          "pr_title": "[main] Update dependencies from dotnet/arcade",
+          "pr_url": "https://github.com/dotnet/roslyn/pull/86647",
+          "url": "https://github.com/dotnet/roslyn/commit/e164690274becbc5c503382ad1897efc21012bf2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/roslyn",
+      "name": "roslyn",
+      "newest_commit_date": "2026-11-28T03:32:35Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "sdk"
+          ],
+          "products": [
+            "Azure SDK"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "0.2",
+      "classification_reason": "keyword:training;keyword:tool;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-11-28T08:04:01Z",
+          "headline": "chore(deps): bump actions/setup-node (#194)",
+          "oid": "ca6ebc1bd88abdb23c03b08121f8c0b12e394ec2",
+          "pr_number": 194,
+          "pr_title": "chore(deps): bump actions/setup-node from 7.0.0 to 7.1.0 in the github-actions group across 1 directory",
+          "pr_url": "https://github.com/microsoft/moaw/pull/194",
+          "url": "https://github.com/microsoft/moaw/commit/ca6ebc1bd88abdb23c03b08121f8c0b12e394ec2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/moaw",
+      "name": "moaw",
+      "newest_commit_date": "2026-11-28T08:04:01Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "training"
+        ],
+        "watchlist_matches": {}
+      }
+    }
+  ],
+  "totals": {
+    "candidate_repos": 50,
+    "default_branch_commits": 112,
+    "filtered_repos": 2526,
+    "inventory_repos": 16827,
+    "pushed_at_candidate_repos": 50,
+    "release_count": 0,
+    "repos_with_movement": 19,
+    "repos_with_releases": 0
+  },
+  "watchlist": {
+    "keyword_count": 21,
+    "org_count": 5,
+    "products": [
+      "Azure AI",
+      "Microsoft Graph",
+      "PowerShell",
+      "Azure SDK"
+    ],
+    "repo_count": 17
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-11-27T20:08:05.031289Z",
+    "state_window_enabled": true,
+    "until": "2026-11-28T21:04:44.401365Z"
+  }
+}

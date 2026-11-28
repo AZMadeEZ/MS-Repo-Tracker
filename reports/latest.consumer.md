@@ -1,162 +1,119 @@
-# Microsoft Ecosystem Brief - 2026-11-27
+# Microsoft Ecosystem Brief - 2026-11-28
 
-> Fresh as of 2026-11-27 22:08 UTC. 72 repos moved, 248 commits, 6 releases, 190 tracked events.
+> Fresh as of 2026-11-28 21:04 UTC. 19 repos moved, 112 commits, 0 releases, 45 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: ci: isolate checkout and Marketplace credentials](https://github.com/microsoft/vscode-platform-specific-sample/pull/21)
+### 1. [Feature or capability signal: Add freebsd-ppc64le to the RID graphs](https://github.com/dotnet/runtime/pull/138440)
 
-- Repository: [microsoft/vscode-platform-specific-sample](https://github.com/microsoft/vscode-platform-specific-sample)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+- Repository: [dotnet/runtime](https://github.com/dotnet/runtime)
+- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
-### 2. [Security-related change: 20261125 secretless obo and caching in multi-source config (#541)](https://github.com/MicrosoftDocs/data-api-builder-docs/commit/7f1c76c05daffd24fa4d864ad626cfab7e09c5f9)
+### 2. [Docs update: Replace invalid ownership aliases (#323256)](https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a)
 
-- Repository: [MicrosoftDocs/data-api-builder-docs](https://github.com/MicrosoftDocs/data-api-builder-docs)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+- Repository: [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 3. [Release activity: 0.30.0](https://github.com/microsoft/AzureTRE/releases/tag/v0.30.0)
-
-- Repository: [microsoft/AzureTRE](https://github.com/microsoft/AzureTRE)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 4. [Release activity: Azure.ResourceManager.CognitiveServices_1.8.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CognitiveServices_1.8.0-beta.1)
-
-- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 5. [Release activity: Merge from release branch to main (#56991)](https://github.com/MicrosoftDocs/learn/commit/a0acb943a208a34c894dd51b242416c119e810ca)
+### 3. [Docs update: Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331)
 
 - Repository: [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 6. [Release activity: com.azure.resourcemanager+azure-resourcemanager-postgresqlflexibleserver_3.1.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-postgresqlflexibleserver_3.1.0)
+### 4. [Docs update: Added Pamela Fox to the team](https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f)
 
-- Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 7. [Security-related change: Fix documentation errors in Android.Credentials (R068, pass 3)](https://github.com/dotnet/android-api-docs/pull/1949)
+### 5. [Docs update: CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743)
 
-- Repository: [dotnet/android-api-docs](https://github.com/dotnet/android-api-docs)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+- Repository: [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 8. [Security-related change: CI: Limit test workflow credentials](https://github.com/microsoft/vscode-mock-debug/pull/152)
+### 6. [Docs update: CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39)
 
-- Repository: [microsoft/vscode-mock-debug](https://github.com/microsoft/vscode-mock-debug)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+- Repository: [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+
+### 7. [Docs update: Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254)
+
+- Repository: [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+
+### 8. [Docs update: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3551)
+
+- Repository: [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
 ## Product Area Briefings
 
 ### Azure
 
-30 repos, 74 tracked events, 5 releases, 0 security/admin signals.
+8 repos, 14 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Start with releases; consumers may need version or sample awareness.
+- Likely audience: Developers, Learners.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [0.30.0](https://github.com/microsoft/AzureTRE/releases/tag/v0.30.0) (microsoft/AzureTRE)
-  - [Prepare AzureTRE v0.30.0 release](https://github.com/microsoft/AzureTRE/pull/5321) (microsoft/AzureTRE)
-  - [Azure.ResourceManager.CognitiveServices_1.8.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CognitiveServices_1.8.0-beta.1) (Azure/azure-sdk-for-net)
+  - [Replace invalid ownership aliases (#323256)](https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a) (MicrosoftDocs/azure-docs)
+  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743) (MicrosoftDocs/azure-docs-sdk-dotnet)
+  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39) (MicrosoftDocs/azure-docs-sdk-java)
 
 ### Unmapped Activity
 
-15 repos, 44 tracked events, 1 release, 1 security/admin signal.
+6 repos, 15 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners, General MS consumers, Developers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Likely audience: Learners, General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [20261125 secretless obo and caching in multi-source config (#541)](https://github.com/MicrosoftDocs/data-api-builder-docs/commit/7f1c76c05daffd24fa4d864ad626cfab7e09c5f9) (MicrosoftDocs/data-api-builder-docs)
-  - [Merge from release branch to main (#56991)](https://github.com/MicrosoftDocs/learn/commit/a0acb943a208a34c894dd51b242416c119e810ca) (MicrosoftDocs/learn)
-  - [v1.13.14](https://github.com/microsoft/dbt-fabricspark/releases/tag/v1.13.14) (microsoft/dbt-fabricspark)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331) (MicrosoftDocs/learn)
+  - [Added Pamela Fox to the team](https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f) (microsoft/copilot-extensibility)
+  - [Updated events](https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8) (microsoft/copilot-extensibility)
 
 ### .NET
 
-8 repos, 24 tracked events, 0 releases, 1 security/admin signal.
+4 repos, 14 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers, General MS consumers, Learners.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Likely audience: Developers, General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Fix documentation errors in Android.Credentials (R068, pass 3)](https://github.com/dotnet/android-api-docs/pull/1949) (dotnet/android-api-docs)
-  - [[Android] Fix SslStream handshake connection info queries on older Android versions](https://github.com/dotnet/runtime/pull/136517) (dotnet/runtime)
-  - [Remove obsolete runtime categories from WBT](https://github.com/dotnet/runtime/pull/138425) (dotnet/runtime)
-
-### Developer Tools
-
-5 repos, 14 tracked events, 0 releases, 5 security/admin signals.
-
-- Likely audience: Developers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
-- Most useful links:
-  - [ci: isolate checkout and Marketplace credentials](https://github.com/microsoft/vscode-platform-specific-sample/pull/21) (microsoft/vscode-platform-specific-sample)
-  - [CI: Limit test workflow credentials](https://github.com/microsoft/vscode-mock-debug/pull/152) (microsoft/vscode-mock-debug)
-  - [Improve AI in VS Code documentation IA, structure, and developer guides](https://github.com/microsoft/vscode-docs/pull/10779) (microsoft/vscode-docs)
+  - [Add freebsd-ppc64le to the RID graphs](https://github.com/dotnet/runtime/pull/138440) (dotnet/runtime)
+  - [Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible](https://github.com/dotnet/runtime/pull/138149) (dotnet/runtime)
+  - [JIT: reduce SSA-related throughput costs around RBO](https://github.com/dotnet/runtime/pull/138444) (dotnet/runtime)
 
 ### Microsoft Graph
 
-11 repos, 29 tracked events, 0 releases, 0 security/admin signals.
+1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers, General MS consumers, Learners.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [fix(http): resolve relative redirect locations that contain "://"](https://github.com/microsoft/kiota-typescript/pull/2243) (microsoft/kiota-typescript)
-  - [fix(abstractions): serialize timedelta path and query parameters as ISO 8601 durations](https://github.com/microsoft/kiota-python/pull/925) (microsoft/kiota-python)
-  - [fix: preserve fractional seconds when serializing date-times](https://github.com/microsoft/kiota-serialization-json-go/pull/247) (microsoft/kiota-serialization-json-go)
-
-### PowerShell
-
-2 repos, 4 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Admins.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/57867cf99730255905e07efb509366b729fab4e0) (MicrosoftDocs/power-platform)
-  - [disable public contributions (#12274)](https://github.com/MicrosoftDocs/power-platform/commit/c8e17007d24a1b2f2f9feed37076bce7a5e34aa8) (MicrosoftDocs/power-platform)
-  - [New Meters](https://github.com/microsoft/fabric-toolbox/pull/741) (microsoft/fabric-toolbox)
-
-### Windows
-
-1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers.
+- Likely audience: Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 
 ## Release Radar
 
-| Product area | Repository | Release | Why it matters |
-| --- | --- | --- | --- |
-| Azure | [microsoft/AzureTRE](https://github.com/microsoft/AzureTRE) | [0.30.0](https://github.com/microsoft/AzureTRE/releases/tag/v0.30.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.CognitiveServices_1.8.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.CognitiveServices_1.8.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.Network_1.18.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.18.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.Chaos_1.2.0-beta.4](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Chaos_1.2.0-beta.4) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-postgresqlflexibleserver_3.1.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-postgresqlflexibleserver_3.1.0) | New release available for consumers of this repo. |
-| Unknown | [microsoft/dbt-fabricspark](https://github.com/microsoft/dbt-fabricspark) | [v1.13.14](https://github.com/microsoft/dbt-fabricspark/releases/tag/v1.13.14) | New release available for consumers of this repo. |
+No release items were detected in this window.
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [microsoft/vscode-platform-specific-sample](https://github.com/microsoft/vscode-platform-specific-sample): [ci: isolate checkout and Marketplace credentials](https://github.com/microsoft/vscode-platform-specific-sample/pull/21)
-- [MicrosoftDocs/data-api-builder-docs](https://github.com/MicrosoftDocs/data-api-builder-docs): [20261125 secretless obo and caching in multi-source config (#541)](https://github.com/MicrosoftDocs/data-api-builder-docs/commit/7f1c76c05daffd24fa4d864ad626cfab7e09c5f9)
-- [dotnet/android-api-docs](https://github.com/dotnet/android-api-docs): [Fix documentation errors in Android.Credentials (R068, pass 3)](https://github.com/dotnet/android-api-docs/pull/1949)
-- [microsoft/vscode-mock-debug](https://github.com/microsoft/vscode-mock-debug): [CI: Limit test workflow credentials](https://github.com/microsoft/vscode-mock-debug/pull/152)
+- No security/admin-sensitive notable changes were selected.
 
 ## What Was Mostly Noise
 
-93 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+13 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [microsoftgraph/msgraph-snippets-go](https://github.com/microsoftgraph/msgraph-snippets-go) - 5 events
-- [Azure-Samples/portability-patterns-library](https://github.com/Azure-Samples/portability-patterns-library) - 5 events
-- [microsoftgraph/msgraph-sample-github-connector-typescript](https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript) - 5 events
-- [microsoft/kiota-python](https://github.com/microsoft/kiota-python) - 4 events
-- [microsoft/vscode-extension-samples](https://github.com/microsoft/vscode-extension-samples) - 4 events
+- [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) - 3 events
+- [microsoft/kiota-java](https://github.com/microsoft/kiota-java) - 2 events
+- [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) - 2 events
+- [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) - 1 event
+- [microsoft/moaw](https://github.com/microsoft/moaw) - 1 event
 
-Noise mix: Dependency: 50, Docs: 24, SDK: 7, Sample: 5, CI/Infra: 4, Release: 2, Training: 1.
+Noise mix: Docs: 8, Dependency: 5.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 25.7 hours from `2026-11-26T20:27:15.864534Z` to `2026-11-27T22:08:05.031289Z`.
-- Event stream: 184 commits, 6 releases.
+- Window: 24.9 hours from `2026-11-27T20:08:05.031289Z` to `2026-11-28T21:04:44.401365Z`.
+- Event stream: 45 commits, 0 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
