@@ -1,10 +1,10 @@
 {
   "artifact_links": {
-    "dated_consumer_markdown": "reports/2026-11-28.consumer.md",
-    "dated_event_stream": "reports/2026-11-28.events.ndjson",
-    "dated_markdown": "reports/2026-11-28.md",
-    "dated_report_json": "reports/2026-11-28.json",
-    "dated_summary_json": "reports/2026-11-28.summary.json",
+    "dated_consumer_markdown": "reports/2026-11-29.consumer.md",
+    "dated_event_stream": "reports/2026-11-29.events.ndjson",
+    "dated_markdown": "reports/2026-11-29.md",
+    "dated_report_json": "reports/2026-11-29.json",
+    "dated_summary_json": "reports/2026-11-29.summary.json",
     "latest_consumer_markdown": "reports/latest.consumer.md",
     "latest_event_stream": "reports/latest.events.ndjson",
     "latest_markdown": "reports/latest.md",
@@ -16,7 +16,7 @@
   "artifact_version": "1.0.0",
   "event_stream": {
     "commit_event_count": 45,
-    "dated_path": "reports/2026-11-28.events.ndjson",
+    "dated_path": "reports/2026-11-29.events.ndjson",
     "event_count": 45,
     "latest_path": "reports/latest.events.ndjson",
     "release_event_count": 0,
@@ -40,25 +40,21 @@
     "max_age_hours": 30,
     "state": "fresh"
   },
-  "generated_at": "2026-11-28T21:04:44.401365Z",
+  "generated_at": "2026-11-29T21:22:39.871846Z",
   "noise_summary": {
     "actor_types": {
-      "automation": 8,
-      "bot": 5
+      "automation": 6,
+      "human": 2
     },
     "change_types": {
-      "dependency_update": 5,
-      "docs_update": 8
+      "ci_infra": 2,
+      "docs_update": 6
     },
-    "event_count": 13,
+    "event_count": 8,
     "top_repos": [
       {
-        "event_count": 3,
-        "repo": "MicrosoftDocs/azure-docs"
-      },
-      {
         "event_count": 2,
-        "repo": "microsoft/kiota-java"
+        "repo": "Azure/AI-Landing-Zones"
       },
       {
         "event_count": 2,
@@ -66,52 +62,113 @@
       },
       {
         "event_count": 1,
-        "repo": "MicrosoftDocs/learn"
+        "repo": "MicrosoftDocs/power-platform"
       },
       {
         "event_count": 1,
-        "repo": "microsoft/moaw"
+        "repo": "MicrosoftDocs/azure-docs"
+      },
+      {
+        "event_count": 1,
+        "repo": "microsoft/fabric-terraform-quickstart"
       }
     ]
   },
   "plain_english_summary": [
     "Azure, .NET led the visible product-area activity in this window.",
-    "Start with human-authored changes in dotnet/runtime, MicrosoftDocs/azure-docs, MicrosoftDocs/learn, microsoft/copilot-extensibility.",
-    "13 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+    "Start with human-authored changes in MicrosoftLearning/mslearn-devops, MicrosoftDocs/fabric-docs, MicrosoftDocs/SupportArticles-docs, microsoft/amplifier-module-provider-openai.",
+    "8 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
   ],
   "product_area_summary": [
     {
-      "event_count": 14,
-      "noisy_event_count": 5,
+      "event_count": 21,
+      "noisy_event_count": 4,
       "notable_event_count": 12,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 9,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-11-29T17:19:05Z",
+          "headline": "extend azure sre lab with new code access and incident features",
+          "notability_score": 90,
+          "repo": "MicrosoftLearning/mslearn-devops",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-11-29T08:42:13Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/fabric-docs",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-11-29T00:37:30Z",
+          "headline": "Add Sharing index and update calendar TOC (#12711)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/SupportArticles-docs",
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 4,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 4,
+          "repo": "MicrosoftDocs/SupportArticles-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoft/amplifier-module-loop-streaming"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftLearning/mslearn-devops"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/fabric-samples"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 3,
+      "notable_event_count": 7,
       "product_area": "Azure",
       "release_count": 0,
-      "repo_count": 8,
+      "repo_count": 3,
       "security_event_count": 0,
       "top_events": [
         {
           "change_type": "docs_update",
-          "committed_at": "2026-11-28T17:59:22Z",
-          "headline": "Replace invalid ownership aliases (#323256)",
+          "committed_at": "2026-11-29T16:58:06Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-automation | pr\u2026",
           "notability_score": 90,
           "repo": "MicrosoftDocs/azure-docs",
-          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a"
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd"
         },
         {
           "change_type": "docs_update",
-          "committed_at": "2026-11-28T02:16:09Z",
-          "headline": "CI Update",
+          "committed_at": "2026-11-29T16:57:49Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-communication-s\u2026",
           "notability_score": 90,
-          "repo": "MicrosoftDocs/azure-docs-sdk-dotnet",
-          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743"
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5"
         },
         {
           "change_type": "docs_update",
-          "committed_at": "2026-11-28T01:49:08Z",
-          "headline": "CI Update",
+          "committed_at": "2026-11-29T16:57:22Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-app-service | b\u2026",
           "notability_score": 90,
-          "repo": "MicrosoftDocs/azure-docs-sdk-java",
-          "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39"
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253"
         }
       ],
       "top_repos": [
@@ -121,145 +178,101 @@
         },
         {
           "event_count": 2,
-          "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
-        },
-        {
-          "event_count": 2,
-          "repo": "MicrosoftDocs/azure-docs-sdk-java"
-        },
-        {
-          "event_count": 1,
-          "repo": "Azure-Samples/openai-secure-ui-js"
-        },
-        {
-          "event_count": 1,
           "repo": "Azure/AI-Landing-Zones"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure-Samples/sovereign-chat-experience-starter"
         }
       ]
     },
     {
-      "event_count": 15,
-      "noisy_event_count": 5,
-      "notable_event_count": 11,
-      "product_area": "Unmapped Activity",
-      "release_count": 0,
-      "repo_count": 6,
-      "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-11-28T08:28:49Z",
-          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/learn-pr\u2026",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/learn",
-          "url": "https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-11-28T07:45:10Z",
-          "headline": "Added Pamela Fox to the team",
-          "notability_score": 90,
-          "repo": "microsoft/copilot-extensibility",
-          "url": "https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-11-28T07:42:10Z",
-          "headline": "Updated events",
-          "notability_score": 90,
-          "repo": "microsoft/copilot-extensibility",
-          "url": "https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 3,
-          "repo": "MicrosoftDocs/learn"
-        },
-        {
-          "event_count": 3,
-          "repo": "microsoft/copilot-extensibility"
-        },
-        {
-          "event_count": 3,
-          "repo": "microsoft/amplifier-module-tool-bash"
-        },
-        {
-          "event_count": 3,
-          "repo": "MicrosoftDocs/fabric-docs"
-        },
-        {
-          "event_count": 2,
-          "repo": "MicrosoftDocs/SupportArticles-docs"
-        }
-      ]
-    },
-    {
-      "event_count": 14,
-      "noisy_event_count": 1,
-      "notable_event_count": 10,
+      "event_count": 12,
+      "noisy_event_count": 0,
+      "notable_event_count": 5,
       "product_area": ".NET",
       "release_count": 0,
-      "repo_count": 4,
+      "repo_count": 3,
       "security_event_count": 0,
       "top_events": [
         {
-          "change_type": "feature",
-          "committed_at": "2026-11-28T04:25:09Z",
-          "headline": "Add freebsd-ppc64le to the RID graphs",
-          "notability_score": 90,
-          "repo": "dotnet/runtime",
-          "url": "https://github.com/dotnet/runtime/pull/138440"
+          "change_type": "bug_fix",
+          "committed_at": "2026-11-29T09:15:04Z",
+          "headline": "Fix documentation errors in Android.Hardware.Input (R140, pass 3)",
+          "notability_score": 75,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2019"
         },
         {
           "change_type": "bug_fix",
-          "committed_at": "2026-11-28T05:32:22Z",
-          "headline": "Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible",
-          "notability_score": 90,
-          "repo": "dotnet/runtime",
-          "url": "https://github.com/dotnet/runtime/pull/138149"
+          "committed_at": "2026-11-29T09:03:01Z",
+          "headline": "Fix documentation errors in Android.App (R143, pass 3)",
+          "notability_score": 75,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2022"
         },
         {
-          "change_type": "docs_update",
-          "committed_at": "2026-11-28T15:44:22Z",
-          "headline": "JIT: reduce SSA-related throughput costs around RBO",
-          "notability_score": 90,
-          "repo": "dotnet/runtime",
-          "url": "https://github.com/dotnet/runtime/pull/138444"
+          "change_type": "bug_fix",
+          "committed_at": "2026-11-29T07:50:37Z",
+          "headline": "Fix database documentation errors (R151, pass 3)",
+          "notability_score": 75,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2032"
         }
       ],
       "top_repos": [
-        {
-          "event_count": 5,
-          "repo": "dotnet/android-api-docs"
-        },
         {
           "event_count": 5,
           "repo": "dotnet/runtime"
         },
         {
-          "event_count": 3,
-          "repo": "dotnet/maui-samples"
+          "event_count": 5,
+          "repo": "dotnet/android-api-docs"
         },
         {
-          "event_count": 1,
-          "repo": "dotnet/roslyn"
+          "event_count": 2,
+          "repo": "dotnet/docs-maui"
         }
       ]
     },
     {
-      "event_count": 2,
-      "noisy_event_count": 2,
-      "notable_event_count": 0,
-      "product_area": "Microsoft Graph",
+      "event_count": 4,
+      "noisy_event_count": 1,
+      "notable_event_count": 4,
+      "product_area": "PowerShell",
       "release_count": 0,
       "repo_count": 1,
       "security_event_count": 0,
-      "top_events": [],
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T19:05:24Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T15:44:51Z",
+          "headline": "Update agent users section in create-users.md  (#12193)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T15:38:38Z",
+          "headline": "Update title of Entra agent users article (#12192)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa"
+        }
+      ],
       "top_repos": [
         {
-          "event_count": 2,
-          "repo": "microsoft/kiota-java"
+          "event_count": 4,
+          "repo": "MicrosoftDocs/power-platform"
         }
       ]
     }
@@ -267,76 +280,76 @@
   "schema_url": "schemas/summary.v1.schema.json",
   "schema_version": 1,
   "source": {
-    "commit": "f1dfb76a4224650e785456b3fde88a4cd97ba1c5",
+    "commit": "e8a5e908d2525dc54fa1c3ac17cd1fb34e63fa68",
     "repository": "AZMadeEZ/MS-Repo-Tracker",
     "workflow": "Microsoft Repo Change Digest",
-    "workflow_run_id": "46189636665",
-    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/46189636665"
+    "workflow_run_id": "46311721443",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/46311721443"
   },
   "top_links": [
     {
       "priority": 1,
-      "repo": "dotnet/runtime",
-      "url": "https://github.com/dotnet/runtime/pull/138440",
-      "why": "Feature or capability signal: Add freebsd-ppc64le to the RID graphs"
+      "repo": "MicrosoftLearning/mslearn-devops",
+      "url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58",
+      "why": "Feature or capability signal: extend azure sre lab with new code access and incident features"
     },
     {
       "priority": 2,
-      "repo": "MicrosoftDocs/azure-docs",
-      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a",
-      "why": "Docs update: Replace invalid ownership aliases (#323256)"
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+      "why": "Feature or capability signal: Repo sync for protected branch"
     },
     {
       "priority": 3,
-      "repo": "MicrosoftDocs/learn",
-      "url": "https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331",
-      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/learn-pr\u2026"
+      "repo": "MicrosoftDocs/SupportArticles-docs",
+      "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824",
+      "why": "Feature or capability signal: Add Sharing index and update calendar TOC (#12711)"
     },
     {
       "priority": 4,
-      "repo": "microsoft/copilot-extensibility",
-      "url": "https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f",
-      "why": "Docs update: Added Pamela Fox to the team"
+      "repo": "microsoft/amplifier-module-provider-openai",
+      "url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/165",
+      "why": "Fix signal: fix: classify pre-response connection failures as NetworkError"
     },
     {
       "priority": 5,
-      "repo": "MicrosoftDocs/azure-docs-sdk-dotnet",
-      "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743",
-      "why": "Docs update: CI Update"
+      "repo": "MicrosoftDocs/power-platform",
+      "url": "https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067",
+      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026"
     },
     {
       "priority": 6,
-      "repo": "MicrosoftDocs/azure-docs-sdk-java",
-      "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39",
-      "why": "Docs update: CI Update"
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd",
+      "why": "Docs update: Knowledge Partnership - Invalid author change | azure-automation | pr\u2026"
     },
     {
       "priority": 7,
-      "repo": "MicrosoftDocs/azure-docs-sdk-cpp",
-      "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254",
-      "why": "Docs update: Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i\u2026"
+      "repo": "Azure/AI-Landing-Zones",
+      "url": "https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949",
+      "why": "Document Agent Landing Zone engineering workflow"
     },
     {
       "priority": 8,
-      "repo": "MicrosoftDocs/fabric-docs",
-      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3551",
-      "why": "Docs update: Repo sync for protected branch"
+      "repo": "dotnet/android-api-docs",
+      "url": "https://github.com/dotnet/android-api-docs/pull/2019",
+      "why": "Fix signal: Fix documentation errors in Android.Hardware.Input (R140, pass 3)"
     }
   ],
   "totals": {
-    "candidate_repos": 50,
-    "default_branch_commits": 112,
-    "filtered_repos": 2526,
-    "inventory_repos": 16827,
-    "pushed_at_candidate_repos": 50,
+    "candidate_repos": 40,
+    "default_branch_commits": 124,
+    "filtered_repos": 2508,
+    "inventory_repos": 16794,
+    "pushed_at_candidate_repos": 40,
     "release_count": 0,
-    "repos_with_movement": 19,
+    "repos_with_movement": 16,
     "repos_with_releases": 0
   },
   "window": {
     "hours_requested": 24,
-    "since": "2026-11-27T20:08:05.031289Z",
+    "since": "2026-11-28T19:04:44.401365Z",
     "state_window_enabled": true,
-    "until": "2026-11-28T21:04:44.401365Z"
+    "until": "2026-11-29T21:22:39.871846Z"
   }
 }

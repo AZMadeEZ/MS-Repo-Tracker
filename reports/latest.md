@@ -1,73 +1,73 @@
-# Microsoft Ecosystem Daily Brief - 2026-11-28
+# Microsoft Ecosystem Daily Brief - 2026-11-29
 
 > Status: Fresh at generation. Current freshness is tracked in `reports/status.json`.
-> Generated: 2026-11-28 21:04 UTC - Window: 24.9h from 2026-11-27 20:08 UTC to 2026-11-28 21:04 UTC.
-> 19 repo(s) moved - 112 commit(s) - 0 release item(s) - 12 high-signal repo(s).
+> Generated: 2026-11-29 21:22 UTC - Window: 26.3h from 2026-11-28 19:04 UTC to 2026-11-29 21:22 UTC.
+> 16 repo(s) moved - 124 commit(s) - 0 release item(s) - 8 high-signal repo(s).
 
 ## Plain-English Summary
 
 - Azure, .NET led the visible product-area activity in this window.
-- Start with human-authored changes in dotnet/runtime, MicrosoftDocs/azure-docs, MicrosoftDocs/learn, microsoft/copilot-extensibility.
-- 13 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume.
+- Start with human-authored changes in MicrosoftLearning/mslearn-devops, MicrosoftDocs/fabric-docs, MicrosoftDocs/SupportArticles-docs, microsoft/amplifier-module-provider-openai.
+- 8 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume.
 
 ## Headline Metrics
 
 | Metric | Value |
 | --- | ---: |
-| Inventory repositories | 16827 |
-| Repositories after filters | 2526 |
-| `pushed_at` candidates | 50 |
-| Enrichment candidates | 50 |
-| Repositories with movement | 19 |
-| Default-branch commits | 112 |
+| Inventory repositories | 16794 |
+| Repositories after filters | 2508 |
+| `pushed_at` candidates | 40 |
+| Enrichment candidates | 40 |
+| Repositories with movement | 16 |
+| Default-branch commits | 124 |
 
 ## What Changed That Matters
 
 | Repository | Score | Change | Actor | Noise | Headline | Time |
 | --- | ---: | --- | --- | --- | --- | --- |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 90 | feature | human | low | [Add freebsd-ppc64le to the RID graphs](https://github.com/dotnet/runtime/pull/138440) | `2026-11-28T04:25:09Z` |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 90 | bug_fix | human | low | [Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible](https://github.com/dotnet/runtime/pull/138149) | `2026-11-28T05:32:22Z` |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 90 | docs_update | human | low | [Replace invalid ownership aliases (#323256)](https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a) | `2026-11-28T17:59:22Z` |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 90 | docs_update | human | low | [JIT: reduce SSA-related throughput costs around RBO](https://github.com/dotnet/runtime/pull/138444) | `2026-11-28T15:44:22Z` |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 90 | docs_update | human | low | [JIT: Choose the x64 object null-check width during lowering](https://github.com/dotnet/runtime/pull/138453) | `2026-11-28T15:09:59Z` |
-| [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | 90 | docs_update | human | low | [Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331) | `2026-11-28T08:28:49Z` |
-| [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility) | 90 | docs_update | human | low | [Added Pamela Fox to the team](https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f) | `2026-11-28T07:45:10Z` |
-| [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility) | 90 | docs_update | human | low | [Updated events](https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8) | `2026-11-28T07:42:10Z` |
-| [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility) | 90 | docs_update | human | low | [Copilot UX components in Cowork video](https://github.com/microsoft/copilot-extensibility/commit/d622435e916e9b462f46d7ae8ca474ac6881139b) | `2026-11-28T07:39:41Z` |
-| [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 90 | docs_update | human | low | [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743) | `2026-11-28T02:16:09Z` |
-| [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 90 | docs_update | human | low | [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39) | `2026-11-28T01:49:08Z` |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 90 | docs_update | human | low | [Replace invalid ownership aliases (#323268)](https://github.com/MicrosoftDocs/azure-docs/commit/279ab96036f6fffa8f479501733696f6531cc527) | `2026-11-27T23:59:14Z` |
-| [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 90 | docs_update | human | low | [Update docs CI configuration](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/9b048e86f054d314c0ec2dc1df4216f87ef4f82a) | `2026-11-27T23:47:09Z` |
-| [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 90 | docs_update | human | low | [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/ead5cf17f2e82d903a3637b0821480df986c4e00) | `2026-11-27T23:37:22Z` |
-| [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp) | 90 | docs_update | human | low | [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254) | `2026-11-27T23:18:15Z` |
+| [MicrosoftLearning/mslearn-devops](https://github.com/MicrosoftLearning/mslearn-devops) | 90 | feature | human | low | [extend azure sre lab with new code access and incident features](https://github.com/MicrosoftLearning/mslearn-devops/pull/58) | `2026-11-29T17:19:05Z` |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 90 | feature | human | low | [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3552) | `2026-11-29T08:42:13Z` |
+| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 90 | feature | human | low | [Add Sharing index and update calendar TOC (#12711)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824) | `2026-11-29T00:37:30Z` |
+| [microsoft/amplifier-module-provider-openai](https://github.com/microsoft/amplifier-module-provider-openai) | 90 | bug_fix | human | low | [fix: classify pre-response connection failures as NetworkError](https://github.com/microsoft/amplifier-module-provider-openai/pull/165) | `2026-11-28T21:13:45Z` |
+| [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform) | 90 | docs_update | human | low | [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067) | `2026-11-29T19:05:24Z` |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 90 | docs_update | human | low | [Knowledge Partnership - Invalid author change \| azure-automation \| pr…](https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd) | `2026-11-29T16:58:06Z` |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 90 | docs_update | human | low | [Knowledge Partnership - Invalid author change \| azure-communication-s…](https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5) | `2026-11-29T16:57:49Z` |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 90 | docs_update | human | low | [Knowledge Partnership - Invalid author change \| azure-app-service \| b…](https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253) | `2026-11-29T16:57:22Z` |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 90 | docs_update | human | low | [Knowledge Partnership - Invalid author change \| azure-app-service \| d…](https://github.com/MicrosoftDocs/azure-docs/commit/cf749ebf0a2f3e272432365c28c4b49e78268723) | `2026-11-29T16:56:57Z` |
+| [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform) | 90 | docs_update | human | low | [Update agent users section in create-users.md  (#12193)](https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992) | `2026-11-29T15:44:51Z` |
+| [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform) | 90 | docs_update | human | low | [Update title of Entra agent users article (#12192)](https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa) | `2026-11-29T15:38:38Z` |
+| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 90 | docs_update | human | low | [Merging changes synced from https://github.com/MicrosoftDocs/SupportA…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/47763a4f0bf7d48f55d88f2da4dfcce836e86325) | `2026-11-29T02:06:06Z` |
+| [microsoft/amplifier-module-provider-openai](https://github.com/microsoft/amplifier-module-provider-openai) | 90 | docs_update | human | low | [Let the host recover count connection failures before generation](https://github.com/microsoft/amplifier-module-provider-openai/pull/166) | `2026-11-29T00:33:42Z` |
+| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 90 | docs_update | human | low | [Publish Sharing API and known-issue articles (#12710)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/d1aa8368716b538f619d1868ad905795c7982ca1) | `2026-11-29T00:15:24Z` |
+| [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) | 80 | ci_infra | human | medium | [Document Agent Landing Zone engineering workflow](https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949) | `2026-11-29T20:23:42Z` |
 
 ## Product Areas
 
 | Product area | Signal | Repos | Events | Releases | Security | Top links |
 | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| Azure | 12 | 8 | 14 | 0 | 0 | [Replace invalid ownership aliases (#323256)](https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a); [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743); [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39) |
-| Unmapped Activity | 11 | 6 | 15 | 0 | 0 | [Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331); [Added Pamela Fox to the team](https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f); [Updated events](https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8) |
-| .NET | 10 | 4 | 14 | 0 | 0 | [Add freebsd-ppc64le to the RID graphs](https://github.com/dotnet/runtime/pull/138440); [Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible](https://github.com/dotnet/runtime/pull/138149); [JIT: reduce SSA-related throughput costs around RBO](https://github.com/dotnet/runtime/pull/138444) |
-| Microsoft Graph | 0 | 1 | 2 | 0 | 0 |  |
+| Unmapped Activity | 12 | 9 | 21 | 0 | 0 | [extend azure sre lab with new code access and incident features](https://github.com/MicrosoftLearning/mslearn-devops/pull/58); [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3552); [Add Sharing index and update calendar TOC (#12711)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824) |
+| Azure | 7 | 3 | 8 | 0 | 0 | [Knowledge Partnership - Invalid author change \\| azure-automation \\| pr…](https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd); [Knowledge Partnership - Invalid author change \\| azure-communication-s…](https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5); [Knowledge Partnership - Invalid author change \\| azure-app-service \\| b…](https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253) |
+| .NET | 5 | 3 | 12 | 0 | 0 | [Fix documentation errors in Android.Hardware.Input (R140, pass 3)](https://github.com/dotnet/android-api-docs/pull/2019); [Fix documentation errors in Android.App (R143, pass 3)](https://github.com/dotnet/android-api-docs/pull/2022); [Fix database documentation errors (R151, pass 3)](https://github.com/dotnet/android-api-docs/pull/2032) |
+| PowerShell | 4 | 1 | 4 | 0 | 0 | [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067); [Update agent users section in create-users.md  (#12193)](https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992); [Update title of Entra agent users article (#12192)](https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa) |
 
 ## Today's Top Links
 
 | Priority | Repository | Why read it |
 | ---: | --- | --- |
-| 1 | [dotnet/runtime](https://github.com/dotnet/runtime) | [Feature or capability signal: Add freebsd-ppc64le to the RID graphs](https://github.com/dotnet/runtime/pull/138440) |
-| 2 | [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | [Docs update: Replace invalid ownership aliases (#323256)](https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a) |
-| 3 | [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | [Docs update: Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331) |
-| 4 | [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility) | [Docs update: Added Pamela Fox to the team](https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f) |
-| 5 | [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | [Docs update: CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743) |
-| 6 | [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | [Docs update: CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39) |
-| 7 | [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp) | [Docs update: Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254) |
-| 8 | [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | [Docs update: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3551) |
+| 1 | [MicrosoftLearning/mslearn-devops](https://github.com/MicrosoftLearning/mslearn-devops) | [Feature or capability signal: extend azure sre lab with new code access and incident features](https://github.com/MicrosoftLearning/mslearn-devops/pull/58) |
+| 2 | [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | [Feature or capability signal: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3552) |
+| 3 | [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | [Feature or capability signal: Add Sharing index and update calendar TOC (#12711)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824) |
+| 4 | [microsoft/amplifier-module-provider-openai](https://github.com/microsoft/amplifier-module-provider-openai) | [Fix signal: fix: classify pre-response connection failures as NetworkError](https://github.com/microsoft/amplifier-module-provider-openai/pull/165) |
+| 5 | [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform) | [Docs update: Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067) |
+| 6 | [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | [Docs update: Knowledge Partnership - Invalid author change \| azure-automation \| pr…](https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd) |
+| 7 | [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) | [Document Agent Landing Zone engineering workflow](https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949) |
+| 8 | [dotnet/android-api-docs](https://github.com/dotnet/android-api-docs) | [Fix signal: Fix documentation errors in Android.Hardware.Input (R140, pass 3)](https://github.com/dotnet/android-api-docs/pull/2019) |
 
 ## Noise and Automation
 
-- 13 event(s) look automated, bot-heavy, dependency, generated, or medium/high noise.
-- Top noisy repositories: MicrosoftDocs/azure-docs, microsoft/kiota-java, MicrosoftDocs/fabric-docs, MicrosoftDocs/learn, microsoft/moaw.
-- Noise mix: Docs: 8, Dependency: 5.
+- 8 event(s) look automated, bot-heavy, dependency, generated, or medium/high noise.
+- Top noisy repositories: Azure/AI-Landing-Zones, MicrosoftDocs/fabric-docs, MicrosoftDocs/power-platform, MicrosoftDocs/azure-docs, microsoft/fabric-terraform-quickstart.
+- Noise mix: Docs: 6, CI/Infra: 2.
 
 <details>
 <summary>Show collection settings and diagnostics</summary>
@@ -88,8 +88,8 @@
 | Batch size | 35 |
 | Count batches | 2 |
 | Detail batches | 1 |
-| Repos counted | 50 |
-| Repos enriched | 19 |
+| Repos counted | 40 |
+| Repos enriched | 16 |
 
 </details>
 
@@ -100,38 +100,26 @@
 
 | Repository | Score | Tags |
 | --- | ---: | --- |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 86 | docs, human-authored, product:Microsoft Graph, watchlist |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 82 | docs, human-authored, watchlist |
-| [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility) | 78 | docs, human-authored, watchlist |
-| [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | 78 | docs, human-authored, watchlist |
-| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 78 | docs, human-authored, watchlist |
-| [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 77 | docs, human-authored, product:Azure SDK, watchlist |
-| [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 77 | docs, human-authored, product:Azure SDK, watchlist |
-| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 77 | docs, human-authored, watchlist |
-| [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 76 | docs, human-authored, product:Azure SDK, watchlist |
-| [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 76 | docs, human-authored, product:Azure SDK, watchlist |
-| [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp) | 76 | docs, human-authored, product:Azure SDK, watchlist |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 100 | docs, human-authored, watchlist |
+| [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform) | 79 | docs, human-authored, product:Azure AI, product:PowerShell, watchlist |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 79 | docs, human-authored, watchlist |
+| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 79 | docs, human-authored, watchlist |
+| [microsoft/amplifier-module-provider-openai](https://github.com/microsoft/amplifier-module-provider-openai) | 77 | docs, human-authored, product:Azure AI, watchlist |
+| [MicrosoftLearning/mslearn-devops](https://github.com/MicrosoftLearning/mslearn-devops) | 77 | human-authored, training, watchlist |
+| [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) | 77 | docs, human-authored, product:Azure AI, watchlist |
 | [dotnet/android-api-docs](https://github.com/dotnet/android-api-docs) | 65 | docs, human-authored |
 
 ## Watchlist Hits
 
 | Repository | Score | Matches |
 | --- | ---: | --- |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 86 | products: Microsoft Graph; keywords: graph |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 82 | repos: MicrosoftDocs/azure-docs; orgs: MicrosoftDocs |
-| [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility) | 78 | keywords: copilot |
-| [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | 78 | orgs: MicrosoftDocs |
-| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 78 | orgs: MicrosoftDocs |
-| [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 77 | products: Azure SDK; orgs: MicrosoftDocs; keywords: sdk |
-| [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 77 | products: Azure SDK; orgs: MicrosoftDocs; keywords: sdk |
-| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 77 | orgs: MicrosoftDocs |
-| [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 76 | products: Azure SDK; orgs: MicrosoftDocs; keywords: sdk |
-| [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 76 | products: Azure SDK; orgs: MicrosoftDocs; keywords: sdk |
-| [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp) | 76 | products: Azure SDK; orgs: MicrosoftDocs; keywords: sdk |
-| [microsoft/kiota-java](https://github.com/microsoft/kiota-java) | 27 | products: Microsoft Graph, Azure SDK; keywords: graph, kiota, release, sdk |
-| [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) | 26 | orgs: Azure |
-| [dotnet/roslyn](https://github.com/dotnet/roslyn) | 16 | products: Azure SDK; keywords: sdk |
-| [Azure-Samples/openai-secure-ui-js](https://github.com/Azure-Samples/openai-secure-ui-js) | 16 | products: Azure AI; keywords: openai |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 100 | repos: MicrosoftDocs/azure-docs; orgs: MicrosoftDocs |
+| [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform) | 79 | products: Azure AI, PowerShell; orgs: MicrosoftDocs; keywords: agent, entra, powershell |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 79 | orgs: MicrosoftDocs |
+| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 79 | orgs: MicrosoftDocs |
+| [microsoft/amplifier-module-provider-openai](https://github.com/microsoft/amplifier-module-provider-openai) | 77 | products: Azure AI; keywords: openai |
+| [MicrosoftLearning/mslearn-devops](https://github.com/MicrosoftLearning/mslearn-devops) | 77 | orgs: MicrosoftLearning |
+| [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) | 77 | products: Azure AI; orgs: Azure; keywords: agent |
 
 ## Repository Lifecycle
 
@@ -148,19 +136,20 @@
 
 | Category | Repositories |
 | --- | ---: |
-| docs | 16 |
-| samples | 2 |
+| docs | 12 |
+| samples | 3 |
 | training | 1 |
 
 ## Organization Summary
 
 | Org | Repositories |
 | --- | ---: |
-| MicrosoftDocs | 9 |
-| dotnet | 4 |
-| microsoft | 4 |
+| microsoft | 6 |
+| MicrosoftDocs | 4 |
+| dotnet | 3 |
 | Azure | 1 |
 | Azure-Samples | 1 |
+| MicrosoftLearning | 1 |
 
 </details>
 
@@ -171,166 +160,148 @@
 
 | Repository | Signal | Category | Commits | Releases | Newest commit |
 | --- | ---: | --- | ---: | ---: | --- |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 86 | docs | 11 | 0 | `2026-11-28T15:44:22Z` |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 82 | docs | 7 | 0 | `2026-11-28T18:10:02Z` |
-| [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | 78 | docs | 3 | 0 | `2026-11-28T08:28:49Z` |
-| [microsoft/copilot-extensibility](https://github.com/microsoft/copilot-extensibility) | 78 | docs | 3 | 0 | `2026-11-28T07:45:10Z` |
-| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 78 | docs | 3 | 0 | `2026-11-27T23:11:27Z` |
-| [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 77 | docs | 2 | 0 | `2026-11-28T02:16:09Z` |
-| [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 77 | docs | 2 | 0 | `2026-11-28T01:49:08Z` |
-| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 77 | docs | 2 | 0 | `2026-11-27T22:07:04Z` |
-| [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp) | 76 | docs | 1 | 0 | `2026-11-27T23:18:15Z` |
-| [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 76 | docs | 1 | 0 | `2026-11-27T23:05:04Z` |
-| [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 76 | docs | 1 | 0 | `2026-11-27T23:03:21Z` |
-| [dotnet/android-api-docs](https://github.com/dotnet/android-api-docs) | 65 | docs | 64 | 0 | `2026-11-28T20:57:53Z` |
-| [microsoft/amplifier-module-tool-bash](https://github.com/microsoft/amplifier-module-tool-bash) | 43 | docs | 3 | 0 | `2026-11-28T06:08:19Z` |
-| [dotnet/maui-samples](https://github.com/dotnet/maui-samples) | 43 | samples | 3 | 0 | `2026-11-27T20:28:05Z` |
-| [microsoft/kiota-java](https://github.com/microsoft/kiota-java) | 27 | docs | 2 | 0 | `2026-11-27T23:15:30Z` |
-| [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) | 26 | docs | 1 | 0 | `2026-11-28T00:33:16Z` |
-| [Azure-Samples/openai-secure-ui-js](https://github.com/Azure-Samples/openai-secure-ui-js) | 16 | samples | 1 | 0 | `2026-11-28T08:03:15Z` |
-| [dotnet/roslyn](https://github.com/dotnet/roslyn) | 16 | docs | 1 | 0 | `2026-11-28T03:32:35Z` |
-| [microsoft/moaw](https://github.com/microsoft/moaw) | 0 | training | 1 | 0 | `2026-11-28T08:04:01Z` |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 100 | docs | 52 | 0 | `2026-11-29T18:08:30Z` |
+| [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform) | 79 | docs | 4 | 0 | `2026-11-29T19:05:24Z` |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 79 | docs | 4 | 0 | `2026-11-29T12:09:00Z` |
+| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 79 | docs | 4 | 0 | `2026-11-29T02:06:06Z` |
+| [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) | 77 | docs | 2 | 0 | `2026-11-29T20:23:42Z` |
+| [MicrosoftLearning/mslearn-devops](https://github.com/MicrosoftLearning/mslearn-devops) | 77 | training | 2 | 0 | `2026-11-29T17:19:05Z` |
+| [microsoft/amplifier-module-provider-openai](https://github.com/microsoft/amplifier-module-provider-openai) | 77 | docs | 2 | 0 | `2026-11-29T00:33:42Z` |
+| [dotnet/android-api-docs](https://github.com/dotnet/android-api-docs) | 65 | docs | 34 | 0 | `2026-11-29T09:15:04Z` |
+| [dotnet/runtime](https://github.com/dotnet/runtime) | 48 | docs | 8 | 0 | `2026-11-29T21:14:05Z` |
+| [microsoft/amplifier-module-loop-streaming](https://github.com/microsoft/amplifier-module-loop-streaming) | 43 | docs | 3 | 0 | `2026-11-29T10:13:12Z` |
+| [microsoft/fabric-samples](https://github.com/microsoft/fabric-samples) | 42 | samples | 2 | 0 | `2026-11-29T14:34:16Z` |
+| [dotnet/docs-maui](https://github.com/dotnet/docs-maui) | 42 | docs | 2 | 0 | `2026-11-29T12:46:09Z` |
+| [microsoft/amplifier-module-provider-anthropic](https://github.com/microsoft/amplifier-module-provider-anthropic) | 42 | docs | 2 | 0 | `2026-11-29T10:13:26Z` |
+| [microsoft/fabric-terraform-quickstart](https://github.com/microsoft/fabric-terraform-quickstart) | 41 | samples | 1 | 0 | `2026-11-29T12:58:51Z` |
+| [Azure-Samples/sovereign-chat-experience-starter](https://github.com/Azure-Samples/sovereign-chat-experience-starter) | 41 | samples | 1 | 0 | `2026-11-29T08:57:24Z` |
+| [microsoft/amplifier-module-provider-gemini](https://github.com/microsoft/amplifier-module-provider-gemini) | 41 | docs | 1 | 0 | `2026-11-29T04:01:14Z` |
 
 ## Repository Details
 
-### dotnet/android-api-docs (64 commit(s), signal 65)
+### MicrosoftDocs/azure-docs (52 commit(s), signal 100)
+
+Tags: `docs, human-authored, watchlist`
+
+- [Merge pull request #323336 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-docs/commit/ab2d431e7f4604b76c9900a651365b3e2d23d2c9) - `2026-11-29T18:08:30Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+- [Knowledge Partnership - Invalid author change \| azure-automation \| pr…](https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd) - `2026-11-29T16:58:06Z` - Dina Berry (MSFT) (@diberry)
+- [Knowledge Partnership - Invalid author change \| azure-communication-s…](https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5) - `2026-11-29T16:57:49Z` - Dina Berry (MSFT) (@diberry)
+- [Knowledge Partnership - Invalid author change \| azure-app-service \| b…](https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253) - `2026-11-29T16:57:22Z` - Dina Berry (MSFT) (@diberry)
+- [Knowledge Partnership - Invalid author change \| azure-app-service \| d…](https://github.com/MicrosoftDocs/azure-docs/commit/cf749ebf0a2f3e272432365c28c4b49e78268723) - `2026-11-29T16:56:57Z` - Dina Berry (MSFT) (@diberry)
+
+### dotnet/android-api-docs (34 commit(s), signal 65)
 
 Tags: `docs, human-authored`
 
-- [Fix Android.App documentation errors (R128, pass 3) (#2008)](https://github.com/dotnet/android-api-docs/commit/fc9db8264d47f485f4825a51b54dc3217c94d06b) - `2026-11-28T20:57:53Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix Android.App documentation errors (R128, pass 3)](https://github.com/dotnet/android-api-docs/pull/2008)
-- [Fix documentation errors in Android.Content (R132, pass 3) (#2012)](https://github.com/dotnet/android-api-docs/commit/cb0ccb288377b38ed48aeb36c57f144f3402d8b0) - `2026-11-28T20:54:24Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix documentation errors in Android.Content (R132, pass 3)](https://github.com/dotnet/android-api-docs/pull/2012)
-- [Fix raw Parcelable link text in FallbackOption.InterfaceConsts docs (…](https://github.com/dotnet/android-api-docs/commit/bd62963144ea2afd2f4b46ab0ea11662cb59dc57) - `2026-11-28T20:39:35Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix documentation errors in Android.Hardware.Biometrics (R133, pass 3)](https://github.com/dotnet/android-api-docs/pull/2010)
-- [Fix Vibrator.FromContext returns documentation (R131, pass 3) (#2007)](https://github.com/dotnet/android-api-docs/commit/fd914ad847abc5830b400284218351e3bb72d81e) - `2026-11-28T20:08:17Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix documentation errors in Android.OS (R131, pass 3)](https://github.com/dotnet/android-api-docs/pull/2007)
-- [Fix documentation errors in Android.App (R126, pass 3) (#2006)](https://github.com/dotnet/android-api-docs/commit/935491269a8d9a8cce33c31827397ab15d086320) - `2026-11-28T19:53:05Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix documentation errors in Android.App (R126, pass 3)](https://github.com/dotnet/android-api-docs/pull/2006)
+- [Fix documentation errors in Android.Hardware.Input (R140, pass 3) (#2…](https://github.com/dotnet/android-api-docs/commit/b545dfaafbfb00247dadc9a3b9895f58611ada33) - `2026-11-29T09:15:04Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix documentation errors in Android.Hardware.Input (R140, pass 3)](https://github.com/dotnet/android-api-docs/pull/2019)
+- [Fix documentation errors in Android.App (R143, pass 3) (#2022)](https://github.com/dotnet/android-api-docs/commit/6a0cb7c639d49cf1d867a0b0113af0b93a80302a) - `2026-11-29T09:03:01Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix documentation errors in Android.App (R143, pass 3)](https://github.com/dotnet/android-api-docs/pull/2022)
+- [Fix database documentation errors (R151, pass 3) (#2032)](https://github.com/dotnet/android-api-docs/commit/47248356e1c32713e85300a31a5153e2819ee4b4) - `2026-11-29T07:50:37Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix database documentation errors (R151, pass 3)](https://github.com/dotnet/android-api-docs/pull/2032)
+- [Fix Android animation documentation errors (R155, pass 3) (#2034)](https://github.com/dotnet/android-api-docs/commit/5b811ccae48d090bf5be77a45394da7f47e3f89d) - `2026-11-29T07:12:01Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix Android animation documentation errors (R155, pass 3)](https://github.com/dotnet/android-api-docs/pull/2034)
+- [Fix Android.Net documentation errors (#2031)](https://github.com/dotnet/android-api-docs/commit/dd546b52b1a4cd9a9ca1a75d7fae25492fe78e99) - `2026-11-29T06:55:19Z` - Jonathan Peppers (@jonathanpeppers) - PR: [Fix Android.Net documentation errors (R152, pass 3)](https://github.com/dotnet/android-api-docs/pull/2031)
 
-### dotnet/runtime (11 commit(s), signal 86)
-
-Tags: `docs, human-authored, product:Microsoft Graph, watchlist`
-
-- [JIT: reduce SSA-related throughput costs around RBO (#138444)](https://github.com/dotnet/runtime/commit/9f065143243c1aa014e9a56efdf86f9260acc5b2) - `2026-11-28T15:44:22Z` - Andy Ayers (@AndyAyersMS) - PR: [JIT: reduce SSA-related throughput costs around RBO](https://github.com/dotnet/runtime/pull/138444)
-- [JIT: Choose the x64 object null-check width during lowering (#138453)](https://github.com/dotnet/runtime/commit/7b50e1b540beef76f14115d1a47f6f615559933b) - `2026-11-28T15:09:59Z` - Nino Floris (@NinoFloris) - PR: [JIT: Choose the x64 object null-check width during lowering](https://github.com/dotnet/runtime/pull/138453)
-- [Implement GetCommandLineArgs fallback on Unix (#131431)](https://github.com/dotnet/runtime/commit/198cfafdecfcb66f0bbecb410feb5ab89d28afd0) - `2026-11-28T08:35:46Z` - Adeel Mujahid (@am11) - PR: [Implement GetCommandLineArgs fallback on Unix](https://github.com/dotnet/runtime/pull/131431)
-- [Fix CollectibleTLSStaticCollection GCStress timeout and make its star…](https://github.com/dotnet/runtime/commit/9a5a66958a710d1c399b82a00bbe8f4328c43e65) - `2026-11-28T05:32:22Z` - David Wrighton (@davidwrighton) - PR: [Fix CollectibleTLSStaticCollection GCStress timeout and make its startup race reproducible](https://github.com/dotnet/runtime/pull/138149)
-- [Add freebsd-ppc64le to the RID graphs (#138440)](https://github.com/dotnet/runtime/commit/e0cb620797ae8a54ba5a75e40fd3f698cded2eca) - `2026-11-28T04:25:09Z` - Piotr Kubaj (@pkubaj) - PR: [Add freebsd-ppc64le to the RID graphs](https://github.com/dotnet/runtime/pull/138440)
-
-### MicrosoftDocs/azure-docs (7 commit(s), signal 82)
-
-Tags: `docs, human-authored, watchlist`
-
-- [Merge pull request #323270 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-docs/commit/736123a480a4c7f50b944b0e013409dac158e69a) - `2026-11-28T18:10:02Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-- [Replace invalid ownership aliases (#323256)](https://github.com/MicrosoftDocs/azure-docs/commit/64c0854a1a849312b84ff0fde4c0721cac44b05a) - `2026-11-28T17:59:22Z` - Dina Berry (MSFT) (@diberry)
-- [Merge pull request #322524 from MicrosoftDocs/autoheal-brokenlink-0-2…](https://github.com/MicrosoftDocs/azure-docs/commit/3d0f6b82bd7340d982e29a3f7dac981d0df2a4a9) - `2026-11-28T11:00:20Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-- [Merge pull request #323269 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-docs/commit/aad23fc1db5ad5d85927a37480561ca2f1f4c806) - `2026-11-28T06:08:57Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-- [Replace invalid ownership aliases (#323268)](https://github.com/MicrosoftDocs/azure-docs/commit/279ab96036f6fffa8f479501733696f6531cc527) - `2026-11-27T23:59:14Z` - Dina Berry (MSFT) (@diberry)
-
-### MicrosoftDocs/learn (3 commit(s), signal 78)
-
-Tags: `docs, human-authored, watchlist`
-
-- [Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/a6041acb5871ab2abfa1a641f85c6c4edfb78331) - `2026-11-28T08:28:49Z` - Learn Build Service GitHub App
-- [Merge pull request #56997 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/learn/commit/33d6f6343048287351c9b2d2e9358a1d29272f48) - `2026-11-28T08:19:43Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-- [Module freshness & technical review (#56992)](https://github.com/MicrosoftDocs/learn/commit/e49745c0ca4daf8e56502e78da5a57f427335255) - `2026-11-27T23:05:13Z` - Orin Thomas (@Orin-Thomas)
-
-### microsoft/copilot-extensibility (3 commit(s), signal 78)
-
-Tags: `docs, human-authored, watchlist`
-
-- [Added Pamela Fox to the team](https://github.com/microsoft/copilot-extensibility/commit/76b0c4b9f1bdf8dcbdd4ea757d14ba698110196f) - `2026-11-28T07:45:10Z` - Paolo Pialorsi (@PaoloPia)
-- [Updated events](https://github.com/microsoft/copilot-extensibility/commit/23293b6ce1116fb3d5f8cbe0554827c928d67bd8) - `2026-11-28T07:42:10Z` - Paolo Pialorsi (@PaoloPia)
-- [Copilot UX components in Cowork video](https://github.com/microsoft/copilot-extensibility/commit/d622435e916e9b462f46d7ae8ca474ac6881139b) - `2026-11-28T07:39:41Z` - Paolo Pialorsi (@PaoloPia)
-
-### microsoft/amplifier-module-tool-bash (3 commit(s), signal 43)
+### dotnet/runtime (8 commit(s), signal 48)
 
 Tags: `docs, human-authored`
 
-- [fix(windows): a time limit or a Stop ends the command's whole tree (#30)](https://github.com/microsoft/amplifier-module-tool-bash/commit/3ca72d04386d2035a4a0f163f1421fa39be8e02e) - `2026-11-28T06:08:19Z` - Brian Krabach (@bkrabach) - PR: [fix(windows): end timed-out command trees without a process-table walk](https://github.com/microsoft/amplifier-module-tool-bash/pull/30)
-- [test: collect the whole readiness line in the managed-process lifecyc…](https://github.com/microsoft/amplifier-module-tool-bash/commit/81f47f3ccdef83df2323185d5d1a98c8ffe1e269) - `2026-11-28T06:07:05Z` - Brian Krabach (@bkrabach) - PR: [test: handle split readiness output in managed-process lifecycle check](https://github.com/microsoft/amplifier-module-tool-bash/pull/31)
-- [fix(windows): a command is in the job before it runs; remove the proc…](https://github.com/microsoft/amplifier-module-tool-bash/commit/bf36c12bd3833a8b1020eed460fbcb82b4e2a4a9) - `2026-11-28T00:58:23Z` - Brian Krabach (@bkrabach) - PR: [fix(windows): a command is in the job before it runs; remove the process-table walk](https://github.com/microsoft/amplifier-module-tool-bash/pull/29)
+- [JIT: skip Runtime_134489 under GC stress (#138480)](https://github.com/dotnet/runtime/commit/fefcf877f911756c543ae21933166f77605a8ee0) - `2026-11-29T21:14:05Z` - Andy Ayers (@AndyAyersMS) - PR: [JIT: skip Runtime_134489 under GC stress](https://github.com/dotnet/runtime/pull/138480)
+- [Fix PersistedAssemblyBuilder parameter sequence index off-by-one erro…](https://github.com/dotnet/runtime/commit/99df29d5792220ae764302972bb629b0c90ab103) - `2026-11-29T19:16:23Z` - Aaron Franke (@aaronfranke) - PR: [Fix PersistedAssemblyBuilder parameter sequence index off-by-one error](https://github.com/dotnet/runtime/pull/138468)
+- [Fix GC hole in InlineArray struct layout (#137932)](https://github.com/dotnet/runtime/commit/7cce16d432232793ffd27e7af45c902c4314d304) - `2026-11-29T15:27:46Z` - Jan Kotas (@jkotas) - PR: [Fix GC hole in InlineArray struct layout](https://github.com/dotnet/runtime/pull/137932)
+- [Avoid scratch allocation in UniqueId.TryGetGuid (#136799)](https://github.com/dotnet/runtime/commit/d10013e11b367525207306047845ef453ad4137e) - `2026-11-29T05:34:51Z` - Stephen Toub (@stephentoub) - PR: [Avoid scratch allocation in UniqueId.TryGetGuid](https://github.com/dotnet/runtime/pull/136799)
+- [JIT: don't clone outside the alloc region in CEA cloning (#138459)](https://github.com/dotnet/runtime/commit/50a63f584443b67a42e668c3af162078e1af0afb) - `2026-11-29T02:33:04Z` - Andy Ayers (@AndyAyersMS) - PR: [JIT: don't clone outside the alloc region in CEA cloning](https://github.com/dotnet/runtime/pull/138459)
 
-### MicrosoftDocs/fabric-docs (3 commit(s), signal 78)
+### MicrosoftDocs/power-platform (4 commit(s), signal 79)
+
+Tags: `docs, human-authored, product:Azure AI, product:PowerShell, watchlist`
+
+- [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067) - `2026-11-29T19:05:24Z` - Learn Build Service GitHub App
+- [Merge pull request #12277 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/power-platform/commit/6a004552a8d86f6cc9ca7c9147f63d2e299e2aa4) - `2026-11-29T19:04:02Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+- [Update agent users section in create-users.md  (#12193)](https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992) - `2026-11-29T15:44:51Z` - Paul Liew (@paulliew)
+- [Update title of Entra agent users article (#12192)](https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa) - `2026-11-29T15:38:38Z` - Paul Liew (@paulliew)
+
+### MicrosoftDocs/fabric-docs (4 commit(s), signal 79)
 
 Tags: `docs, human-authored, watchlist`
 
-- [Merge pull request #3551 from MicrosoftDocs/main639314178671675962syn…](https://github.com/MicrosoftDocs/fabric-docs/commit/e4589b8151ac5f203cb03ccee46382f90ee3258b) - `2026-11-27T23:11:27Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3551)
-- [Merging changes synced from https://github.com/MicrosoftDocs/fabric-d…](https://github.com/MicrosoftDocs/fabric-docs/commit/4d5308d048b93651e63bd3719d201f21d3b11ce7) - `2026-11-27T23:11:03Z` - Learn Build Service GitHub App - PR: [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3551)
-- [Merge pull request #17585 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/fabric-docs/commit/5532f1f23f88e286c10fecd5b8edfbbb5c3b31e3) - `2026-11-27T23:07:16Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3551)
+- [Merge pull request #3552 from MicrosoftDocs/main639315509197105995syn…](https://github.com/MicrosoftDocs/fabric-docs/commit/2acce13d8603b592f202d3964db2595b817c3f01) - `2026-11-29T12:09:00Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3552)
+- [Merging changes synced from https://github.com/MicrosoftDocs/fabric-d…](https://github.com/MicrosoftDocs/fabric-docs/commit/22a0fc9df7f905519425eae3e716cbcdb2e89227) - `2026-11-29T12:08:35Z` - Learn Build Service GitHub App - PR: [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3552)
+- [Merge pull request #17589 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/fabric-docs/commit/ab17682c07886f5624642969e81a6b3aa73e5dbc) - `2026-11-29T12:05:30Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3552)
+- [Feature/one lake writeback (#17559)](https://github.com/MicrosoftDocs/fabric-docs/commit/dc87695ac27d1f8ad286260fed88dff30b0c4118) - `2026-11-29T08:42:13Z` - deepthydileep (@deepthy-dileep) - PR: [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3552)
 
-### dotnet/maui-samples (3 commit(s), signal 43)
+### MicrosoftDocs/SupportArticles-docs (4 commit(s), signal 79)
+
+Tags: `docs, human-authored, watchlist`
+
+- [Merging changes synced from https://github.com/MicrosoftDocs/SupportA…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/47763a4f0bf7d48f55d88f2da4dfcce836e86325) - `2026-11-29T02:06:06Z` - Learn Build Service GitHub App
+- [Merge pull request #12981 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/8af606275275586699afada9bb7de015e48ee55e) - `2026-11-29T02:04:41Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+- [Add Sharing index and update calendar TOC (#12711)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824) - `2026-11-29T00:37:30Z` - Shane Ferrell (@Shanefe)
+- [Publish Sharing API and known-issue articles (#12710)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/d1aa8368716b538f619d1868ad905795c7982ca1) - `2026-11-29T00:15:24Z` - Shane Ferrell (@Shanefe)
+
+### microsoft/amplifier-module-loop-streaming (3 commit(s), signal 43)
+
+Tags: `docs, human-authored`
+
+- [fix: frame automatic goal feedback as controller context (#85)](https://github.com/microsoft/amplifier-module-loop-streaming/commit/02134a12b3c1de941ef06b5ddf33611739249f2c) - `2026-11-29T10:13:12Z` - Brian Krabach (@bkrabach) - PR: [Frame goal continuation feedback as saved-task context](https://github.com/microsoft/amplifier-module-loop-streaming/pull/85)
+- [Compact active-goal context during direct tool work (#84)](https://github.com/microsoft/amplifier-module-loop-streaming/commit/a39d40e2c74045b5d4b91d4ebc7837472e93b8da) - `2026-11-29T04:38:40Z` - Brian Krabach (@bkrabach) - PR: [Compact active-goal context during direct tool work](https://github.com/microsoft/amplifier-module-loop-streaming/pull/84)
+- [Offer measured context maintenance during genuine tool waits (#83)](https://github.com/microsoft/amplifier-module-loop-streaming/commit/1e19a287b29d26263d2fbc395bd2087fc7b6f1a7) - `2026-11-28T23:50:02Z` - Brian Krabach (@bkrabach) - PR: [Offer measured context maintenance during genuine tool waits](https://github.com/microsoft/amplifier-module-loop-streaming/pull/83)
+
+### Azure/AI-Landing-Zones (2 commit(s), signal 77)
+
+Tags: `docs, human-authored, product:Azure AI, watchlist`
+
+- [Document Agent Landing Zone engineering workflow](https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949) - `2026-11-29T20:23:42Z` - Paulo Lacerda (@placerda)
+- [docs: refresh validated planner prices](https://github.com/Azure/AI-Landing-Zones/commit/d43692dff306319933e232bbbba3864a220e7c15) - `2026-11-29T00:28:36Z` - github-actions[bot] (@github-actions[bot])
+
+### MicrosoftLearning/mslearn-devops (2 commit(s), signal 77)
+
+Tags: `human-authored, training, watchlist`
+
+- [Merge pull request #58 from MicrosoftLearning/pdt-sre-labext](https://github.com/MicrosoftLearning/mslearn-devops/commit/bc77923d40b0463c44c1e28fba4b61f8f3968ddc) - `2026-11-29T17:19:05Z` - Peter De Tender (@petender) - PR: [extend azure sre lab with new code access and incident features](https://github.com/MicrosoftLearning/mslearn-devops/pull/58)
+- [extend azure sre lab with new code access and incident features](https://github.com/MicrosoftLearning/mslearn-devops/commit/d01667d24f40c27deaa0eddd9e224880eb0e3d7a) - `2026-11-29T17:17:15Z` - Peter De Tender (@petender) - PR: [extend azure sre lab with new code access and incident features](https://github.com/MicrosoftLearning/mslearn-devops/pull/58)
+
+### microsoft/fabric-samples (2 commit(s), signal 42)
 
 Tags: `human-authored, samples`
 
-- [Redesign PlatformIntegrationDemos with the gallery design system and …](https://github.com/dotnet/maui-samples/commit/bd087df382be290ffeabb7fcb574cc8270802966) - `2026-11-27T20:28:05Z` - Gerald Versluis (@jfversluis) - PR: [Redesign PlatformIntegrationDemos with the gallery design system and fix demo bugs](https://github.com/dotnet/maui-samples/pull/792)
-- [Redesign CollectionViewDemos with the gallery design system (#793)](https://github.com/dotnet/maui-samples/commit/87649eaa88b7a15790147e678f0ce02a34efc266) - `2026-11-27T20:27:50Z` - Gerald Versluis (@jfversluis) - PR: [Redesign CollectionViewDemos with the gallery design system](https://github.com/dotnet/maui-samples/pull/793)
-- [Add light and dark screenshots to the ControlGallery README (#794)](https://github.com/dotnet/maui-samples/commit/f494629dc1062a40fb4a994cd74c1356c48fa2bd) - `2026-11-27T20:27:34Z` - Gerald Versluis (@jfversluis) - PR: [Add light and dark screenshots to the ControlGallery README](https://github.com/dotnet/maui-samples/pull/794)
+- [Merge pull request #263 from barmichal/add-app-eventhouse-connector-f…](https://github.com/microsoft/fabric-samples/commit/9490f35490185d22116b990018f8e8fd0e4d5d74) - `2026-11-29T14:34:16Z` - Yael Schuster-Davidi (@YaelSchuster) - PR: [Add App-Eventhouse Connector folder under features-samples](https://github.com/microsoft/fabric-samples/pull/263)
+- [Add App-Eventhouse Connector sample folder](https://github.com/microsoft/fabric-samples/commit/c03f85daf96ac489d0d34b9f579ab308f68fbf49) - `2026-11-29T14:08:40Z` - Michal Bar - PR: [Add App-Eventhouse Connector folder under features-samples](https://github.com/microsoft/fabric-samples/pull/263)
 
-### MicrosoftDocs/azure-docs-sdk-dotnet (2 commit(s), signal 77)
+### dotnet/docs-maui (2 commit(s), signal 42)
 
-Tags: `docs, human-authored, product:Azure SDK, watchlist`
+Tags: `docs, human-authored`
 
-- [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/18cdfa1c7e3b656a7b0107929705e5fe675d3743) - `2026-11-28T02:16:09Z` - docsreference@microsoft.com
-- [Update docs CI configuration](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/9b048e86f054d314c0ec2dc1df4216f87ef4f82a) - `2026-11-27T23:47:09Z` - azure-sdk (@azure-sdk)
+- [Note Xcode 27 requires Visual Studio 2026 18.11+ for the remote iOS s…](https://github.com/dotnet/docs-maui/commit/0b2073b788a9489f5526d97d8a4f3bedc932f90d) - `2026-11-29T12:46:09Z` - Ahmed Mohamed (@AhmedMohamedGaber) - PR: [Note Xcode 27 requires Visual Studio 2026 18.11+ for the remote iOS simulator](https://github.com/dotnet/docs-maui/pull/3619)
+- [Reference Visual Studio 2026 in the installation guide (#3647)](https://github.com/dotnet/docs-maui/commit/3409dc7ec0ef3764babdf530348b03bdbbf320e1) - `2026-11-29T12:44:04Z` - Ahmed Mohamed (@AhmedMohamedGaber) - PR: [Reference Visual Studio 2026 in the installation guide](https://github.com/dotnet/docs-maui/pull/3647)
 
-### MicrosoftDocs/azure-docs-sdk-java (2 commit(s), signal 77)
+### microsoft/amplifier-module-provider-anthropic (2 commit(s), signal 42)
 
-Tags: `docs, human-authored, product:Azure SDK, watchlist`
+Tags: `docs, human-authored`
 
-- [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/05ecc8a5e2cc50b623ab7c0c6f2d7c9f14eddb39) - `2026-11-28T01:49:08Z` - docsreference@microsoft.com
-- [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/ead5cf17f2e82d903a3637b0821480df986c4e00) - `2026-11-27T23:37:22Z` - azure-sdk (@azure-sdk)
+- [Capture failed maintenance token-count evidence privately (#155)](https://github.com/microsoft/amplifier-module-provider-anthropic/commit/da3497908b220548550e8006696c3b64506b2977) - `2026-11-29T10:13:26Z` - Brian Krabach (@bkrabach) - PR: [Capture failed maintenance token-count evidence privately](https://github.com/microsoft/amplifier-module-provider-anthropic/pull/155)
+- [fix: classify pre-response connection failures as NetworkError (#154)](https://github.com/microsoft/amplifier-module-provider-anthropic/commit/72a418cc09d0dfed1ca5318ae2aac5d556978844) - `2026-11-28T21:14:37Z` - Brian Krabach (@bkrabach) - PR: [fix: classify pre-response connection failures as NetworkError](https://github.com/microsoft/amplifier-module-provider-anthropic/pull/154)
 
-### microsoft/kiota-java (2 commit(s), signal 27)
+### microsoft/amplifier-module-provider-openai (2 commit(s), signal 77)
 
-Tags: `bot-only, dependency-noise, docs, product:Azure SDK, product:Microsoft Graph, release-language, watchlist`
+Tags: `docs, human-authored, product:Azure AI, watchlist`
 
-- [Merge pull request #2268 from microsoft/dependabot/github_actions/cod…](https://github.com/microsoft/kiota-java/commit/f6782c3a9e67e5e87249c91869573969af6a67f2) - `2026-11-27T23:15:30Z` - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-java/pull/2268)
-- [chore(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-java/commit/9b21f010ed3ee425ec2a61560235a834b0b79518) - `2026-11-27T22:32:31Z` - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-java/pull/2268)
+- [Let the host recover count connection failures before generation (#166)](https://github.com/microsoft/amplifier-module-provider-openai/commit/59ac059279788569160b6ef0972e54cd385c0b4a) - `2026-11-29T00:33:42Z` - Brian Krabach (@bkrabach) - PR: [Let the host recover count connection failures before generation](https://github.com/microsoft/amplifier-module-provider-openai/pull/166)
+- [fix: classify pre-response connection failures as NetworkError (#165)](https://github.com/microsoft/amplifier-module-provider-openai/commit/74052e82c7b4eef3d70b1d4405bb93b14afa9156) - `2026-11-28T21:13:45Z` - Brian Krabach (@bkrabach) - PR: [fix: classify pre-response connection failures as NetworkError](https://github.com/microsoft/amplifier-module-provider-openai/pull/165)
 
-### MicrosoftDocs/SupportArticles-docs (2 commit(s), signal 77)
+### microsoft/fabric-terraform-quickstart (1 commit(s), signal 41)
 
-Tags: `docs, human-authored, watchlist`
+Tags: `human-authored, samples`
 
-- [Merging changes synced from https://github.com/MicrosoftDocs/SupportA…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/bedd3136ddb9e3592d6d6d056666dd4176286df3) - `2026-11-27T22:07:04Z` - Learn Build Service GitHub App
-- [Merge pull request #12980 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/9cf35a1e5c06d9e6563943cd0fccc2b8b60af391) - `2026-11-27T22:05:14Z` - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+- [ci: switch semantic PR workflow to pull_request (#290)](https://github.com/microsoft/fabric-terraform-quickstart/commit/b526398fc5d83b1c77d79e3e4501e766c9f77bdd) - `2026-11-29T12:58:51Z` - Or Bauberg (@OrBaubergMicrosoft) - PR: [ci: switch semantic PR workflow to pull_request](https://github.com/microsoft/fabric-terraform-quickstart/pull/290)
 
-### microsoft/moaw (1 commit(s), signal 0)
+### Azure-Samples/sovereign-chat-experience-starter (1 commit(s), signal 41)
 
-Tags: `bot-only, dependency-noise, training`
+Tags: `human-authored, samples`
 
-- [chore(deps): bump actions/setup-node (#194)](https://github.com/microsoft/moaw/commit/ca6ebc1bd88abdb23c03b08121f8c0b12e394ec2) - `2026-11-28T08:04:01Z` - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump actions/setup-node from 7.0.0 to 7.1.0 in the github-actions group across 1 directory](https://github.com/microsoft/moaw/pull/194)
+- [Merge pull request #65 from Azure-Samples/remove-github-corp](https://github.com/Azure-Samples/sovereign-chat-experience-starter/commit/f76b05213b40fdc8c34fe8157b5c449a838d706b) - `2026-11-29T08:57:24Z` - Yuval-Toledano (@Yuval-Toledano) - PR: [Remove GitHub Azure deployment and retain non-deployment template validation](https://github.com/Azure-Samples/sovereign-chat-experience-starter/pull/65)
 
-### Azure-Samples/openai-secure-ui-js (1 commit(s), signal 16)
+### microsoft/amplifier-module-provider-gemini (1 commit(s), signal 41)
 
-Tags: `bot-only, dependency-noise, product:Azure AI, samples, watchlist`
+Tags: `docs, human-authored`
 
-- [build(deps): bump github/codeql-action/upload-sarif (#24)](https://github.com/Azure-Samples/openai-secure-ui-js/commit/9c32196bb08a5e2f632648d94fc0ca85d71725d0) - `2026-11-28T08:03:15Z` - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump github/codeql-action/upload-sarif from 4.39.3 to 4.39.4 in the github-actions group](https://github.com/Azure-Samples/openai-secure-ui-js/pull/24)
-
-### dotnet/roslyn (1 commit(s), signal 16)
-
-Tags: `bot-only, dependency-noise, docs, product:Azure SDK, watchlist`
-
-- [[main] Update dependencies from dotnet/arcade (#86647)](https://github.com/dotnet/roslyn/commit/e164690274becbc5c503382ad1897efc21012bf2) - `2026-11-28T03:32:35Z` - dotnet-maestro[bot] (@dotnet-maestro[bot]) - PR: [[main] Update dependencies from dotnet/arcade](https://github.com/dotnet/roslyn/pull/86647)
-
-### Azure/AI-Landing-Zones (1 commit(s), signal 26)
-
-Tags: `bot-only, docs, watchlist`
-
-- [docs: refresh validated planner prices](https://github.com/Azure/AI-Landing-Zones/commit/00270d67480f2f340700761179e698f424ecd654) - `2026-11-28T00:33:16Z` - github-actions[bot] (@github-actions[bot])
-
-### MicrosoftDocs/azure-docs-sdk-cpp (1 commit(s), signal 76)
-
-Tags: `docs, human-authored, product:Azure SDK, watchlist`
-
-- [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/17cd1a03361e9d815e0713778df1489ac1b27254) - `2026-11-27T23:18:15Z` - azure-sdk (@azure-sdk)
-
-### MicrosoftDocs/azure-docs-sdk-python (1 commit(s), signal 76)
-
-Tags: `docs, human-authored, product:Azure SDK, watchlist`
-
-- [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/69bb3407ec97cde2767fe15abe4e839598b6c60b) - `2026-11-27T23:05:04Z` - azure-sdk (@azure-sdk)
-
-### MicrosoftDocs/azure-docs-sdk-node (1 commit(s), signal 76)
-
-Tags: `docs, human-authored, product:Azure SDK, watchlist`
-
-- [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/8ccc4c2f0c3b3dd556bbedd994d2e845d7870de6) - `2026-11-27T23:03:21Z` - azure-sdk (@azure-sdk)
+- [fix: share Gemini status errors before the first stream chunk (#68)](https://github.com/microsoft/amplifier-module-provider-gemini/commit/1dba4d5ece90e18fa34f6da38dcb8e9c21642701) - `2026-11-29T04:01:14Z` - Brian Krabach (@bkrabach) - PR: [fix: share Gemini status errors before the first stream chunk](https://github.com/microsoft/amplifier-module-provider-gemini/pull/68)
 
 </details>

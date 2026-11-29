@@ -1,0 +1,3177 @@
+{
+  "activities": [
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 52,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T18:08:30Z",
+          "headline": "Merge pull request #323336 from MicrosoftDocs/main",
+          "oid": "ab2d431e7f4604b76c9900a651365b3e2d23d2c9",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/ab2d431e7f4604b76c9900a651365b3e2d23d2c9"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:58:06Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-automation | pr\u2026",
+          "oid": "03f1969cd88637713f3da95f67e3fc44a75a3fdd",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:57:49Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-communication-s\u2026",
+          "oid": "c68d9c5e292857c0f4cf21a0b3079966fecb80e5",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:57:22Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-app-service | b\u2026",
+          "oid": "3d0f3ec4bff5137eb5e96d85658a40a22a6bd253",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:56:57Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-app-service | d\u2026",
+          "oid": "cf749ebf0a2f3e272432365c28c4b49e78268723",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/cf749ebf0a2f3e272432365c28c4b49e78268723"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-11-29T18:08:30Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 100,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:api;org:dotnet;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 34,
+      "commits": [
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T09:15:04Z",
+          "headline": "Fix documentation errors in Android.Hardware.Input (R140, pass 3) (#2\u2026",
+          "oid": "b545dfaafbfb00247dadc9a3b9895f58611ada33",
+          "pr_number": 2019,
+          "pr_title": "Fix documentation errors in Android.Hardware.Input (R140, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2019",
+          "url": "https://github.com/dotnet/android-api-docs/commit/b545dfaafbfb00247dadc9a3b9895f58611ada33"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T09:03:01Z",
+          "headline": "Fix documentation errors in Android.App (R143, pass 3) (#2022)",
+          "oid": "6a0cb7c639d49cf1d867a0b0113af0b93a80302a",
+          "pr_number": 2022,
+          "pr_title": "Fix documentation errors in Android.App (R143, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2022",
+          "url": "https://github.com/dotnet/android-api-docs/commit/6a0cb7c639d49cf1d867a0b0113af0b93a80302a"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T07:50:37Z",
+          "headline": "Fix database documentation errors (R151, pass 3) (#2032)",
+          "oid": "47248356e1c32713e85300a31a5153e2819ee4b4",
+          "pr_number": 2032,
+          "pr_title": "Fix database documentation errors (R151, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2032",
+          "url": "https://github.com/dotnet/android-api-docs/commit/47248356e1c32713e85300a31a5153e2819ee4b4"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T07:12:01Z",
+          "headline": "Fix Android animation documentation errors (R155, pass 3) (#2034)",
+          "oid": "5b811ccae48d090bf5be77a45394da7f47e3f89d",
+          "pr_number": 2034,
+          "pr_title": "Fix Android animation documentation errors (R155, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2034",
+          "url": "https://github.com/dotnet/android-api-docs/commit/5b811ccae48d090bf5be77a45394da7f47e3f89d"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T06:55:19Z",
+          "headline": "Fix Android.Net documentation errors (#2031)",
+          "oid": "dd546b52b1a4cd9a9ca1a75d7fae25492fe78e99",
+          "pr_number": 2031,
+          "pr_title": "Fix Android.Net documentation errors (R152, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2031",
+          "url": "https://github.com/dotnet/android-api-docs/commit/dd546b52b1a4cd9a9ca1a75d7fae25492fe78e99"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/android-api-docs",
+      "name": "android-api-docs",
+      "newest_commit_date": "2026-11-29T09:15:04Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 65,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 8,
+      "commits": [
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-11-29T21:14:05Z",
+          "headline": "JIT: skip Runtime_134489 under GC stress (#138480)",
+          "oid": "fefcf877f911756c543ae21933166f77605a8ee0",
+          "pr_number": 138480,
+          "pr_title": "JIT: skip Runtime_134489 under GC stress",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138480",
+          "url": "https://github.com/dotnet/runtime/commit/fefcf877f911756c543ae21933166f77605a8ee0"
+        },
+        {
+          "author": "Aaron Franke (@aaronfranke)",
+          "committed_date": "2026-11-29T19:16:23Z",
+          "headline": "Fix PersistedAssemblyBuilder parameter sequence index off-by-one erro\u2026",
+          "oid": "99df29d5792220ae764302972bb629b0c90ab103",
+          "pr_number": 138468,
+          "pr_title": "Fix PersistedAssemblyBuilder parameter sequence index off-by-one error",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138468",
+          "url": "https://github.com/dotnet/runtime/commit/99df29d5792220ae764302972bb629b0c90ab103"
+        },
+        {
+          "author": "Jan Kotas (@jkotas)",
+          "committed_date": "2026-11-29T15:27:46Z",
+          "headline": "Fix GC hole in InlineArray struct layout (#137932)",
+          "oid": "7cce16d432232793ffd27e7af45c902c4314d304",
+          "pr_number": 137932,
+          "pr_title": "Fix GC hole in InlineArray struct layout",
+          "pr_url": "https://github.com/dotnet/runtime/pull/137932",
+          "url": "https://github.com/dotnet/runtime/commit/7cce16d432232793ffd27e7af45c902c4314d304"
+        },
+        {
+          "author": "Stephen Toub (@stephentoub)",
+          "committed_date": "2026-11-29T05:34:51Z",
+          "headline": "Avoid scratch allocation in UniqueId.TryGetGuid (#136799)",
+          "oid": "d10013e11b367525207306047845ef453ad4137e",
+          "pr_number": 136799,
+          "pr_title": "Avoid scratch allocation in UniqueId.TryGetGuid",
+          "pr_url": "https://github.com/dotnet/runtime/pull/136799",
+          "url": "https://github.com/dotnet/runtime/commit/d10013e11b367525207306047845ef453ad4137e"
+        },
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-11-29T02:33:04Z",
+          "headline": "JIT: don't clone outside the alloc region in CEA cloning (#138459)",
+          "oid": "50a63f584443b67a42e668c3af162078e1af0afb",
+          "pr_number": 138459,
+          "pr_title": "JIT: don't clone outside the alloc region in CEA cloning",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138459",
+          "url": "https://github.com/dotnet/runtime/commit/50a63f584443b67a42e668c3af162078e1af0afb"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-11-29T21:14:05Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 48,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "admin",
+      "category": "docs",
+      "classification_confidence": "0.93",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;keyword:platform;keyword:powershell;keyword:powershell",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-29T19:05:24Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
+          "oid": "7ab60e3ccadee13921dac23f9c5d19639dc7f067",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T19:04:02Z",
+          "headline": "Merge pull request #12277 from MicrosoftDocs/main",
+          "oid": "6a004552a8d86f6cc9ca7c9147f63d2e299e2aa4",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/6a004552a8d86f6cc9ca7c9147f63d2e299e2aa4"
+        },
+        {
+          "author": "Paul Liew (@paulliew)",
+          "committed_date": "2026-11-29T15:44:51Z",
+          "headline": "Update agent users section in create-users.md  (#12193)",
+          "oid": "df74c64678d2b738c8b5ba6c9f6bc331d7f41992",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992"
+        },
+        {
+          "author": "Paul Liew (@paulliew)",
+          "committed_date": "2026-11-29T15:38:38Z",
+          "headline": "Update title of Entra agent users article (#12192)",
+          "oid": "baf07f51fdd4eb85fa8d222893c1dfea61827cfa",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/power-platform",
+      "name": "power-platform",
+      "newest_commit_date": "2026-11-29T19:05:24Z",
+      "org": "MicrosoftDocs",
+      "product_area": "PowerShell",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 3,
+        "score": 79,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "product:PowerShell",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "entra",
+            "powershell"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure AI",
+            "PowerShell"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T12:09:00Z",
+          "headline": "Merge pull request #3552 from MicrosoftDocs/main639315509197105995syn\u2026",
+          "oid": "2acce13d8603b592f202d3964db2595b817c3f01",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/2acce13d8603b592f202d3964db2595b817c3f01"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-29T12:08:35Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "22a0fc9df7f905519425eae3e716cbcdb2e89227",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/22a0fc9df7f905519425eae3e716cbcdb2e89227"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T12:05:30Z",
+          "headline": "Merge pull request #17589 from MicrosoftDocs/main",
+          "oid": "ab17682c07886f5624642969e81a6b3aa73e5dbc",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/ab17682c07886f5624642969e81a6b3aa73e5dbc"
+        },
+        {
+          "author": "deepthydileep (@deepthy-dileep)",
+          "committed_date": "2026-11-29T08:42:13Z",
+          "headline": "Feature/one lake writeback (#17559)",
+          "oid": "dc87695ac27d1f8ad286260fed88dff30b0c4118",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/dc87695ac27d1f8ad286260fed88dff30b0c4118"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-11-29T12:09:00Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 2,
+        "score": 79,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-29T02:06:06Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/SupportA\u2026",
+          "oid": "47763a4f0bf7d48f55d88f2da4dfcce836e86325",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/47763a4f0bf7d48f55d88f2da4dfcce836e86325"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T02:04:41Z",
+          "headline": "Merge pull request #12981 from MicrosoftDocs/main",
+          "oid": "8af606275275586699afada9bb7de015e48ee55e",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/8af606275275586699afada9bb7de015e48ee55e"
+        },
+        {
+          "author": "Shane Ferrell (@Shanefe)",
+          "committed_date": "2026-11-29T00:37:30Z",
+          "headline": "Add Sharing index and update calendar TOC (#12711)",
+          "oid": "e5e3acf49fa7cf15f2e268022ba8ecf7d773e824",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824"
+        },
+        {
+          "author": "Shane Ferrell (@Shanefe)",
+          "committed_date": "2026-11-29T00:15:24Z",
+          "headline": "Publish Sharing API and known-issue articles (#12710)",
+          "oid": "d1aa8368716b538f619d1868ad905795c7982ca1",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/d1aa8368716b538f619d1868ad905795c7982ca1"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/SupportArticles-docs",
+      "name": "SupportArticles-docs",
+      "newest_commit_date": "2026-11-29T02:06:06Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 3,
+        "score": 79,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T10:13:12Z",
+          "headline": "fix: frame automatic goal feedback as controller context (#85)",
+          "oid": "02134a12b3c1de941ef06b5ddf33611739249f2c",
+          "pr_number": 85,
+          "pr_title": "Frame goal continuation feedback as saved-task context",
+          "pr_url": "https://github.com/microsoft/amplifier-module-loop-streaming/pull/85",
+          "url": "https://github.com/microsoft/amplifier-module-loop-streaming/commit/02134a12b3c1de941ef06b5ddf33611739249f2c"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T04:38:40Z",
+          "headline": "Compact active-goal context during direct tool work (#84)",
+          "oid": "a39d40e2c74045b5d4b91d4ebc7837472e93b8da",
+          "pr_number": 84,
+          "pr_title": "Compact active-goal context during direct tool work",
+          "pr_url": "https://github.com/microsoft/amplifier-module-loop-streaming/pull/84",
+          "url": "https://github.com/microsoft/amplifier-module-loop-streaming/commit/a39d40e2c74045b5d4b91d4ebc7837472e93b8da"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T23:50:02Z",
+          "headline": "Offer measured context maintenance during genuine tool waits (#83)",
+          "oid": "1e19a287b29d26263d2fbc395bd2087fc7b6f1a7",
+          "pr_number": 83,
+          "pr_title": "Offer measured context maintenance during genuine tool waits",
+          "pr_url": "https://github.com/microsoft/amplifier-module-loop-streaming/pull/83",
+          "url": "https://github.com/microsoft/amplifier-module-loop-streaming/commit/1e19a287b29d26263d2fbc395bd2087fc7b6f1a7"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-loop-streaming",
+      "name": "amplifier-module-loop-streaming",
+      "newest_commit_date": "2026-11-29T10:13:12Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 43,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-11-29T20:23:42Z",
+          "headline": "Document Agent Landing Zone engineering workflow",
+          "oid": "65857b7aad0f814f4e4ec819e3c2f1cd76e7d949",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-11-29T00:28:36Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "d43692dff306319933e232bbbba3864a220e7c15",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/d43692dff306319933e232bbbba3864a220e7c15"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-11-29T20:23:42Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftLearning;keyword:training;name:mslearn;category:training;fallback:Unknown;org:MicrosoftLearning",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-11-29T17:19:05Z",
+          "headline": "Merge pull request #58 from MicrosoftLearning/pdt-sre-labext",
+          "oid": "bc77923d40b0463c44c1e28fba4b61f8f3968ddc",
+          "pr_number": 58,
+          "pr_title": "extend azure sre lab with new code access and incident features",
+          "pr_url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/bc77923d40b0463c44c1e28fba4b61f8f3968ddc"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-11-29T17:17:15Z",
+          "headline": "extend azure sre lab with new code access and incident features",
+          "oid": "d01667d24f40c27deaa0eddd9e224880eb0e3d7a",
+          "pr_number": 58,
+          "pr_title": "extend azure sre lab with new code access and incident features",
+          "pr_url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/d01667d24f40c27deaa0eddd9e224880eb0e3d7a"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftLearning/mslearn-devops",
+      "name": "mslearn-devops",
+      "newest_commit_date": "2026-11-29T17:19:05Z",
+      "org": "MicrosoftLearning",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "training",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "human-authored",
+          "training",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftLearning"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Yael Schuster-Davidi (@YaelSchuster)",
+          "committed_date": "2026-11-29T14:34:16Z",
+          "headline": "Merge pull request #263 from barmichal/add-app-eventhouse-connector-f\u2026",
+          "oid": "9490f35490185d22116b990018f8e8fd0e4d5d74",
+          "pr_number": 263,
+          "pr_title": "Add App-Eventhouse Connector folder under features-samples",
+          "pr_url": "https://github.com/microsoft/fabric-samples/pull/263",
+          "url": "https://github.com/microsoft/fabric-samples/commit/9490f35490185d22116b990018f8e8fd0e4d5d74"
+        },
+        {
+          "author": "Michal Bar",
+          "committed_date": "2026-11-29T14:08:40Z",
+          "headline": "Add App-Eventhouse Connector sample folder",
+          "oid": "c03f85daf96ac489d0d34b9f579ab308f68fbf49",
+          "pr_number": 263,
+          "pr_title": "Add App-Eventhouse Connector folder under features-samples",
+          "pr_url": "https://github.com/microsoft/fabric-samples/pull/263",
+          "url": "https://github.com/microsoft/fabric-samples/commit/c03f85daf96ac489d0d34b9f579ab308f68fbf49"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/fabric-samples",
+      "name": "fabric-samples",
+      "newest_commit_date": "2026-11-29T14:34:16Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Ahmed Mohamed (@AhmedMohamedGaber)",
+          "committed_date": "2026-11-29T12:46:09Z",
+          "headline": "Note Xcode 27 requires Visual Studio 2026 18.11+ for the remote iOS s\u2026",
+          "oid": "0b2073b788a9489f5526d97d8a4f3bedc932f90d",
+          "pr_number": 3619,
+          "pr_title": "Note Xcode 27 requires Visual Studio 2026 18.11+ for the remote iOS simulator",
+          "pr_url": "https://github.com/dotnet/docs-maui/pull/3619",
+          "url": "https://github.com/dotnet/docs-maui/commit/0b2073b788a9489f5526d97d8a4f3bedc932f90d"
+        },
+        {
+          "author": "Ahmed Mohamed (@AhmedMohamedGaber)",
+          "committed_date": "2026-11-29T12:44:04Z",
+          "headline": "Reference Visual Studio 2026 in the installation guide (#3647)",
+          "oid": "3409dc7ec0ef3764babdf530348b03bdbbf320e1",
+          "pr_number": 3647,
+          "pr_title": "Reference Visual Studio 2026 in the installation guide",
+          "pr_url": "https://github.com/dotnet/docs-maui/pull/3647",
+          "url": "https://github.com/dotnet/docs-maui/commit/3409dc7ec0ef3764babdf530348b03bdbbf320e1"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/docs-maui",
+      "name": "docs-maui",
+      "newest_commit_date": "2026-11-29T12:46:09Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T10:13:26Z",
+          "headline": "Capture failed maintenance token-count evidence privately (#155)",
+          "oid": "da3497908b220548550e8006696c3b64506b2977",
+          "pr_number": 155,
+          "pr_title": "Capture failed maintenance token-count evidence privately",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-anthropic/pull/155",
+          "url": "https://github.com/microsoft/amplifier-module-provider-anthropic/commit/da3497908b220548550e8006696c3b64506b2977"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T21:14:37Z",
+          "headline": "fix: classify pre-response connection failures as NetworkError (#154)",
+          "oid": "72a418cc09d0dfed1ca5318ae2aac5d556978844",
+          "pr_number": 154,
+          "pr_title": "fix: classify pre-response connection failures as NetworkError",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-anthropic/pull/154",
+          "url": "https://github.com/microsoft/amplifier-module-provider-anthropic/commit/72a418cc09d0dfed1ca5318ae2aac5d556978844"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-provider-anthropic",
+      "name": "amplifier-module-provider-anthropic",
+      "newest_commit_date": "2026-11-29T10:13:26Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T00:33:42Z",
+          "headline": "Let the host recover count connection failures before generation (#166)",
+          "oid": "59ac059279788569160b6ef0972e54cd385c0b4a",
+          "pr_number": 166,
+          "pr_title": "Let the host recover count connection failures before generation",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/166",
+          "url": "https://github.com/microsoft/amplifier-module-provider-openai/commit/59ac059279788569160b6ef0972e54cd385c0b4a"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T21:13:45Z",
+          "headline": "fix: classify pre-response connection failures as NetworkError (#165)",
+          "oid": "74052e82c7b4eef3d70b1d4405bb93b14afa9156",
+          "pr_number": 165,
+          "pr_title": "fix: classify pre-response connection failures as NetworkError",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/165",
+          "url": "https://github.com/microsoft/amplifier-module-provider-openai/commit/74052e82c7b4eef3d70b1d4405bb93b14afa9156"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-provider-openai",
+      "name": "amplifier-module-provider-openai",
+      "newest_commit_date": "2026-11-29T00:33:42Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "openai"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;keyword:terraform;fallback:Unknown;keyword:quickstart",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Or Bauberg (@OrBaubergMicrosoft)",
+          "committed_date": "2026-11-29T12:58:51Z",
+          "headline": "ci: switch semantic PR workflow to pull_request (#290)",
+          "oid": "b526398fc5d83b1c77d79e3e4501e766c9f77bdd",
+          "pr_number": 290,
+          "pr_title": "ci: switch semantic PR workflow to pull_request",
+          "pr_url": "https://github.com/microsoft/fabric-terraform-quickstart/pull/290",
+          "url": "https://github.com/microsoft/fabric-terraform-quickstart/commit/b526398fc5d83b1c77d79e3e4501e766c9f77bdd"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/fabric-terraform-quickstart",
+      "name": "fabric-terraform-quickstart",
+      "newest_commit_date": "2026-11-29T12:58:51Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Yuval-Toledano (@Yuval-Toledano)",
+          "committed_date": "2026-11-29T08:57:24Z",
+          "headline": "Merge pull request #65 from Azure-Samples/remove-github-corp",
+          "oid": "f76b05213b40fdc8c34fe8157b5c449a838d706b",
+          "pr_number": 65,
+          "pr_title": "Remove GitHub Azure deployment and retain non-deployment template validation",
+          "pr_url": "https://github.com/Azure-Samples/sovereign-chat-experience-starter/pull/65",
+          "url": "https://github.com/Azure-Samples/sovereign-chat-experience-starter/commit/f76b05213b40fdc8c34fe8157b5c449a838d706b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/sovereign-chat-experience-starter",
+      "name": "sovereign-chat-experience-starter",
+      "newest_commit_date": "2026-11-29T08:57:24Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T04:01:14Z",
+          "headline": "fix: share Gemini status errors before the first stream chunk (#68)",
+          "oid": "1dba4d5ece90e18fa34f6da38dcb8e9c21642701",
+          "pr_number": 68,
+          "pr_title": "fix: share Gemini status errors before the first stream chunk",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-gemini/pull/68",
+          "url": "https://github.com/microsoft/amplifier-module-provider-gemini/commit/1dba4d5ece90e18fa34f6da38dcb8e9c21642701"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-provider-gemini",
+      "name": "amplifier-module-provider-gemini",
+      "newest_commit_date": "2026-11-29T04:01:14Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    }
+  ],
+  "artifact_type": "tracker-report",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 45,
+    "dated_path": "reports/2026-11-29.events.ndjson",
+    "event_count": 45,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 0,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "events_calibration": {},
+  "events_prefilter": {
+    "enabled": false,
+    "mode": "off"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "generated_at": "2026-11-29T21:22:39.871846Z",
+  "graphql": {
+    "batch_size": 35,
+    "candidate_repos": 40,
+    "count_batches": 2,
+    "detail_batches": 1,
+    "max_commits": 5,
+    "mode": "two-stage",
+    "remaining_at_start": 5000,
+    "repos_counted": 40,
+    "repos_enriched": 16,
+    "repos_with_count": 16,
+    "repos_with_movement": 16,
+    "requested_batch_size": 0,
+    "stage_one_total_commits": 124,
+    "strategy": "balanced"
+  },
+  "lifecycle": {
+    "archived_changed": [],
+    "available": true,
+    "category_changed": [],
+    "completed_at": "2026-11-29T21:22:13.311591Z",
+    "counts": {
+      "archived_changed": 0,
+      "category_changed": 0,
+      "default_branch_changed": 0,
+      "fork_changed": 0,
+      "new_repos": 1,
+      "removed_repos": 0
+    },
+    "default_branch_changed": [],
+    "fork_changed": [],
+    "mode": "incremental",
+    "new_repos": [
+      {
+        "archived": false,
+        "category": "other",
+        "created_at": "2026-09-22T11:07:26Z",
+        "default_branch": "main",
+        "fork": false,
+        "full_name": "microsoft/CogACT2",
+        "html_url": "https://github.com/microsoft/CogACT2",
+        "name": "CogACT2",
+        "org": "microsoft",
+        "pushed_at": "2026-11-29T17:22:11Z"
+      }
+    ],
+    "orgs_completed": [
+      "Azure",
+      "Azure-Samples",
+      "MicrosoftDocs",
+      "MicrosoftLearning",
+      "OfficeDev",
+      "PowerShell",
+      "SharePoint",
+      "aspnet",
+      "dotnet",
+      "microsoft",
+      "microsoftgraph"
+    ],
+    "removed_repos": []
+  },
+  "noise_summary": {
+    "actor_types": {
+      "automation": 6,
+      "human": 2
+    },
+    "change_types": {
+      "ci_infra": 2,
+      "docs_update": 6
+    },
+    "event_count": 8,
+    "top_repos": [
+      {
+        "event_count": 2,
+        "repo": "Azure/AI-Landing-Zones"
+      },
+      {
+        "event_count": 2,
+        "repo": "MicrosoftDocs/fabric-docs"
+      },
+      {
+        "event_count": 1,
+        "repo": "MicrosoftDocs/power-platform"
+      },
+      {
+        "event_count": 1,
+        "repo": "MicrosoftDocs/azure-docs"
+      },
+      {
+        "event_count": 1,
+        "repo": "microsoft/fabric-terraform-quickstart"
+      }
+    ]
+  },
+  "notable_changes": [
+    {
+      "actor_type": "human",
+      "author": "Peter De Tender (@petender)",
+      "category": "training",
+      "change_type": "feature",
+      "commit_url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/bc77923d40b0463c44c1e28fba4b61f8f3968ddc",
+      "committed_at": "2026-11-29T17:19:05Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftLearning/mslearn-devops:bc77923d40b0463c44c1e28fba4b61f8f3968ddc",
+      "headline": "Merge pull request #58 from MicrosoftLearning/pdt-sre-labext",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 58,
+      "pr_title": "extend azure sre lab with new code access and incident features",
+      "pr_url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58",
+      "product_area": "Unknown",
+      "repo": "MicrosoftLearning/mslearn-devops"
+    },
+    {
+      "actor_type": "human",
+      "author": "deepthydileep (@deepthy-dileep)",
+      "category": "docs",
+      "change_type": "feature",
+      "commit_url": "https://github.com/MicrosoftDocs/fabric-docs/commit/dc87695ac27d1f8ad286260fed88dff30b0c4118",
+      "committed_at": "2026-11-29T08:42:13Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/fabric-docs:dc87695ac27d1f8ad286260fed88dff30b0c4118",
+      "headline": "Feature/one lake writeback (#17559)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 3552,
+      "pr_title": "Repo sync for protected branch",
+      "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/fabric-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Shane Ferrell (@Shanefe)",
+      "category": "docs",
+      "change_type": "feature",
+      "commit_url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824",
+      "committed_at": "2026-11-29T00:37:30Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/SupportArticles-docs:e5e3acf49fa7cf15f2e268022ba8ecf7d773e824",
+      "headline": "Add Sharing index and update calendar TOC (#12711)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/SupportArticles-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Brian Krabach (@bkrabach)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/microsoft/amplifier-module-provider-openai/commit/74052e82c7b4eef3d70b1d4405bb93b14afa9156",
+      "committed_at": "2026-11-28T21:13:45Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/amplifier-module-provider-openai:74052e82c7b4eef3d70b1d4405bb93b14afa9156",
+      "headline": "fix: classify pre-response connection failures as NetworkError (#165)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 165,
+      "pr_title": "fix: classify pre-response connection failures as NetworkError",
+      "pr_url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/165",
+      "product_area": "Unknown",
+      "repo": "microsoft/amplifier-module-provider-openai"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067",
+      "committed_at": "2026-11-29T19:05:24Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/power-platform:7ab60e3ccadee13921dac23f9c5d19639dc7f067",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "PowerShell",
+      "repo": "MicrosoftDocs/power-platform"
+    },
+    {
+      "actor_type": "human",
+      "author": "Dina Berry (MSFT) (@diberry)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd",
+      "committed_at": "2026-11-29T16:58:06Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:03f1969cd88637713f3da95f67e3fc44a75a3fdd",
+      "headline": "Knowledge Partnership - Invalid author change | azure-automation | pr\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Dina Berry (MSFT) (@diberry)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5",
+      "committed_at": "2026-11-29T16:57:49Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:c68d9c5e292857c0f4cf21a0b3079966fecb80e5",
+      "headline": "Knowledge Partnership - Invalid author change | azure-communication-s\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Dina Berry (MSFT) (@diberry)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253",
+      "committed_at": "2026-11-29T16:57:22Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:3d0f3ec4bff5137eb5e96d85658a40a22a6bd253",
+      "headline": "Knowledge Partnership - Invalid author change | azure-app-service | b\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Dina Berry (MSFT) (@diberry)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/cf749ebf0a2f3e272432365c28c4b49e78268723",
+      "committed_at": "2026-11-29T16:56:57Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:cf749ebf0a2f3e272432365c28c4b49e78268723",
+      "headline": "Knowledge Partnership - Invalid author change | azure-app-service | d\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paul Liew (@paulliew)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992",
+      "committed_at": "2026-11-29T15:44:51Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/power-platform:df74c64678d2b738c8b5ba6c9f6bc331d7f41992",
+      "headline": "Update agent users section in create-users.md  (#12193)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "PowerShell",
+      "repo": "MicrosoftDocs/power-platform"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paul Liew (@paulliew)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa",
+      "committed_at": "2026-11-29T15:38:38Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/power-platform:baf07f51fdd4eb85fa8d222893c1dfea61827cfa",
+      "headline": "Update title of Entra agent users article (#12192)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "PowerShell",
+      "repo": "MicrosoftDocs/power-platform"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/47763a4f0bf7d48f55d88f2da4dfcce836e86325",
+      "committed_at": "2026-11-29T02:06:06Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/SupportArticles-docs:47763a4f0bf7d48f55d88f2da4dfcce836e86325",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/SupportA\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/SupportArticles-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Brian Krabach (@bkrabach)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/microsoft/amplifier-module-provider-openai/commit/59ac059279788569160b6ef0972e54cd385c0b4a",
+      "committed_at": "2026-11-29T00:33:42Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/amplifier-module-provider-openai:59ac059279788569160b6ef0972e54cd385c0b4a",
+      "headline": "Let the host recover count connection failures before generation (#166)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 166,
+      "pr_title": "Let the host recover count connection failures before generation",
+      "pr_url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/166",
+      "product_area": "Unknown",
+      "repo": "microsoft/amplifier-module-provider-openai"
+    },
+    {
+      "actor_type": "human",
+      "author": "Shane Ferrell (@Shanefe)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/d1aa8368716b538f619d1868ad905795c7982ca1",
+      "committed_at": "2026-11-29T00:15:24Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/SupportArticles-docs:d1aa8368716b538f619d1868ad905795c7982ca1",
+      "headline": "Publish Sharing API and known-issue articles (#12710)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/SupportArticles-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paulo Lacerda (@placerda)",
+      "category": "docs",
+      "change_type": "ci_infra",
+      "commit_url": "https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949",
+      "committed_at": "2026-11-29T20:23:42Z",
+      "customer_visible": "false",
+      "event_id": "github_commit:Azure/AI-Landing-Zones:65857b7aad0f814f4e4ec819e3c2f1cd76e7d949",
+      "headline": "Document Agent Landing Zone engineering workflow",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "human_authored",
+        "automation_or_bot"
+      ],
+      "notability_score": 80,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "Azure/AI-Landing-Zones"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/b545dfaafbfb00247dadc9a3b9895f58611ada33",
+      "committed_at": "2026-11-29T09:15:04Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:b545dfaafbfb00247dadc9a3b9895f58611ada33",
+      "headline": "Fix documentation errors in Android.Hardware.Input (R140, pass 3) (#2\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2019,
+      "pr_title": "Fix documentation errors in Android.Hardware.Input (R140, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2019",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/6a0cb7c639d49cf1d867a0b0113af0b93a80302a",
+      "committed_at": "2026-11-29T09:03:01Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:6a0cb7c639d49cf1d867a0b0113af0b93a80302a",
+      "headline": "Fix documentation errors in Android.App (R143, pass 3) (#2022)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2022,
+      "pr_title": "Fix documentation errors in Android.App (R143, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2022",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/47248356e1c32713e85300a31a5153e2819ee4b4",
+      "committed_at": "2026-11-29T07:50:37Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:47248356e1c32713e85300a31a5153e2819ee4b4",
+      "headline": "Fix database documentation errors (R151, pass 3) (#2032)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2032,
+      "pr_title": "Fix database documentation errors (R151, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2032",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/5b811ccae48d090bf5be77a45394da7f47e3f89d",
+      "committed_at": "2026-11-29T07:12:01Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:5b811ccae48d090bf5be77a45394da7f47e3f89d",
+      "headline": "Fix Android animation documentation errors (R155, pass 3) (#2034)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 75,
+      "pr_number": 2034,
+      "pr_title": "Fix Android animation documentation errors (R155, pass 3)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2034",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    },
+    {
+      "actor_type": "automation",
+      "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/power-platform/commit/6a004552a8d86f6cc9ca7c9147f63d2e299e2aa4",
+      "committed_at": "2026-11-29T19:04:02Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/power-platform:6a004552a8d86f6cc9ca7c9147f63d2e299e2aa4",
+      "headline": "Merge pull request #12277 from MicrosoftDocs/main",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "PowerShell",
+      "repo": "MicrosoftDocs/power-platform"
+    },
+    {
+      "actor_type": "automation",
+      "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/8af606275275586699afada9bb7de015e48ee55e",
+      "committed_at": "2026-11-29T02:04:41Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/SupportArticles-docs:8af606275275586699afada9bb7de015e48ee55e",
+      "headline": "Merge pull request #12981 from MicrosoftDocs/main",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/SupportArticles-docs"
+    },
+    {
+      "actor_type": "automation",
+      "author": "github-actions[bot] (@github-actions[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/Azure/AI-Landing-Zones/commit/d43692dff306319933e232bbbba3864a220e7c15",
+      "committed_at": "2026-11-29T00:28:36Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure/AI-Landing-Zones:d43692dff306319933e232bbbba3864a220e7c15",
+      "headline": "docs: refresh validated planner prices",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "Azure/AI-Landing-Zones"
+    },
+    {
+      "actor_type": "human",
+      "author": "Aaron Franke (@aaronfranke)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/runtime/commit/99df29d5792220ae764302972bb629b0c90ab103",
+      "committed_at": "2026-11-29T19:16:23Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:99df29d5792220ae764302972bb629b0c90ab103",
+      "headline": "Fix PersistedAssemblyBuilder parameter sequence index off-by-one erro\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 58,
+      "pr_number": 138468,
+      "pr_title": "Fix PersistedAssemblyBuilder parameter sequence index off-by-one error",
+      "pr_url": "https://github.com/dotnet/runtime/pull/138468",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jan Kotas (@jkotas)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/runtime/commit/7cce16d432232793ffd27e7af45c902c4314d304",
+      "committed_at": "2026-11-29T15:27:46Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:7cce16d432232793ffd27e7af45c902c4314d304",
+      "headline": "Fix GC hole in InlineArray struct layout (#137932)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 58,
+      "pr_number": 137932,
+      "pr_title": "Fix GC hole in InlineArray struct layout",
+      "pr_url": "https://github.com/dotnet/runtime/pull/137932",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Andy Ayers (@AndyAyersMS)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/dotnet/runtime/commit/fefcf877f911756c543ae21933166f77605a8ee0",
+      "committed_at": "2026-11-29T21:14:05Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:fefcf877f911756c543ae21933166f77605a8ee0",
+      "headline": "JIT: skip Runtime_134489 under GC stress (#138480)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 58,
+      "pr_number": 138480,
+      "pr_title": "JIT: skip Runtime_134489 under GC stress",
+      "pr_url": "https://github.com/dotnet/runtime/pull/138480",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    }
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 21,
+      "noisy_event_count": 4,
+      "notable_event_count": 12,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 9,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-11-29T17:19:05Z",
+          "headline": "extend azure sre lab with new code access and incident features",
+          "notability_score": 90,
+          "repo": "MicrosoftLearning/mslearn-devops",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-11-29T08:42:13Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/fabric-docs",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-11-29T00:37:30Z",
+          "headline": "Add Sharing index and update calendar TOC (#12711)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/SupportArticles-docs",
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 4,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 4,
+          "repo": "MicrosoftDocs/SupportArticles-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoft/amplifier-module-loop-streaming"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftLearning/mslearn-devops"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/fabric-samples"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 3,
+      "notable_event_count": 7,
+      "product_area": "Azure",
+      "release_count": 0,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T16:58:06Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-automation | pr\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T16:57:49Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-communication-s\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T16:57:22Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-app-service | b\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "Azure/AI-Landing-Zones"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure-Samples/sovereign-chat-experience-starter"
+        }
+      ]
+    },
+    {
+      "event_count": 12,
+      "noisy_event_count": 0,
+      "notable_event_count": 5,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-11-29T09:15:04Z",
+          "headline": "Fix documentation errors in Android.Hardware.Input (R140, pass 3)",
+          "notability_score": 75,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2019"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-11-29T09:03:01Z",
+          "headline": "Fix documentation errors in Android.App (R143, pass 3)",
+          "notability_score": 75,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2022"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-11-29T07:50:37Z",
+          "headline": "Fix database documentation errors (R151, pass 3)",
+          "notability_score": 75,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2032"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/runtime"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/android-api-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "dotnet/docs-maui"
+        }
+      ]
+    },
+    {
+      "event_count": 4,
+      "noisy_event_count": 1,
+      "notable_event_count": 4,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T19:05:24Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T15:44:51Z",
+          "headline": "Update agent users section in create-users.md  (#12193)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-11-29T15:38:38Z",
+          "headline": "Update title of Entra agent users article (#12192)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 4,
+          "repo": "MicrosoftDocs/power-platform"
+        }
+      ]
+    }
+  ],
+  "recent_repo_creations": [],
+  "releases": {
+    "items": [],
+    "summary": {
+      "candidate_repo_cap": 150,
+      "enabled": true,
+      "error_count": 0,
+      "errors": [],
+      "max_releases_per_repo": 5,
+      "mode": "candidates-and-watched",
+      "repos_checked": 150,
+      "repos_with_releases": 0,
+      "requests_changed": 150,
+      "requests_checked": 150,
+      "requests_not_modified": 0
+    }
+  },
+  "schema_url": "schemas/report.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "e8a5e908d2525dc54fa1c3ac17cd1fb34e63fa68",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "46311721443",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/46311721443"
+  },
+  "summaries": {
+    "by_category": {
+      "docs": 12,
+      "samples": 3,
+      "training": 1
+    },
+    "by_org": {
+      "Azure": 1,
+      "Azure-Samples": 1,
+      "MicrosoftDocs": 4,
+      "MicrosoftLearning": 1,
+      "dotnet": 3,
+      "microsoft": 6
+    },
+    "signals": {
+      "bot_or_dependency_noise": [],
+      "high_signal": [
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 100,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/power-platform",
+          "score": 79,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "product:PowerShell",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "entra",
+              "powershell"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure AI",
+              "PowerShell"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 79,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/SupportArticles-docs",
+          "score": 79,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/amplifier-module-provider-openai",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "openai"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftLearning/mslearn-devops",
+          "score": 77,
+          "tags": [
+            "human-authored",
+            "training",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftLearning"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "dotnet/android-api-docs",
+          "score": 65,
+          "tags": [
+            "docs",
+            "human-authored"
+          ],
+          "watchlist_matches": {}
+        }
+      ],
+      "tag_counts": {
+        "docs": 12,
+        "human-authored": 16,
+        "product:Azure AI": 3,
+        "product:PowerShell": 1,
+        "samples": 3,
+        "training": 1,
+        "watchlist": 7
+      },
+      "watched": [
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 100,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/power-platform",
+          "score": 79,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "product:PowerShell",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "entra",
+              "powershell"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure AI",
+              "PowerShell"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 79,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/SupportArticles-docs",
+          "score": 79,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/amplifier-module-provider-openai",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "openai"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftLearning/mslearn-devops",
+          "score": 77,
+          "tags": [
+            "human-authored",
+            "training",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftLearning"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "MicrosoftLearning/mslearn-devops",
+      "url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58",
+      "why": "Feature or capability signal: extend azure sre lab with new code access and incident features"
+    },
+    {
+      "priority": 2,
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+      "why": "Feature or capability signal: Repo sync for protected branch"
+    },
+    {
+      "priority": 3,
+      "repo": "MicrosoftDocs/SupportArticles-docs",
+      "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824",
+      "why": "Feature or capability signal: Add Sharing index and update calendar TOC (#12711)"
+    },
+    {
+      "priority": 4,
+      "repo": "microsoft/amplifier-module-provider-openai",
+      "url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/165",
+      "why": "Fix signal: fix: classify pre-response connection failures as NetworkError"
+    },
+    {
+      "priority": 5,
+      "repo": "MicrosoftDocs/power-platform",
+      "url": "https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067",
+      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd",
+      "why": "Docs update: Knowledge Partnership - Invalid author change | azure-automation | pr\u2026"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/AI-Landing-Zones",
+      "url": "https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949",
+      "why": "Document Agent Landing Zone engineering workflow"
+    },
+    {
+      "priority": 8,
+      "repo": "dotnet/android-api-docs",
+      "url": "https://github.com/dotnet/android-api-docs/pull/2019",
+      "why": "Fix signal: Fix documentation errors in Android.Hardware.Input (R140, pass 3)"
+    }
+  ],
+  "top_repos": [
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 52,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T18:08:30Z",
+          "headline": "Merge pull request #323336 from MicrosoftDocs/main",
+          "oid": "ab2d431e7f4604b76c9900a651365b3e2d23d2c9",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/ab2d431e7f4604b76c9900a651365b3e2d23d2c9"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:58:06Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-automation | pr\u2026",
+          "oid": "03f1969cd88637713f3da95f67e3fc44a75a3fdd",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/03f1969cd88637713f3da95f67e3fc44a75a3fdd"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:57:49Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-communication-s\u2026",
+          "oid": "c68d9c5e292857c0f4cf21a0b3079966fecb80e5",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/c68d9c5e292857c0f4cf21a0b3079966fecb80e5"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:57:22Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-app-service | b\u2026",
+          "oid": "3d0f3ec4bff5137eb5e96d85658a40a22a6bd253",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3d0f3ec4bff5137eb5e96d85658a40a22a6bd253"
+        },
+        {
+          "author": "Dina Berry (MSFT) (@diberry)",
+          "committed_date": "2026-11-29T16:56:57Z",
+          "headline": "Knowledge Partnership - Invalid author change | azure-app-service | d\u2026",
+          "oid": "cf749ebf0a2f3e272432365c28c4b49e78268723",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/cf749ebf0a2f3e272432365c28c4b49e78268723"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-11-29T18:08:30Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 100,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "admin",
+      "category": "docs",
+      "classification_confidence": "0.93",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;keyword:platform;keyword:powershell;keyword:powershell",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-29T19:05:24Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
+          "oid": "7ab60e3ccadee13921dac23f9c5d19639dc7f067",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/7ab60e3ccadee13921dac23f9c5d19639dc7f067"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T19:04:02Z",
+          "headline": "Merge pull request #12277 from MicrosoftDocs/main",
+          "oid": "6a004552a8d86f6cc9ca7c9147f63d2e299e2aa4",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/6a004552a8d86f6cc9ca7c9147f63d2e299e2aa4"
+        },
+        {
+          "author": "Paul Liew (@paulliew)",
+          "committed_date": "2026-11-29T15:44:51Z",
+          "headline": "Update agent users section in create-users.md  (#12193)",
+          "oid": "df74c64678d2b738c8b5ba6c9f6bc331d7f41992",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/df74c64678d2b738c8b5ba6c9f6bc331d7f41992"
+        },
+        {
+          "author": "Paul Liew (@paulliew)",
+          "committed_date": "2026-11-29T15:38:38Z",
+          "headline": "Update title of Entra agent users article (#12192)",
+          "oid": "baf07f51fdd4eb85fa8d222893c1dfea61827cfa",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/baf07f51fdd4eb85fa8d222893c1dfea61827cfa"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/power-platform",
+      "name": "power-platform",
+      "newest_commit_date": "2026-11-29T19:05:24Z",
+      "org": "MicrosoftDocs",
+      "product_area": "PowerShell",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 3,
+        "score": 79,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "product:PowerShell",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "entra",
+            "powershell"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure AI",
+            "PowerShell"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T12:09:00Z",
+          "headline": "Merge pull request #3552 from MicrosoftDocs/main639315509197105995syn\u2026",
+          "oid": "2acce13d8603b592f202d3964db2595b817c3f01",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/2acce13d8603b592f202d3964db2595b817c3f01"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-29T12:08:35Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "22a0fc9df7f905519425eae3e716cbcdb2e89227",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/22a0fc9df7f905519425eae3e716cbcdb2e89227"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T12:05:30Z",
+          "headline": "Merge pull request #17589 from MicrosoftDocs/main",
+          "oid": "ab17682c07886f5624642969e81a6b3aa73e5dbc",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/ab17682c07886f5624642969e81a6b3aa73e5dbc"
+        },
+        {
+          "author": "deepthydileep (@deepthy-dileep)",
+          "committed_date": "2026-11-29T08:42:13Z",
+          "headline": "Feature/one lake writeback (#17559)",
+          "oid": "dc87695ac27d1f8ad286260fed88dff30b0c4118",
+          "pr_number": 3552,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3552",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/dc87695ac27d1f8ad286260fed88dff30b0c4118"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-11-29T12:09:00Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 2,
+        "score": 79,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-11-29T02:06:06Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/SupportA\u2026",
+          "oid": "47763a4f0bf7d48f55d88f2da4dfcce836e86325",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/47763a4f0bf7d48f55d88f2da4dfcce836e86325"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-11-29T02:04:41Z",
+          "headline": "Merge pull request #12981 from MicrosoftDocs/main",
+          "oid": "8af606275275586699afada9bb7de015e48ee55e",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/8af606275275586699afada9bb7de015e48ee55e"
+        },
+        {
+          "author": "Shane Ferrell (@Shanefe)",
+          "committed_date": "2026-11-29T00:37:30Z",
+          "headline": "Add Sharing index and update calendar TOC (#12711)",
+          "oid": "e5e3acf49fa7cf15f2e268022ba8ecf7d773e824",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e5e3acf49fa7cf15f2e268022ba8ecf7d773e824"
+        },
+        {
+          "author": "Shane Ferrell (@Shanefe)",
+          "committed_date": "2026-11-29T00:15:24Z",
+          "headline": "Publish Sharing API and known-issue articles (#12710)",
+          "oid": "d1aa8368716b538f619d1868ad905795c7982ca1",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/d1aa8368716b538f619d1868ad905795c7982ca1"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/SupportArticles-docs",
+      "name": "SupportArticles-docs",
+      "newest_commit_date": "2026-11-29T02:06:06Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 3,
+        "score": 79,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-11-29T20:23:42Z",
+          "headline": "Document Agent Landing Zone engineering workflow",
+          "oid": "65857b7aad0f814f4e4ec819e3c2f1cd76e7d949",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/65857b7aad0f814f4e4ec819e3c2f1cd76e7d949"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-11-29T00:28:36Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "d43692dff306319933e232bbbba3864a220e7c15",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/d43692dff306319933e232bbbba3864a220e7c15"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-11-29T20:23:42Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftLearning;keyword:training;name:mslearn;category:training;fallback:Unknown;org:MicrosoftLearning",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-11-29T17:19:05Z",
+          "headline": "Merge pull request #58 from MicrosoftLearning/pdt-sre-labext",
+          "oid": "bc77923d40b0463c44c1e28fba4b61f8f3968ddc",
+          "pr_number": 58,
+          "pr_title": "extend azure sre lab with new code access and incident features",
+          "pr_url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/bc77923d40b0463c44c1e28fba4b61f8f3968ddc"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-11-29T17:17:15Z",
+          "headline": "extend azure sre lab with new code access and incident features",
+          "oid": "d01667d24f40c27deaa0eddd9e224880eb0e3d7a",
+          "pr_number": 58,
+          "pr_title": "extend azure sre lab with new code access and incident features",
+          "pr_url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/58",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/d01667d24f40c27deaa0eddd9e224880eb0e3d7a"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftLearning/mslearn-devops",
+      "name": "mslearn-devops",
+      "newest_commit_date": "2026-11-29T17:19:05Z",
+      "org": "MicrosoftLearning",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "training",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "human-authored",
+          "training",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftLearning"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T00:33:42Z",
+          "headline": "Let the host recover count connection failures before generation (#166)",
+          "oid": "59ac059279788569160b6ef0972e54cd385c0b4a",
+          "pr_number": 166,
+          "pr_title": "Let the host recover count connection failures before generation",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/166",
+          "url": "https://github.com/microsoft/amplifier-module-provider-openai/commit/59ac059279788569160b6ef0972e54cd385c0b4a"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T21:13:45Z",
+          "headline": "fix: classify pre-response connection failures as NetworkError (#165)",
+          "oid": "74052e82c7b4eef3d70b1d4405bb93b14afa9156",
+          "pr_number": 165,
+          "pr_title": "fix: classify pre-response connection failures as NetworkError",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-openai/pull/165",
+          "url": "https://github.com/microsoft/amplifier-module-provider-openai/commit/74052e82c7b4eef3d70b1d4405bb93b14afa9156"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-provider-openai",
+      "name": "amplifier-module-provider-openai",
+      "newest_commit_date": "2026-11-29T00:33:42Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "openai"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:api;org:dotnet;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 34,
+      "commits": [
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T09:15:04Z",
+          "headline": "Fix documentation errors in Android.Hardware.Input (R140, pass 3) (#2\u2026",
+          "oid": "b545dfaafbfb00247dadc9a3b9895f58611ada33",
+          "pr_number": 2019,
+          "pr_title": "Fix documentation errors in Android.Hardware.Input (R140, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2019",
+          "url": "https://github.com/dotnet/android-api-docs/commit/b545dfaafbfb00247dadc9a3b9895f58611ada33"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T09:03:01Z",
+          "headline": "Fix documentation errors in Android.App (R143, pass 3) (#2022)",
+          "oid": "6a0cb7c639d49cf1d867a0b0113af0b93a80302a",
+          "pr_number": 2022,
+          "pr_title": "Fix documentation errors in Android.App (R143, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2022",
+          "url": "https://github.com/dotnet/android-api-docs/commit/6a0cb7c639d49cf1d867a0b0113af0b93a80302a"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T07:50:37Z",
+          "headline": "Fix database documentation errors (R151, pass 3) (#2032)",
+          "oid": "47248356e1c32713e85300a31a5153e2819ee4b4",
+          "pr_number": 2032,
+          "pr_title": "Fix database documentation errors (R151, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2032",
+          "url": "https://github.com/dotnet/android-api-docs/commit/47248356e1c32713e85300a31a5153e2819ee4b4"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T07:12:01Z",
+          "headline": "Fix Android animation documentation errors (R155, pass 3) (#2034)",
+          "oid": "5b811ccae48d090bf5be77a45394da7f47e3f89d",
+          "pr_number": 2034,
+          "pr_title": "Fix Android animation documentation errors (R155, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2034",
+          "url": "https://github.com/dotnet/android-api-docs/commit/5b811ccae48d090bf5be77a45394da7f47e3f89d"
+        },
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-11-29T06:55:19Z",
+          "headline": "Fix Android.Net documentation errors (#2031)",
+          "oid": "dd546b52b1a4cd9a9ca1a75d7fae25492fe78e99",
+          "pr_number": 2031,
+          "pr_title": "Fix Android.Net documentation errors (R152, pass 3)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2031",
+          "url": "https://github.com/dotnet/android-api-docs/commit/dd546b52b1a4cd9a9ca1a75d7fae25492fe78e99"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/android-api-docs",
+      "name": "android-api-docs",
+      "newest_commit_date": "2026-11-29T09:15:04Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 65,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 8,
+      "commits": [
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-11-29T21:14:05Z",
+          "headline": "JIT: skip Runtime_134489 under GC stress (#138480)",
+          "oid": "fefcf877f911756c543ae21933166f77605a8ee0",
+          "pr_number": 138480,
+          "pr_title": "JIT: skip Runtime_134489 under GC stress",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138480",
+          "url": "https://github.com/dotnet/runtime/commit/fefcf877f911756c543ae21933166f77605a8ee0"
+        },
+        {
+          "author": "Aaron Franke (@aaronfranke)",
+          "committed_date": "2026-11-29T19:16:23Z",
+          "headline": "Fix PersistedAssemblyBuilder parameter sequence index off-by-one erro\u2026",
+          "oid": "99df29d5792220ae764302972bb629b0c90ab103",
+          "pr_number": 138468,
+          "pr_title": "Fix PersistedAssemblyBuilder parameter sequence index off-by-one error",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138468",
+          "url": "https://github.com/dotnet/runtime/commit/99df29d5792220ae764302972bb629b0c90ab103"
+        },
+        {
+          "author": "Jan Kotas (@jkotas)",
+          "committed_date": "2026-11-29T15:27:46Z",
+          "headline": "Fix GC hole in InlineArray struct layout (#137932)",
+          "oid": "7cce16d432232793ffd27e7af45c902c4314d304",
+          "pr_number": 137932,
+          "pr_title": "Fix GC hole in InlineArray struct layout",
+          "pr_url": "https://github.com/dotnet/runtime/pull/137932",
+          "url": "https://github.com/dotnet/runtime/commit/7cce16d432232793ffd27e7af45c902c4314d304"
+        },
+        {
+          "author": "Stephen Toub (@stephentoub)",
+          "committed_date": "2026-11-29T05:34:51Z",
+          "headline": "Avoid scratch allocation in UniqueId.TryGetGuid (#136799)",
+          "oid": "d10013e11b367525207306047845ef453ad4137e",
+          "pr_number": 136799,
+          "pr_title": "Avoid scratch allocation in UniqueId.TryGetGuid",
+          "pr_url": "https://github.com/dotnet/runtime/pull/136799",
+          "url": "https://github.com/dotnet/runtime/commit/d10013e11b367525207306047845ef453ad4137e"
+        },
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-11-29T02:33:04Z",
+          "headline": "JIT: don't clone outside the alloc region in CEA cloning (#138459)",
+          "oid": "50a63f584443b67a42e668c3af162078e1af0afb",
+          "pr_number": 138459,
+          "pr_title": "JIT: don't clone outside the alloc region in CEA cloning",
+          "pr_url": "https://github.com/dotnet/runtime/pull/138459",
+          "url": "https://github.com/dotnet/runtime/commit/50a63f584443b67a42e668c3af162078e1af0afb"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-11-29T21:14:05Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 48,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T10:13:12Z",
+          "headline": "fix: frame automatic goal feedback as controller context (#85)",
+          "oid": "02134a12b3c1de941ef06b5ddf33611739249f2c",
+          "pr_number": 85,
+          "pr_title": "Frame goal continuation feedback as saved-task context",
+          "pr_url": "https://github.com/microsoft/amplifier-module-loop-streaming/pull/85",
+          "url": "https://github.com/microsoft/amplifier-module-loop-streaming/commit/02134a12b3c1de941ef06b5ddf33611739249f2c"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T04:38:40Z",
+          "headline": "Compact active-goal context during direct tool work (#84)",
+          "oid": "a39d40e2c74045b5d4b91d4ebc7837472e93b8da",
+          "pr_number": 84,
+          "pr_title": "Compact active-goal context during direct tool work",
+          "pr_url": "https://github.com/microsoft/amplifier-module-loop-streaming/pull/84",
+          "url": "https://github.com/microsoft/amplifier-module-loop-streaming/commit/a39d40e2c74045b5d4b91d4ebc7837472e93b8da"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T23:50:02Z",
+          "headline": "Offer measured context maintenance during genuine tool waits (#83)",
+          "oid": "1e19a287b29d26263d2fbc395bd2087fc7b6f1a7",
+          "pr_number": 83,
+          "pr_title": "Offer measured context maintenance during genuine tool waits",
+          "pr_url": "https://github.com/microsoft/amplifier-module-loop-streaming/pull/83",
+          "url": "https://github.com/microsoft/amplifier-module-loop-streaming/commit/1e19a287b29d26263d2fbc395bd2087fc7b6f1a7"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-loop-streaming",
+      "name": "amplifier-module-loop-streaming",
+      "newest_commit_date": "2026-11-29T10:13:12Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 43,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Yael Schuster-Davidi (@YaelSchuster)",
+          "committed_date": "2026-11-29T14:34:16Z",
+          "headline": "Merge pull request #263 from barmichal/add-app-eventhouse-connector-f\u2026",
+          "oid": "9490f35490185d22116b990018f8e8fd0e4d5d74",
+          "pr_number": 263,
+          "pr_title": "Add App-Eventhouse Connector folder under features-samples",
+          "pr_url": "https://github.com/microsoft/fabric-samples/pull/263",
+          "url": "https://github.com/microsoft/fabric-samples/commit/9490f35490185d22116b990018f8e8fd0e4d5d74"
+        },
+        {
+          "author": "Michal Bar",
+          "committed_date": "2026-11-29T14:08:40Z",
+          "headline": "Add App-Eventhouse Connector sample folder",
+          "oid": "c03f85daf96ac489d0d34b9f579ab308f68fbf49",
+          "pr_number": 263,
+          "pr_title": "Add App-Eventhouse Connector folder under features-samples",
+          "pr_url": "https://github.com/microsoft/fabric-samples/pull/263",
+          "url": "https://github.com/microsoft/fabric-samples/commit/c03f85daf96ac489d0d34b9f579ab308f68fbf49"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/fabric-samples",
+      "name": "fabric-samples",
+      "newest_commit_date": "2026-11-29T14:34:16Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Ahmed Mohamed (@AhmedMohamedGaber)",
+          "committed_date": "2026-11-29T12:46:09Z",
+          "headline": "Note Xcode 27 requires Visual Studio 2026 18.11+ for the remote iOS s\u2026",
+          "oid": "0b2073b788a9489f5526d97d8a4f3bedc932f90d",
+          "pr_number": 3619,
+          "pr_title": "Note Xcode 27 requires Visual Studio 2026 18.11+ for the remote iOS simulator",
+          "pr_url": "https://github.com/dotnet/docs-maui/pull/3619",
+          "url": "https://github.com/dotnet/docs-maui/commit/0b2073b788a9489f5526d97d8a4f3bedc932f90d"
+        },
+        {
+          "author": "Ahmed Mohamed (@AhmedMohamedGaber)",
+          "committed_date": "2026-11-29T12:44:04Z",
+          "headline": "Reference Visual Studio 2026 in the installation guide (#3647)",
+          "oid": "3409dc7ec0ef3764babdf530348b03bdbbf320e1",
+          "pr_number": 3647,
+          "pr_title": "Reference Visual Studio 2026 in the installation guide",
+          "pr_url": "https://github.com/dotnet/docs-maui/pull/3647",
+          "url": "https://github.com/dotnet/docs-maui/commit/3409dc7ec0ef3764babdf530348b03bdbbf320e1"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/docs-maui",
+      "name": "docs-maui",
+      "newest_commit_date": "2026-11-29T12:46:09Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T10:13:26Z",
+          "headline": "Capture failed maintenance token-count evidence privately (#155)",
+          "oid": "da3497908b220548550e8006696c3b64506b2977",
+          "pr_number": 155,
+          "pr_title": "Capture failed maintenance token-count evidence privately",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-anthropic/pull/155",
+          "url": "https://github.com/microsoft/amplifier-module-provider-anthropic/commit/da3497908b220548550e8006696c3b64506b2977"
+        },
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-28T21:14:37Z",
+          "headline": "fix: classify pre-response connection failures as NetworkError (#154)",
+          "oid": "72a418cc09d0dfed1ca5318ae2aac5d556978844",
+          "pr_number": 154,
+          "pr_title": "fix: classify pre-response connection failures as NetworkError",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-anthropic/pull/154",
+          "url": "https://github.com/microsoft/amplifier-module-provider-anthropic/commit/72a418cc09d0dfed1ca5318ae2aac5d556978844"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-provider-anthropic",
+      "name": "amplifier-module-provider-anthropic",
+      "newest_commit_date": "2026-11-29T10:13:26Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;keyword:terraform;fallback:Unknown;keyword:quickstart",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Or Bauberg (@OrBaubergMicrosoft)",
+          "committed_date": "2026-11-29T12:58:51Z",
+          "headline": "ci: switch semantic PR workflow to pull_request (#290)",
+          "oid": "b526398fc5d83b1c77d79e3e4501e766c9f77bdd",
+          "pr_number": 290,
+          "pr_title": "ci: switch semantic PR workflow to pull_request",
+          "pr_url": "https://github.com/microsoft/fabric-terraform-quickstart/pull/290",
+          "url": "https://github.com/microsoft/fabric-terraform-quickstart/commit/b526398fc5d83b1c77d79e3e4501e766c9f77bdd"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/fabric-terraform-quickstart",
+      "name": "fabric-terraform-quickstart",
+      "newest_commit_date": "2026-11-29T12:58:51Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Yuval-Toledano (@Yuval-Toledano)",
+          "committed_date": "2026-11-29T08:57:24Z",
+          "headline": "Merge pull request #65 from Azure-Samples/remove-github-corp",
+          "oid": "f76b05213b40fdc8c34fe8157b5c449a838d706b",
+          "pr_number": 65,
+          "pr_title": "Remove GitHub Azure deployment and retain non-deployment template validation",
+          "pr_url": "https://github.com/Azure-Samples/sovereign-chat-experience-starter/pull/65",
+          "url": "https://github.com/Azure-Samples/sovereign-chat-experience-starter/commit/f76b05213b40fdc8c34fe8157b5c449a838d706b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/sovereign-chat-experience-starter",
+      "name": "sovereign-chat-experience-starter",
+      "newest_commit_date": "2026-11-29T08:57:24Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Brian Krabach (@bkrabach)",
+          "committed_date": "2026-11-29T04:01:14Z",
+          "headline": "fix: share Gemini status errors before the first stream chunk (#68)",
+          "oid": "1dba4d5ece90e18fa34f6da38dcb8e9c21642701",
+          "pr_number": 68,
+          "pr_title": "fix: share Gemini status errors before the first stream chunk",
+          "pr_url": "https://github.com/microsoft/amplifier-module-provider-gemini/pull/68",
+          "url": "https://github.com/microsoft/amplifier-module-provider-gemini/commit/1dba4d5ece90e18fa34f6da38dcb8e9c21642701"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/amplifier-module-provider-gemini",
+      "name": "amplifier-module-provider-gemini",
+      "newest_commit_date": "2026-11-29T04:01:14Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    }
+  ],
+  "totals": {
+    "candidate_repos": 40,
+    "default_branch_commits": 124,
+    "filtered_repos": 2508,
+    "inventory_repos": 16794,
+    "pushed_at_candidate_repos": 40,
+    "release_count": 0,
+    "repos_with_movement": 16,
+    "repos_with_releases": 0
+  },
+  "watchlist": {
+    "keyword_count": 21,
+    "org_count": 5,
+    "products": [
+      "Azure AI",
+      "Microsoft Graph",
+      "PowerShell",
+      "Azure SDK"
+    ],
+    "repo_count": 17
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-11-28T19:04:44.401365Z",
+    "state_window_enabled": true,
+    "until": "2026-11-29T21:22:39.871846Z"
+  }
+}
