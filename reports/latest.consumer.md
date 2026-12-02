@@ -1,180 +1,180 @@
-# Microsoft Ecosystem Brief - 2026-12-01
+# Microsoft Ecosystem Brief - 2026-12-02
 
-> Fresh as of 2026-12-01 03:58 UTC. 114 repos moved, 670 commits, 22 releases, 361 tracked events.
+> Fresh as of 2026-12-02 11:52 UTC. 127 repos moved, 755 commits, 23 releases, 407 tracked events.
 
 ## What To Look At First
 
-### 1. [Release activity: release note for azure cli 2.94.0](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6371)
-
-- Repository: [MicrosoftDocs/azure-docs-cli](https://github.com/MicrosoftDocs/azure-docs-cli)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 2. [Release activity: Azure.Search.Documents_12.2.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.1)
+### 1. [Release activity: Azure.Communication.PhoneNumbers_1.6.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Communication.PhoneNumbers_1.6.0-beta.1)
 
 - Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 3. [Release activity: com.azure.spring+spring-cloud-azure-starter-appconfiguration-config_7.5.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.spring%2Bspring-cloud-azure-starter-appconfiguration-config_7.5.1)
+### 2. [Release activity: Add Dev Container discovery video to 1.149 release notes](https://github.com/microsoft/vscode-docs/pull/10804)
 
-- Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
+- Repository: [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 4. [Release activity: Exporter release 1.0.0b60](https://github.com/Azure/azure-sdk-for-python/pull/50185)
-
-- Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 5. [Release activity: 2.2.0-rc: Data API builder for Azure Databases](https://github.com/Azure/data-api-builder/releases/tag/v2.2.0-rc)
-
-- Repository: [Azure/data-api-builder](https://github.com/Azure/data-api-builder)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 6. [Release activity: sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters/v1.1.0-beta.3](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters/v1.1.0-beta.3)
+### 3. [Release activity: sdk/resourcemanager/mongocluster/armmongocluster/v1.4.0-beta.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/mongocluster/armmongocluster/v1.4.0-beta.1)
 
 - Repository: [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 7. [Release activity: @azure/arm-servicefabricmanagedclusters_1.1.0-beta.3](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-servicefabricmanagedclusters_1.1.0-beta.3)
+### 4. [Release activity: @azure/arm-mongocluster_1.4.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-mongocluster_1.4.0-beta.1)
 
 - Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 8. [Release activity: Release v5.1027.0](https://github.com/Azure/LogicAppsUX/releases/tag/v5.1027.0)
+### 5. [Release activity: azure-ai-finetuningsessions_1.0.0b3](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-ai-finetuningsessions_1.0.0b3)
 
-- Repository: [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)
+- Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 6. [Release activity: Revise release notes for Azure Operator Service Manager (#323396)](https://github.com/MicrosoftDocs/azure-docs/commit/a3280b6f3abf1602054f86f4ab46240cd471d572)
+
+- Repository: [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 7. [Release activity: Update for azd release 1.41.0-beta.1-daily.7132233](https://github.com/Azure/homebrew-azd/commit/b20c2b8127d3720b083e5b64b409b261fa084823)
+
+- Repository: [Azure/homebrew-azd](https://github.com/Azure/homebrew-azd)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 8. [Release activity: Add repository release documentation](https://github.com/Azure-Samples/foundry-hosted-agents-on-your-aks/pull/6)
+
+- Repository: [Azure-Samples/foundry-hosted-agents-on-your-aks](https://github.com/Azure-Samples/foundry-hosted-agents-on-your-aks)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
 ## Product Area Briefings
 
 ### Azure
 
-46 repos, 168 tracked events, 19 releases, 1 security/admin signal.
+52 repos, 169 tracked events, 13 releases, 0 security/admin signals.
 
 - Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [release note for azure cli 2.94.0](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6371) (MicrosoftDocs/azure-docs-cli)
-  - [Azure.Search.Documents_12.2.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.1) (Azure/azure-sdk-for-net)
-  - [com.azure.spring+spring-cloud-azure-starter-appconfiguration-config_7.5.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.spring%2Bspring-cloud-azure-starter-appconfiguration-config_7.5.1) (Azure/azure-sdk-for-java)
+  - [Azure.Communication.PhoneNumbers_1.6.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Communication.PhoneNumbers_1.6.0-beta.1) (Azure/azure-sdk-for-net)
+  - [sdk/resourcemanager/mongocluster/armmongocluster/v1.4.0-beta.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/mongocluster/armmongocluster/v1.4.0-beta.1) (Azure/azure-sdk-for-go)
+  - [@azure/arm-mongocluster_1.4.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-mongocluster_1.4.0-beta.1) (Azure/azure-sdk-for-js)
 
 ### Unmapped Activity
 
-24 repos, 63 tracked events, 3 releases, 0 security/admin signals.
+31 repos, 77 tracked events, 9 releases, 0 security/admin signals.
 
 - Likely audience: General MS consumers, Learners, Developers.
 - Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [Add Salesforce CCW release and installation documentation](https://github.com/microsoft/dynamics-365-contact-center/pull/93) (microsoft/dynamics-365-contact-center)
-  - [Add retirement notice for MS-102T00 lab repo](https://github.com/MicrosoftLearning/MS-102T00-Microsoft-365-Administrator-Essentials/pull/175) (MicrosoftLearning/MS-102T00-Microsoft-365-Administrator-Essentials)
-  - [Add Purview governance lifecycle and preview qualifications (#57011)](https://github.com/MicrosoftDocs/learn/commit/cd2160a6d4ab1da23c63a5058a7233ee72fe5563) (MicrosoftDocs/learn)
+  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3562) (MicrosoftDocs/fabric-docs)
+  - [Add W365 pool targeting and MCP protocol selection](https://github.com/microsoft/Agent365-Samples/pull/358) (microsoft/Agent365-Samples)
+  - [add work order subgrids (#1152)](https://github.com/MicrosoftDocs/dynamics365-guidance/commit/98dc9f8d14e303bd4bfe71b00f0bd5a965b27975) (MicrosoftDocs/dynamics365-guidance)
 
-### Microsoft Graph
+### .NET
 
-13 repos, 36 tracked events, 0 releases, 0 security/admin signals.
+13 repos, 49 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers, General MS consumers.
+- Likely audience: General MS consumers, Learners, Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [fix: remove extra CRLF after multipart string values](https://github.com/microsoft/kiota-java/pull/2265) (microsoft/kiota-java)
-  - [fix(json): propagate parse callbacks to child nodes](https://github.com/microsoft/kiota-typescript/pull/2255) (microsoft/kiota-typescript)
-  - [fix: preserve fractional seconds in date-time query and path parameters](https://github.com/microsoft/kiota-abstractions-go/pull/332) (microsoft/kiota-abstractions-go)
+  - [Controls (.NET 11): add redesigned ControlGallery and CollectionViewDemos screenshots](https://github.com/dotnet/docs-maui/pull/3640) (dotnet/docs-maui)
+  - [CarouselView (.NET 11): add redesigned CarouselViewDemos screenshots](https://github.com/dotnet/docs-maui/pull/3642) (dotnet/docs-maui)
+  - [Data binding (.NET 11): add redesigned DataBindingDemos screenshots](https://github.com/dotnet/docs-maui/pull/3643) (dotnet/docs-maui)
+
+### Identity
+
+4 repos, 20 tracked events, 1 release, 0 security/admin signals.
+
+- Likely audience: General MS consumers, Learners.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
+- Most useful links:
+  - [Process containment on main, at release candidate 0.4.0rc1](https://github.com/microsoft/entrabot/pull/174) (microsoft/entrabot)
+  - [Entrabot 0.4.0 release candidate 1](https://github.com/microsoft/entrabot/releases/tag/v0.4.0-rc.1) (microsoft/entrabot)
+  - [Revise autofill section for AI auto paste feature](https://github.com/MicrosoftDocs/dynamics365smb-docs/pull/1132) (MicrosoftDocs/dynamics365smb-docs)
 
 ### PowerShell
 
-9 repos, 18 tracked events, 0 releases, 0 security/admin signals.
+7 repos, 12 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Admins, Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Add environment retention policy guidance to Power Platform admin con…](https://github.com/MicrosoftDocs/power-platform/commit/a4d250f10c1380c893a2e7a8d8e435ae89c207a1) (MicrosoftDocs/power-platform)
-  - [Fix user mode fonts to install & add repair support](https://github.com/microsoft/winget-cli/pull/6619) (microsoft/winget-cli)
-  - [Fix PowerShell cmdlets running winget.exe from the current directory](https://github.com/microsoft/winget-cli/pull/6684) (microsoft/winget-cli)
+  - [Add version-gated experimental extensions to Windows AI Foundry](https://github.com/microsoft/WindowsAppSDK-Samples/pull/663) (microsoft/WindowsAppSDK-Samples)
+  - [fix(hubs): Add New Zealand North to trigger time zone map](https://github.com/microsoft/finops-toolkit/pull/2445) (microsoft/finops-toolkit)
+  - [fix(hubs): Validate scopesToMonitor as string[]](https://github.com/microsoft/finops-toolkit/pull/2446) (microsoft/finops-toolkit)
 
-### Microsoft 365
+### Microsoft Graph
 
-5 repos, 18 tracked events, 0 releases, 0 security/admin signals.
+18 repos, 49 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Developers, General MS consumers, Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [fix(TeamsJS): remediate 25 jsonpath, underscore and Gunicorn alerts](https://github.com/OfficeDev/Microsoft-Teams-Samples/pull/2519) (OfficeDev/Microsoft-Teams-Samples)
-  - [Document that application access policies don't apply to ad hoc call transcripts and recordings](https://github.com/MicrosoftDocs/msteams-docs/pull/14798) (MicrosoftDocs/msteams-docs)
-  - [SDK v1 migration guide](https://github.com/MicrosoftDocs/msteams-docs/pull/14796) (MicrosoftDocs/msteams-docs)
+  - [[LinAlg] Add Linear Algebra Samples](https://github.com/microsoft/DirectX-Graphics-Samples/pull/981) (microsoft/DirectX-Graphics-Samples)
+  - [Configure the US Government authority and Graph service root](https://github.com/microsoftgraph/msgraph-snippets-python/pull/162) (microsoftgraph/msgraph-snippets-python)
+  - [docs(json): add missing doc comments for JsonParseNode and JsonParseNodeFactory (#69)](https://github.com/microsoft/kiota-dart/pull/189) (microsoft/kiota-dart)
 
 ### Developer Tools
 
-2 repos, 10 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 9 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Developers, General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Update Angular tutorial for standalone apps (fixes #10790)](https://github.com/microsoft/vscode-docs/pull/10792) (microsoft/vscode-docs)
-  - [docs: update chat debug view links in Foundations course](https://github.com/microsoft/vscode-docs/pull/10794) (microsoft/vscode-docs)
-  - [Fix Webview casing in Workbench Extensions overview](https://github.com/microsoft/vscode-docs/pull/10760) (microsoft/vscode-docs)
+  - [Add Dev Container discovery video to 1.149 release notes](https://github.com/microsoft/vscode-docs/pull/10804) (microsoft/vscode-docs)
+  - [Remove the winpty fallback and windowsEnableConpty from the terminal advanced docs](https://github.com/microsoft/vscode-docs/pull/10722) (microsoft/vscode-docs)
+  - [docs(api): document Interactive Window notebooks in Notebook API guide](https://github.com/microsoft/vscode-docs/pull/10798) (microsoft/vscode-docs)
 
-### .NET
+### Microsoft 365
 
-12 repos, 34 tracked events, 0 releases, 0 security/admin signals.
+7 repos, 20 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: General MS consumers, Developers, Learners.
+- Likely audience: Developers, Learners, General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Update SymReader to include ARM64 fix](https://github.com/dotnet/roslyn/pull/86317) (dotnet/roslyn)
-  - [Don't re-run Razor tag helper discovery for method body edits](https://github.com/dotnet/roslyn/pull/86641) (dotnet/roslyn)
-  - [Clone code document before optiimization in Razor](https://github.com/dotnet/roslyn/pull/86640) (dotnet/roslyn)
-
-### Identity
-
-2 repos, 8 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Learners.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Update tutorial to reflect Microsoft 365 traffic profile (#15109)](https://github.com/MicrosoftDocs/entra-docs/commit/1cd8d2ec77dca561a5ebeaf35a915ad8b38aac75) (MicrosoftDocs/entra-docs)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/024e5c4a45670ef9295cd5e0815dc531a875e5c3) (MicrosoftDocs/dynamics365smb-docs)
-  - [Subcontracting: Clarify WIP settings for parallel predecessors (#5303)](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/779b89e1061f3fcadab38b10fc840c31c25b7976) (MicrosoftDocs/dynamics365smb-docs)
+  - [Small fixes and SDK content migrations](https://github.com/MicrosoftDocs/msteams-docs/pull/14799) (MicrosoftDocs/msteams-docs)
+  - [Merge pull request #95 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/teams-ai-library/commit/7874c07c18b91d69dd604122a6f2159d5bb5cc9e) (MicrosoftDocs/teams-ai-library)
+  - [Update redirect URLs for migration documentation (#94)](https://github.com/MicrosoftDocs/teams-ai-library/commit/1fe64f50caff378f7517f4dd43d43a0850abe2f5) (MicrosoftDocs/teams-ai-library)
 
 ## Release Radar
 
 | Product area | Repository | Release | Why it matters |
 | --- | --- | --- | --- |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.Search.Documents_12.2.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Search.Documents_12.2.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.spring+spring-cloud-azure-starter-appconfiguration-config_7.5.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.spring%2Bspring-cloud-azure-starter-appconfiguration-config_7.5.1) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.spring+spring-cloud-azure-appconfiguration-config-web_7.5.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.spring%2Bspring-cloud-azure-appconfiguration-config-web_7.5.1) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-servicefabricmanagedclusters_3.1.0b3](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-servicefabricmanagedclusters_3.1.0b3) | Pre-release; inspect before adopting broadly. |
-| Unmapped Activity | [Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample) | [EPP javascript Function ZIP 336.1](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample/releases/tag/byot-packages-336-1-javascript) | New release available for consumers of this repo. |
-| Unmapped Activity | [Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample) | [EPP dotnet Function ZIP 336.1](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample/releases/tag/byot-packages-336-1-dotnet) | New release available for consumers of this repo. |
-| Unmapped Activity | [Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample) | [EPP python Function ZIP 336.1](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample/releases/tag/byot-packages-336-1-python) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-servicefabricmanagedclusters_1.2.0-beta.3](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-servicefabricmanagedclusters_1.2.0-beta.3) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/data-api-builder](https://github.com/Azure/data-api-builder) | [2.2.0-rc: Data API builder for Azure Databases](https://github.com/Azure/data-api-builder/releases/tag/v2.2.0-rc) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters/v1.1.0-beta.3](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/servicefabricmanagedclusters/armservicefabricmanagedclusters/v1.1.0-beta.3) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-servicefabricmanagedclusters_1.1.0-beta.3](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-servicefabricmanagedclusters_1.1.0-beta.3) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX) | [Release v5.1027.0](https://github.com/Azure/LogicAppsUX/releases/tag/v5.1027.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.Communication.PhoneNumbers_1.6.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Communication.PhoneNumbers_1.6.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/mongocluster/armmongocluster/v1.4.0-beta.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/mongocluster/armmongocluster/v1.4.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-mongocluster_1.4.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-mongocluster_1.4.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-ai-finetuningsessions_1.0.0b3](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-ai-finetuningsessions_1.0.0b3) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-batch_16.0.0](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-batch_16.0.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-batch_20.0.0](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-batch_20.0.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/web-pubsub-client_1.2.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/web-pubsub-client_1.2.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.Search_1.4.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Search_1.4.0) | New release available for consumers of this repo. |
+| Identity | [microsoft/entrabot](https://github.com/microsoft/entrabot) | [Entrabot 0.4.0 release candidate 1](https://github.com/microsoft/entrabot/releases/tag/v0.4.0-rc.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-digitalassets_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-digitalassets_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Unmapped Activity | [microsoft/WindowsAppSDK](https://github.com/microsoft/WindowsAppSDK) | [2.7 Experimental (2.7.1-experimental) 🧪](https://github.com/microsoft/WindowsAppSDK/releases/tag/v2.7.1-exp) | Pre-release; inspect before adopting broadly. |
+| Unmapped Activity | [Azure-Samples/durable-functions-quickstart-typescript-azd](https://github.com/Azure-Samples/durable-functions-quickstart-typescript-azd) | [v1.1.0](https://github.com/Azure-Samples/durable-functions-quickstart-typescript-azd/releases/tag/v1.1.0) | New release available for consumers of this repo. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [Azure-Samples/azure-spring-boot-samples](https://github.com/Azure-Samples/azure-spring-boot-samples): [[AAD] Allow anonymous access to the client credentials sample API](https://github.com/Azure-Samples/azure-spring-boot-samples/pull/868)
+- No security/admin-sensitive notable changes were selected.
 
 ## What Was Mostly Noise
 
-149 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+154 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [dotnet/AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs) - 5 events
-- [Azure/dacs](https://github.com/Azure/dacs) - 5 events
-- [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) - 5 events
-- [Azure-Samples/azure-monitor-lab](https://github.com/Azure-Samples/azure-monitor-lab) - 5 events
-- [microsoft/kiota-abstractions-go](https://github.com/microsoft/kiota-abstractions-go) - 5 events
+- [microsoft/kiota-ruby](https://github.com/microsoft/kiota-ruby) - 5 events
+- [OfficeDev/Microsoft-Teams-Samples](https://github.com/OfficeDev/Microsoft-Teams-Samples) - 5 events
+- [microsoftgraph/msgraph-sample-reactspa](https://github.com/microsoftgraph/msgraph-sample-reactspa) - 5 events
+- [microsoft/aspire-samples](https://github.com/microsoft/aspire-samples) - 5 events
+- [OfficeDev/Office-Add-in-samples](https://github.com/OfficeDev/Office-Add-in-samples) - 5 events
 
-Noise mix: Dependency: 63, Docs: 55, SDK: 15, CI/Infra: 13, Release: 1, Automation: 1, Feature: 1.
+Noise mix: Dependency: 88, Docs: 41, SDK: 10, CI/Infra: 10, Sample: 4, Training: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 32.6 hours from `2026-11-29T19:22:39.871846Z` to `2026-12-01T03:58:32.178061Z`.
-- Event stream: 339 commits, 22 releases.
+- Window: 33.9 hours from `2026-12-01T01:58:32.178061Z` to `2026-12-02T11:52:43.836956Z`.
+- Event stream: 384 commits, 23 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
