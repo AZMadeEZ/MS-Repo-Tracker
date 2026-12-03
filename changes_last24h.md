@@ -1,680 +1,848 @@
-# Changes on default branch since 2026-12-01T01:58:32.178061Z
+# Changes on default branch since 2026-12-02T09:52:43.836956Z
 
-Repos with movement: **127**
+Repos with movement: **181**
 
 ## docs
 
 ### Azure
 
-- **Azure/azure-sdk-for-net** (`main`) - **22** commit(s)
-  - [Align management generator dependencies with Azure generator (#65200)](https://github.com/Azure/azure-sdk-for-net/commit/b0699233eda64a4ccf84fa5cc2503b5b1bafa6d7) - 2026-12-02T09:56:47Z - Dapeng Zhang (@ArcturusZhang) - PR: [Align management generator dependencies with Azure generator #65200](https://github.com/Azure/azure-sdk-for-net/pull/65200)
-  - [Prepare Phone Numbers 1.6.0-beta.1 release -#4781056 (#65264)](https://github.com/Azure/azure-sdk-for-net/commit/aa6a4297199cf3253148e55c028e1f8a20458571) - 2026-12-02T06:29:57Z - v-ujmahajan-msft (@v-ujmahajan-msft) - PR: [Prepare Phone Numbers 1.6.0-beta.1 release -#4781056 #65264](https://github.com/Azure/azure-sdk-for-net/pull/65264)
-  - [[AutoPR Azure.ResourceManager.Batch]-generated-from-SDK Generation - …](https://github.com/Azure/azure-sdk-for-net/commit/dfcae1322dab2ecffc0f6d8767fa2364e7285bf2) - 2026-12-02T02:59:13Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[AutoPR Azure.ResourceManager.Batch]-generated-from-SDK Generation - .NET-7096338 #65083](https://github.com/Azure/azure-sdk-for-net/pull/65083)
-  - [Remove obsolete management guidance documents (#65256)](https://github.com/Azure/azure-sdk-for-net/commit/b6fca9f3d0c4d5dfe7bff8458eeb261d5fee518b) - 2026-12-02T01:00:09Z - Wei Hu (@live1206) - PR: [Remove obsolete management guidance documents #65256](https://github.com/Azure/azure-sdk-for-net/pull/65256)
-  - [Automate management generator dependency updates (#65022)](https://github.com/Azure/azure-sdk-for-net/commit/1c3b7f3cf19cd45c08a2e830b3b05f481d53561e) - 2026-12-02T00:59:52Z - Wei Hu (@live1206) - PR: [Automate management generator dependency updates #65022](https://github.com/Azure/azure-sdk-for-net/pull/65022)
+- **Azure/azure-sdk-for-net** (`main`) - **20** commit(s)
+  - [Prepare Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO 1.1.0…](https://github.com/Azure/azure-sdk-for-net/commit/80a6ff8267f92a37bc31a36669dd5e5e8309d80d) - 2026-12-03T04:43:15Z - Chenyang Liu (@zackliu) - PR: [Prepare Microsoft.Azure.WebJobs.Extensions.WebPubSubForSocketIO 1.1.0 #65327](https://github.com/Azure/azure-sdk-for-net/pull/65327)
+  - [Update NetApp SDK and service code owner (#65326)](https://github.com/Azure/azure-sdk-for-net/commit/3fec6c3752baff57fab2032ff9d1fa010b0e09e4) - 2026-12-03T04:42:51Z - Nandakumar Siddavaram (@nandakus2) - PR: [Update NetApp SDK and service code owner #65326](https://github.com/Azure/azure-sdk-for-net/pull/65326)
+  - [[AutoPR Azure.ResourceManager.NetApp]-generated-from-SDK Generation -…](https://github.com/Azure/azure-sdk-for-net/commit/c0d3445f1f16ca6a1ccad061d535088d3868cb1a) - 2026-12-03T03:42:46Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[AutoPR Azure.ResourceManager.NetApp]-generated-from-SDK Generation - .NET-7135241 #65235](https://github.com/Azure/azure-sdk-for-net/pull/65235)
+  - [Update EdgeOperator beta release date (#65300)](https://github.com/Azure/azure-sdk-for-net/commit/ef7c1cae861121d9e15a332bf7f4683078d136eb) - 2026-12-03T02:07:03Z - Dapeng Zhang (@ArcturusZhang) - PR: [Update EdgeOperator beta release date #65300](https://github.com/Azure/azure-sdk-for-net/pull/65300)
+  - [Sync eng/common for Tools PR 17698 (#65320)](https://github.com/Azure/azure-sdk-for-net/commit/0b4795d8429542c7d87b3e191a7dc250993cad92) - 2026-12-03T01:30:28Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17698 #65320](https://github.com/Azure/azure-sdk-for-net/pull/65320)
 
-- **Azure/azure-sdk-for-python** (`main`) - **17** commit(s)
-  - [Disable sample execution in webpubsubchatservice live test pipeline (…](https://github.com/Azure/azure-sdk-for-python/commit/18bc21712ecb0189fee52f6f6f21077d3571f7ac) - 2026-12-02T06:18:18Z - yzt (@Y-Sindo) - PR: [Disable sample execution in webpubsubchatservice live test pipeline #50212](https://github.com/Azure/azure-sdk-for-python/pull/50212)
-  - [Validate client names for new TypeSpec management SDKs (#50192)](https://github.com/Azure/azure-sdk-for-python/commit/eb043fc28b2b9e0c2963157d2bfb70558a2ced1e) - 2026-12-02T06:08:53Z - Yuchao Yan (@msyyc) - PR: [Validate client names for new TypeSpec management SDKs #50192](https://github.com/Azure/azure-sdk-for-python/pull/50192)
-  - [Filter approved management SDK breakings before review limits (#50165)](https://github.com/Azure/azure-sdk-for-python/commit/9f8651ff88697d1449c780ef114867be49c4aac2) - 2026-12-02T05:38:25Z - Yuchao Yan (@msyyc) - PR: [Filter approved management SDK breakings before review limits #50165](https://github.com/Azure/azure-sdk-for-python/pull/50165)
-  - [Set azure-ai-finetuningsessions 1.0.0b3 release date (#50207)](https://github.com/Azure/azure-sdk-for-python/commit/b383000be24208191cdabaa7618db2615820bdab) - 2026-12-02T00:24:14Z - Harshith Arun Kumar (@harshith-arunkumar) - PR: [Set azure-ai-finetuningsessions 1.0.0b3 release date #50207](https://github.com/Azure/azure-sdk-for-python/pull/50207)
-  - [Add xirzec as Python architect (#50209)](https://github.com/Azure/azure-sdk-for-python/commit/aa9c41dad357ca6ec39f6f00fdbb3f0beb7938a0) - 2026-12-02T00:06:44Z - Travis Prescott (@tjprescott) - PR: [Add xirzec as Python architect #50209](https://github.com/Azure/azure-sdk-for-python/pull/50209)
+- **Azure/azure-sdk-for-java** (`main`) - **12** commit(s)
+  - [Increment package versions for servicefabricmanagedclusters auto-rele…](https://github.com/Azure/azure-sdk-for-java/commit/3a51c74b00742f792f589c1d7bd32056c7d68ec4) - 2026-12-03T14:25:50Z - Weidong Xu (@weidongxu-microsoft) - PR: [[skip ci] Increment versions for servicefabricmanagedclusters auto-releases #51479](https://github.com/Azure/azure-sdk-for-java/pull/51479)
+  - [Increment package versions for compute auto-releases (#51485)](https://github.com/Azure/azure-sdk-for-java/commit/e772d4ea1a87eccad503940d414819d03d10bb9d) - 2026-12-03T11:01:07Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[skip ci] Increment versions for compute auto-releases #51485](https://github.com/Azure/azure-sdk-for-java/pull/51485)
+  - [consistent breaking change text in changelog and in breakingchangeIte…](https://github.com/Azure/azure-sdk-for-java/commit/f4bc91e73d7a06ce66fe5450e472d6c2f7854ab5) - 2026-12-03T07:58:01Z - Crystal YU (@chunyu3) - PR: [consistent breaking change text in changelog and in breakingchangeItem #51481](https://github.com/Azure/azure-sdk-for-java/pull/51481)
+  - [[AutoPR azure-resourcemanager-compute]-generated-from-SDK Generation …](https://github.com/Azure/azure-sdk-for-java/commit/381661dd1a86d78cd3a49cecef8d538e68477eb8) - 2026-12-03T07:35:09Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[AutoPR azure-resourcemanager-compute]-generated-from-SDK Generation - Java-7136022 #51471](https://github.com/Azure/azure-sdk-for-java/pull/51471)
+  - [Harden Key Vault pagination and authentication state (#51364)](https://github.com/Azure/azure-sdk-for-java/commit/41eee6e5aeeff2dd27755251f048b8db084e20ce) - 2026-12-03T03:43:01Z - ROHIT SINGHAL (@rohitsinghal4u) - PR: [Harden Key Vault pagination and authentication state #51364](https://github.com/Azure/azure-sdk-for-java/pull/51364)
 
-- **Azure/azure-sdk-for-js** (`main`) - **15** commit(s)
-  - [[AutoPR @azure-arm-mongocluster]-generated-from-SDK Generation - JS-7…](https://github.com/Azure/azure-sdk-for-js/commit/1cf80f3f7a011ee0c5fc048f690e803ab47ac0bf) - 2026-12-02T08:14:55Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[AutoPR @azure-arm-mongocluster]-generated-from-SDK Generation - JS-7126762 #40952](https://github.com/Azure/azure-sdk-for-js/pull/40952)
-  - [[storage] Use session auth for downloads that validate CRC64 (#40905)](https://github.com/Azure/azure-sdk-for-js/commit/96e4494b1b7c767bed990f97bb0748f75d5c9718) - 2026-12-02T02:49:40Z - Anubhav (@aanubhav-msft) - PR: [[storage] Use session auth for downloads that validate CRC64 #40905](https://github.com/Azure/azure-sdk-for-js/pull/40905)
-  - [[EngSys] apply changes from `pnpm update-snippets` (#40973)](https://github.com/Azure/azure-sdk-for-js/commit/3b880c8aa7ffe677f6deb9ac6e9f0f93f95130eb) - 2026-12-02T01:13:31Z - Jeremy Meng (@jeremymeng) - PR: [[EngSys] apply changes from `pnpm update-snippets` #40973](https://github.com/Azure/azure-sdk-for-js/pull/40973)
-  - [Sync eng/common directory with azure-sdk-tools for PR 17773 (#40975)](https://github.com/Azure/azure-sdk-for-js/commit/3e2c9e7ec421200b903e7eda98a0809833c6665c) - 2026-12-01T23:12:30Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17773 #40975](https://github.com/Azure/azure-sdk-for-js/pull/40975)
-  - [[core-xml] Preserve repeated empty and CDATA child elements in browse…](https://github.com/Azure/azure-sdk-for-js/commit/7ac2c401a9e5dc8d17eb318e542e9a30bb92738d) - 2026-12-01T22:16:20Z - Pradeep Ramola (@pradeep-ramola) - PR: [[core-xml] Preserve repeated empty and CDATA child elements in browsers #40919](https://github.com/Azure/azure-sdk-for-js/pull/40919)
+- **Azure/AI-Landing-Zones** (`main`) - **11** commit(s)
+  - [docs: rename Agent LZ Board references](https://github.com/Azure/AI-Landing-Zones/commit/0e0aaec8cdd98c9fab872253cf2f9994a13679a4) - 2026-12-03T15:28:38Z - Paulo Lacerda (@placerda)
+  - [docs: clarify engineering workflow responsibilities](https://github.com/Azure/AI-Landing-Zones/commit/8b3671b06ef82ba63ee27eb8721a246f3adadb1b) - 2026-12-03T15:19:31Z - Paulo Lacerda (@placerda)
+  - [docs: polish engineering workflow guide](https://github.com/Azure/AI-Landing-Zones/commit/388e84f6ec0f4c1f52a528f04d02566c7d63c0ab) - 2026-12-03T14:26:04Z - Paulo Lacerda (@placerda)
+  - [docs: distinguish infrastructure and application repos](https://github.com/Azure/AI-Landing-Zones/commit/b0cf2d232386ef20f6b08c0985d36c1a3ea43348) - 2026-12-03T14:19:46Z - Paulo Lacerda (@placerda)
+  - [docs: bust workflow diagram cache](https://github.com/Azure/AI-Landing-Zones/commit/24186ee23249cf8cfa011baa840fe2f5187679d8) - 2026-12-03T14:14:37Z - Paulo Lacerda (@placerda)
 
-- **Azure/azure-sdk-for-java** (`main`) - **13** commit(s)
-  - [[Cosmos Kafka] Add AccessTokenProvider auth type for externally issue…](https://github.com/Azure/azure-sdk-for-java/commit/3f6e33126a67988a1704bb9eb05fd3a2b21dc63f) - 2026-12-02T03:35:34Z - vsinghal85 (@vsinghal85) - PR: [[Cosmos Kafka] Add AccessTokenProvider auth type for externally issued Entra tokens #51329](https://github.com/Azure/azure-sdk-for-java/pull/51329)
-  - [Fix alias handling in concurrent Cosmos sorted queries (#51255)](https://github.com/Azure/azure-sdk-for-java/commit/09e47b99ecbdc942411c1bcbbc0956778af852ab) - 2026-12-02T00:37:07Z - Arnab Nandy (@arnabnandy7) - PR: [Fix alias handling in concurrent Cosmos sorted queries #51255](https://github.com/Azure/azure-sdk-for-java/pull/51255)
-  - [Sync eng/common for Tools PR 17773 (#51460)](https://github.com/Azure/azure-sdk-for-java/commit/4610f2e212f5a766a0655cab4dce90427ac62c33) - 2026-12-01T23:12:21Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17773 #51460](https://github.com/Azure/azure-sdk-for-java/pull/51460)
-  - [Dependency Updates fo Azure Core (#51457)](https://github.com/Azure/azure-sdk-for-java/commit/445c68b486b5edcff5a7f4dbd60aae658448aff0) - 2026-12-01T22:37:11Z - Jair Myree (@jairmyree) - PR: [Dependency Updates fo Azure Core #51457](https://github.com/Azure/azure-sdk-for-java/pull/51457)
-  - [Add manual release-plan ID forwarding to Java release pipelines (#50677)](https://github.com/Azure/azure-sdk-for-java/commit/62566f0d662c8dec2fd3026834cf8dc6cc068d69) - 2026-12-01T21:49:16Z - Helen Gao (@helen229) - PR: [Add manual release-plan ID forwarding to Java release pipelines #50677](https://github.com/Azure/azure-sdk-for-java/pull/50677)
+- **Azure/azure-sdk-for-js** (`main`) - **10** commit(s)
+  - [[AutoPR @azure-arm-dataprotection]-generated-from-SDK Generation - JS…](https://github.com/Azure/azure-sdk-for-js/commit/dc3c951908326fe046fa74bf0a925310aed5b7bd) - 2026-12-03T05:09:30Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[AutoPR @azure-arm-dataprotection]-generated-from-SDK Generation - JS-7128367 #40903](https://github.com/Azure/azure-sdk-for-js/pull/40903)
+  - [Sync eng/common directory with azure-sdk-tools for PR 17698 (#40995)](https://github.com/Azure/azure-sdk-for-js/commit/e2fd4c677197c52a7ab7f60880832ead9c00ba51) - 2026-12-03T01:24:50Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17698 #40995](https://github.com/Azure/azure-sdk-for-js/pull/40995)
+  - [[core-client] Preserve the Unix epoch during timestamp deserializatio…](https://github.com/Azure/azure-sdk-for-js/commit/55b5340fa1c44e764426d56568d945f6378c9cd2) - 2026-12-02T23:30:33Z - Pradeep Ramola (@pradeep-ramola) - PR: [[core-client] Preserve the Unix epoch during timestamp deserialization #40930](https://github.com/Azure/azure-sdk-for-js/pull/40930)
+  - [[Cosmos] Make FTS ranking expectations RID-aware (#40980)](https://github.com/Azure/azure-sdk-for-js/commit/943d11a3c1f203931c2899629e07ed180e76f020) - 2026-12-02T22:19:44Z - Simon Moreno (@simorenoh) - PR: [[Cosmos] Make FTS ranking expectations RID-aware #40980](https://github.com/Azure/azure-sdk-for-js/pull/40980)
+  - [[core-client] Preserve equals signs in existing query parameter value…](https://github.com/Azure/azure-sdk-for-js/commit/815d7917492dee2a3ae61a6262b6cf7ae38d94fc) - 2026-12-02T22:04:26Z - Pradeep Ramola (@pradeep-ramola) - PR: [[core-client] Preserve equals signs in existing query parameter values #40921](https://github.com/Azure/azure-sdk-for-js/pull/40921)
 
-- **Azure/LogicAppsUX** (`main`) - **8** commit(s)
-  - [feat(ci): add reusable Otto PR explainer workflow and pipeline (#9772)](https://github.com/Azure/LogicAppsUX/commit/89aa36ce122d26f79d1e78736556b0247da269af) - 2026-12-02T04:54:25Z - Krrish Mittal (@takyyon) - PR: [feat(ci): add reusable Otto PR explainer workflow and pipeline #9772](https://github.com/Azure/LogicAppsUX/pull/9772)
-  - [fix(vscode): preserve workflow type across project changes (#9765)](https://github.com/Azure/LogicAppsUX/commit/528a1c2eb5b4bd978f0d7340924af48bb10fea45) - 2026-12-01T23:20:15Z - Brian Lam (@lambrianmsft) - PR: [fix(vscode): preserve workflow type across project changes #9765](https://github.com/Azure/LogicAppsUX/pull/9765)
-  - [fix(vscode): support managed runtime archive layouts (#9770)](https://github.com/Azure/LogicAppsUX/commit/0d5707ae143435e66a1ef5caca3fac6f2b4d3b2e) - 2026-12-01T21:56:57Z - Brian Lam (@lambrianmsft) - PR: [fix(vscode): support managed runtime archive layouts #9770](https://github.com/Azure/LogicAppsUX/pull/9770)
-  - [fix(vscode): avoid no-op gitignore rewrites (#9766)](https://github.com/Azure/LogicAppsUX/commit/2f07124197ac513eb762861aa98e24df9300f89a) - 2026-12-01T21:30:16Z - Brian Lam (@lambrianmsft) - PR: [fix(vscode): avoid no-op gitignore rewrites #9766](https://github.com/Azure/LogicAppsUX/pull/9766)
-  - [fix(data-mapper): preserve selected card style typing (#9764)](https://github.com/Azure/LogicAppsUX/commit/b8900d4ade0bf6b2ff504c4dacd0bef0678e3816) - 2026-12-01T20:56:46Z - Brian Lam (@lambrianmsft) - PR: [fix(data-mapper): preserve selected card style typing #9764](https://github.com/Azure/LogicAppsUX/pull/9764)
+- **Azure/sap-automation** (`main`) - **9** commit(s)
+  - [Remove unnecessary environment variable exports from deploy_server.sh…](https://github.com/Azure/sap-automation/commit/5b06d229857dd81657db81b3834949efa820b34f) - 2026-12-02T14:40:33Z - Kimmo Forss (@KimForss) - PR: [Release/november 2026 #1411](https://github.com/Azure/sap-automation/pull/1411)
+  - [Hotfix/review (#1412)](https://github.com/Azure/sap-automation/commit/363a0f5234ca9217a5807c050d394c2c87edb5cf) - 2026-12-02T14:40:33Z - Kimmo Forss (@KimForss) - PR: [Release/november 2026 #1411](https://github.com/Azure/sap-automation/pull/1411)
+  - [Update the PowerShell readme for SDAFUtilities (#1406)](https://github.com/Azure/sap-automation/commit/e66ddbbf11d6d3f9c32bec53487366c45609e115) - 2026-12-02T14:40:33Z - Kimmo Forss (@KimForss) - PR: [Release/november 2026 #1411](https://github.com/Azure/sap-automation/pull/1411)
+  - [Bump Azure.ResourceManager.Network from 1.17.0 to 1.18.0 (#1403)](https://github.com/Azure/sap-automation/commit/d12204af38145368f1f9427073b18cdbd5633343) - 2026-12-02T14:40:33Z - dependabot[bot] (@dependabot[bot]) - PR: [Release/november 2026 #1411](https://github.com/Azure/sap-automation/pull/1411)
+  - [Bump version to 3.25.0 and update changelog for enhancements (#1404)](https://github.com/Azure/sap-automation/commit/6d386557b32977b5c8e31d6fd2621bea6610517a) - 2026-12-02T14:40:33Z - Kimmo Forss (@KimForss) - PR: [Release/november 2026 #1411](https://github.com/Azure/sap-automation/pull/1411)
 
-- **Azure/awesome-azd** (`main`) - **7** commit(s)
-  - [chore(deps-dev): bump http-proxy-middleware in /website (#1143)](https://github.com/Azure/awesome-azd/commit/d20799e70de7de0506fcda21b59deec02d7cde1b) - 2026-12-01T21:28:24Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps-dev): bump http-proxy-middleware from 2.0.10 to 2.0.12 in /website #1143](https://github.com/Azure/awesome-azd/pull/1143)
-  - [chore(deps-dev): bump terser from 5.51.2 to 5.51.4 in /website (#1142)](https://github.com/Azure/awesome-azd/commit/e04aa89fdb16e20a20d73392b9ff37c2c9d103bd) - 2026-12-01T21:27:50Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps-dev): bump terser from 5.51.2 to 5.51.4 in /website #1142](https://github.com/Azure/awesome-azd/pull/1142)
-  - [Update glob to 14.0.6 to limit ignore-pattern amplification (#1141)](https://github.com/Azure/awesome-azd/commit/20b2e3f83eab5b3467896ecda3ecb2d0fb7657f5) - 2026-12-01T21:20:17Z - hemarina (@hemarina) - PR: [Update glob to 14.0.6 to limit ignore-pattern amplification #1141](https://github.com/Azure/awesome-azd/pull/1141)
-  - [chore(deps-dev): bump webpack-dev-middleware in /website (#1139)](https://github.com/Azure/awesome-azd/commit/c7381715d0343b58e9a09136f0e8449d800c0dbb) - 2026-12-01T17:37:38Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps-dev): bump webpack-dev-middleware from 7.4.5 to 7.4.6 in /website #1139](https://github.com/Azure/awesome-azd/pull/1139)
-  - [chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /website (#1…](https://github.com/Azure/awesome-azd/commit/0fd458b05d22d4aa69731f63365bac3973cbd889) - 2026-12-01T17:37:10Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /website #1138](https://github.com/Azure/awesome-azd/pull/1138)
+- **Azure/azure-sdk-for-rust** (`main`) - **8** commit(s)
+  - [Use OffsetDateTime for Cosmos diagnostics times (#5702)](https://github.com/Azure/azure-sdk-for-rust/commit/c23e82bc6d0cb6d21e3228d0c308bfb2ae34d438) - 2026-12-03T13:08:03Z - Tomas Varon (@tvaron3) - PR: [Use OffsetDateTime for Cosmos diagnostics times #5702](https://github.com/Azure/azure-sdk-for-rust/pull/5702)
+  - [Sync eng/common directory with azure-sdk-tools for PR 17698 (#5699)](https://github.com/Azure/azure-sdk-for-rust/commit/ff9455310672df26fd5fbc2e1fb2be93ddf32007) - 2026-12-03T01:15:38Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17698 #5699](https://github.com/Azure/azure-sdk-for-rust/pull/5699)
+  - [Prepare Cosmos 1.1.0 release (#5696)](https://github.com/Azure/azure-sdk-for-rust/commit/ae748ad69f4d4a8b01e3d6f193deca6c7cc293af) - 2026-12-02T23:35:13Z - Tomas Varon (@tvaron3) - PR: [Prepare Cosmos 1.1.0 release #5696](https://github.com/Azure/azure-sdk-for-rust/pull/5696)
+  - [Sync eng/common directory with azure-sdk-tools for PR 17788 (#5697)](https://github.com/Azure/azure-sdk-for-rust/commit/9b85928bfc852efa3d19119112d0756296cd33c9) - 2026-12-02T21:10:09Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17788 #5697](https://github.com/Azure/azure-sdk-for-rust/pull/5697)
+  - [fix(eventhubs): reject claims with an ETag for an absent key (#5692)](https://github.com/Azure/azure-sdk-for-rust/commit/516c558d33482158dab6edb62397d6599db678ae) - 2026-12-02T20:18:54Z - Johnathan W (@j7nw4r) - PR: [fix(eventhubs): reject claims with an ETag for an absent key #5692](https://github.com/Azure/azure-sdk-for-rust/pull/5692)
 
-- **Azure/azure-sdk-for-go** (`main`) - **5** commit(s)
-  - [[AutoPR sdk-resourcemanager/mongocluster/armmongocluster]-generated-f…](https://github.com/Azure/azure-sdk-for-go/commit/ca1aca9e15ff6c031a93b959b29fd28cb63c67d5) - 2026-12-02T08:16:09Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[AutoPR sdk-resourcemanager/mongocluster/armmongocluster]-generated-from-SDK Generation - Go-7126760 #28151](https://github.com/Azure/azure-sdk-for-go/pull/28151)
-  - [[Go] Align Go SDK review instructions with go-naming rules (#28142)](https://github.com/Azure/azure-sdk-for-go/commit/4524b2b8f7f9b23c047c23789086b0d94e7ec936) - 2026-12-02T03:15:24Z - Jiaqi Zhang (@JiaqiZhang-Dev) - PR: [[Go] Align Go SDK review instructions with go-naming rules #28142](https://github.com/Azure/azure-sdk-for-go/pull/28142)
-  - [Sync eng/common for Tools PR 17773 (#28159)](https://github.com/Azure/azure-sdk-for-go/commit/d09f03c376e35298c98e4a29e0230c2abd5a1c62) - 2026-12-01T23:12:15Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17773 #28159](https://github.com/Azure/azure-sdk-for-go/pull/28159)
-  - [Add manual release-plan ID forwarding to Go release pipelines (#27682)](https://github.com/Azure/azure-sdk-for-go/commit/bf9fd7f84b63dc7fdbbafe2304bfa358d6a593aa) - 2026-12-01T20:14:27Z - Helen Gao (@helen229) - PR: [Add manual release-plan ID forwarding to Go release pipelines #27682](https://github.com/Azure/azure-sdk-for-go/pull/27682)
-  - [[aztables] Keep the slash before the table name in GetTableSASURL (#2…](https://github.com/Azure/azure-sdk-for-go/commit/68d9d14bbea33f954746db5158942d95b96a24d4) - 2026-12-01T18:41:36Z - Yousof Selim (@yeegz) - PR: [[aztables] Keep the slash before the table name in GetTableSASURL #28150](https://github.com/Azure/azure-sdk-for-go/pull/28150)
+- **Azure/azure-sdk-for-python** (`main`) - **7** commit(s)
+  - [[azure-ai-ml] Keep job download outputs inside the download folder (#…](https://github.com/Azure/azure-sdk-for-python/commit/d56b426c72b14c18a017e8845762c72d7123ebb4) - 2026-12-03T14:59:48Z - Swarup Chanda (@swarupecenits) - PR: [[azure-ai-ml] Keep job download outputs inside the download folder #50194](https://github.com/Azure/azure-sdk-for-python/pull/50194)
+  - [Sync eng/common for Tools PR 17698 (#50226)](https://github.com/Azure/azure-sdk-for-python/commit/7a5afb02feefaa1471024ff292941d961e538143) - 2026-12-03T01:47:19Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17698 #50226](https://github.com/Azure/azure-sdk-for-python/pull/50226)
+  - [fix(eventhub): accept bare proxy hosts in async WebSocket connections…](https://github.com/Azure/azure-sdk-for-python/commit/fc299133cbc49ecc59acb0772c2fb6fcd8fe6aaf) - 2026-12-02T23:55:02Z - Johnathan W (@j7nw4r) - PR: [fix(eventhub): accept bare proxy hosts in async WebSocket connections #50216](https://github.com/Azure/azure-sdk-for-python/pull/50216)
+  - [[Search] Add live-validated November preview samples and recordings (…](https://github.com/Azure/azure-sdk-for-python/commit/cd74172428c91699eb8edc98fd71663d7f724b98) - 2026-12-02T23:21:18Z - hillarykhuu (@hillarykhuu) - PR: [[Search] Add live-validated November preview samples and recordings #50040](https://github.com/Azure/azure-sdk-for-python/pull/50040)
+  - [Sync eng/common for Tools PR 17788 (#50221)](https://github.com/Azure/azure-sdk-for-python/commit/9ab36fe4803f505a7d6d3a6516eecf6de4564fe3) - 2026-12-02T21:10:22Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17788 #50221](https://github.com/Azure/azure-sdk-for-python/pull/50221)
 
-- **Azure/azure-sdk-for-rust** (`main`) - **5** commit(s)
-  - [Cosmos driver: send Prefer: return=minimal only for item writes (#5673)](https://github.com/Azure/azure-sdk-for-rust/commit/ef41b123bdb293ec425ec5b82f56068ea2c95297) - 2026-12-02T03:57:15Z - ananth7592 (@ananth7592) - PR: [Cosmos driver: send Prefer: return=minimal only for item writes #5673](https://github.com/Azure/azure-sdk-for-rust/pull/5673)
-  - [Sync eng/common directory with azure-sdk-tools for PR 17773 (#5690)](https://github.com/Azure/azure-sdk-for-rust/commit/4f807398e35afd5e9eaa3fad8f35439b708e36f4) - 2026-12-01T23:12:43Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17773 #5690](https://github.com/Azure/azure-sdk-for-rust/pull/5690)
-  - [Cap cross-partition GROUP BY state (#5684)](https://github.com/Azure/azure-sdk-for-rust/commit/ef67a3a4da699b74703c74036d7f844954559cd4) - 2026-12-01T20:53:13Z - Tomas Varon (@tvaron3) - PR: [Cap cross-partition GROUP BY state #5684](https://github.com/Azure/azure-sdk-for-rust/pull/5684)
-  - [Add native throughput options (#5663)](https://github.com/Azure/azure-sdk-for-rust/commit/62edfba9292aa46fbacd48ef3a9a0bb3637dc00f) - 2026-12-01T18:47:19Z - Tomas Varon (@tvaron3) - PR: [Add native throughput options #5663](https://github.com/Azure/azure-sdk-for-rust/pull/5663)
-  - [Add local aggregate and GROUP BY planning (#5664)](https://github.com/Azure/azure-sdk-for-rust/commit/12abe92c5007bec875eb9ad1e8868029d4143367) - 2026-12-01T17:29:39Z - Ashley Stanton-Nurse (@analogrelay) - PR: [Add local aggregate and GROUP BY planning #5664](https://github.com/Azure/azure-sdk-for-rust/pull/5664)
+- **Azure/kars** (`main`) - **4** commit(s)
+  - [Merge pull request #640 from Azure/router-egress-fetch-dns-validation](https://github.com/Azure/kars/commit/8922de0227b1a1f77753997ea69b4ca86c637612) - 2026-12-03T13:42:42Z - Pal Lakatos-Toth (@pallakatos) - PR: [router: validate resolved addresses for egress fetch #640](https://github.com/Azure/kars/pull/640)
+  - [Merge pull request #641 from Azure/deps-npm-advisories-2026-12](https://github.com/Azure/kars/commit/bb44fe75ac18b7098d449819ce5465a8248e7387) - 2026-12-03T13:42:17Z - Pal Lakatos-Toth (@pallakatos) - PR: [deps: bump ws to 8.23.0 (GHSA-37g9-w4hg-h9qr) #641](https://github.com/Azure/kars/pull/641)
+  - [deps: bump ws to 8.23.0 (GHSA-37g9-w4hg-h9qr)](https://github.com/Azure/kars/commit/81788621cc84d817b58463fb271df814947bf151) - 2026-12-03T11:24:46Z - pallakatos (@pallakatos) - PR: [deps: bump ws to 8.23.0 (GHSA-37g9-w4hg-h9qr) #641](https://github.com/Azure/kars/pull/641)
+  - [router: validate resolved addresses for egress fetch](https://github.com/Azure/kars/commit/2841c35888319136cbc8e8ff3c40de269bdc0611) - 2026-12-03T11:11:19Z - pallakatos (@pallakatos) - PR: [router: validate resolved addresses for egress fetch #640](https://github.com/Azure/kars/pull/640)
 
-- **Azure/AI-Landing-Zones** (`main`) - **4** commit(s)
-  - [docs: refresh validated planner prices](https://github.com/Azure/AI-Landing-Zones/commit/e6911444e7376108e0957fa66e39e7457cecf8bc) - 2026-12-02T00:32:46Z - github-actions[bot] (@github-actions[bot])
-  - [Clarify Agent Landing Zone deployment prerequisites](https://github.com/Azure/AI-Landing-Zones/commit/603e9b63f68ae58d81c8a6e44addcce6bc03ef06) - 2026-12-02T00:19:26Z - Paulo Lacerda (@placerda)
-  - [docs: consolidate Agent Landing Zone deployment prerequisites](https://github.com/Azure/AI-Landing-Zones/commit/52473e7cd44edadca8a5113d2e2def14546c4f0e) - 2026-12-01T23:06:16Z - Paulo Lacerda (@placerda)
-  - [docs: clarify the spec-driven planning path](https://github.com/Azure/AI-Landing-Zones/commit/9bbc23c33181e3363db8e004fcf511b5ce5fda14) - 2026-12-01T13:34:59Z - Paulo Lacerda (@placerda)
+- **Azure/azure-sdk-for-go** (`main`) - **4** commit(s)
+  - [[AutoPR sdk-resourcemanager/dataprotection/armdataprotection]-generat…](https://github.com/Azure/azure-sdk-for-go/commit/3cdc0ffba9e65d2368ca2d3e8c4e011c53ff3355) - 2026-12-03T05:09:26Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[AutoPR sdk-resourcemanager/dataprotection/armdataprotection]-generated-from-SDK Generation - Go-7128369 #28126](https://github.com/Azure/azure-sdk-for-go/pull/28126)
+  - [Sync eng/common for Tools PR 17698 (#28168)](https://github.com/Azure/azure-sdk-for-go/commit/f7cb2a104db20609dcf68f0de02f38759100a666) - 2026-12-03T01:23:46Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17698 #28168](https://github.com/Azure/azure-sdk-for-go/pull/28168)
+  - [Fix race in test (#28165)](https://github.com/Azure/azure-sdk-for-go/commit/fe7b7ebaece1bc14383c80a314f99c95870d32ef) - 2026-12-02T23:08:21Z - Joel Hendrix (@jhendrixMSFT) - PR: [Fix race in test #28165](https://github.com/Azure/azure-sdk-for-go/pull/28165)
+  - [Sync eng/common for Tools PR 17788 (#28164)](https://github.com/Azure/azure-sdk-for-go/commit/7aba8ba60934c2b3bcf5e03ec6b15df0a934b07e) - 2026-12-02T21:11:03Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17788 #28164](https://github.com/Azure/azure-sdk-for-go/pull/28164)
 
-- **Azure/azure-sdk** (`main`) - **4** commit(s)
-  - [Refresh GitHub token before package queries (#10457)](https://github.com/Azure/azure-sdk/commit/f62a824730b17d3e6402ad78ca1d71f384af0959) - 2026-12-01T23:20:28Z - Manvir Kaur (@manvkaur) - PR: [Refresh GitHub token before long-running package queries #10457](https://github.com/Azure/azure-sdk/pull/10457)
-  - [Sync eng/common for Tools PR 17773 (#10459)](https://github.com/Azure/azure-sdk/commit/1e50a957b0d7582de786722a8b89512b980a8e3b) - 2026-12-01T23:11:47Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17773 #10459](https://github.com/Azure/azure-sdk/pull/10459)
-  - [Deprecate Azure Functions OpenAI extension packages (#10443)](https://github.com/Azure/azure-sdk/commit/57b23f0c60881352125d9599fdfa7dbf9e6e67ad) - 2026-12-01T03:14:16Z - Manvir Kaur (@manvkaur) - PR: [Deprecate Preview Azure Functions OpenAI extension packages #10443](https://github.com/Azure/azure-sdk/pull/10443)
-  - [Update deprecation info of Azure Functions Dapr extension packages (#…](https://github.com/Azure/azure-sdk/commit/298faef6eba2bbb8736ffb23a4817637ac620350) - 2026-12-01T02:39:16Z - Manvir Kaur (@manvkaur) - PR: [Update deprecation info of Azure Functions Dapr extension packages #10442](https://github.com/Azure/azure-sdk/pull/10442)
+- **Azure/LogicAppsUX** (`main`) - **4** commit(s)
+  - [fix(ci): pin GitHub Actions to immutable SHAs (#9781)](https://github.com/Azure/LogicAppsUX/commit/fdacd294aecd1fcd8548f3ff9a4bc43e94b49d8b) - 2026-12-02T21:45:14Z - Krrish Mittal (@takyyon) - PR: [fix(ci): pin GitHub Actions to immutable SHAs #9781](https://github.com/Azure/LogicAppsUX/pull/9781)
+  - [feat(vscode): add Azure DevOps WIF authentication (#9767)](https://github.com/Azure/LogicAppsUX/commit/93a4af133bb880706084875c0aaf494df1d7cc89) - 2026-12-02T21:43:01Z - Brian Lam (@lambrianmsft) - PR: [feat(vscode): add Azure DevOps WIF authentication #9767](https://github.com/Azure/LogicAppsUX/pull/9767)
+  - [chore(pr-explainer): target reusable PR-CI GitHub Environment (#9777)](https://github.com/Azure/LogicAppsUX/commit/ccf765c1ebb3a724f5ad18403ddc26f57031cb62) - 2026-12-02T16:36:26Z - Krrish Mittal (@takyyon) - PR: [chore(pr-explainer): target reusable PR-CI GitHub Environment #9777](https://github.com/Azure/LogicAppsUX/pull/9777)
+  - [fix(ci): disable setup-node package-manager-cache in PR explainer wor…](https://github.com/Azure/LogicAppsUX/commit/7843b19f555c4e5b500c6a8f4440b4e9b592f474) - 2026-12-02T15:22:24Z - Krrish Mittal (@takyyon) - PR: [fix(ci): disable setup-node package-manager-cache in PR explainer workflow #9775](https://github.com/Azure/LogicAppsUX/pull/9775)
+
+- **Azure/data-api-builder** (`main`) - **3** commit(s)
+  - [Fix Warehouse stored procedure metadata for quoted identifiers (#3949)](https://github.com/Azure/data-api-builder/commit/298bf2333aea6ee967fcedd0af2d7f87c5b5ce35) - 2026-12-03T02:17:54Z - vadeveka (@vadeveka) - PR: [Fix Warehouse stored procedure metadata for quoted identifiers #3949](https://github.com/Azure/data-api-builder/pull/3949)
+  - [Pin GitHub Actions to full-length commit SHAs (#3789)](https://github.com/Azure/data-api-builder/commit/7e7026677829f54922caacd13bda7c074fb78cad) - 2026-12-03T00:28:41Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #3789](https://github.com/Azure/data-api-builder/pull/3789)
+  - [Omit stored procedure defaults from MCP discovery (#3948)](https://github.com/Azure/data-api-builder/commit/baac2389eb51ad4c1e796b0e3625c6c47dfb21b8) - 2026-12-02T14:09:02Z - Souvik Ghosh (@souvikghosh04) - PR: [Omit stored procedure defaults from MCP discovery #3948](https://github.com/Azure/data-api-builder/pull/3948)
 
 - **Azure/azure-sdk-for-cpp** (`main`) - **3** commit(s)
-  - [Sync eng/common for Tools PR 17773 (#7579)](https://github.com/Azure/azure-sdk-for-cpp/commit/b6f640ff5d96aef117a3494f9ebcc72e1486256d) - 2026-12-01T23:12:07Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17773 #7579](https://github.com/Azure/azure-sdk-for-cpp/pull/7579)
-  - [Fix attestation build with OpenSSL 4.0 (#7574)](https://github.com/Azure/azure-sdk-for-cpp/commit/f31c8f25a36321082d745e32669f6334be7e0d2c) - 2026-12-01T21:05:20Z - Thomas Bechtold (@toabctl) - PR: [Fix attestation build with OpenSSL 4.0 #7574](https://github.com/Azure/azure-sdk-for-cpp/pull/7574)
-  - [chore(codeowners): add j7nw4r to fallback, root, samples, and eng (#7…](https://github.com/Azure/azure-sdk-for-cpp/commit/1345815e737da761c4dc4215c422acccf76f587c) - 2026-12-01T20:05:02Z - Johnathan W (@j7nw4r) - PR: [chore(codeowners): add j7nw4r to fallback, root, samples, and eng #7569](https://github.com/Azure/azure-sdk-for-cpp/pull/7569)
+  - [Sync eng/common for Tools PR 17698 (#7586)](https://github.com/Azure/azure-sdk-for-cpp/commit/9369a37a581788df0cb68df4fe7b09f9e834ae62) - 2026-12-03T01:53:28Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17698 #7586](https://github.com/Azure/azure-sdk-for-cpp/pull/7586)
+  - [Sync eng/common for Tools PR 17788 (#7584)](https://github.com/Azure/azure-sdk-for-cpp/commit/419da1114cb92446d96146e1af39643814b02652) - 2026-12-02T21:11:09Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17788 #7584](https://github.com/Azure/azure-sdk-for-cpp/pull/7584)
+  - [fix(eventhubs): keep the sender on a server-busy rejection (#7333) (#…](https://github.com/Azure/azure-sdk-for-cpp/commit/ed86bacf6e8af9ad01a54ad613d2330e9934b89c) - 2026-12-02T20:18:52Z - Johnathan W (@j7nw4r) - PR: [fix(eventhubs): keep the sender on a server-busy rejection (#7333) #7581](https://github.com/Azure/azure-sdk-for-cpp/pull/7581)
+
+- **Azure/azure-sdk** (`main`) - **2** commit(s)
+  - [Sync eng/common for Tools PR 17698 (#10463)](https://github.com/Azure/azure-sdk/commit/93669dbd8dbb05da1e4de8fc5367427674d54682) - 2026-12-03T01:07:26Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17698 #10463](https://github.com/Azure/azure-sdk/pull/10463)
+  - [Sync eng/common for Tools PR 17788 (#10461)](https://github.com/Azure/azure-sdk/commit/c8e3d9b90fc0a24124351f38fd3f4cbf253dbf6f) - 2026-12-02T21:11:14Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [Sync eng/common directory with azure-sdk-tools for PR 17788 #10461](https://github.com/Azure/azure-sdk/pull/10461)
 
 - **Azure/azure-cli-extensions** (`main`) - **2** commit(s)
-  - [[migrate] Support split Draft-07 schemas in the parameters editor (#1…](https://github.com/Azure/azure-cli-extensions/commit/747086cd6085e314302cc2b4106ca7f3dd6b9c7a) - 2026-12-01T23:45:05Z - mahakjain314 (@mahakjain314) - PR: [[migrate] Support split Draft-07 schemas in the parameters editor #10618](https://github.com/Azure/azure-cli-extensions/pull/10618)
-  - [make az aro use the govcloud endpoint instead of public (#10582)](https://github.com/Azure/azure-cli-extensions/commit/e81ace60cd4fb7c8cebb8decad187e0edfec3e2e) - 2026-12-01T22:29:38Z - Alex Chvatal (@yithian) - PR: [make az aro use the govcloud endpoint instead of public #10582](https://github.com/Azure/azure-cli-extensions/pull/10582)
+  - [[Release] Update index.json for extension [ aosm-2.0.0b7 ]](https://github.com/Azure/azure-cli-extensions/commit/b77e84aae1a80d0f12e59b35c1df2903678073cf) - 2026-12-02T23:39:06Z - Azure CLI Team (@azclibot)
+  - [AOSM CLI version 2.0.0b7 to fix CVEs (#10631)](https://github.com/Azure/azure-cli-extensions/commit/15f30773b24ad0e4e67085d3f860db9aa508de2d) - 2026-12-02T22:09:47Z - idanielsteven (@idanielsteven) - PR: [AOSM CLI version 2.0.0b7 to fix CVEs #10631](https://github.com/Azure/azure-cli-extensions/pull/10631)
 
-- **Azure/data-api-builder** (`main`) - **1** commit(s)
-  - [Set DataApiBuilder as the SqlClient registered application (#3926)](https://github.com/Azure/data-api-builder/commit/6d70f86a42157fc21b276fb022ee34666ee30213) - 2026-12-01T21:59:57Z - Cheena Malhotra (@cheenamalhotra) - PR: [Set DataApiBuilder as the SqlClient registered application #3926](https://github.com/Azure/data-api-builder/pull/3926)
+- **Azure/iot-operations-sdks** (`main`) - **2** commit(s)
+  - [Update file watchers to maintained notify dependencies (#1557)](https://github.com/Azure/iot-operations-sdks/commit/fe488a070ece943ea10386af35d8d850eb2f338b) - 2026-12-02T17:10:26Z - Gordon Wang (@gordonwang0) - PR: [Update file watchers to maintained notify dependencies #1557](https://github.com/Azure/iot-operations-sdks/pull/1557)
+  - [[CI][Rust] Clarify releases and verify SDK tag commits (#1556)](https://github.com/Azure/iot-operations-sdks/commit/d98172ed6986920a10d7533b58da2ba971673302) - 2026-12-02T15:45:58Z - Carter Tinney (@cartertinney) - PR: [[CI][Rust] Clarify releases and verify SDK tag commits #1556](https://github.com/Azure/iot-operations-sdks/pull/1556)
 
-- **Azure/aks-baseline** (`main`) - **1** commit(s)
-  - [Update references to repo URL (#466)](https://github.com/Azure/aks-baseline/commit/695c11c60112155104f57bf2c0c13c44014196e7) - 2026-12-01T21:25:38Z - John Downs (@johndowns) - PR: [Update references to repo URL #466](https://github.com/Azure/aks-baseline/pull/466)
+- **Azure/awesome-azd** (`main`) - **1** commit(s)
+  - [Stabilize website release browser tests (#1144)](https://github.com/Azure/awesome-azd/commit/76c63277eff01d1478d92bccccfd4e733be8ea87) - 2026-12-03T01:37:46Z - hemarina (@hemarina) - PR: [Stabilize website release browser tests #1144](https://github.com/Azure/awesome-azd/pull/1144)
 
-- **Azure/azure-functions-openai-extension** (`main`) - **1** commit(s)
-  - [Update Java samples and release dates (#238)](https://github.com/Azure/azure-functions-openai-extension/commit/e00f9891694a45f051affa28db0e6a4a3e99aecc) - 2026-12-01T18:52:49Z - Manvir Kaur (@manvkaur) - PR: [Update Java samples and release dates #238](https://github.com/Azure/azure-functions-openai-extension/pull/238)
+- **Azure/aca-landing-zone-accelerator** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#181)](https://github.com/Azure/aca-landing-zone-accelerator/commit/0bf8fe3ac9a46398c9aeb31808236de3261d3ba6) - 2026-12-02T17:14:03Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #181](https://github.com/Azure/aca-landing-zone-accelerator/pull/181)
 
 ### MicrosoftDocs
 
-- **MicrosoftDocs/azure-docs** (`main`) - **42** commit(s)
-  - [Merge pull request #323398 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-docs/commit/94df05098117973082e24f6ba7da1f760d2cd08a) - 2026-12-02T06:08:25Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Document VPN traffic selector mismatch troubleshooting (#322495)](https://github.com/MicrosoftDocs/azure-docs/commit/d52282257002c2f32e86922db4677578a95998d1) - 2026-12-02T03:53:27Z - tcsougan (@tcsougan)
-  - [Update azure-docs-pr (#323392)](https://github.com/MicrosoftDocs/azure-docs/commit/3f2b2e460f0130d4314b838ebcb8831c2894e193) - 2026-12-02T03:41:06Z - sthirthala (@sthirthala)
-  - [Revise release notes for Azure Operator Service Manager (#323396)](https://github.com/MicrosoftDocs/azure-docs/commit/a3280b6f3abf1602054f86f4ab46240cd471d572) - 2026-12-02T03:34:57Z - Adam Dorenter (@msftadam)
-  - [Production examples add mqtt section (#322986)](https://github.com/MicrosoftDocs/azure-docs/commit/cfced02510b87541e5c208b3c270924abdec6ad3) - 2026-12-02T00:36:56Z - Jimaco Brannian (@Jimaco-MS2026)
+- **MicrosoftDocs/sql-docs** (`live`) - **82** commit(s)
+  - [Merge branch '72162cf09381db5b4b87519a71305d2c/live' into live](https://github.com/MicrosoftDocs/sql-docs/commit/58c081684b5dfd0fab7190f4b22f78c3fa709ea1) - 2026-12-02T23:37:34Z - Learn Build Service GitHub App
+  - [Merge pull request #38912 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/sql-docs/commit/fe2ca2a784f61d63e94635d9ad053e762173c6cb) - 2026-12-02T23:35:06Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Merge pull request #38813 from diberry/20261202-215723-sql-docs-pr-ro…](https://github.com/MicrosoftDocs/sql-docs/commit/a77eea1b163e1b8603e279763fab95dd44a56c72) - 2026-12-02T23:26:22Z - prmerger-automator[bot] (@prmerger-automator[bot])
+  - [Merge pull request #38831 from diberry/20261202-215723-sql-docs-pr-ro…](https://github.com/MicrosoftDocs/sql-docs/commit/9138db0b261b1d9baa29a154fae2c6c3f4475664) - 2026-12-02T23:25:56Z - prmerger-automator[bot] (@prmerger-automator[bot])
+  - [Merge pull request #38835 from diberry/20261202-215723-sql-docs-pr-ro…](https://github.com/MicrosoftDocs/sql-docs/commit/34c911418bde07bbac0a4096cfa25f5d3209eec0) - 2026-12-02T23:25:41Z - prmerger-automator[bot] (@prmerger-automator[bot])
 
-- **MicrosoftDocs/fabric-docs** (`main`) - **38** commit(s)
-  - [Merge pull request #3562 from MicrosoftDocs/main639317883348980254syn…](https://github.com/MicrosoftDocs/fabric-docs/commit/ecc3e27da105e18accb2ddc352bf7f487b1bb2a3) - 2026-12-02T06:05:54Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #3562](https://github.com/MicrosoftDocs/fabric-docs/pull/3562)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/fabric-d…](https://github.com/MicrosoftDocs/fabric-docs/commit/798013aa4bbbabd793a44cb7334c6eae6e8d1477) - 2026-12-02T06:05:30Z - Learn Build Service GitHub App - PR: [Repo sync for protected branch #3562](https://github.com/MicrosoftDocs/fabric-docs/pull/3562)
-  - [Merge pull request #17658 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/fabric-docs/commit/b974e691d75bf931b4cc51ae1738cc02d9f5dc95) - 2026-12-02T06:02:36Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #3562](https://github.com/MicrosoftDocs/fabric-docs/pull/3562)
-  - [Update on-demand billing guidance and meter multipliers (#17655)](https://github.com/MicrosoftDocs/fabric-docs/commit/bdb003583862425d4542e6c7625851bc32cfc90b) - 2026-12-02T03:25:13Z - Hari Eswar (@harieswar7) - PR: [Repo sync for protected branch #3562](https://github.com/MicrosoftDocs/fabric-docs/pull/3562)
-  - [Add firewall and gateway paths to Azure Cosmos DB network restriction…](https://github.com/MicrosoftDocs/fabric-docs/commit/c3a306747a216ccaa0235686574ba1b3f2e92258) - 2026-12-02T03:21:17Z - Jai Maldonado (@jai-mal) - PR: [Repo sync for protected branch #3562](https://github.com/MicrosoftDocs/fabric-docs/pull/3562)
+- **MicrosoftDocs/azure-docs** (`main`) - **30** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/azure-do…](https://github.com/MicrosoftDocs/azure-docs/commit/a6ba86c1a2eeba5b2dc30cb1b9eaf3b29b97e5cf) - 2026-12-03T12:39:27Z - Learn Build Service GitHub App
+  - [Merge pull request #323432 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-docs/commit/bb984daf348201f88b7dc2896ae6f0a6efa66b8b) - 2026-12-03T12:38:13Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Clarify MAA operations and two-token flow for Linux workload attestat…](https://github.com/MicrosoftDocs/azure-docs/commit/e31b39f9b0ed536c0e729bfad758febedd156575) - 2026-12-03T11:57:15Z - Flavius Mazilu (@fmazilu-microsoft)
+  - [Merge pull request #323431 from netapp-manishc/patch-676708](https://github.com/MicrosoftDocs/azure-docs/commit/29b39e1f6a80961d0f7c4cbc6afae49d27735b03) - 2026-12-03T11:26:34Z - prmerger-automator[bot] (@prmerger-automator[bot])
+  - [Refine Azure NetApp Files introduction for clarity](https://github.com/MicrosoftDocs/azure-docs/commit/68a7b8368f124be28e5338a65bee97f25b936125) - 2026-12-03T11:15:06Z - Manish Chabbria (@netapp-manishc)
 
-- **MicrosoftDocs/entra-docs** (`main`) - **16** commit(s)
-  - [Merge pull request #15137 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/fcba5034b54406d7685811d3f1360c74e0c1ab5b) - 2026-12-02T08:36:40Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Merge pull request #15134 from vimrang/kerberos-cbt-update](https://github.com/MicrosoftDocs/entra-docs/commit/6329d23148fcb05dba2d1538fab1bc10cdffca54) - 2026-12-02T00:49:02Z - prmerger-automator[bot] (@prmerger-automator[bot])
-  - [Remove report-only guidance from Kerberos channel binding documentation](https://github.com/MicrosoftDocs/entra-docs/commit/1c88aefd642c25f0256182d1319753c764758047) - 2026-12-02T00:44:00Z - Vimala Ranganathan
-  - [Merge pull request #15132 from chiragdayani/docs/remove-agent-lifecyc…](https://github.com/MicrosoftDocs/entra-docs/commit/540472cdda6710b2c6cbd476093859438c8ffd66) - 2026-12-01T23:45:22Z - prmerger-automator[bot] (@prmerger-automator[bot])
-  - [Merge pull request #15133 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/28951df941835abff7eea440009785bfff29eb8d) - 2026-12-01T23:33:02Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+- **MicrosoftDocs/fabric-docs** (`main`) - **30** commit(s)
+  - [Merge pull request #3567 from MicrosoftDocs/main639318964130481876syn…](https://github.com/MicrosoftDocs/fabric-docs/commit/8341a65a9df0a514f24adb25bc14dd6b734456a3) - 2026-12-03T12:07:14Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #3567](https://github.com/MicrosoftDocs/fabric-docs/pull/3567)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/fabric-d…](https://github.com/MicrosoftDocs/fabric-docs/commit/1fccb93fd3c6acb13cc2516f264fcabcfc55fea4) - 2026-12-03T12:06:49Z - Learn Build Service GitHub App - PR: [Repo sync for protected branch #3567](https://github.com/MicrosoftDocs/fabric-docs/pull/3567)
+  - [Merge pull request #17681 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/fabric-docs/commit/d7add1bda7334db616d838dc6a74a690303e82ab) - 2026-12-03T12:02:56Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #3567](https://github.com/MicrosoftDocs/fabric-docs/pull/3567)
+  - [Fabric IQ integrations overhaul: item search and governance concepts …](https://github.com/MicrosoftDocs/fabric-docs/commit/580fc325cac6b54afb2cb1d37e3a4b943f00e4dd) - 2026-12-03T08:48:05Z - Sara Vredevoogd (@PM-Sara) - PR: [Repo sync for protected branch #3567](https://github.com/MicrosoftDocs/fabric-docs/pull/3567)
+  - [Merge pull request #3566 from MicrosoftDocs/main639318748083200260syn…](https://github.com/MicrosoftDocs/fabric-docs/commit/23e135f253766a60b8291b91aeedae5f44f02699) - 2026-12-03T06:07:07Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #3566](https://github.com/MicrosoftDocs/fabric-docs/pull/3566)
 
-- **MicrosoftDocs/sql-docs** (`live`) - **16** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/sql-docs…](https://github.com/MicrosoftDocs/sql-docs/commit/2d8f80d31ae0ce9b52564baec9b5d25da7c39c09) - 2026-12-01T23:38:06Z - Learn Build Service GitHub App
-  - [Merge pull request #38806 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/sql-docs/commit/d69992d10c2f5699c8694466ae8a7b93225e3639) - 2026-12-01T23:34:53Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Merge pull request #38805 from dimitri-furman/dfurman/index-physical-…](https://github.com/MicrosoftDocs/sql-docs/commit/729800cd20e65cce0a4bcf28b97c7f9dc8a75681) - 2026-12-01T22:33:01Z - prmerger-automator[bot] (@prmerger-automator[bot])
-  - [Clarify scanning modes of sys.dm_db_index_physical_stats](https://github.com/MicrosoftDocs/sql-docs/commit/2d03610fed6dc732613755d9046e6c028159fae1) - 2026-12-01T21:16:39Z - Dimitri Furman (@dimitri-furman)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/sql-docs…](https://github.com/MicrosoftDocs/sql-docs/commit/01c957a50f9f0688af246280d0a59dc7cdbdbb37) - 2026-12-01T18:41:06Z - Learn Build Service GitHub App
-
-- **MicrosoftDocs/powerapps-docs** (`main`) - **15** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/powerapp…](https://github.com/MicrosoftDocs/powerapps-docs/commit/bce364d166ce3905fac970168181d9b4ec9c8cad) - 2026-12-02T07:06:46Z - Learn Build Service GitHub App
-  - [Merge pull request #12952 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/powerapps-docs/commit/89ed8db5a3409da55c3dbdbe91689cb7ec3cfaaf) - 2026-12-02T07:03:46Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Update retirement notice for Power Apps Vibe (#12938)](https://github.com/MicrosoftDocs/powerapps-docs/commit/467eef890ab5912d8f804405ee46e443732313c4) - 2026-12-02T04:50:22Z - Jessica Lo (@jessicaszelo)
-  - [Update Vibe retirement notice and migration details (#12937)](https://github.com/MicrosoftDocs/powerapps-docs/commit/0ad26745d53f68ded1a2fc054805793cf5fbb40c) - 2026-12-02T04:46:18Z - Jessica Lo (@jessicaszelo)
-  - [Update overview.md (#12936)](https://github.com/MicrosoftDocs/powerapps-docs/commit/15fd9e553a8ccbe5c575cecf88c28e6e79324489) - 2026-12-02T04:41:33Z - Jessica Lo (@jessicaszelo)
+- **MicrosoftDocs/entra-docs** (`main`) - **19** commit(s)
+  - [Merge pull request #15155 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/670712f015d2cca4e3dc40cbd2cfc3c3fdc09c65) - 2026-12-03T13:33:27Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Merge pull request #15154 from lirazbarak/lirazbarak-gsa-windows-upda…](https://github.com/MicrosoftDocs/entra-docs/commit/fd07d16bb4d3c13a33f075084c5db9458144396d) - 2026-12-03T09:24:30Z - prmerger-automator[bot] (@prmerger-automator[bot])
+  - [Update GSA Windows Update rollout to January 2027](https://github.com/MicrosoftDocs/entra-docs/commit/ad85f4db120bbc1277376d9732d1290b397e72fb) - 2026-12-03T09:04:46Z - Liraz Barak
+  - [Merge pull request #15153 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/6b27f1a6d1bd45fa80819509e5e2d24e820eb042) - 2026-12-03T08:32:59Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Updating the Datadog with WIF method (#15135)](https://github.com/MicrosoftDocs/entra-docs/commit/52a0427fccb4b67947adf03ebedb5250d157fe93) - 2026-12-03T03:11:57Z - Hamsika-45 (@Hamsika-45)
 
 - **MicrosoftDocs/SupportArticles-docs** (`main`) - **13** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/SupportA…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/2b115884647b437efb89861aace5fca603a1ba78) - 2026-12-02T02:05:41Z - Learn Build Service GitHub App
-  - [Merge pull request #12996 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/fdb212c4ac4d209995ea75683fa0390f5b59dfc5) - 2026-12-02T02:04:13Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Modernize hybrid free/busy troubleshooting for Exchange Server SE (#1…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/0d7a5eb7f1d8c92c9ab2b2aea770f3b7c4bd30e2) - 2026-12-01T23:53:18Z - Shane Ferrell (@Shanefe)
-  - [Cross-tenant free/busy fails through an organization relationship (#1…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/85b6c7e9b74d6998b82f94b7dda71fdf536e2c9d) - 2026-12-01T22:08:50Z - Shane Ferrell (@Shanefe)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/SupportA…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/00bef91ff076aea9a2873f0bdb8f41d53ef671e8) - 2026-12-01T22:06:12Z - Learn Build Service GitHub App
+  - [Merging changes synced from https://github.com/MicrosoftDocs/SupportA…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/f7609ed41b26f6ffa4106776e8196ad2999eb12a) - 2026-12-03T02:04:59Z - Learn Build Service GitHub App
+  - [Merge pull request #13009 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/c35e2f88716b84feb52b604353259bb19dd030c5) - 2026-12-03T02:03:09Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Add three Azure Serial Console regions (#13006)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e422631db772320d6f57742975363db1a9a5e532) - 2026-12-02T23:15:37Z - Mitchell Bifeld (@mbifeld)
+  - [AB#13623: AI Optimization and Freshness review: Troubleshoot common S…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/231e317370ea5c4ed5922ce2314be71c833d46e8) - 2026-12-02T22:22:16Z - Aarti Goyle (@aartig13)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/SupportA…](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/d53764ad73e6e021a044b81cfb8deb4cd2043a20) - 2026-12-02T22:05:02Z - Learn Build Service GitHub App
 
-- **MicrosoftDocs/cloud-adoption-framework** (`main`) - **13** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/cloud-ad…](https://github.com/MicrosoftDocs/cloud-adoption-framework/commit/1ba1491a28a93dbce693c9d1fe19072a9900d333) - 2026-12-01T20:57:35Z - Learn Build Service GitHub App
-  - [Merge pull request #7466 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/cloud-adoption-framework/commit/3d812eafb47d5491d1f7f66c223e2348dcbf5cdc) - 2026-12-01T20:56:23Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Update overview (#7465)](https://github.com/MicrosoftDocs/cloud-adoption-framework/commit/6222945b0188cda864bce8d8adcb9815e28898a4) - 2026-12-01T20:54:02Z - Stephen Sumner (@stephen-sumner)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/cloud-ad…](https://github.com/MicrosoftDocs/cloud-adoption-framework/commit/78161a5a6851721a5c3e3826af0c6d619850868b) - 2026-12-01T20:23:09Z - Learn Build Service GitHub App
-  - [Merge pull request #7464 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/cloud-adoption-framework/commit/1eae1e69ad28b3461bbcecfab6c5a80b58c2478c) - 2026-12-01T20:21:46Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-
-- **MicrosoftDocs/azure-monitor-docs** (`main`) - **9** commit(s)
-  - [Merge pull request #5876 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/6f0954d4a3baef862d491ae32feb735902581b44) - 2026-12-02T07:03:50Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Document OpenTelemetry support on Linux VM pipelines (#5874)](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/6edff3a1263adadb4c2f46d3221c051ecb7efac1) - 2026-12-01T23:45:46Z - Nathan Mangum (@Nathan-Mangum)
-  - [Merge pull request #5875 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/3e9a4442504b9ec96f6798795b1ea62a75ff1544) - 2026-12-01T23:10:03Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Merge pull request #5852 from suyadav1/suyadav/ci-azuremonitorprofile…](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/0b2c073523f13a000d83344a6112665de81d7cb1) - 2026-12-01T19:50:04Z - prmerger-automator[bot] (@prmerger-automator[bot])
-  - [Put DCR stream footnote 2 on its own line](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/11fd61393a0f36c48c98e93c1abf77762eb384fe) - 2026-12-01T19:41:25Z - suyadav1 (@suyadav1)
+- **MicrosoftDocs/azure-compute-docs** (`main`) - **10** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/azure-co…](https://github.com/MicrosoftDocs/azure-compute-docs/commit/89c36bbeadef84d22282a5673ae440ba5a5feaa2) - 2026-12-02T23:05:21Z - Learn Build Service GitHub App
+  - [Merge pull request #4468 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-compute-docs/commit/23e7412a697fac8d8bf77e176b6e7af2d94f8ee0) - 2026-12-02T23:04:04Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Merge pull request #4467 from v-rchinthala/11.9_release_updates](https://github.com/MicrosoftDocs/azure-compute-docs/commit/78382d59a8fa0f666dd2023bdeb411218f0f92d4) - 2026-12-02T21:22:51Z - prmerger-automator[bot] (@prmerger-automator[bot])
+  - [Updated public document versions page with 11.9 release changes](https://github.com/MicrosoftDocs/azure-compute-docs/commit/55e8a3f8024be28fab0485e8f76ab61d4180a674) - 2026-12-02T21:05:56Z - Rakesh Kumar Chinthala (LTIMindtree Limited) (@v-rchinthala)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/azure-co…](https://github.com/MicrosoftDocs/azure-compute-docs/commit/42f02bc2cea491da856dc76238d27a85b57aeb2f) - 2026-12-02T18:34:27Z - Learn Build Service GitHub App
 
 - **MicrosoftDocs/learn** (`main`) - **9** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/2dab61bc5b9415866649da3aae565a67d406fc97) - 2026-12-01T23:19:23Z - Learn Build Service GitHub App
-  - [Merge pull request #57024 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/learn/commit/522c94725086375d4903949f05c2babbb2840b8a) - 2026-12-01T23:09:23Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/d8cb5efc42d355322bce413fece263023976ec65) - 2026-12-01T18:17:34Z - Learn Build Service GitHub App
-  - [Merge pull request #57021 from Rob-Barefoot/main](https://github.com/MicrosoftDocs/learn/commit/941949f4d715150593118aa099f018d093a10272) - 2026-12-01T18:17:30Z - prmerger-automator[bot] (@prmerger-automator[bot])
-  - [Merge pull request #57022 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/learn/commit/8de5e90337ffae668f9acdf335bf33372764d041) - 2026-12-01T18:10:17Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Merging changes synced from https://github.com/MicrosoftDocs/learn-pr…](https://github.com/MicrosoftDocs/learn/commit/9c1726d4d6bca8111abe7500c18e959df34601ce) - 2026-12-02T23:27:06Z - Learn Build Service GitHub App
+  - [Merge pull request #57031 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/learn/commit/def4ae21b1258784beb59a27115ec99e53c6af2d) - 2026-12-02T23:19:25Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Merge pull request #57030 from JulianePadrao/update-data-science-lear…](https://github.com/MicrosoftDocs/learn/commit/8abe4c4e186638e70d97af88ed8dae3050c12524) - 2026-12-02T22:18:21Z - prmerger-automator[bot] (@prmerger-automator[bot])
+  - [Update GitHub Copilot module content (#56994)](https://github.com/MicrosoftDocs/learn/commit/9a10bd834221d0c795e3c59742689ad54bdf3cc2) - 2026-12-02T22:12:42Z - Antony William (@v-antonyvieira)
+  - [Update metadata date for data science and machine learning learning path](https://github.com/MicrosoftDocs/learn/commit/2e46c391f192442593c6275db905bc629d044aff) - 2026-12-02T22:00:12Z - JulianePadrao (@JulianePadrao)
 
-- **MicrosoftDocs/azure-compute-docs** (`main`) - **9** commit(s)
-  - [Merge pull request #4463 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-compute-docs/commit/940a1a38caa568f3fa460020825028f8c38dd904) - 2026-12-01T23:02:27Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Azure Fileshare Mount via Managed Identity  (#4445)](https://github.com/MicrosoftDocs/azure-compute-docs/commit/f779201ed33f9c34c6972137caa3b540a5060fc2) - 2026-12-01T20:25:51Z - James Lim (@MicroJamesLim)
-  - [Merge pull request #4462 from Timileyin5/patch-10](https://github.com/MicrosoftDocs/azure-compute-docs/commit/62d0d815fc4869b0c7ef7a3a4ea9218c2a64acbb) - 2026-12-01T20:16:21Z - prmerger-automator[bot] (@prmerger-automator[bot])
-  - [Revise driver support information for HPCCompute extension](https://github.com/MicrosoftDocs/azure-compute-docs/commit/79f2a1ded4fb5739bd85e3890125e359bf6f220f) - 2026-12-01T20:06:14Z - Timileyin Adebisi (@Timileyin5)
-  - [Merge pull request #4398 from MarckK/docs/ahbforrhel-2.3.3-20261118-c…](https://github.com/MicrosoftDocs/azure-compute-docs/commit/e2b2a43603a16924143b8fdbff4241fd0c827280) - 2026-12-01T18:53:26Z - prmerger-automator[bot] (@prmerger-automator[bot])
-
-- **MicrosoftDocs/azure-docs-sdk-python** (`main`) - **7** commit(s)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/fd4c7d5fd9c8047b6f65884529e8b962c1310750) - 2026-12-02T04:16:47Z - azure-sdk (@azure-sdk)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/6ac1ace9ab8358c60faf40ccc703adad045aafd2) - 2026-12-02T02:57:00Z - azure-sdk (@azure-sdk)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/a1b5f8eedcf0b599c99d8c3e0ccbcbd3b7a223e9) - 2026-12-02T02:40:59Z - azure-sdk (@azure-sdk)
-  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/27855c1141e3859142042ec7dd859d44e6053638) - 2026-12-01T23:11:51Z - azure-sdk (@azure-sdk)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/d3aa695fd0c806280ec10518f73294b8fd891cf2) - 2026-12-01T21:08:03Z - azure-sdk (@azure-sdk)
+- **MicrosoftDocs/azure-monitor-docs** (`main`) - **8** commit(s)
+  - [Merge pull request #5885 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/0db929b2d677aab76090557f225805a9d68c8f04) - 2026-12-03T13:03:51Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Clarify DCE limitations for Azure Monitor Agent on Windows clients (#…](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/0a16bed21aeaa1facb47a609d21d20148bd20d53) - 2026-12-03T10:38:28Z - shayoniseth (@shayoniseth)
+  - [Add Azure DocumentDB reliability recommendations (#5880)](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/d27a698601ffb4d4084b251560b82b81bc1db2b4) - 2026-12-03T08:52:15Z - Ira Zotova (@ikhapova)
+  - [Merge pull request #5883 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/b1d6abba46282353db6543ae910ea46f410e12ed) - 2026-12-03T07:03:24Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Merge pull request #5881 from ikhapova/ikhapova/advisor-missing-learn…](https://github.com/MicrosoftDocs/azure-monitor-docs/commit/a95507e6de42c711a7977839aa30f87ddfcb1f65) - 2026-12-03T02:31:52Z - prmerger-automator[bot] (@prmerger-automator[bot])
 
 - **MicrosoftDocs/dynamics365smb-devitpro-pb** (`main`) - **7** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/784fb5ebe85e63c2cad10f1674fd785166fc7a14) - 2026-12-01T13:04:10Z - Learn Build Service GitHub App
-  - [Merge pull request #8188 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/98c78430db203268cb597111e2f4739473a27a76) - 2026-12-01T13:03:14Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Freshness (#8183)](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/4da55de11ca6eed2e66e42d182d26e92151d820e) - 2026-12-01T10:12:43Z - Susanne Windfeld Pedersen (@SusanneWindfeldPedersen)
-  - [Resolve syncing conflicts from repo_sync_working_branch to main (#8187)](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/d999f76039e9611d3f179476418973c908386bdb) - 2026-12-01T10:08:59Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Document known issue for FieldEXIST method (#3649)](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/5854c3e2a126cb8d20b76f5b1f86be21ce434d69) - 2026-12-01T10:02:42Z - Ariën de Korte (@acjdekorte) - PR: [Document known issue for FieldEXIST method #3649](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/pull/3649)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/d2e47261430c2e45c84c0923c5ef586461bba7d5) - 2026-12-03T13:03:27Z - Learn Build Service GitHub App
+  - [Merge pull request #8193 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/1618abebc3a487ee7951719ad0813485877fbf09) - 2026-12-03T13:02:40Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Revise readiness document for partners (#8191)](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/84e34643ffa3b01c26154bfd3f60545a6d9bc864) - 2026-12-03T12:57:02Z - RyomMaya (@RyomMaya)
+  - [Document AI model rollout for agents and managed resources (#8189)](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/0af5bbe9164c0df45fe26e1288b9ddd0d49ec8db) - 2026-12-03T12:52:10Z - Susanne Windfeld Pedersen (@SusanneWindfeldPedersen)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/90952459413658e03d6d8fb14ff00620f9d17c87) - 2026-12-02T13:03:42Z - Learn Build Service GitHub App
 
-- **MicrosoftDocs/azure-docs-sdk-dotnet** (`main`) - **6** commit(s)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/31a57e57bc584b08cf260eb510a92946a39fde8d) - 2026-12-02T11:26:09Z - azure-sdk (@azure-sdk)
-  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/4b85a6b210075d941103e7f56891c17941fff1a8) - 2026-12-02T02:18:22Z - docsreference@microsoft.com
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/59584107c32c5aaaf8dce8861ed0a57015a158d0) - 2026-12-02T00:18:58Z - azure-sdk (@azure-sdk)
-  - [Update docs CI configuration](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/b0d13de7ddcab55e9b979f97f2611d6ac2ded3c4) - 2026-12-01T23:53:01Z - azure-sdk (@azure-sdk)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/878e9cb816eb421c8592cebf4234afd9177a01f0) - 2026-12-01T02:44:09Z - azure-sdk (@azure-sdk)
+- **MicrosoftDocs/azure-docs-sdk-dotnet** (`main`) - **7** commit(s)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/6680996e61ad59aa3b29bc05ccf05ee343b21c5c) - 2026-12-03T06:12:06Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/e6878ccee74b6012a3ba5e926ab1b10256dbc1bc) - 2026-12-03T05:49:20Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/042728220b0e271bdd90ee1999a6f373dadb0e1d) - 2026-12-03T05:04:46Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/b59d8799d95e99d19e8804e6cb892f47448db799) - 2026-12-03T02:29:38Z - azure-sdk (@azure-sdk)
+  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet/commit/d738adffb3a474639542f2dc3093d3eefc97895c) - 2026-12-03T02:15:33Z - docsreference@microsoft.com
 
-- **MicrosoftDocs/power-platform** (`main`) - **6** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/9b40da33795c5d052ae4ca99dfff992dbbed663f) - 2026-12-01T19:03:23Z - Learn Build Service GitHub App
-  - [Merge pull request #12289 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/power-platform/commit/1b559d948aa027c1b8956f335c107ccfc88944af) - 2026-12-01T19:02:07Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Clarify agent channel publishing and connected agent access (#12187)](https://github.com/MicrosoftDocs/power-platform/commit/9e50bdc69e8bf12d75b94d35e01e87ed1dd94a57) - 2026-12-01T18:24:40Z - Ellen Wehrle (@EllenWehrle)
-  - [Update capacity-storage.md (#12288)](https://github.com/MicrosoftDocs/power-platform/commit/1e45bdd30e86407ec509e2dfa6453c4aa1a189a0) - 2026-12-01T18:00:49Z - Ritu Joshi (@rijoshi1)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/3424902d6c8a1662f429eb0c21cdbd79325b84ac) - 2026-12-01T07:04:52Z - Learn Build Service GitHub App
+- **MicrosoftDocs/powerapps-docs** (`main`) - **7** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/powerapp…](https://github.com/MicrosoftDocs/powerapps-docs/commit/1c68cc9f33159b2b7d5a6cf75a58dca1b263dc38) - 2026-12-03T01:06:50Z - Learn Build Service GitHub App
+  - [Merge pull request #12955 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/powerapps-docs/commit/c49613a373debd981531208f06d27d3c974cedde) - 2026-12-03T01:04:58Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Download app source code using PowerShell command (#12950)](https://github.com/MicrosoftDocs/powerapps-docs/commit/1f16dbbc0e56a518433c5c7f43beb25fc66d32ff) - 2026-12-03T00:25:58Z - Jessica Lo (@jessicaszelo)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/powerapp…](https://github.com/MicrosoftDocs/powerapps-docs/commit/026764b2d6295718416fe027f799be31cde2d841) - 2026-12-02T19:09:29Z - Learn Build Service GitHub App
+  - [Merge pull request #12954 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/powerapps-docs/commit/1b4e6e648ed2abf5fab951ea356044e64a12aff0) - 2026-12-02T19:06:26Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
 
-- **MicrosoftDocs/azure-docs-sdk-node** (`main`) - **5** commit(s)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/8e65f93a699b69cdaf6cd5d4f84e3d2c67ee8731) - 2026-12-02T08:45:27Z - azure-sdk (@azure-sdk)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/fcbfb0e3044339621fe82bbdb0e781313f63597a) - 2026-12-02T02:16:41Z - azure-sdk (@azure-sdk)
-  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/994044234c072f865db9a36e3000096687bc8d29) - 2026-12-02T01:44:27Z - docsreference@microsoft.com
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/6dc0fa4b7f72adbd9a4416d7e40b6d6a5a5b6e23) - 2026-12-01T23:37:55Z - azure-sdk (@azure-sdk)
-  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/1adddcf5df413cfb3fa55ac0f857e5323f830332) - 2026-12-01T23:11:26Z - azure-sdk (@azure-sdk)
+- **MicrosoftDocs/azure-docs-sdk-python** (`main`) - **6** commit(s)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/166d1faae7ddfdd985e8358c45dd44fefa7b83ed) - 2026-12-03T00:29:36Z - azure-sdk (@azure-sdk)
+  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/a0f0ad2d0379184111e198349a9d1f5e1c7e1e7a) - 2026-12-02T23:10:40Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/2ccc9081e0d0aca71b32f973b095f65f185f6a96) - 2026-12-02T21:12:41Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/26ae67b1c68864c49391073a6d8c014fe8ad823d) - 2026-12-02T18:55:29Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/9bfb3948f7f966a77fc4f0d93d73d69cc926d732) - 2026-12-02T18:51:33Z - azure-sdk (@azure-sdk)
 
-- **MicrosoftDocs/azure-docs-cli** (`main`) - **5** commit(s)
-  - [Update preview configuration list examples (#6402)](https://github.com/MicrosoftDocs/azure-docs-cli/commit/e231b35f473bf412c5ef362379994380b4c2488a) - 2026-12-02T00:12:56Z - DanielMicrosoft (@DanielMicrosoft) - PR: [Update Azure CLI preview configuration examples #6402](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6402)
-  - [Remove stale redirects for active CLI service pages (#6399)](https://github.com/MicrosoftDocs/azure-docs-cli/commit/8a5573dd1ec690731f0157e964d087e2f57027c9) - 2026-12-01T22:54:32Z - M. Baldwin (@msmbaldwin) - PR: [Remove stale redirects for active CLI service pages #6399](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6399)
-  - [Correct Azure CLI preview configuration guidance and support title (#…](https://github.com/MicrosoftDocs/azure-docs-cli/commit/9a9aeae43402a6c0905d3dddf634156690e3b969) - 2026-12-01T18:41:59Z - M. Baldwin (@msmbaldwin) - PR: [Correct Azure CLI preview configuration guidance and support title #6398](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6398)
-  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-cli/commit/e3f9c4ae51ac3f475479deb861b387b115ef43ae) - 2026-12-01T12:46:29Z - docsreference@microsoft.com - PR: [Auto Publish – main to live - 2026-12-01 23:00 UTC #6401](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6401)
-  - [release note for azure cli 2.94.0 (#6371)](https://github.com/MicrosoftDocs/azure-docs-cli/commit/3c19bf88cdbd93266bff89c5325a545367b8f6d4) - 2026-12-01T02:39:36Z - Azure CLI Bot (@azclibot) - PR: [release note for azure cli 2.94.0 #6371](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6371)
-
-- **MicrosoftDocs/msteams-docs** (`main`) - **5** commit(s)
-  - [Preserve migration guides](https://github.com/MicrosoftDocs/msteams-docs/commit/552b1467946928e510ebe4c37f374103b56762d6) - 2026-12-02T00:07:19Z - Nick Walker (@nickwalkmsft) - PR: [Preserving migration guides #14805](https://github.com/MicrosoftDocs/msteams-docs/pull/14805)
-  - [Expand the Teams agent event reference to cover every SDK handler (#1…](https://github.com/MicrosoftDocs/msteams-docs/commit/661e93626d155a891fa8b463d2023dd3ecb6baef) - 2026-12-01T23:29:59Z - Corina (@corinagum) - PR: [Expand the Teams agent event reference to cover every SDK handler #14797](https://github.com/MicrosoftDocs/msteams-docs/pull/14797)
-  - [Revise documentation on using MCP server for fetching docs (#14804)](https://github.com/MicrosoftDocs/msteams-docs/commit/f196ad3325a664323fc04ded79ac4c5f19da44b8) - 2026-12-01T21:34:48Z - Nick Walker (@nickwalkmsft) - PR: [Revise documentation on using MCP server for fetching docs #14804](https://github.com/MicrosoftDocs/msteams-docs/pull/14804)
-  - [Small fixes and SDK content migrations (#14799)](https://github.com/MicrosoftDocs/msteams-docs/commit/0aedd2537f05eca09499b8e288c394d35a367771) - 2026-12-01T04:26:19Z - Nick Walker (@nickwalkmsft) - PR: [Small fixes and SDK content migrations #14799](https://github.com/MicrosoftDocs/msteams-docs/pull/14799)
-  - [Document that application access policies don't apply to ad hoc call …](https://github.com/MicrosoftDocs/msteams-docs/commit/7d8bd8c07de39ecfd80045a17624b7813c7a410c) - 2026-12-01T03:31:39Z - Kanchan Mitra (@kanchm) - PR: [Document that application access policies don't apply to ad hoc call transcripts and recordings #14798](https://github.com/MicrosoftDocs/msteams-docs/pull/14798)
+- **MicrosoftDocs/Xandr-docs** (`main`) - **6** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/xandr-do…](https://github.com/MicrosoftDocs/Xandr-docs/commit/81c4aed4f0573ff85469c379cd8b025dc2311e87) - 2026-12-02T21:57:13Z - Learn Build Service GitHub App
+  - [Merge pull request #1555 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/Xandr-docs/commit/c8de705c5e73072b52c6f85df01ca20e89b4012a) - 2026-12-02T21:56:43Z - Rick Garitta (@rgaritta)
+  - [Update to existing Bidder & Supply facing docs (#1554)](https://github.com/MicrosoftDocs/Xandr-docs/commit/e63bb01a60dbfb32843643e7280fe631280ee6ff) - 2026-12-02T21:53:47Z - Rick Garitta (@rgaritta)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/xandr-do…](https://github.com/MicrosoftDocs/Xandr-docs/commit/1caddc19509771ed3e8cafa473215032a7aa6b7b) - 2026-12-02T21:29:32Z - Learn Build Service GitHub App
+  - [Merge pull request #1553 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/Xandr-docs/commit/0c193f100e1347fdd3678cf911e9d1439ccf2958) - 2026-12-02T21:29:01Z - Rick Garitta (@rgaritta)
 
 - **MicrosoftDocs/azure-docs-sdk-java** (`main`) - **4** commit(s)
-  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/c059671c5d3c31b32b7cb0ed71d7fcf44ee5af60) - 2026-12-02T01:55:43Z - docsreference@microsoft.com
-  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/59abd3532d7b339402adaa5786d5901c2267bad0) - 2026-12-01T23:44:29Z - azure-sdk (@azure-sdk)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/bbd8cba8f80596652c60194bf4a2460bf51edd55) - 2026-12-01T18:02:28Z - azure-sdk (@azure-sdk)
-  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/cf63c08b64f7f7ce0b0dd71be3e3367af96c472f) - 2026-12-01T02:58:02Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/6f88d82fd171f68604370ad639f63001b0a7c22e) - 2026-12-03T09:35:57Z - azure-sdk (@azure-sdk)
+  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/c8d8c75610a6335db819a0ab078cca67344b53b6) - 2026-12-03T01:54:22Z - docsreference@microsoft.com
+  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/ed7ae03ab772b48b8c3e9543069839d1a68344b4) - 2026-12-02T23:43:01Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-java/commit/d5fffc5087ef5afbc6f126605d24fa9ccfa0df8d) - 2026-12-02T22:24:52Z - azure-sdk (@azure-sdk)
 
-- **MicrosoftDocs/azure-docs-powershell** (`main`) - **4** commit(s)
-  - [Update preview configuration list examples (#4529)](https://github.com/MicrosoftDocs/azure-docs-powershell/commit/4e9d1fe52d69921b10ec24d3fe06e796386e22d4) - 2026-12-02T00:36:15Z - DanielMicrosoft (@DanielMicrosoft) - PR: [Update Azure PowerShell preview configuration examples #4529](https://github.com/MicrosoftDocs/azure-docs-powershell/pull/4529)
-  - [Repair reference indexes, Advisor bookmarks, and release-note heading…](https://github.com/MicrosoftDocs/azure-docs-powershell/commit/64e4c7bd2a787e7b482236c22065719ce92d90f1) - 2026-12-01T22:52:16Z - M. Baldwin (@msmbaldwin) - PR: [Repair reference indexes, Advisor bookmarks, and release-note headings #4527](https://github.com/MicrosoftDocs/azure-docs-powershell/pull/4527)
-  - [Correct PowerShell preview module loading and landing-page support ti…](https://github.com/MicrosoftDocs/azure-docs-powershell/commit/29627734e5332d6a3583c117747798c0b42ec7d8) - 2026-12-01T18:44:10Z - M. Baldwin (@msmbaldwin) - PR: [Correct PowerShell preview module loading and landing-page support title #4512](https://github.com/MicrosoftDocs/azure-docs-powershell/pull/4512)
-  - [CI of azps-17.1.0 (#4520)](https://github.com/MicrosoftDocs/azure-docs-powershell/commit/468b262c684463d8a476294a098ea028fd9e32b3) - 2026-12-01T17:10:29Z - Huaping Yu (@huypub) - PR: [CI of azps-17.1.0 #4520](https://github.com/MicrosoftDocs/azure-docs-powershell/pull/4520)
+- **MicrosoftDocs/azure-docs-sdk-node** (`main`) - **4** commit(s)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/df4650eed8817beda79f01ac31efb6a392867a33) - 2026-12-03T06:04:12Z - azure-sdk (@azure-sdk)
+  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/9372cf73c4172c18673df6110abf03d2bf2eee8f) - 2026-12-03T01:39:07Z - docsreference@microsoft.com
+  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/20d21f84dea7f3a3723a3a5020070ce85013ef91) - 2026-12-02T23:09:36Z - azure-sdk (@azure-sdk)
+  - [Update docs metadata](https://github.com/MicrosoftDocs/azure-docs-sdk-node/commit/3ab98090bd27edd83c9c24d9d219d8ff031b454b) - 2026-12-02T19:03:08Z - azure-sdk (@azure-sdk)
 
-- **MicrosoftDocs/vcpkg-docs** (`main`) - **4** commit(s)
-  - [Document VCPKG_PREFER_HOST_TOOLS (#623)](https://github.com/MicrosoftDocs/vcpkg-docs/commit/973c334dbb35771c50d87a294ee177303cbf3c1c) - 2026-12-01T23:55:29Z - Rafael Kitover (@rkitover) - PR: [Document VCPKG_PREFER_HOST_TOOLS #623](https://github.com/MicrosoftDocs/vcpkg-docs/pull/623)
-  - [Update vcpkg telemetry and versioning documentation (#630)](https://github.com/MicrosoftDocs/vcpkg-docs/commit/373b33499a4001aa5674912fe01bf45ea53b6fac) - 2026-12-01T22:48:20Z - Billy O'Neal (@BillyONeal) - PR: [Update vcpkg telemetry and versioning documentation #630](https://github.com/MicrosoftDocs/vcpkg-docs/pull/630)
-  - [Document JSON output and version-scheme updates in vcpkg commands (#628)](https://github.com/MicrosoftDocs/vcpkg-docs/commit/e33fe8631565d21e620a959ae715fc85b598ceed) - 2026-12-01T22:03:11Z - Billy O'Neal (@BillyONeal) - PR: [Document JSON output and version-scheme updates in vcpkg commands #628](https://github.com/MicrosoftDocs/vcpkg-docs/pull/628)
-  - [Knowledge Partnership - Invalid author change (#629)](https://github.com/MicrosoftDocs/vcpkg-docs/commit/249ac852920b43f0ce152b586088072852902391) - 2026-12-01T21:22:23Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #629](https://github.com/MicrosoftDocs/vcpkg-docs/pull/629)
+- **MicrosoftDocs/windows-driver-docs** (`staging`) - **3** commit(s)
+  - [Revise technical support instructions for Partner Center (#3339)](https://github.com/MicrosoftDocs/windows-driver-docs/commit/9b24163ddfe7406961ccf9f362382b1fe49c3495) - 2026-12-03T15:54:24Z - Cymoki (@Cymoki)
+  - [Merge pull request #3340 from jschultz-msft/user/joschult/user/jschul…](https://github.com/MicrosoftDocs/windows-driver-docs/commit/c8b09f0934c0adb85d809b54c896f0857ffeb1cf) - 2026-12-02T21:08:14Z - prmerger-automator[bot] (@prmerger-automator[bot])
+  - [Update WinDbg December Release Notes](https://github.com/MicrosoftDocs/windows-driver-docs/commit/1d2d38aff2d37261c48615ed33dd93bf0c4d1c3d) - 2026-12-02T21:01:59Z - John Schultz
 
-- **MicrosoftDocs/visualstudio-docs** (`main`) - **4** commit(s)
-  - [Merge pull request #11505 from MicrosoftDocs/main639317597581683823sy…](https://github.com/MicrosoftDocs/visualstudio-docs/commit/7da3642963511d8b6adac31052c49f134a12ba4e) - 2026-12-01T22:09:38Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #11505](https://github.com/MicrosoftDocs/visualstudio-docs/pull/11505)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/visualst…](https://github.com/MicrosoftDocs/visualstudio-docs/commit/a2be9cb67442cbaf38c40e7462d2b47758787c81) - 2026-12-01T22:09:13Z - Learn Build Service GitHub App - PR: [Repo sync for protected branch #11505](https://github.com/MicrosoftDocs/visualstudio-docs/pull/11505)
-  - [Merge pull request #15851 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/visualstudio-docs/commit/3d81b1fc74075b933769e31f0a2a370169319180) - 2026-12-01T22:07:10Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #11505](https://github.com/MicrosoftDocs/visualstudio-docs/pull/11505)
-  - [Bump step-security/harden-runner from 2.22.4 to 2.23.0 (#15837)](https://github.com/MicrosoftDocs/visualstudio-docs/commit/f5359174353efd85a530ab8b0605b3100d168cde) - 2026-12-01T19:19:20Z - dependabot[bot] (@dependabot[bot]) - PR: [Repo sync for protected branch #11505](https://github.com/MicrosoftDocs/visualstudio-docs/pull/11505)
+- **MicrosoftDocs/dynamics365smb-docs** (`main`) - **3** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/b2e0c9423497aaf662cba8fcb43c05e167c463c1) - 2026-12-03T13:03:49Z - Learn Build Service GitHub App
+  - [Merge pull request #5321 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/146200accebcb01db4c81a9e30e2b764743b02c1) - 2026-12-03T13:03:04Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Update custom agent model rollout guidance (#5316)](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/af4798d1c09d698291bb59b0a42ada8572fb760c) - 2026-12-03T12:47:08Z - Susanne Windfeld Pedersen (@SusanneWindfeldPedersen)
 
-- **MicrosoftDocs/dynamics365smb-docs** (`main`) - **4** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/945599e843fc5d23cf1df613b5a80ae5df54ef91) - 2026-12-01T19:03:39Z - Learn Build Service GitHub App
-  - [Merge pull request #5317 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/01f06177b4806b1ea18007f7795e6daacd2d822e) - 2026-12-01T19:02:58Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Confirm merge from repo_sync_working_branch to main to sync with http…](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/3a700d5ed488861e6f17e3cfd18f059a6d8dbbbb) - 2026-12-01T13:55:55Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Revise autofill section for AI auto paste feature (#1132)](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/114c623b24d7bcd62509bc8f6f477b82e760527f) - 2026-12-01T12:07:29Z - Blazej Kotelko (@kotelko) - PR: [Revise autofill section for AI auto paste feature #1132](https://github.com/MicrosoftDocs/dynamics365smb-docs/pull/1132)
-
-- **MicrosoftDocs/quantum-docs** (`main`) - **3** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/quantum-…](https://github.com/MicrosoftDocs/quantum-docs/commit/9448b4fbd52ff1af66fdf56045df565796f9720b) - 2026-12-02T01:03:10Z - Learn Build Service GitHub App
-  - [Merge pull request #1726 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/quantum-docs/commit/298219e22333b1317fcaef19cff8faa164b8d7ac) - 2026-12-02T01:02:44Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Added Q# reference landing page, and links to it (#1725)](https://github.com/MicrosoftDocs/quantum-docs/commit/2a44196bb8347f8d226cc41a29b3c0e831421515) - 2026-12-01T23:30:08Z - Jeremy (@jlehnersd)
-
-- **MicrosoftDocs/dynamics-365-project-operations** (`main`) - **3** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics-365-project-operations/commit/7025deace03cd2fcd918ce9432485b1cd46ddac4) - 2026-12-02T01:02:44Z - Learn Build Service GitHub App
-  - [Merge pull request #2846 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/dynamics-365-project-operations/commit/4df45dcc7c325a551c0c893ec4ca234e8073b428) - 2026-12-02T01:02:18Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [rename change order management in Dynamics 365 Project Operations (#2…](https://github.com/MicrosoftDocs/dynamics-365-project-operations/commit/2e0164398954e03b745a21792a982ed771e2b998) - 2026-12-01T19:44:44Z - John Michalak (@johnmichalak)
-
-- **MicrosoftDocs/dynamics365-guidance** (`main`) - **3** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365-guidance/commit/3725b22a40744a920cef7e0076f17a27e19add48) - 2026-12-01T19:03:34Z - Learn Build Service GitHub App
-  - [Merge pull request #1153 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/dynamics365-guidance/commit/840c5b198d7e791901ba8d34979c2a5df2c954d5) - 2026-12-01T19:02:50Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [add work order subgrids (#1152)](https://github.com/MicrosoftDocs/dynamics365-guidance/commit/98dc9f8d14e303bd4bfe71b00f0bd5a965b27975) - 2026-12-01T13:18:50Z - Wendy Smith (@v-wendysmith)
-
-- **MicrosoftDocs/microsoft-salescopilot-docs** (`main`) - **3** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/viva-doc…](https://github.com/MicrosoftDocs/microsoft-salescopilot-docs/commit/6b1baf0f219e3ad84441f8fd3011de44c135fc2a) - 2026-12-01T13:03:16Z - Learn Build Service GitHub App
-  - [Merge pull request #631 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/microsoft-salescopilot-docs/commit/e28481c5997dec26132e1af7aeb91d6834452c91) - 2026-12-01T13:02:51Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Sales chat nba (#571)](https://github.com/MicrosoftDocs/microsoft-salescopilot-docs/commit/e0161acaff797c842a75e971128366ce0fefb625) - 2026-12-01T10:47:40Z - Shubham Jaiswal (@sbmjais)
+- **MicrosoftDocs/power-platform** (`main`) - **3** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/f14cb8fa0145a0786db3cef4b9811a84a279d964) - 2026-12-03T01:04:40Z - Learn Build Service GitHub App
+  - [Merge pull request #12296 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/power-platform/commit/e7cec482b7ee71d933d9355450c9780bf1715aaf) - 2026-12-03T01:02:40Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Add LTIMindtree case study (#12293)](https://github.com/MicrosoftDocs/power-platform/commit/a42c1f594d6914c331f7e59aacbbe53253b78db1) - 2026-12-02T19:50:43Z - Erika Doyle Navara (@erikadoyle)
 
 - **MicrosoftDocs/power-automate-docs** (`main`) - **3** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/power-au…](https://github.com/MicrosoftDocs/power-automate-docs/commit/7ec2c79fc317000d715582018c7139b852649352) - 2026-12-01T07:02:40Z - Learn Build Service GitHub App
-  - [Merge pull request #3972 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/power-automate-docs/commit/4f4b621ff9b3116f1918263439a0f6a562845712) - 2026-12-01T07:01:44Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
-  - [Removing information about deprecated mobile app from the docs. Redir…](https://github.com/MicrosoftDocs/power-automate-docs/commit/c3d4393af63f50e73e0c1b4c3a3ca17ce4f75b40) - 2026-12-01T02:37:02Z - Cyril Anderson (@cyrilanderson)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/power-au…](https://github.com/MicrosoftDocs/power-automate-docs/commit/802adc977bb7ad8be1e676a8164335eb8fd08bc3) - 2026-12-02T19:02:37Z - Learn Build Service GitHub App
+  - [Merge pull request #3974 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/power-automate-docs/commit/5d513a6feb632f97cadaa23c1ed6388af09676a1) - 2026-12-02T19:01:42Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Retire "Copilot in designer" and "describe it to design it" (#3968)](https://github.com/MicrosoftDocs/power-automate-docs/commit/d9800355ba33411b4848e00f72d36a83c96625e5) - 2026-12-02T18:32:18Z - Cyril Anderson (@cyrilanderson)
 
-- **MicrosoftDocs/teams-ai-library** (`main`) - **2** commit(s)
-  - [Merge pull request #95 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/teams-ai-library/commit/7874c07c18b91d69dd604122a6f2159d5bb5cc9e) - 2026-12-02T00:26:14Z - Nick Walker (@nickwalkmsft)
-  - [Update redirect URLs for migration documentation (#94)](https://github.com/MicrosoftDocs/teams-ai-library/commit/1fe64f50caff378f7517f4dd43d43a0850abe2f5) - 2026-12-02T00:22:22Z - Nick Walker (@nickwalkmsft)
+- **MicrosoftDocs/azure-dev-docs** (`main`) - **3** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/azure-de…](https://github.com/MicrosoftDocs/azure-dev-docs/commit/d3e262fc826be1752cf3c3a993937a4e7720b704) - 2026-12-02T18:27:38Z - Learn Build Service GitHub App
+  - [Merge pull request #10062 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/azure-dev-docs/commit/9943c92a82bf38522febd92f351a5f9502dbf2ea) - 2026-12-02T18:21:27Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Update azd installation version example (#10061)](https://github.com/MicrosoftDocs/azure-dev-docs/commit/b3dfdfd7e224876c88b17a7087bd046add40e034) - 2026-12-02T16:08:42Z - Kristen Womack (@kristenwomack)
 
-- **MicrosoftDocs/Advertising** (`main`) - **2** commit(s)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/Advertis…](https://github.com/MicrosoftDocs/Advertising/commit/cf0e8e7468645078aa610b326d1ca979f1f38fb5) - 2026-12-01T21:44:17Z - Learn Build Service GitHub App
-  - [Modify FinalUrlSource description in report column (#833)](https://github.com/MicrosoftDocs/Advertising/commit/d524056ebcd4d0709f0dbcf0550c3875feb7c34d) - 2026-12-01T21:43:35Z - Rick Garitta (@rgaritta)
+- **MicrosoftDocs/azure-docs-cli** (`main`) - **2** commit(s)
+  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-cli/commit/c4a31fc11e54a415caccff0ff7ecd31b3bdca38f) - 2026-12-03T13:32:36Z - docsreference@microsoft.com
+  - [CI Update](https://github.com/MicrosoftDocs/azure-docs-cli/commit/27bdfbd3ade464bdd7b087dc9e6763e61371a1db) - 2026-12-02T12:48:18Z - docsreference@microsoft.com - PR: [Auto Publish – main to live - 2026-12-02 23:01 UTC #6406](https://github.com/MicrosoftDocs/azure-docs-cli/pull/6406)
+
+- **MicrosoftDocs/msteams-docs** (`main`) - **2** commit(s)
+  - [docs: add typing indicator guidance (#14811)](https://github.com/MicrosoftDocs/msteams-docs/commit/42da711689c2e4dadfca367d06e7cd093a4a0ea2) - 2026-12-03T02:40:22Z - Adrian Solis (@aosolis) - PR: [docs: add typing indicator guidance #14811](https://github.com/MicrosoftDocs/msteams-docs/pull/14811)
+  - [New fields update (#14809)](https://github.com/MicrosoftDocs/msteams-docs/commit/9f441b7e2477ff9963a6013bd0f459e2227dd623) - 2026-12-02T18:20:15Z - Nick Walker (@nickwalkmsft) - PR: [New fields update #14809](https://github.com/MicrosoftDocs/msteams-docs/pull/14809)
+
+- **MicrosoftDocs/minecraft-creator** (`main`) - **2** commit(s)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/minecraf…](https://github.com/MicrosoftDocs/minecraft-creator/commit/b067ea50b9d480f28d621f3c6945f93c2eec9e75) - 2026-12-02T19:48:17Z - Learn Build Service GitHub App
+  - [Updating reference documentation for 1.27.0-preview.20](https://github.com/MicrosoftDocs/minecraft-creator/commit/73e5d3c303f38d2f6fb769c7448ff717a2dc0741) - 2026-12-02T19:46:54Z - mcautoma (@mcbuildmsft)
+
+- **MicrosoftDocs/power-pages-docs** (`main`) - **2** commit(s)
+  - [Merge pull request #2088 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/power-pages-docs/commit/0ecd628debc6923989e4fe410818ac5f301d6b20) - 2026-12-02T13:03:03Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
+  - [Copilot chat in VS code deprecated](https://github.com/MicrosoftDocs/power-pages-docs/commit/67eef047f6040f86d36e2c3ebf03ba8312775d4f) - 2026-12-02T10:44:41Z - Shweta (@shwetamurkute)
+
+- **MicrosoftDocs/PowerShell-Docs-DSC** (`main`) - **1** commit(s)
+  - [Knowledge Partnership - Invalid author change (#442)](https://github.com/MicrosoftDocs/PowerShell-Docs-DSC/commit/362d62ab59b2f1266e60cc5bb93cbe2b52ecb2b7) - 2026-12-03T13:50:18Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #442](https://github.com/MicrosoftDocs/PowerShell-Docs-DSC/pull/442)
 
 - **MicrosoftDocs/azure-docs-sdk-cpp** (`main`) - **1** commit(s)
-  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/0397586827766e49c2f3ce229124628e18cf9cd3) - 2026-12-01T23:22:15Z - azure-sdk (@azure-sdk)
+  - [Update docs CI configuration Build: https://dev.azure.com/azure-sdk/i…](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp/commit/2854518ac5aee5c22ea57f68ee6855c3f9670ce3) - 2026-12-02T23:22:23Z - azure-sdk (@azure-sdk)
 
-- **MicrosoftDocs/secmgmt-open-powershell-docs** (`main`) - **1** commit(s)
-  - [Knowledge Partnership - Invalid author change (#34)](https://github.com/MicrosoftDocs/secmgmt-open-powershell-docs/commit/0eadac2a028c12d0110581e0a82637caec361757) - 2026-12-01T22:48:40Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #34](https://github.com/MicrosoftDocs/secmgmt-open-powershell-docs/pull/34)
+- **MicrosoftDocs/edge-developer** (`main`) - **1** commit(s)
+  - [Expose site actions to AI agents with WebMCP (#4024)](https://github.com/MicrosoftDocs/edge-developer/commit/179f03ad060f07f870d921f76702fb476298dbb7) - 2026-12-02T22:59:07Z - Patrick Brosset (@captainbrosset) - PR: [Expose site actions to AI agents with WebMCP #4024](https://github.com/MicrosoftDocs/edge-developer/pull/4024)
 
-- **MicrosoftDocs/powerbi-docs-powershell** (`main`) - **1** commit(s)
-  - [Knowledge Partnership - Invalid author change (#114)](https://github.com/MicrosoftDocs/powerbi-docs-powershell/commit/a9015f61bee0b8ffc27a21acc50326a04c2acc47) - 2026-12-01T20:49:59Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #114](https://github.com/MicrosoftDocs/powerbi-docs-powershell/pull/114)
+- **MicrosoftDocs/winrt-api** (`docs`) - **1** commit(s)
+  - [Document CurrentAppSimulator deprecation and SDK removal (#2566)](https://github.com/MicrosoftDocs/winrt-api/commit/5955c185f63ce3305d03189a1c2814d93767b78e) - 2026-12-02T19:18:10Z - mstestelzawats (@mstestelzawats) - PR: [Document CurrentAppSimulator deprecation and SDK removal #2566](https://github.com/MicrosoftDocs/winrt-api/pull/2566)
 
-- **MicrosoftDocs/azure-digitaltwins-rest-api** (`main`) - **1** commit(s)
-  - [Knowledge Partnership - Invalid author change (#40)](https://github.com/MicrosoftDocs/azure-digitaltwins-rest-api/commit/afafae1dfcebfdc4987d441d1638e3b6043042d4) - 2026-12-01T20:30:12Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #40](https://github.com/MicrosoftDocs/azure-digitaltwins-rest-api/pull/40)
+- **MicrosoftDocs/.github** (`main`) - **1** commit(s)
+  - [Add skilling-content-agent to CLA bot list (#84)](https://github.com/MicrosoftDocs/.github/commit/de8d655d11f7f72b4fff6ec231cb0101c47660b0) - 2026-12-02T16:42:37Z - Mark Smith (@markjulmar) - PR: [Add skilling-content-agent to CLA bot list #84](https://github.com/MicrosoftDocs/.github/pull/84)
 
-### OfficeDev
+- **MicrosoftDocs/data-tools** (`main`) - **1** commit(s)
+  - [Merge pull request #978 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/data-tools/commit/1c1577bec59f4b462a18f9683ebe5f46cd957c44) - 2026-12-02T16:42:03Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot])
 
-- **OfficeDev/office-js-docs-pr** (`main`) - **1** commit(s)
-  - [[All Hosts] (CDN) Restore new Office.js CDN URLs (#5938)](https://github.com/OfficeDev/office-js-docs-pr/commit/7d6a37ca9b0132b0bddda9b01fe55b955be48e03) - 2026-12-01T17:14:39Z - Alex Jerabek (@AlexJerabek) - PR: [[All Hosts] (CDN) Restore new Office.js CDN URLs #5938](https://github.com/OfficeDev/office-js-docs-pr/pull/5938)
-
-- **OfficeDev/office-js-docs-reference** (`main`) - **1** commit(s)
-  - [Automatically generated docs (#2669)](https://github.com/OfficeDev/office-js-docs-reference/commit/9a9c1d27eb86aa835b681ad218345fb4988af42a) - 2026-12-01T17:09:59Z - Elizabeth Samuel (@ElizabethSamuel-MSFT) - PR: [Automatically generated docs #2669](https://github.com/OfficeDev/office-js-docs-reference/pull/2669)
-
-### SharePoint
-
-- **SharePoint/sp-dev-docs** (`main`) - **1** commit(s)
-  - [Update SharePoint Embedded container type limits (25 to 100) (#11042)](https://github.com/SharePoint/sp-dev-docs/commit/8fff15bbc9a8e4ed9d53f1013fb13ec453b9daed) - 2026-12-02T08:33:52Z - Marc Windle (@marcwindle) - PR: [Update SharePoint Embedded container type limits (25 to 100) #11042](https://github.com/SharePoint/sp-dev-docs/pull/11042)
+- **MicrosoftDocs/PowerShell-Docs** (`main`) - **1** commit(s)
+  - [Knowledge Partnership - Invalid author change (#13424)](https://github.com/MicrosoftDocs/PowerShell-Docs/commit/c142a568eefad9841eb4beb39b0265ffff9a182c) - 2026-12-02T16:08:59Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #13424](https://github.com/MicrosoftDocs/PowerShell-Docs/pull/13424)
 
 ### dotnet
 
-- **dotnet/AspNetCore.Docs** (`main`) - **20** commit(s)
-  - [Archive remaining UI, data, and tooling docs (#38255)](https://github.com/dotnet/AspNetCore.Docs/commit/45d10a96fb96115e3bdb53a3b0b5c7e7af56a819) - 2026-12-02T03:11:14Z - Genevieve Warren (@gewarren) - PR: [Archive remaining UI, data, and tooling docs #38255](https://github.com/dotnet/AspNetCore.Docs/pull/38255)
-  - [Improve Learn warnings check (#38256)](https://github.com/dotnet/AspNetCore.Docs/commit/ee3d0b99c08f7ff62ea71e6353a8dd1cad2b7b6a) - 2026-12-02T02:52:44Z - Genevieve Warren (@gewarren) - PR: [Improve Learn warnings check #38256](https://github.com/dotnet/AspNetCore.Docs/pull/38256)
-  - [Add workflow to check for OPS warnings (#38251)](https://github.com/dotnet/AspNetCore.Docs/commit/35b918e2b8a0233601c896486eaaf65d6caa6cd7) - 2026-12-02T02:05:28Z - Genevieve Warren (@gewarren) - PR: [Add workflow to check for OPS warnings #38251](https://github.com/dotnet/AspNetCore.Docs/pull/38251)
-  - [Archive older versions (#38238)](https://github.com/dotnet/AspNetCore.Docs/commit/4419724e6b21ca5f7402e38e59d10d01bef43a41) - 2026-12-02T02:04:50Z - Genevieve Warren (@gewarren) - PR: [Archive older versions #38238](https://github.com/dotnet/AspNetCore.Docs/pull/38238)
-  - [Explain MapWhen vs UseWhen in the HTTP handlers migration article (#3…](https://github.com/dotnet/AspNetCore.Docs/commit/8ea1a9fc8515c21dec935056407f5ae4e7f2f02f) - 2026-12-01T21:13:05Z - Yusuf Burak PEKER (@pkryusuf) - PR: [Explain MapWhen vs UseWhen in the HTTP handlers migration article #38208](https://github.com/dotnet/AspNetCore.Docs/pull/38208)
+- **dotnet/docs** (`main`) - **22** commit(s)
+  - [Support culture-independent seconds matching in millisecond date form…](https://github.com/dotnet/docs/commit/82af630dfebe8666e4c6011c52b049f0300cf5fc) - 2026-12-02T23:57:52Z - Manish Kumar (@Manish-1kumar) - PR: [Support culture-independent seconds matching in millisecond date formatting (Fixes #40356) #56664](https://github.com/dotnet/docs/pull/56664)
+  - [Enable issuer and audience validation in JWT bearer samples (#56638)](https://github.com/dotnet/docs/commit/1c394fe1676e6142c2ff072f6394b675519877cf) - 2026-12-02T18:05:15Z - Korolev Dmitry (@DeagleGross) - PR: [Enable issuer and audience validation in JWT bearer samples #56638](https://github.com/dotnet/docs/pull/56638)
+  - [docs: Explain ASP.NET SameSite cookies during Framework upgrades (#57…](https://github.com/dotnet/docs/commit/08fad1446f4f543e9111c242f4a61537eb825083) - 2026-12-02T17:07:06Z - Matt Van Horn (@mvanhorn) - PR: [docs: Explain ASP.NET SameSite cookies during Framework upgrades #57037](https://github.com/dotnet/docs/pull/57037)
+  - [Clarify distinction and add cross-references between nullable referen…](https://github.com/dotnet/docs/commit/9521227a819b81a67744c900357a3760a2ddb43e) - 2026-12-02T16:11:04Z - Manish Kumar (@Manish-1kumar) - PR: [Clarify distinction and add cross-references between nullable reference types and nullable value types (Fixes #36934) #56679](https://github.com/dotnet/docs/pull/56679)
+  - [Fix method parameter mismatch and clarify GitHub API headers in HTTP …](https://github.com/dotnet/docs/commit/c7b72c7bf90691415d4123eb419e57f147e176b7) - 2026-12-02T16:00:47Z - Manish Kumar (@Manish-1kumar) - PR: [Fix method parameter mismatch and clarify GitHub API headers in HTTP client tutorial (Fixes #33590) #56680](https://github.com/dotnet/docs/pull/56680)
 
-- **dotnet/android-api-docs** (`main`) - **19** commit(s)
-  - [Convert escaped HTML block markup to ECMA XML (follow-up F16) (#2084)](https://github.com/dotnet/android-api-docs/commit/863d6fdbd253c13bb29ece08ae3d63843b4952f7) - 2026-12-02T02:38:03Z - Jonathan Peppers (@jonathanpeppers) - PR: [Convert escaped HTML block markup to ECMA XML (follow-up F16) #2084](https://github.com/dotnet/android-api-docs/pull/2084)
-  - [Correct ThresholdClass/ThresholdType dispatch text (follow-up F05) (#…](https://github.com/dotnet/android-api-docs/commit/aa5bb8fb6c19344d58487fa4d48c8e804ba67b40) - 2026-12-02T00:40:05Z - Jonathan Peppers (@jonathanpeppers) - PR: [Correct ThresholdClass/ThresholdType dispatch text (follow-up F05) #2076](https://github.com/dotnet/android-api-docs/pull/2076)
-  - [Resolve uncertain documentation findings (follow-up F12) (#2080)](https://github.com/dotnet/android-api-docs/commit/931177d5fb379634cfa769226c844e17911091bf) - 2026-12-01T23:36:07Z - Jonathan Peppers (@jonathanpeppers) - PR: [Resolve uncertain documentation findings (follow-up F12) #2080](https://github.com/dotnet/android-api-docs/pull/2080)
-  - [Fix Android.App documentation errors (R162, pass 3) (#2068)](https://github.com/dotnet/android-api-docs/commit/0cd36bee930030d9010ace156e5116515085d329) - 2026-12-01T19:43:00Z - Jonathan Peppers (@jonathanpeppers) - PR: [Fix Android.App documentation errors (R162, pass 3) #2068](https://github.com/dotnet/android-api-docs/pull/2068)
-  - [Fix pre-AI doc errors in Java, Javax and Hpke docs (follow-up F10) (#…](https://github.com/dotnet/android-api-docs/commit/d4b4d8569451200de22da988d0f731e632be2e09) - 2026-12-01T08:55:27Z - Jonathan Peppers (@jonathanpeppers) - PR: [Fix pre-AI doc errors in Java, Javax and Hpke docs (follow-up F10) #2074](https://github.com/dotnet/android-api-docs/pull/2074)
+- **dotnet/AspNetCore.Docs** (`main`) - **13** commit(s)
+  - [Document OpenApiSecurityScheme for interactive Swagger UI documentati…](https://github.com/dotnet/AspNetCore.Docs/commit/b2ae85db495519a604cfe37114a6605d036833e8) - 2026-12-03T14:53:37Z - surya pratap singh (@SkyDevLab) - PR: [Document OpenApiSecurityScheme for interactive Swagger UI documentation #37945](https://github.com/dotnet/AspNetCore.Docs/pull/37945)
+  - [Bump Grpc.Tools across 2 directories (#38272)](https://github.com/dotnet/AspNetCore.Docs/commit/0f4df4d8ae7689584fc44f9dc3ff9d044a2d35d9) - 2026-12-03T05:34:50Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump Grpc.Tools across 2 directories #38272](https://github.com/dotnet/AspNetCore.Docs/pull/38272)
+  - [Bump xunit.runner.visualstudio in /aspnetcore/tutorials/dotnet-watch/…](https://github.com/dotnet/AspNetCore.Docs/commit/1a016f58f3b454776fa63ebb2901b8e5464a982a) - 2026-12-03T05:31:54Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump xunit.runner.visualstudio in /aspnetcore/tutorials/dotnet-watch/samples/WebAppTests #38271](https://github.com/dotnet/AspNetCore.Docs/pull/38271)
+  - [Bump Azure.Extensions.AspNetCore.DataProtection.Keys across 2 directo…](https://github.com/dotnet/AspNetCore.Docs/commit/8c02451c88482c9131b54d3159e6e3dbeb563b3a) - 2026-12-03T05:29:46Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump Azure.Extensions.AspNetCore.DataProtection.Keys across 2 directories #38270](https://github.com/dotnet/AspNetCore.Docs/pull/38270)
+  - [Bump protobuf-net.Grpc.AspNetCore in /aspnetcore/grpc/code-first/samp…](https://github.com/dotnet/AspNetCore.Docs/commit/80ed7c71f7b21019b1861d4da01f655471da8d8d) - 2026-12-03T05:29:40Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump protobuf-net.Grpc.AspNetCore in /aspnetcore/grpc/code-first/samples/6.x/GrpcGreeter #38269](https://github.com/dotnet/AspNetCore.Docs/pull/38269)
 
-- **dotnet/docs** (`main`) - **14** commit(s)
-  - [Add SinkSharp logging provider to documentation (#57056)](https://github.com/dotnet/docs/commit/7f575b7bf2582eb06921310e4a6e2f9b16fe84cf) - 2026-12-01T21:57:21Z - SinkSharp (@prabhusiva) - PR: [Add SinkSharp to third-party logging providers list #57056](https://github.com/dotnet/docs/pull/57056)
-  - [Add interpolated raw string literal example and System.Text.Json cros…](https://github.com/dotnet/docs/commit/4f2b126687acd17877cda64ebc179b5277ada36e) - 2026-12-01T21:48:56Z - Manish Kumar (@Manish-1kumar) - PR: [Add interpolated raw string literal example and System.Text.Json cross-links (Fixes #42727) #56642](https://github.com/dotnet/docs/pull/56642)
-  - [Document Microsoft.Extensions.StaticAnalysis curated analyzer package…](https://github.com/dotnet/docs/commit/8fb3d2ae260504112daef74cd4ed392952bbf6c1) - 2026-12-01T21:17:57Z - Manish Kumar (@Manish-1kumar) - PR: [Document Microsoft.Extensions.StaticAnalysis curated analyzer package (Fixes #54749) #56668](https://github.com/dotnet/docs/pull/56668)
-  - [Clarify IOptionsSnapshot performance characteristics and pipeline rec…](https://github.com/dotnet/docs/commit/a2e8a3881bbe6cc9c175c8ce62c9c4da13faa426) - 2026-12-01T19:01:55Z - Manish Kumar (@Manish-1kumar) - PR: [Clarify IOptionsSnapshot performance characteristics and pipeline recomputation (Fixes #53890) #56662](https://github.com/dotnet/docs/pull/56662)
-  - [Update CA2000 examples with reproducible FileStream violations and fi…](https://github.com/dotnet/docs/commit/c338a3ae70ec791a03b54923fc624cae682a7cf4) - 2026-12-01T17:58:36Z - Manish Kumar (@Manish-1kumar) - PR: [Update CA2000 examples with reproducible FileStream violations and fixes (Fixes #25722) #56665](https://github.com/dotnet/docs/pull/56665)
+- **dotnet/msbuild** (`main`) - **6** commit(s)
+  - [Extract links and fix filters in Untar, add ownership to TarDirectory…](https://github.com/dotnet/msbuild/commit/4bb18e6d1059f58a327b291b33e56d38b90305aa) - 2026-12-03T14:14:12Z - Viktor Hofer (@ViktorHofer) - PR: [Extract links and fix filters in Untar, add ownership to TarDirectory #15747](https://github.com/dotnet/msbuild/pull/15747)
+  - [Improve array pooling on .NET Framework (#15665)](https://github.com/dotnet/msbuild/commit/b343ad8f140d93e9948a0ec0a8b37efe6299c18d) - 2026-12-03T11:08:52Z - Dustin Campbell (@DustinCampbell) - PR: [Improve array pooling on .NET Framework #15665](https://github.com/dotnet/msbuild/pull/15665)
+  - [Fix MSBuild Server failure when loading input results caches on a reu…](https://github.com/dotnet/msbuild/commit/455f9981c700b94333a9e0639535356070b1aca7) - 2026-12-03T10:35:55Z - Jan Provazník (@JanProvaznik) - PR: [Fix MSBuild Server failure when loading input results caches on a reused BuildManager #15700](https://github.com/dotnet/msbuild/pull/15700)
+  - [[main] Update dependencies from dotnet/roslyn (#15719)](https://github.com/dotnet/msbuild/commit/ac008eefc7debdfe4ebee162e443eef420897843) - 2026-12-03T09:26:13Z - dotnet-maestro[bot] (@dotnet-maestro[bot]) - PR: [[main] Update dependencies from dotnet/roslyn #15719](https://github.com/dotnet/msbuild/pull/15719)
+  - [[main] Update dependencies from dotnet/arcade (#15717)](https://github.com/dotnet/msbuild/commit/8e59703e3579f0817cb96374db7214bea164ee87) - 2026-12-03T08:37:52Z - dotnet-maestro[bot] (@dotnet-maestro[bot]) - PR: [[main] Update dependencies from dotnet/arcade #15717](https://github.com/dotnet/msbuild/pull/15717)
 
-- **dotnet/docs-maui** (`main`) - **12** commit(s)
-  - [DevFlow: document the current agent HTTP API (#3637)](https://github.com/dotnet/docs-maui/commit/8db2143a15d0547cdb38167e5465bfae17bd0564) - 2026-12-01T16:16:07Z - Gerald Versluis (@jfversluis) - PR: [DevFlow: document the current agent HTTP API #3637](https://github.com/dotnet/docs-maui/pull/3637)
-  - [DevFlow: refresh MCP tools reference (#3638)](https://github.com/dotnet/docs-maui/commit/2efc47a75218a630b4c70c08b2dad8a86f021476) - 2026-12-01T16:15:47Z - Gerald Versluis (@jfversluis) - PR: [DevFlow: refresh MCP tools reference #3638](https://github.com/dotnet/docs-maui/pull/3638)
-  - [Controls (.NET 11): add redesigned ControlGallery and CollectionViewD…](https://github.com/dotnet/docs-maui/commit/cf0cbdddb713fe46f1a99a4bccbf880f34087c95) - 2026-12-01T16:15:18Z - Gerald Versluis (@jfversluis) - PR: [Controls (.NET 11): add redesigned ControlGallery and CollectionViewDemos screenshots #3640](https://github.com/dotnet/docs-maui/pull/3640)
-  - [CarouselView (.NET 11): add redesigned CarouselViewDemos screenshots …](https://github.com/dotnet/docs-maui/commit/91d01c4e4938b9282329ea50140d3585e63f8c9a) - 2026-12-01T16:14:37Z - Gerald Versluis (@jfversluis) - PR: [CarouselView (.NET 11): add redesigned CarouselViewDemos screenshots #3642](https://github.com/dotnet/docs-maui/pull/3642)
-  - [Data binding (.NET 11): add redesigned DataBindingDemos screenshots (…](https://github.com/dotnet/docs-maui/commit/20dcb4ca7274f2b153e0edd1574e829fd7dc15ac) - 2026-12-01T16:13:28Z - Gerald Versluis (@jfversluis) - PR: [Data binding (.NET 11): add redesigned DataBindingDemos screenshots #3643](https://github.com/dotnet/docs-maui/pull/3643)
+- **dotnet/efcore** (`main`) - **6** commit(s)
+  - [Implement changes from API review (#39888)](https://github.com/dotnet/efcore/commit/c2a1a1cb8ae7ccb4747e3f2c8c975e64f23156eb) - 2026-12-03T12:31:53Z - Andriy Svyryd (@AndriySvyryd) - PR: [Implement changes from API review #39888](https://github.com/dotnet/efcore/pull/39888)
+  - [Document CLI configuration trust boundary (#39909)](https://github.com/dotnet/efcore/commit/f003b0f712b7455011fc7336d9ec6db7f21f730d) - 2026-12-03T12:31:02Z - Andriy Svyryd (@AndriySvyryd) - PR: [Document dotnet ef configuration trust boundary #39909](https://github.com/dotnet/efcore/pull/39909)
+  - [Remove Will from CODEOWNERS for .agents and benchmark (#39907)](https://github.com/dotnet/efcore/commit/7b48a650bb27e61f7402b2536a2073fbd599365e) - 2026-12-03T12:30:37Z - Andriy Svyryd (@AndriySvyryd) - PR: [Remove Will from CODEOWNERS for .agents and benchmark #39907](https://github.com/dotnet/efcore/pull/39907)
+  - [Generate a deterministic model ID for compiled models (#39856)](https://github.com/dotnet/efcore/commit/278afdb0aa4b8789c89991d5bec199a62766dbd9) - 2026-12-03T06:16:20Z - Robbie Groenewoudt (@rgroenewoudt) - PR: [Generate a deterministic model ID for compiled models #39856](https://github.com/dotnet/efcore/pull/39856)
+  - [Look for IDesignTimeServices in target assembly (#39899)](https://github.com/dotnet/efcore/commit/8ede7bf8b5e30700a0a352d235db5863ff81634b) - 2026-12-03T02:23:38Z - Manish Kumar (@Manish-1kumar) - PR: [Look for IDesignTimeServices in target assembly #39899](https://github.com/dotnet/efcore/pull/39899)
 
-- **dotnet/runtime** (`main`) - **8** commit(s)
-  - [Keep a modified field type's custom modifiers in PersistedAssemblyBui…](https://github.com/dotnet/runtime/commit/4c3c15ce09e962942f29778d5b36f55beb3b9f98) - 2026-12-02T03:41:25Z - Iurie Caraion (@caraioniurie47) - PR: [Keep a modified field type's custom modifiers in PersistedAssemblyBuilder #137543](https://github.com/dotnet/runtime/pull/137543)
-  - [Avoid redundant thread-pool hops in runtime async context dispatch (#…](https://github.com/dotnet/runtime/commit/01308afa4df6c39a6c9b36009334e516dae00042) - 2026-12-02T01:52:25Z - Copilot (@Copilot) - PR: [Avoid redundant thread-pool hops in runtime async context dispatch #137450](https://github.com/dotnet/runtime/pull/137450)
-  - [Update dnceng-public GitHub service connection name (#138566)](https://github.com/dotnet/runtime/commit/ed72fa730f77343f4daef4216aae1084acb6ca3e) - 2026-12-01T17:52:21Z - Matt Mitchell (@mmitche) - PR: [Update dnceng-public GitHub service connection name #138566](https://github.com/dotnet/runtime/pull/138566)
-  - [JIT: evaluate Wasm call args containing calls in place (#138375)](https://github.com/dotnet/runtime/commit/64efc77db7c9479b7e4608ceaad7558e9aefe534) - 2026-12-01T15:25:06Z - Andy Ayers (@AndyAyersMS) - PR: [JIT: evaluate Wasm call args containing calls in place #138375](https://github.com/dotnet/runtime/pull/138375)
-  - [Fix BrotliStream exception type for invalid compressed data (#137148)](https://github.com/dotnet/runtime/commit/64088bdd2c4145c22a36d8532251b1095f795aa5) - 2026-12-01T13:56:15Z - Makazeu (@makazeu) - PR: [Fix BrotliStream exception type for invalid compressed data #137148](https://github.com/dotnet/runtime/pull/137148)
+- **dotnet/roslyn** (`main`) - **4** commit(s)
+  - [Replace path-separator checks in PlatformInformation with RuntimeInfo…](https://github.com/dotnet/roslyn/commit/eef62713f4ac1bd0a07310e85c23cf45135ea71b) - 2026-12-02T22:39:08Z - Сабака Чабака (@sabaka-chabaka) - PR: [Replace path-separator checks in PlatformInformation with RuntimeInformation.IsOSPlatform #86628](https://github.com/dotnet/roslyn/pull/86628)
+  - [Stop scanning preceding siblings in SyntaxNavigator.GetNextToken/GetP…](https://github.com/dotnet/roslyn/commit/3b97f1916f6b909b5534224aea0659ee52e9672b) - 2026-12-02T19:36:42Z - X6m (@X6M-Work) - PR: [Stop scanning preceding siblings in SyntaxNavigator.GetNextToken/GetPreviousToken #86352](https://github.com/dotnet/roslyn/pull/86352)
+  - [Clarify when to split data-driven tests (#86667)](https://github.com/dotnet/roslyn/commit/007d4964548ab41fadcf3e2944fac5916559dafa) - 2026-12-02T18:43:16Z - Joey Robichaud (@JoeRobich) - PR: [Clarify when to split data-driven tests #86667](https://github.com/dotnet/roslyn/pull/86667)
+  - [Correct AI contributor guidance (#86674)](https://github.com/dotnet/roslyn/commit/8761305d0dfaabd27485ac056e11b59282796c68) - 2026-12-02T18:42:01Z - Ankita Khera (@akhera99) - PR: [Correct AI contributor guidance #86674](https://github.com/dotnet/roslyn/pull/86674)
 
-- **dotnet/docs-tools** (`main`) - **5** commit(s)
-  - [Bump Markdig across 3 directories (#826)](https://github.com/dotnet/docs-tools/commit/8fb2c36167ebf04a056b2042b882f6b8bc89c360) - 2026-12-01T21:09:21Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump Markdig across 3 directories #826](https://github.com/dotnet/docs-tools/pull/826)
-  - [Bump coverlet.collector across 4 directories (#825)](https://github.com/dotnet/docs-tools/commit/b8daabe30a6fc3dd8177d92976470f5b8135dc7a) - 2026-12-01T21:07:29Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump coverlet.collector across 4 directories #825](https://github.com/dotnet/docs-tools/pull/825)
-  - [Bump cross-spawn from 7.0.6 to 7.1.2 in /xref-helper (#824)](https://github.com/dotnet/docs-tools/commit/0945c820444340a435228b47f3d84198f99299b8) - 2026-12-01T21:03:13Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump cross-spawn from 7.0.6 to 7.1.2 in /xref-helper #824](https://github.com/dotnet/docs-tools/pull/824)
-  - [Bump the github-actions group with 3 updates (#823)](https://github.com/dotnet/docs-tools/commit/46ef291812ee9f2de820df8b139d79e5fecc8ac8) - 2026-12-01T21:01:39Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump the github-actions group with 3 updates #823](https://github.com/dotnet/docs-tools/pull/823)
-  - [Bump glob, @vscode/vsce and semantic-release-vsce in /xref-helper (#822)](https://github.com/dotnet/docs-tools/commit/e53bc0e8c24abff33d2fbbe93f19ff2b603d75c6) - 2026-12-01T02:48:46Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump glob, @vscode/vsce and semantic-release-vsce in /xref-helper #822](https://github.com/dotnet/docs-tools/pull/822)
+- **dotnet/docfx** (`main`) - **3** commit(s)
+  - [build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /templates (…](https://github.com/dotnet/docfx/commit/d31ef354109b8bd13ef7d76f6989f0538a0f98dd) - 2026-12-03T05:46:52Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /templates #11237](https://github.com/dotnet/docfx/pull/11237)
+  - [deps: Update NuGet package dependencies (#11225)](https://github.com/dotnet/docfx/commit/c09972b1600971ae9cac0e45bbae40b38ec579ac) - 2026-12-03T05:31:32Z - filzrev (@filzrev) - PR: [deps: Update NuGet package dependencies #11225](https://github.com/dotnet/docfx/pull/11225)
+  - [fix(modern): Inactive tabs being hidden on PDF documentation (#11221)](https://github.com/dotnet/docfx/commit/3b74d1f6e3ef0ad74147aadebfd73b5dfa75a02a) - 2026-12-03T05:11:22Z - ferafiks (@ferafiks) - PR: [fix(modern): Inactive tabs being hidden on PDF documentation #11221](https://github.com/dotnet/docfx/pull/11221)
 
-- **dotnet/roslyn** (`main`) - **5** commit(s)
-  - [Infer the target's nullability for 'ref var' locals (#86478)](https://github.com/dotnet/roslyn/commit/c4927018229d6a583da364e7d49740abc47a12b5) - 2026-12-01T20:09:50Z - Aykut Cıncık (@Aykuttonpc) - PR: [Infer the target's nullability for 'ref var' locals #86478](https://github.com/dotnet/roslyn/pull/86478)
-  - [Restore main insertion configuration (#86669)](https://github.com/dotnet/roslyn/commit/89cb26c2c9068a93662182f37ba763b4593bc222) - 2026-12-01T18:54:49Z - David Barbet (@dibarbet) - PR: [Restore main insertion configuration #86669](https://github.com/dotnet/roslyn/pull/86669)
-  - [File-based app source syncing: avoid failing the workflow after snap …](https://github.com/dotnet/roslyn/commit/0e9d5fd2024e71c1542fce64ca60820204f0c726) - 2026-12-01T18:05:56Z - Jan Jones (@jjonescz) - PR: [File-based app source syncing: avoid failing the workflow after snap #86644](https://github.com/dotnet/roslyn/pull/86644)
-  - [Don't re-run Razor tag helper discovery for method body edits (#86641)](https://github.com/dotnet/roslyn/commit/60137637498c2fa681e6ad0cb79417bce5b03300) - 2026-12-01T02:32:50Z - David Wengier (@davidwengier) - PR: [Don't re-run Razor tag helper discovery for method body edits #86641](https://github.com/dotnet/roslyn/pull/86641)
-  - [Clone code document before optiimization in Razor (#86640)](https://github.com/dotnet/roslyn/commit/fe746671e09054d399d0c8a64f089dcef2e79563) - 2026-12-01T02:32:35Z - David Wengier (@davidwengier) - PR: [Clone code document before optiimization in Razor #86640](https://github.com/dotnet/roslyn/pull/86640)
+- **dotnet/docs-actions** (`main`) - **3** commit(s)
+  - [Bump cross-spawn from 7.0.6 to 7.1.2 in /status-checker (#55)](https://github.com/dotnet/docs-actions/commit/ebbf0c8d70fd5bca06951d1914b1a615ef90a5b9) - 2026-12-03T01:22:56Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump cross-spawn from 7.0.6 to 7.1.2 in /status-checker #55](https://github.com/dotnet/docs-actions/pull/55)
+  - [Bump cross-spawn from 7.0.6 to 7.1.2 in /ops-build-reporter (#54)](https://github.com/dotnet/docs-actions/commit/3e96eccfed78ad9fbcca0fc12f700288ad860525) - 2026-12-03T01:17:05Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump cross-spawn from 7.0.6 to 7.1.2 in /ops-build-reporter #54](https://github.com/dotnet/docs-actions/pull/54)
+  - [Bump @types/node in /ops-build-reporter in the npm group (#53)](https://github.com/dotnet/docs-actions/commit/07a210e3f3d2610255f545e7eb2cf48f40f0d526) - 2026-12-02T17:03:02Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump @types/node from 26.6.6 to 26.6.11 in /ops-build-reporter in the npm group #53](https://github.com/dotnet/docs-actions/pull/53)
 
-- **dotnet/efcore** (`main`) - **4** commit(s)
-  - [Fix precompiled anonymous type members inferred from a parameter or v…](https://github.com/dotnet/efcore/commit/5cebf388b2b3cbfb1705ee982403cff10779401e) - 2026-12-02T03:28:23Z - Jeremy Morren (@jeremy-morren) - PR: [Fix precompiled anonymous type members inferred from a parameter or variable #39872](https://github.com/dotnet/efcore/pull/39872)
-  - [Scaffold foreign keys whose column type differs from the principal ke…](https://github.com/dotnet/efcore/commit/ea3ea2144f8b583493e10d2ae8715d30ea78936d) - 2026-12-01T20:23:13Z - Arthur Vickers (@ajcvickers) - PR: [Scaffold foreign keys whose column type differs from the principal key #39633](https://github.com/dotnet/efcore/pull/39633)
-  - [Fix argument forwarding in metadata builders, paging and relational h…](https://github.com/dotnet/efcore/commit/cd304ec4f899de04fd331bc335276a7b5ec845fc) - 2026-12-01T20:18:18Z - Nikolay Zdravkov (@unsafePtr) - PR: [Fix argument forwarding in metadata builders, paging and relational helpers #39799](https://github.com/dotnet/efcore/pull/39799)
-  - [Skip composed complex-type equality tests on the Windows Cosmos emula…](https://github.com/dotnet/efcore/commit/6bf391ed4b741b288cad627d442c6aa470db9b99) - 2026-12-01T19:11:40Z - Oleksandr (@su-senka) - PR: [Skip composed complex-type equality tests on the Windows Cosmos emulator #39825](https://github.com/dotnet/efcore/pull/39825)
+- **dotnet/EntityFramework.Docs** (`main`) - **1** commit(s)
+  - [Correct compiled model proxy support guidance (#5552)](https://github.com/dotnet/EntityFramework.Docs/commit/f35501ac866a0010b15380c4e633ee1cda2d4ea8) - 2026-12-03T12:26:08Z - Andriy Svyryd (@AndriySvyryd) - PR: [Correct compiled model proxy support guidance #5552](https://github.com/dotnet/EntityFramework.Docs/pull/5552)
 
-- **dotnet/dotnet-api-docs** (`main`) - **4** commit(s)
-  - [Add sample output to NetworkInterface Snippet51 and document Physical…](https://github.com/dotnet/dotnet-api-docs/commit/1f3e0fb8e1dade4a20a71468641a4c76238f9866) - 2026-12-01T18:54:06Z - Toprak (@Labu1) - PR: [Add sample output to NetworkInterface Snippet51 and document PhysicalAddress.ToString format #13378](https://github.com/dotnet/dotnet-api-docs/pull/13378)
-  - [Add dotnet/extensions area owner notifications (#13404)](https://github.com/dotnet/dotnet-api-docs/commit/8394707f6cf9c6e4e90f0ffb681e0d6c4280a8b4) - 2026-12-01T17:45:40Z - Petr Onderka (@svick) - PR: [Add dotnet/extensions area owner notifications #13404](https://github.com/dotnet/dotnet-api-docs/pull/13404)
-  - [Bump Microsoft.CodeAnalysis.CSharp across 3 directories (#13403)](https://github.com/dotnet/dotnet-api-docs/commit/783674b6f71218eeb078ae29df41a019792aad5b) - 2026-12-01T14:59:24Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump Microsoft.CodeAnalysis.CSharp across 3 directories #13403](https://github.com/dotnet/dotnet-api-docs/pull/13403)
-  - [Bump CoreWCF.Http in /snippets/csharp/VS_Snippets_CFX/faultcontractat…](https://github.com/dotnet/dotnet-api-docs/commit/f3a5ee14f72c75a22b4801c84d01f8226656fede) - 2026-12-01T14:42:44Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump CoreWCF.Http in /snippets/csharp/VS_Snippets_CFX/faultcontractattribute/cs/Host #13402](https://github.com/dotnet/dotnet-api-docs/pull/13402)
+- **dotnet/android-api-docs** (`main`) - **1** commit(s)
+  - [Remove AOSP attribution notices from managed-only members (#2087)](https://github.com/dotnet/android-api-docs/commit/27f3ba809cdc3f853323021d573d207eefca74ad) - 2026-12-03T04:24:34Z - Jonathan Peppers (@jonathanpeppers) - PR: [Remove AOSP attribution notices from managed-only members #2087](https://github.com/dotnet/android-api-docs/pull/2087)
 
-- **dotnet/EntityFramework.Docs** (`main`) - **2** commit(s)
-  - [Add LibRed MS Access provider (#5551)](https://github.com/dotnet/EntityFramework.Docs/commit/5c0446f088dab4c75f6d930a91f5b7e631e865e5) - 2026-12-01T23:07:31Z - Christopher Jolly (@ChrisJollyAU) - PR: [Add LibRed MS Access provider #5551](https://github.com/dotnet/EntityFramework.Docs/pull/5551)
-  - [Clarify internal buffering of split queries (#5549)](https://github.com/dotnet/EntityFramework.Docs/commit/0d5a680a116779dad4e0819f00cda42e79bff80f) - 2026-12-01T23:06:16Z - Ahmed Mohamed (@AhmedMohamedGaber) - PR: [Clarify internal buffering of split queries #5549](https://github.com/dotnet/EntityFramework.Docs/pull/5549)
+- **dotnet/runtime** (`main`) - **1** commit(s)
+  - [Clarify CoreCLR shared layout check instructions (#138620)](https://github.com/dotnet/runtime/commit/2ddb3e7d43cadc7dfe4b4f687a1c0fe20f7dcff5) - 2026-12-02T19:51:59Z - Jeremy Koritzinsky (@jkoritzinsky) - PR: [Clarify CoreCLR shared layout check instructions #138620](https://github.com/dotnet/runtime/pull/138620)
 
-- **dotnet/msbuild** (`main`) - **2** commit(s)
-  - [docs: correct MSBUILDFORCEALLTASKSOUTOFPROC name (#15705) (#15710)](https://github.com/dotnet/msbuild/commit/d5b24d4de3e4ee6a6abe99a961d20d10cf7dc002) - 2026-12-01T13:14:07Z - Alima (@mamoun123121314) - PR: [docs: correct MSBUILDFORCEALLTASKSOUTOFPROC name (#15705) #15710](https://github.com/dotnet/msbuild/pull/15710)
-  - [Fix Expert Code Review subagent launch and large-diff handoff (#15709)](https://github.com/dotnet/msbuild/commit/2a67847fcd92a6b4a94caf8872aefe886eea056a) - 2026-12-01T09:46:06Z - Jan Provazník (@JanProvaznik) - PR: [Fix Expert Code Review subagent launch and large-diff handoff #15709](https://github.com/dotnet/msbuild/pull/15709)
+- **dotnet/docs-maui** (`main`) - **1** commit(s)
+  - [Knowledge Partnership - Invalid author change (#3658)](https://github.com/dotnet/docs-maui/commit/04af60718a1f3fbaed7adccf188675e6b354b328) - 2026-12-02T13:36:32Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #3658](https://github.com/dotnet/docs-maui/pull/3658)
 
-- **dotnet/docs-actions** (`main`) - **1** commit(s)
-  - [Ignore 404s for newly added redirect index targets (#51)](https://github.com/dotnet/docs-actions/commit/33156c26d70b918b0827791b8eaeb933456962a4) - 2026-12-01T22:57:24Z - Genevieve Warren (@gewarren) - PR: [Ignore 404s for newly added redirect index targets #51](https://github.com/dotnet/docs-actions/pull/51)
-
-- **dotnet/EntityFramework.ApiDocs** (`main`) - **1** commit(s)
-  - [Knowledge Partnership - Invalid author change (#161)](https://github.com/dotnet/EntityFramework.ApiDocs/commit/409c5a8f97b63288220eea07ef01b551a89d60e1) - 2026-12-01T20:29:33Z - Dina Berry (MSFT) (@diberry) - PR: [Knowledge Partnership - Invalid author change #161](https://github.com/dotnet/EntityFramework.ApiDocs/pull/161)
+- **dotnet/roslyn-api-docs** (`main`) - **1** commit(s)
+  - [Remove ms.subservice = microsoft.codeanalysis paired with ms.service …](https://github.com/dotnet/roslyn-api-docs/commit/0cba9b27aaea368513ea491196df47c1269699bc) - 2026-12-02T13:26:18Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [[METADATA UPDATE][Merge by 2026-08-03] Global ms.service and ms.subservice metadata update #152](https://github.com/dotnet/roslyn-api-docs/pull/152)
 
 ### microsoft
 
-- **microsoft/kiota-samples** (`main`) - **33** commit(s)
-  - [Merge pull request #9468 from microsoft/dependabot/npm_and_yarn/sampl…](https://github.com/microsoft/kiota-samples/commit/73bda09254e92e459820eeb63f1763e7bd724123) - 2026-12-01T13:08:20Z - Vincent Biret (@baywet) - PR: [build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /sample-api/clients/typescript #9468](https://github.com/microsoft/kiota-samples/pull/9468)
-  - [Merge pull request #9469 from microsoft/dependabot/npm_and_yarn/petst…](https://github.com/microsoft/kiota-samples/commit/3d790b88367d78be3015f836cd075c007d5deaa1) - 2026-12-01T13:08:13Z - Vincent Biret (@baywet) - PR: [build(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /petstore/typescript #9469](https://github.com/microsoft/kiota-samples/pull/9469)
-  - [Merge pull request #9433 from microsoft/dependabot/github_actions/act…](https://github.com/microsoft/kiota-samples/commit/c3141fa0da256b055deed2f2403a61fc8c2bc367) - 2026-12-01T13:03:21Z - Vincent Biret (@baywet) - PR: [build(deps): bump actions/setup-java from 6.2.0 to 6.3.0 #9433](https://github.com/microsoft/kiota-samples/pull/9433)
-  - [Merge pull request #9434 from microsoft/dependabot/github_actions/act…](https://github.com/microsoft/kiota-samples/commit/f408fbece74d5c4710c98658f357774ff9a53272) - 2026-12-01T13:03:16Z - Vincent Biret (@baywet) - PR: [build(deps): bump actions/setup-go from 7.0.0 to 7.1.0 #9434](https://github.com/microsoft/kiota-samples/pull/9434)
-  - [Merge pull request #9437 from microsoft/dependabot/github_actions/rub…](https://github.com/microsoft/kiota-samples/commit/1c2f58e1668a5ecb9b8b18ec80549431b1010a54) - 2026-12-01T13:03:05Z - Vincent Biret (@baywet) - PR: [build(deps): bump ruby/setup-ruby from 1.338.0 to 1.343.0 #9437](https://github.com/microsoft/kiota-samples/pull/9437)
+- **microsoft/vscode-docs** (`main`) - **9** commit(s)
+  - [Add scenario-specific customization cross-references to agent guides …](https://github.com/microsoft/vscode-docs/commit/bd394d06dfe8beb46ff0124bce03f21fded07758) - 2026-12-03T15:53:00Z - Nick Trogh (@ntrogh) - PR: [Add scenario-specific customization cross-references to agent guides #10820](https://github.com/microsoft/vscode-docs/pull/10820)
+  - [Update refactor-safely guide, add demo video, and refine docs-media l…](https://github.com/microsoft/vscode-docs/commit/1e32acade85f658849c4257a730e68aa889ab59e) - 2026-12-03T14:44:36Z - Nick Trogh (@ntrogh) - PR: [Update refactor-safely guide, add demo video, and refine docs-media learnings #10819](https://github.com/microsoft/vscode-docs/pull/10819)
+  - [Merge pull request #10749 from microsoft/dependabot/npm_and_yarn/mult…](https://github.com/microsoft/vscode-docs/commit/dfd35d362a088185a7629551f2af4968941ad9de) - 2026-12-03T13:28:00Z - Nick Trogh (@ntrogh) - PR: [build(deps): bump minimatch and glob #10749](https://github.com/microsoft/vscode-docs/pull/10749)
+  - [Update Insiders release notes (#10815)](https://github.com/microsoft/vscode-docs/commit/e8fa51e818d933eafc06a73470fa003d525bb01a) - 2026-12-03T10:35:03Z - Nick Trogh (@ntrogh) - PR: [Update Insiders release notes #10815](https://github.com/microsoft/vscode-docs/pull/10815)
+  - [Refine the documentation media capture workflow (#10814)](https://github.com/microsoft/vscode-docs/commit/caa91bd46ddc47514927ad6a75ad9e4e14d1e318) - 2026-12-03T10:13:15Z - Nick Trogh (@ntrogh) - PR: [Refine the documentation media capture workflow #10814](https://github.com/microsoft/vscode-docs/pull/10814)
 
-- **microsoft/kiota** (`main`) - **13** commit(s)
-  - [chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /vscode (#8687)](https://github.com/microsoft/kiota/commit/18cf575ab2fc643b09ebd47997a59c0e2fb5b716) - 2026-12-01T13:44:41Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps-dev): bump cross-spawn from 7.0.6 to 7.1.2 in /vscode #8687](https://github.com/microsoft/kiota/pull/8687)
-  - [chore(deps-dev): bump certifi in /it/python (#8676)](https://github.com/microsoft/kiota/commit/0239cd2dfc6d92a214e4e4c257aa7de2d7b9e4fb) - 2026-12-01T13:37:00Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps-dev): bump certifi from 2026.10.23 to 2026.11.20 in /it/python #8676](https://github.com/microsoft/kiota/pull/8676)
-  - [chore(deps): bump rubocop from 1.92.2 to 1.92.3 in /it/ruby (#8659)](https://github.com/microsoft/kiota/commit/33413d74b6528fe3dd430fc7568dce978c3b2492) - 2026-12-01T12:57:25Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump rubocop from 1.92.2 to 1.92.3 in /it/ruby #8659](https://github.com/microsoft/kiota/pull/8659)
-  - [chore(deps): bump microsoft_kiota_http (#8665)](https://github.com/microsoft/kiota/commit/235bc18f82a26329f8d4b74931893bab3d988901) - 2026-12-01T12:57:13Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump microsoft_kiota_http from 0.0.8 to 0.1.0 in /it/dart in the kiota-dependencies group across 1 directory #8665](https://github.com/microsoft/kiota/pull/8665)
-  - [chore(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0…](https://github.com/microsoft/kiota/commit/ba637913bbc3ffc756002a77981bd16465d76625) - 2026-12-01T12:57:12Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 #8668](https://github.com/microsoft/kiota/pull/8668)
+- **microsoft/entrabot** (`main`) - **8** commit(s)
+  - [Merge pull request #185 from microsoft/ci/docs-deploy-retry](https://github.com/microsoft/entrabot/commit/04532de27e9780b1927f94c2a9aa4d01d7f3d1a0) - 2026-12-02T23:33:32Z - Brandon Werner (@brandwe) - PR: [CI: wait and retry once when deploying the docs to Pages #185](https://github.com/microsoft/entrabot/pull/185)
+  - [CI: wait and retry once when deploying the docs to Pages](https://github.com/microsoft/entrabot/commit/164dd763d863ea230718c7e40d18170226f2d994) - 2026-12-02T21:33:55Z - B. Brandon Werner (@brandwe) - PR: [CI: wait and retry once when deploying the docs to Pages #185](https://github.com/microsoft/entrabot/pull/185)
+  - [Merge pull request #184 from microsoft/ci/pages-artifact-v4](https://github.com/microsoft/entrabot/commit/71cfe98c54eff8461a3ed8737413b857003a8247) - 2026-12-02T21:23:21Z - Brandon Werner (@brandwe) - PR: [CI: use Pages upload v4.0.0, which the pinned deploy action can read #184](https://github.com/microsoft/entrabot/pull/184)
+  - [CI: use Pages upload v4.0.0, which the pinned deploy action can read](https://github.com/microsoft/entrabot/commit/2912643bc3235c9299836e6cb7955dd0dfc6e260) - 2026-12-02T20:33:47Z - B. Brandon Werner (@brandwe) - PR: [CI: use Pages upload v4.0.0, which the pinned deploy action can read #184](https://github.com/microsoft/entrabot/pull/184)
+  - [Merge pull request #183 from microsoft/ci/pin-pages-artifact](https://github.com/microsoft/entrabot/commit/622ad19999140e505e9099ac81500d8e8768130b) - 2026-12-02T20:29:06Z - Brandon Werner (@brandwe) - PR: [CI: move the Pages upload to a release that pins its own inner action #183](https://github.com/microsoft/entrabot/pull/183)
 
-- **microsoft/vscode-docs** (`main`) - **10** commit(s)
-  - [Merge pull request #10804 from microsoft/chrmarti/1149-dev-container-…](https://github.com/microsoft/vscode-docs/commit/706adf109f06dc86acda70b43304909f91f52b8a) - 2026-12-02T09:35:14Z - Nick Trogh (@ntrogh) - PR: [Add Dev Container discovery video to 1.149 release notes #10804](https://github.com/microsoft/vscode-docs/pull/10804)
-  - [Remove the winpty fallback and windowsEnableConpty from the terminal …](https://github.com/microsoft/vscode-docs/commit/8659d40b6147e1a9f8c4b0a43d8083e710eeca96) - 2026-12-02T09:33:32Z - Manish Ram (@Manishram-ai) - PR: [Remove the winpty fallback and windowsEnableConpty from the terminal advanced docs #10722](https://github.com/microsoft/vscode-docs/pull/10722)
-  - [docs(api): document Interactive Window notebooks in Notebook API guid…](https://github.com/microsoft/vscode-docs/commit/a8a4fd8431af3ddb0df7499557c9e2ee6f8b0b72) - 2026-12-02T09:28:08Z - Abdul karim mia (@abdul-karim-mia) - PR: [docs(api): document Interactive Window notebooks in Notebook API guide #10798](https://github.com/microsoft/vscode-docs/pull/10798)
-  - [Document how to launch an existing language server (#10721)](https://github.com/microsoft/vscode-docs/commit/83889d6297d1c4013a9f099cd431caeffa5d29be) - 2026-12-02T09:28:04Z - kayokoi Zhang (@wozhenbang2004) - PR: [Document how to launch an existing language server #10721](https://github.com/microsoft/vscode-docs/pull/10721)
-  - [Add Dev Container discovery video to 1.149 release notes](https://github.com/microsoft/vscode-docs/commit/03d184bea337aa0f8e9f6dc9acf91c716a46d23d) - 2026-12-02T09:24:23Z - Christof Marti (@chrmarti) - PR: [Add Dev Container discovery video to 1.149 release notes #10804](https://github.com/microsoft/vscode-docs/pull/10804)
+- **microsoft/MultiAgent-Accelerator** (`main`) - **8** commit(s)
+  - [Merge pull request #18 from microsoft/dependabot/github_actions/githu…](https://github.com/microsoft/MultiAgent-Accelerator/commit/0ae3203827b3877f0b31ad53b612bf450d772d59) - 2026-12-02T16:18:12Z - Ana María López Moreno (@darkanita) - PR: [Bump the github-actions group across 1 directory with 6 updates #18](https://github.com/microsoft/MultiAgent-Accelerator/pull/18)
+  - [Merge pull request #6 from microsoft/dependabot/pip/web_ui/requests-2…](https://github.com/microsoft/MultiAgent-Accelerator/commit/a4bf675ec4754a9e39d4865d1422c0424b70699d) - 2026-12-02T16:17:54Z - Ana María López Moreno (@darkanita) - PR: [Bump requests from 2.32.3 to 2.33.0 in /web_ui #6](https://github.com/microsoft/MultiAgent-Accelerator/pull/6)
+  - [Merge branch 'main' into dependabot/pip/web_ui/requests-2.33.0](https://github.com/microsoft/MultiAgent-Accelerator/commit/fc6fc2546ef5ed3c4d37723f18f21fc255cd67d7) - 2026-12-02T16:17:14Z - Ana María López Moreno (@darkanita) - PR: [Bump requests from 2.32.3 to 2.33.0 in /web_ui #6](https://github.com/microsoft/MultiAgent-Accelerator/pull/6)
+  - [Merge remote-tracking branch 'origin/main' into dependabot/github_act…](https://github.com/microsoft/MultiAgent-Accelerator/commit/1dc9e4120536afe91d9aa289fab3267aa521fb9a) - 2026-12-02T16:16:52Z - darkanita (@darkanita) - PR: [Bump the github-actions group across 1 directory with 6 updates #18](https://github.com/microsoft/MultiAgent-Accelerator/pull/18)
+  - [Merge pull request #5 from microsoft/dependabot/pip/web_ui/streamlit-…](https://github.com/microsoft/MultiAgent-Accelerator/commit/59568d69b08455d0bd1795228afc6266fc7747d3) - 2026-12-02T16:15:45Z - Ana María López Moreno (@darkanita) - PR: [Bump streamlit from 1.39.0 to 1.54.0 in /web_ui #5](https://github.com/microsoft/MultiAgent-Accelerator/pull/5)
 
-- **microsoft/kiota-python** (`main`) - **10** commit(s)
-  - [Merge pull request #942 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-python/commit/b76b58e65af3bcd39e7684f455e30ba7b7344fc1) - 2026-12-01T16:32:48Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #942](https://github.com/microsoft/kiota-python/pull/942)
-  - [chore(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-python/commit/3c2cc8107f0b86e5460b8ed208d0f42c1c49e2eb) - 2026-12-01T16:28:57Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #942](https://github.com/microsoft/kiota-python/pull/942)
-  - [Merge pull request #937 from anishmehta24/fix/form-additional-data-co…](https://github.com/microsoft/kiota-python/commit/71d9e18fc8a09c55768cee6a8219668a14c4f5b4) - 2026-12-01T14:55:39Z - Vincent Biret (@baywet) - PR: [fix(form): only convert unambiguous date/datetime/UUID strings in additional data #937](https://github.com/microsoft/kiota-python/pull/937)
-  - [fix(form): only convert canonical date-time, date and UUID strings](https://github.com/microsoft/kiota-python/commit/e011afa2e1c1459aa4852ff1a5bd5a63b28d21cf) - 2026-12-01T14:38:22Z - Anish Mehta (@anishmehta24) - PR: [fix(form): only convert unambiguous date/datetime/UUID strings in additional data #937](https://github.com/microsoft/kiota-python/pull/937)
-  - [Merge pull request #936 from pradeep-ramola/fix/json-numeric-boolean-…](https://github.com/microsoft/kiota-python/commit/9ee867e102e77c036218bbe22b869c2b5f7500c1) - 2026-12-01T12:41:09Z - Vincent Biret (@baywet) - PR: [fix(json): reject booleans in numeric getters #936](https://github.com/microsoft/kiota-python/pull/936)
+- **microsoft/aspire-samples** (`main`) - **7** commit(s)
+  - [Build(deps-dev): Bump cross-spawn in /samples/python-script (#2285)](https://github.com/microsoft/aspire-samples/commit/0612e73a89f3bae4c33c2b838e276be89c6f76d8) - 2026-12-03T15:42:43Z - dependabot[bot] (@dependabot[bot]) - PR: [Build(deps-dev): Bump cross-spawn from 7.0.6 to 7.1.2 in /samples/python-script #2285](https://github.com/microsoft/aspire-samples/pull/2285)
+  - [aspire-with-azure-functions: claim photo intake with one trace per up…](https://github.com/microsoft/aspire-samples/commit/c98028cbd150e79b301fffa01e8bd55d7a285677) - 2026-12-03T15:20:10Z - David Pine (@IEvangelist) - PR: [aspire-with-azure-functions: claim photo intake with one trace per upload across a blob-triggered function #2253](https://github.com/microsoft/aspire-samples/pull/2253)
+  - [Add CONTRIBUTING.md with the sample quality bar (#2238)](https://github.com/microsoft/aspire-samples/commit/6b9ac027bc54bfa8b2bb2d30483db2d7209c093d) - 2026-12-03T15:15:57Z - David Pine (@IEvangelist) - PR: [Add CONTRIBUTING.md with the sample quality bar #2238](https://github.com/microsoft/aspire-samples/pull/2238)
+  - [Build(deps-dev): Bump cross-spawn (#2284)](https://github.com/microsoft/aspire-samples/commit/19485c1344dc5cd5383dd269583d88e0c41d1c3d) - 2026-12-03T07:50:26Z - dependabot[bot] (@dependabot[bot]) - PR: [Build(deps-dev): Bump cross-spawn from 7.0.6 to 7.1.2 in /samples/terminals/basics-typescript #2284](https://github.com/microsoft/aspire-samples/pull/2284)
+  - [Bump Microsoft.Azure.Functions.Worker.Extensions.Storage.Blobs from 6…](https://github.com/microsoft/aspire-samples/commit/06079ab6bf8517b33feea699c89935faa7cc2084) - 2026-12-03T07:34:48Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump Microsoft.Azure.Functions.Worker.Extensions.Storage.Blobs from 6.8.2 to 6.8.3 #2280](https://github.com/microsoft/aspire-samples/pull/2280)
 
-- **microsoft/kiota-ruby** (`main`) - **9** commit(s)
+- **microsoft/finops-toolkit** (`dev`) - **7** commit(s)
+  - [feat(devops): Run pr-sweep and pr-loop without approval prompts (#2464)](https://github.com/microsoft/finops-toolkit/commit/7ea11b7bbd4225952168d7ada1ba4782d3524d59) - 2026-12-03T15:03:21Z - Michael Flanakin (@flanakin) - PR: [feat(devops): Run pr-sweep and pr-loop without approval prompts #2464](https://github.com/microsoft/finops-toolkit/pull/2464)
+  - [feat(finops-hub): Add support for new price sheet schemas (#2318)](https://github.com/microsoft/finops-toolkit/commit/b7d348ebb73e1796fe442686b1bd53b7f635faf2) - 2026-12-03T15:03:15Z - Michael Flanakin (@flanakin) - PR: [feat(finops-hub): Add support for new price sheet schemas #2318](https://github.com/microsoft/finops-toolkit/pull/2318)
+  - [fix(finops-hub): Grant Data Factory Fabric admin and warn on storage …](https://github.com/microsoft/finops-toolkit/commit/120da4214b73045b91d0874c5190682446455ad9) - 2026-12-03T12:05:19Z - Michael Flanakin (@flanakin) - PR: [fix(finops-hub): Grant Data Factory Fabric admin and warn on storage firewall #2366](https://github.com/microsoft/finops-toolkit/pull/2366)
+  - [[Open Data] Update commitment discount eligibility (November 2026) (#…](https://github.com/microsoft/finops-toolkit/commit/f7f6b9e33b44962c400d44c91bb42aac03529e37) - 2026-12-03T10:48:58Z - Roland Krummenacher (@RolandKrummenacher) - PR: [[Open Data] Update commitment discount eligibility (November 2026) #2460](https://github.com/microsoft/finops-toolkit/pull/2460)
+  - [[Open Data] Update instance size flexibility ratios (November 2026) (…](https://github.com/microsoft/finops-toolkit/commit/c91b1f0f63c9213e978d711e3bea477361bff0f5) - 2026-12-03T10:48:54Z - Roland Krummenacher (@RolandKrummenacher) - PR: [[Open Data] Update instance size flexibility ratios (November 2026) #2459](https://github.com/microsoft/finops-toolkit/pull/2459)
+
+- **microsoft/kiota-typescript** (`main`) - **6** commit(s)
+  - [auto dependabot: bump @types/node from 26.6.10 to 26.6.11 (#2262)](https://github.com/microsoft/kiota-typescript/commit/1a6cccab3e5340f4fc9cb06d8f4d51a495602647) - 2026-12-03T14:40:26Z - dependabot[bot] (@dependabot[bot]) - PR: [auto dependabot: bump @types/node from 26.6.10 to 26.6.11 #2262](https://github.com/microsoft/kiota-typescript/pull/2262)
+  - [auto dependabot: bump cross-spawn from 7.0.6 to 7.1.2 (#2261)](https://github.com/microsoft/kiota-typescript/commit/6f643eeed86ea0494080b8da25cbee9d666a5afe) - 2026-12-02T15:07:39Z - dependabot[bot] (@dependabot[bot]) - PR: [auto dependabot: bump cross-spawn from 7.0.6 to 7.1.2 #2261](https://github.com/microsoft/kiota-typescript/pull/2261)
+  - [auto dependabot: bump undici and nx (#2246)](https://github.com/microsoft/kiota-typescript/commit/60171493140a03b7a315286ae57cdcf3e64d4718) - 2026-12-02T14:53:02Z - dependabot[bot] (@dependabot[bot]) - PR: [auto dependabot: bump undici and nx #2246](https://github.com/microsoft/kiota-typescript/pull/2246)
+  - [auto dependabot: bump the vitest group with 4 updates (#2258)](https://github.com/microsoft/kiota-typescript/commit/56e6cce462750d8c926f0650c0b814340428a95e) - 2026-12-02T14:38:46Z - dependabot[bot] (@dependabot[bot]) - PR: [auto dependabot: bump the vitest group with 4 updates #2258](https://github.com/microsoft/kiota-typescript/pull/2258)
+  - [auto dependabot: bump @types/node from 26.6.6 to 26.6.10 (#2259)](https://github.com/microsoft/kiota-typescript/commit/9d0c78b74eb62fe4862cb270eeb8cbd8cede088a) - 2026-12-02T14:38:28Z - dependabot[bot] (@dependabot[bot]) - PR: [auto dependabot: bump @types/node from 26.6.6 to 26.6.10 #2259](https://github.com/microsoft/kiota-typescript/pull/2259)
+
+- **microsoft/kiota-ruby** (`main`) - **6** commit(s)
+  - [Merge pull request #239 from microsoft/dependabot/github_actions/ruby…](https://github.com/microsoft/kiota-ruby/commit/8c05a0cbd5cd85599d3da0c409dfabe77060e630) - 2026-12-03T07:01:25Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump ruby/setup-ruby from 1.344.0 to 1.345.0 #239](https://github.com/microsoft/kiota-ruby/pull/239)
+  - [build(deps): bump ruby/setup-ruby from 1.344.0 to 1.345.0](https://github.com/microsoft/kiota-ruby/commit/a9c4a7846b058335097cd267fa5c91228eb16065) - 2026-12-03T03:25:11Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump ruby/setup-ruby from 1.344.0 to 1.345.0 #239](https://github.com/microsoft/kiota-ruby/pull/239)
   - [Merge pull request #238 from microsoft/dependabot/bundler/components/…](https://github.com/microsoft/kiota-ruby/commit/e6a22c605f121335b76c471f2b86ebb8f3e54f82) - 2026-12-02T10:38:17Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): update json requirement from >= 2.6.3, < 3.2.0 to >= 2.6.3, < 3.3.0 in /components/serialization/multipart #238](https://github.com/microsoft/kiota-ruby/pull/238)
   - [Merge pull request #237 from microsoft/dependabot/bundler/components/…](https://github.com/microsoft/kiota-ruby/commit/321d6f6f86ea1ee4148145f144828113287799d9) - 2026-12-02T10:38:05Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): update json requirement from >= 2.6.3, < 3.2.0 to >= 2.6.3, < 3.3.0 in /components/serialization/json #237](https://github.com/microsoft/kiota-ruby/pull/237)
   - [Merge pull request #235 from microsoft/dependabot/github_actions/ruby…](https://github.com/microsoft/kiota-ruby/commit/2e8719c19ac31fe65873d1d228bf2937f3fb7ae1) - 2026-12-02T10:37:27Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump ruby/setup-ruby from 1.343.0 to 1.344.0 #235](https://github.com/microsoft/kiota-ruby/pull/235)
-  - [Merge pull request #236 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-ruby/commit/32a5df6cb57b0a1099333a8a9bdf11cffd091ccd) - 2026-12-02T10:37:12Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql-actions group with 3 updates #236](https://github.com/microsoft/kiota-ruby/pull/236)
-  - [build(deps): update json requirement](https://github.com/microsoft/kiota-ruby/commit/e7fb3513bf481d6dab689bad0e06b15c1cbfd3f3) - 2026-12-02T00:18:20Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): update json requirement from >= 2.6.3, < 3.2.0 to >= 2.6.3, < 3.3.0 in /components/serialization/multipart #238](https://github.com/microsoft/kiota-ruby/pull/238)
 
-- **microsoft/aspire-samples** (`main`) - **9** commit(s)
-  - [build(deps-dev): Bump terser (#2278)](https://github.com/microsoft/aspire-samples/commit/900403a6bed4d0c5b6897a7199f4a3a560a06c42) - 2026-12-02T07:28:35Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps-dev): Bump terser from 5.51.2 to 5.51.4 in /samples/aspire-with-javascript/AspireJavaScript.React #2278](https://github.com/microsoft/aspire-samples/pull/2278)
-  - [build(deps-dev): Bump cross-spawn (#2277)](https://github.com/microsoft/aspire-samples/commit/dedcd6bf503664158da3f1b3833a15ffc020efa1) - 2026-12-02T07:22:40Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps-dev): Bump cross-spawn from 7.0.6 to 7.1.2 in /samples/aspire-with-javascript/AspireJavaScript.Vue #2277](https://github.com/microsoft/aspire-samples/pull/2277)
-  - [build(deps-dev): Bump webpack (#2275)](https://github.com/microsoft/aspire-samples/commit/ea79c4074dad691eea020d5aca1c09569750d471) - 2026-12-02T06:48:11Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps-dev): Bump webpack from 5.112.2 to 5.113.0 in /samples/aspire-with-javascript/AspireJavaScript.React in the react-tooling group #2275](https://github.com/microsoft/aspire-samples/pull/2275)
-  - [build(deps-dev): Bump @types/node (#2276)](https://github.com/microsoft/aspire-samples/commit/5a393593fcb4692dfd616d2da1fa1fedd7ed2135) - 2026-12-02T06:47:51Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps-dev): Bump @types/node from 26.6.6 to 26.6.7 in /samples/aspire-with-javascript/AspireJavaScript.Vite in the vite-tooling group #2276](https://github.com/microsoft/aspire-samples/pull/2276)
-  - [build(deps-dev): Bump @types/node (#2274)](https://github.com/microsoft/aspire-samples/commit/93b3a5716e0c5e635709af2082104c3cf32ccab6) - 2026-12-02T06:42:43Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps-dev): Bump @types/node from 26.6.6 to 26.6.7 in /samples/aspire-with-javascript/AspireJavaScript.Vue in the vue-tooling group #2274](https://github.com/microsoft/aspire-samples/pull/2274)
+- **microsoft/outlook-pst-rs** (`main`) - **5** commit(s)
+  - [fix(ci): specify required Rust toolchain input (#97)](https://github.com/microsoft/outlook-pst-rs/commit/c27b280ae59b142f6c50b1c42ed9e79d84132732) - 2026-12-02T19:01:13Z - Bill Avery (@wravery) - PR: [fix(ci): specify required Rust toolchain input #97](https://github.com/microsoft/outlook-pst-rs/pull/97)
+  - [chore(deps): bump actions/checkout from 6.1.0 to 7.0.1 (#66)](https://github.com/microsoft/outlook-pst-rs/commit/f364615e8a9d21e4a10ea6cd533249cdee34670d) - 2026-12-02T17:53:53Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump actions/checkout from 6.1.0 to 7.0.1 #66](https://github.com/microsoft/outlook-pst-rs/pull/66)
+  - [chore(deps): bump rust-lang/crates-io-auth-action from 1.0.5 to 1.0.6…](https://github.com/microsoft/outlook-pst-rs/commit/e5d2f6603c73d3f3064bd0e62883b4cd3336b101) - 2026-12-02T17:53:05Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump rust-lang/crates-io-auth-action from 1.0.5 to 1.0.6 #76](https://github.com/microsoft/outlook-pst-rs/pull/76)
+  - [Pin GitHub Actions to full-length commit SHAs (#73)](https://github.com/microsoft/outlook-pst-rs/commit/80d0f8c7d0acced3ce1b6cefc87dfc1c6bcafbe9) - 2026-12-02T17:51:55Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #73](https://github.com/microsoft/outlook-pst-rs/pull/73)
+  - [chore(deps): bump MarcoIeni/release-plz-action from 0.5.129 to 0.5.14…](https://github.com/microsoft/outlook-pst-rs/commit/d7fe86721dd0e2ddb064abfd4c11f80fcfbd577a) - 2026-12-02T17:47:17Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump MarcoIeni/release-plz-action from 0.5.129 to 0.5.148 #96](https://github.com/microsoft/outlook-pst-rs/pull/96)
 
-- **microsoft/entrabot** (`main`) - **9** commit(s)
-  - [Merge pull request #174 from microsoft/release/v0.4.0](https://github.com/microsoft/entrabot/commit/e35aae89e04016f448e66720bdfe30df1e03d66b) - 2026-12-01T23:55:48Z - Brandon Werner (@brandwe) - PR: [Process containment on main, at release candidate 0.4.0rc1 #174](https://github.com/microsoft/entrabot/pull/174)
-  - [Docs: containment is in the pre-release v0.4.0-rc.1](https://github.com/microsoft/entrabot/commit/a8baaa678790a64ff611d99b7f400c8ce7516383) - 2026-12-01T23:55:23Z - Brandon Werner (@brandwe) - PR: [Process containment on main, at release candidate 0.4.0rc1 #174](https://github.com/microsoft/entrabot/pull/174)
-  - [Release: version 0.4.0rc1](https://github.com/microsoft/entrabot/commit/fd8f02196c77b1610e259fe9e968bafae57494a9) - 2026-12-01T23:28:19Z - Brandon Werner (@brandwe) - PR: [Process containment on main, at release candidate 0.4.0rc1 #174](https://github.com/microsoft/entrabot/pull/174)
-  - [Merge feat/containment-native into release/v0.4.0](https://github.com/microsoft/entrabot/commit/0ff7367cf900fac5b6af0f3a8357e17e325924c4) - 2026-12-01T23:26:53Z - Brandon Werner (@brandwe) - PR: [Process containment on main, at release candidate 0.4.0rc1 #174](https://github.com/microsoft/entrabot/pull/174)
-  - [Sandbox: what a fifth and a sixth round of attack found, and Linux on…](https://github.com/microsoft/entrabot/commit/c7281bce6e4f7fda96dc32ad31a78dc2f910469a) - 2026-12-01T23:18:38Z - Brandon Werner (@brandwe) - PR: [Process containment on main, at release candidate 0.4.0rc1 #174](https://github.com/microsoft/entrabot/pull/174)
+- **microsoft/kiota-python** (`main`) - **3** commit(s)
+  - [Merge pull request #944 from Muneer320/fix/retry-asctime-utc](https://github.com/microsoft/kiota-python/commit/5f084a59bb41cf716ebd7d69f547f2ef64aa81a0) - 2026-12-03T14:47:01Z - Vincent Biret (@baywet) - PR: [fix(http): interpret asctime retry dates as UTC #944](https://github.com/microsoft/kiota-python/pull/944)
+  - [test(http): cover retry dates across timezones](https://github.com/microsoft/kiota-python/commit/1d5a9da663bdf50442109f1fcc3dc1cab13545fe) - 2026-12-02T22:30:16Z - muneer320 (@Muneer320) - PR: [fix(http): interpret asctime retry dates as UTC #944](https://github.com/microsoft/kiota-python/pull/944)
+  - [fix(http): interpret asctime retry dates as UTC](https://github.com/microsoft/kiota-python/commit/f78f39a3153d33ec92589cb7575549cb62514247) - 2026-12-02T16:37:43Z - muneer320 (@Muneer320) - PR: [fix(http): interpret asctime retry dates as UTC #944](https://github.com/microsoft/kiota-python/pull/944)
 
-- **microsoft/playwright.dev** (`main`) - **6** commit(s)
-  - [chore(deps): bump terser from 5.31.2 to 5.51.4 (#2200)](https://github.com/microsoft/playwright.dev/commit/b0f3fcaaf5636705df88f6117d6c9715001767d3) - 2026-12-01T22:26:30Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump terser from 5.31.2 to 5.51.4 #2200](https://github.com/microsoft/playwright.dev/pull/2200)
-  - [chore(deps): bump ws from 8.21.0 to 8.23.1 (#2199)](https://github.com/microsoft/playwright.dev/commit/5127777e9c281a6083b735aea3769798e10ac1fb) - 2026-12-01T22:26:20Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump ws from 8.21.0 to 8.23.1 #2199](https://github.com/microsoft/playwright.dev/pull/2199)
-  - [chore(deps): bump webpack-dev-middleware from 7.4.5 to 7.4.6 (#2198)](https://github.com/microsoft/playwright.dev/commit/60fd03a5c7501f2c658589d38196bc791b4d724c) - 2026-12-01T20:52:04Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump webpack-dev-middleware from 7.4.5 to 7.4.6 #2198](https://github.com/microsoft/playwright.dev/pull/2198)
-  - [chore(deps): bump http-proxy-middleware from 2.0.9 to 2.0.12 (#2197)](https://github.com/microsoft/playwright.dev/commit/7c10fac7be7659353af0e3a4ca9c9c60396c527f) - 2026-12-01T20:51:55Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump http-proxy-middleware from 2.0.9 to 2.0.12 #2197](https://github.com/microsoft/playwright.dev/pull/2197)
-  - [chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 (#2196)](https://github.com/microsoft/playwright.dev/commit/1466dc2142bdefbb1fa9fa676d7e076283506469) - 2026-12-01T20:51:47Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump cross-spawn from 7.0.6 to 7.1.2 #2196](https://github.com/microsoft/playwright.dev/pull/2196)
+- **microsoft/GlobalSecureAccess** (`main`) - **3** commit(s)
+  - [Delete website/docs/GSAFeatureUsageAnalysis.md](https://github.com/microsoft/GlobalSecureAccess/commit/2f048ed77e0e937cbb16dec5034f962010697d38) - 2026-12-02T16:18:51Z - Jeffrey Bley (@JeffBley)
+  - [Remove GSA Feature Usage Analysis from sidebars](https://github.com/microsoft/GlobalSecureAccess/commit/367c6dd13f8c858102e9a6c25e2a5a3c3438909b) - 2026-12-02T16:18:34Z - Jeffrey Bley (@JeffBley)
+  - [Revise GSA-TraceRT documentation for version updates](https://github.com/microsoft/GlobalSecureAccess/commit/188d4d8ae43e834a29ea7c9b849f5aab5b61aa80) - 2026-12-02T16:15:41Z - Jeffrey Bley (@JeffBley)
 
-- **microsoft/kiota-dart** (`main`) - **3** commit(s)
-  - [Merge pull request #189 from hardikkaurani/docs/json-parse-node-doc-c…](https://github.com/microsoft/kiota-dart/commit/ca30bf2bd8e8484a6a2d3d5c16a41fbaf5eff0a8) - 2026-12-01T21:33:26Z - Vincent Biret (@baywet) - PR: [docs(json): add missing doc comments for JsonParseNode and JsonParseNodeFactory (#69) #189](https://github.com/microsoft/kiota-dart/pull/189)
-  - [docs(json): add doc comment to JsonParseNodeFactory constructor](https://github.com/microsoft/kiota-dart/commit/a9ca66c1378a7d98158ff573fd545f8ca0a922bc) - 2026-12-01T20:18:09Z - Hardik Kaurani (@hardikkaurani) - PR: [docs(json): add missing doc comments for JsonParseNode and JsonParseNodeFactory (#69) #189](https://github.com/microsoft/kiota-dart/pull/189)
-  - [docs(json): add doc comments to JsonParseNode and its constructor](https://github.com/microsoft/kiota-dart/commit/db86bdf37898227d00422daf4925ebad57e4f09d) - 2026-12-01T20:18:09Z - Hardik Kaurani (@hardikkaurani) - PR: [docs(json): add missing doc comments for JsonParseNode and JsonParseNodeFactory (#69) #189](https://github.com/microsoft/kiota-dart/pull/189)
+- **microsoft/copilot-extensibility** (`main`) - **2** commit(s)
+  - [Merge pull request #9 from microsoft/fix-github-actions](https://github.com/microsoft/copilot-extensibility/commit/b6fd62acac38835c906784e81fee33d3269490e9) - 2026-12-03T13:41:43Z - Paolo Pialorsi (@PaoloPia) - PR: [fix: pin GitHub Actions to immutable SHAs #9](https://github.com/microsoft/copilot-extensibility/pull/9)
+  - [fix: pin GitHub Actions to immutable SHAs](https://github.com/microsoft/copilot-extensibility/commit/97e9da3ffa6fe14bac081d9e0c8a20633799d947) - 2026-12-03T13:38:46Z - Paolo Pialorsi (@PaoloPia) - PR: [fix: pin GitHub Actions to immutable SHAs #9](https://github.com/microsoft/copilot-extensibility/pull/9)
 
-- **microsoft/kiota-java** (`main`) - **2** commit(s)
+- **microsoft/TileFusion** (`master`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#135)](https://github.com/microsoft/TileFusion/commit/b4d0d216bc710cf3cea6902c106ccd3b6a5b2421) - 2026-12-03T06:37:06Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #135](https://github.com/microsoft/TileFusion/pull/135)
+
+- **microsoft/winget-cli** (`master`) - **1** commit(s)
+  - [Minify and compress schemas in binaries (#6722)](https://github.com/microsoft/winget-cli/commit/05e9d6984607c27b283ba5972d361534d493e1ac) - 2026-12-03T00:41:01Z - JohnMcPMS (@JohnMcPMS) - PR: [Minify and compress schemas in binaries #6722](https://github.com/microsoft/winget-cli/pull/6722)
+
+- **microsoft/AI-Solution-Review** (`main`) - **1** commit(s)
+  - [Publish Agent Review Center 20261125.2 download](https://github.com/microsoft/AI-Solution-Review/commit/ed9ec12bb4818a36eff8275e084b5b5bdd2d311a) - 2026-12-02T20:43:11Z - Serena Xie (@serenaxxiee)
+
+- **microsoft/dbt-fabricspark** (`main`) - **1** commit(s)
+  - [chore(deps): consolidate Dependabot updates for v1.13.15 (#340)](https://github.com/microsoft/dbt-fabricspark/commit/cbe650dec9b8d0d12b9e22e7d455443e10ce5c00) - 2026-12-02T16:11:29Z - Raki (@mdrakiburrahman) - PR: [chore(deps): consolidate Dependabot updates for v1.13.15 #340](https://github.com/microsoft/dbt-fabricspark/pull/340)
+
+- **microsoft/kiota-java** (`main`) - **1** commit(s)
   - [Merge pull request #2271 from microsoft/dependabot/github_actions/cod…](https://github.com/microsoft/kiota-java/commit/cf86a3181444fbb3aae85b50eaf049fe0afa67e8) - 2026-12-02T10:37:39Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #2271](https://github.com/microsoft/kiota-java/pull/2271)
-  - [chore(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-java/commit/5eda9c1d0e7e3218cb3085fa2134ebe6ec14c203) - 2026-12-01T22:47:44Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #2271](https://github.com/microsoft/kiota-java/pull/2271)
 
-- **microsoft/kiota-serialization-multipart-go** (`main`) - **2** commit(s)
+- **microsoft/kiota-serialization-multipart-go** (`main`) - **1** commit(s)
   - [Merge pull request #159 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-serialization-multipart-go/commit/3f70e17a9a04598f2ded13de9162edc355f00396) - 2026-12-02T10:36:53Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql group with 3 updates #159](https://github.com/microsoft/kiota-serialization-multipart-go/pull/159)
-  - [build(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-serialization-multipart-go/commit/e4ef8fe4229e3abed26fdaee0c094c17edcc53d8) - 2026-12-02T00:42:34Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump the codeql group with 3 updates #159](https://github.com/microsoft/kiota-serialization-multipart-go/pull/159)
-
-- **microsoft/kiota-serialization-text-go** (`main`) - **2** commit(s)
-  - [Merge pull request #203 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-serialization-text-go/commit/fb4b00ec42fb9e67dd01707932173b5b38abaf55) - 2026-12-02T10:36:07Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql-actions group with 3 updates #203](https://github.com/microsoft/kiota-serialization-text-go/pull/203)
-  - [build(deps): bump the codeql-actions group with 3 updates](https://github.com/microsoft/kiota-serialization-text-go/commit/ae3d9ae63556c5f84254942b7fae5c7f504be13c) - 2026-12-02T02:42:32Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump the codeql-actions group with 3 updates #203](https://github.com/microsoft/kiota-serialization-text-go/pull/203)
-
-- **microsoft/kiota-serialization-json-go** (`main`) - **2** commit(s)
-  - [Merge pull request #250 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-serialization-json-go/commit/af12fb01c6bbf806336735a0d1e3c17a3183397c) - 2026-12-02T10:35:49Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql-actions group with 3 updates #250](https://github.com/microsoft/kiota-serialization-json-go/pull/250)
-  - [build(deps): bump the codeql-actions group with 3 updates](https://github.com/microsoft/kiota-serialization-json-go/commit/80fd602344a968fcfedcb4ffd781c1f50af000d9) - 2026-12-02T06:42:34Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump the codeql-actions group with 3 updates #250](https://github.com/microsoft/kiota-serialization-json-go/pull/250)
-
-- **microsoft/kiota-abstractions-go** (`main`) - **2** commit(s)
-  - [Merge pull request #336 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-abstractions-go/commit/8d4d27192b8fa6e1c2928e504789cde8795dba66) - 2026-12-02T10:35:33Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #336](https://github.com/microsoft/kiota-abstractions-go/pull/336)
-  - [chore(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-abstractions-go/commit/5b47b41440bb3c0d248c02db7040ce3b22c0ae0c) - 2026-12-02T07:32:37Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #336](https://github.com/microsoft/kiota-abstractions-go/pull/336)
-
-- **microsoft/kiota-http-go** (`main`) - **2** commit(s)
-  - [Merge pull request #322 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-http-go/commit/655f42660628e37068a605d2efd336b821fe9e25) - 2026-12-02T10:35:17Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #322](https://github.com/microsoft/kiota-http-go/pull/322)
-  - [chore(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-http-go/commit/0a0d3e7f57a1a4dad3a4aec96d2bc70207324d75) - 2026-12-02T09:12:50Z - dependabot[bot] (@dependabot[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #322](https://github.com/microsoft/kiota-http-go/pull/322)
-
-- **microsoft/finops-toolkit** (`dev`) - **2** commit(s)
-  - [fix(hubs): Add New Zealand North to trigger time zone map (#2445)](https://github.com/microsoft/finops-toolkit/commit/d019d887ab412fd4cb3f30ab8ebc505277cf7745) - 2026-12-02T01:45:46Z - Michael Flanakin (@flanakin) - PR: [fix(hubs): Add New Zealand North to trigger time zone map #2445](https://github.com/microsoft/finops-toolkit/pull/2445)
-  - [fix(hubs): Validate scopesToMonitor as string[] (#2446)](https://github.com/microsoft/finops-toolkit/commit/532764c170a3c1d0456fa2bed9ab52bc85176e2a) - 2026-12-02T01:44:58Z - Michael Flanakin (@flanakin) - PR: [fix(hubs): Validate scopesToMonitor as string[] #2446](https://github.com/microsoft/finops-toolkit/pull/2446)
-
-- **microsoft/kiota-serialization-form-go** (`main`) - **2** commit(s)
-  - [Merge pull request #183 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-serialization-form-go/commit/04fc9ded043601eb217764dcf791edd6eea24ce9) - 2026-12-01T21:29:59Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql group with 3 updates #183](https://github.com/microsoft/kiota-serialization-form-go/pull/183)
-  - [build(deps): bump the codeql group with 3 updates](https://github.com/microsoft/kiota-serialization-form-go/commit/68c87a8795f2a1f1293f6afd085fd2bd6939cc81) - 2026-12-01T20:21:45Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump the codeql group with 3 updates #183](https://github.com/microsoft/kiota-serialization-form-go/pull/183)
-
-- **microsoft/kiota-authentication-azure-go** (`main`) - **2** commit(s)
-  - [Merge pull request #261 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-authentication-azure-go/commit/633295255ffdc18efc5bee5da24947c5007af1d5) - 2026-12-01T17:47:07Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql-github-actions group with 2 updates #261](https://github.com/microsoft/kiota-authentication-azure-go/pull/261)
-  - [build(deps): bump the codeql-github-actions group with 2 updates](https://github.com/microsoft/kiota-authentication-azure-go/commit/88f8e009952c97e1a3dd2b8c9bf0ad48a7eadebc) - 2026-12-01T17:37:34Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump the codeql-github-actions group with 2 updates #261](https://github.com/microsoft/kiota-authentication-azure-go/pull/261)
 
 - **microsoft/kiota-dotnet** (`main`) - **1** commit(s)
   - [build(deps): bump the codeql group with 2 updates (#888)](https://github.com/microsoft/kiota-dotnet/commit/503b0739c14ba73ab55525852064ad82889832bb) - 2026-12-02T10:36:36Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump the codeql group with 2 updates #888](https://github.com/microsoft/kiota-dotnet/pull/888)
 
-- **microsoft/dbt-fabricspark** (`main`) - **1** commit(s)
-  - [fix: await stopping streaming tables in v1.13.15 (#338)](https://github.com/microsoft/dbt-fabricspark/commit/ce665bbdc1b7cfcc481814df91807667959fd947) - 2026-12-02T02:15:49Z - Raki (@mdrakiburrahman) - PR: [fix: await stopping streaming tables in v1.13.15 #338](https://github.com/microsoft/dbt-fabricspark/pull/338)
+- **microsoft/kiota-serialization-text-go** (`main`) - **1** commit(s)
+  - [Merge pull request #203 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-serialization-text-go/commit/fb4b00ec42fb9e67dd01707932173b5b38abaf55) - 2026-12-02T10:36:07Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql-actions group with 3 updates #203](https://github.com/microsoft/kiota-serialization-text-go/pull/203)
 
-- **microsoft/winget-cli** (`master`) - **1** commit(s)
-  - [Natural sort for package names (#6705)](https://github.com/microsoft/winget-cli/commit/f311fc21e6dd90a7d5eea6c8ad73a9823d834f1c) - 2026-12-01T17:55:20Z - JohnMcPMS (@JohnMcPMS) - PR: [Natural sort for package names #6705](https://github.com/microsoft/winget-cli/pull/6705)
+- **microsoft/kiota-serialization-json-go** (`main`) - **1** commit(s)
+  - [Merge pull request #250 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-serialization-json-go/commit/af12fb01c6bbf806336735a0d1e3c17a3183397c) - 2026-12-02T10:35:49Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [build(deps): bump the codeql-actions group with 3 updates #250](https://github.com/microsoft/kiota-serialization-json-go/pull/250)
 
-- **microsoft/codecoverage** (`main`) - **1** commit(s)
-  - [Bump danielpalme/ReportGenerator-GitHub-Action (#263)](https://github.com/microsoft/codecoverage/commit/f7aa9e53839d5a2173eb7bf9cab264a8341b1c8e) - 2026-12-01T14:10:27Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump danielpalme/ReportGenerator-GitHub-Action from 5.6.0 to 5.6.1 in the github-actions group #263](https://github.com/microsoft/codecoverage/pull/263)
+- **microsoft/kiota-abstractions-go** (`main`) - **1** commit(s)
+  - [Merge pull request #336 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-abstractions-go/commit/8d4d27192b8fa6e1c2928e504789cde8795dba66) - 2026-12-02T10:35:33Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #336](https://github.com/microsoft/kiota-abstractions-go/pull/336)
 
-- **microsoft/kiota-typescript** (`main`) - **1** commit(s)
-  - [fix(abstractions): trim content types before factory lookup (#2257)](https://github.com/microsoft/kiota-typescript/commit/eae59c27fdfe21023b41cb7aa23cbb23fb0c0022) - 2026-12-01T12:47:29Z - Pradeep Ramola (@pradeep-ramola) - PR: [fix(abstractions): trim content types before factory lookup #2257](https://github.com/microsoft/kiota-typescript/pull/2257)
-
-- **microsoft/amplifier-module-provider-gemini** (`main`) - **1** commit(s)
-  - [fix: use December 1 Gemini Standard chat pricing](https://github.com/microsoft/amplifier-module-provider-gemini/commit/8668bb821e9ae186e49aae74ed9db03d0836823b) - 2026-12-01T05:47:34Z - Salil Das (@sadlilas) - PR: [fix: update Gemini model pricing #70](https://github.com/microsoft/amplifier-module-provider-gemini/pull/70)
+- **microsoft/kiota-http-go** (`main`) - **1** commit(s)
+  - [Merge pull request #322 from microsoft/dependabot/github_actions/code…](https://github.com/microsoft/kiota-http-go/commit/655f42660628e37068a605d2efd336b821fe9e25) - 2026-12-02T10:35:17Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(deps): bump the codeql group with 3 updates #322](https://github.com/microsoft/kiota-http-go/pull/322)
 
 ### microsoftgraph
 
-- **microsoftgraph/msgraph-snippets-php** (`main`) - **2** commit(s)
-  - [Merge pull request #139 from microsoftgraph/dependabot/composer/vluca…](https://github.com/microsoftgraph/msgraph-snippets-php/commit/4e6d73cacba8dd21a51da0bdea9c1112a8ff88e9) - 2026-12-01T02:43:24Z - github-actions[bot] (@github-actions[bot]) - PR: [Bump vlucas/phpdotenv from 5.8.0 to 5.8.1 #139](https://github.com/microsoftgraph/msgraph-snippets-php/pull/139)
-  - [Bump vlucas/phpdotenv from 5.8.0 to 5.8.1](https://github.com/microsoftgraph/msgraph-snippets-php/commit/6dd4aa4d5307f6700ec557b0737e3817a6d79cb5) - 2026-12-01T02:42:47Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump vlucas/phpdotenv from 5.8.0 to 5.8.1 #139](https://github.com/microsoftgraph/msgraph-snippets-php/pull/139)
+- **microsoftgraph/microsoft-graph-docs-contrib** (`main`) - **24** commit(s)
+  - [Merge pull request #10117 from microsoftgraph/main639318559222596816s…](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/commit/fd931766fb99cd9c6f1964425173d1032d1ec6d3) - 2026-12-03T00:52:24Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #10117](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10117)
+  - [Merging changes synced from https://github.com/microsoftgraph/microso…](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/commit/793f95635940455fba1f33ef3e0c436eaa5b4ea8) - 2026-12-03T00:51:56Z - Learn Build Service GitHub App - PR: [Repo sync for protected branch #10117](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10117)
+  - [Merge pull request #30054 from microsoftgraph/main](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/commit/1baf06f18a686b1f7f2ae61d84bfc16432d12e31) - 2026-12-03T00:45:23Z - learn-build-service-prod[bot] (@learn-build-service-prod[bot]) - PR: [Repo sync for protected branch #10117](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10117)
+  - [Update generated permissions tables with build 267567 (#29985)](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/commit/a682fc78b146dbc754194079dad79a8489777127) - 2026-12-02T16:08:39Z - snippet-gen-pull-automation[bot] (@snippet-gen-pull-automation[bot]) - PR: [Repo sync for protected branch #10117](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10117)
+  - [Update generated permissions tables with build 268054 (#29991)](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/commit/45255a619f0357d9e8630718219ca4cef3fb7673) - 2026-12-02T16:08:05Z - snippet-gen-pull-automation[bot] (@snippet-gen-pull-automation[bot]) - PR: [Repo sync for protected branch #10117](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10117)
 
-- **microsoftgraph/msgraph-snippets-python** (`main`) - **1** commit(s)
-  - [Configure US Government authority and Graph service root (#162)](https://github.com/microsoftgraph/msgraph-snippets-python/commit/c43756a4c738af78933f1ade07c4a1c6424387ab) - 2026-12-01T20:35:24Z - Behzad Motaghi (@Motaghi) - PR: [Configure the US Government authority and Graph service root #162](https://github.com/microsoftgraph/msgraph-snippets-python/pull/162)
+- **microsoftgraph/msgraph-snippets-typescript** (`main`) - **6** commit(s)
+  - [Merge pull request #458 from microsoftgraph/dependabot/npm_and_yarn/c…](https://github.com/microsoftgraph/msgraph-snippets-typescript/commit/57ee2040c7af68d9765f78da7298e3282af7cb66) - 2026-12-03T03:17:22Z - github-actions[bot] (@github-actions[bot]) - PR: [Bump cross-spawn from 7.0.6 to 7.1.2 #458](https://github.com/microsoftgraph/msgraph-snippets-typescript/pull/458)
+  - [Bump cross-spawn from 7.0.6 to 7.1.2](https://github.com/microsoftgraph/msgraph-snippets-typescript/commit/6313ead31e370cf7c0d931d5dc41b89cd101cc9a) - 2026-12-03T03:16:24Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump cross-spawn from 7.0.6 to 7.1.2 #458](https://github.com/microsoftgraph/msgraph-snippets-typescript/pull/458)
+  - [Merge pull request #455 from microsoftgraph/dependabot/npm_and_yarn/t…](https://github.com/microsoftgraph/msgraph-snippets-typescript/commit/9b653aaba1f2d760ad8df7b628371a6b6af735cd) - 2026-12-03T02:59:32Z - github-actions[bot] (@github-actions[bot]) - PR: [Bump @types/node from 26.6.6 to 26.6.11 #455](https://github.com/microsoftgraph/msgraph-snippets-typescript/pull/455)
+  - [Merge pull request #456 from microsoftgraph/dependabot/npm_and_yarn/t…](https://github.com/microsoftgraph/msgraph-snippets-typescript/commit/394142e90031392d111da4daebf622e589c7c0bd) - 2026-12-03T02:59:08Z - github-actions[bot] (@github-actions[bot]) - PR: [Bump typescript-eslint from 8.72.2 to 8.74.0 #456](https://github.com/microsoftgraph/msgraph-snippets-typescript/pull/456)
+  - [Bump typescript-eslint from 8.72.2 to 8.74.0](https://github.com/microsoftgraph/msgraph-snippets-typescript/commit/0baa3cb2bf74c24a741b802002dbcf5a4fcdc4b0) - 2026-12-03T02:58:35Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump typescript-eslint from 8.72.2 to 8.74.0 #456](https://github.com/microsoftgraph/msgraph-snippets-typescript/pull/456)
+
+- **microsoftgraph/msgraph-sdk-go** (`main`) - **3** commit(s)
+  - [Merge pull request #1084 from microsoftgraph/release-please--branches…](https://github.com/microsoftgraph/msgraph-sdk-go/commit/166429dbdfeca972c2081a618cbf8d8ba28d3ea7) - 2026-12-03T01:27:51Z - Peter Ombwa (@peombwa) - PR: [chore(main): release 1.108.0 #1084](https://github.com/microsoftgraph/msgraph-sdk-go/pull/1084)
+  - [chore(main): release 1.108.0](https://github.com/microsoftgraph/msgraph-sdk-go/commit/8a27e54088b3f66da3371bbf5fba7662e76ae392) - 2026-12-02T23:01:53Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(main): release 1.108.0 #1084](https://github.com/microsoftgraph/msgraph-sdk-go/pull/1084)
+  - [Merge pull request #1083 from microsoftgraph/v1.0/pipelinebuild/269961](https://github.com/microsoftgraph/msgraph-sdk-go/commit/0ae3ff2231b1f8d519b9d955859ec1d2615038b8) - 2026-12-02T23:01:06Z - Peter Ombwa (@peombwa) - PR: [Generated  models and request builders #1083](https://github.com/microsoftgraph/msgraph-sdk-go/pull/1083)
+
+- **microsoftgraph/msgraph-beta-sdk-java** (`main`) - **3** commit(s)
+  - [Merge pull request #1447 from microsoftgraph/release-please--branches…](https://github.com/microsoftgraph/msgraph-beta-sdk-java/commit/e920ad20477d24818c24460aa704e1c5bb25343e) - 2026-12-03T01:25:40Z - Peter Ombwa (@peombwa) - PR: [chore(main): release 6.68.0 #1447](https://github.com/microsoftgraph/msgraph-beta-sdk-java/pull/1447)
+  - [chore(main): release 6.68.0](https://github.com/microsoftgraph/msgraph-beta-sdk-java/commit/5457317aecc213e431ed44851a7c90a38b45b709) - 2026-12-03T00:25:18Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(main): release 6.68.0 #1447](https://github.com/microsoftgraph/msgraph-beta-sdk-java/pull/1447)
+  - [Merge pull request #1446 from microsoftgraph/beta/pipelinebuild/269961](https://github.com/microsoftgraph/msgraph-beta-sdk-java/commit/917c98c173b78cf14617d3e22925d1ddad066f22) - 2026-12-03T00:24:13Z - Peter Ombwa (@peombwa) - PR: [Generated beta models and request builders #1446](https://github.com/microsoftgraph/msgraph-beta-sdk-java/pull/1446)
+
+- **microsoftgraph/msgraph-beta-sdk-go** (`main`) - **3** commit(s)
+  - [Merge pull request #707 from microsoftgraph/release-please--branches-…](https://github.com/microsoftgraph/msgraph-beta-sdk-go/commit/1dc317d9596e26c53887fd4fb48197f98df41115) - 2026-12-03T00:38:42Z - Peter Ombwa (@peombwa) - PR: [chore(main): release 0.170.0 #707](https://github.com/microsoftgraph/msgraph-beta-sdk-go/pull/707)
+  - [chore(main): release 0.170.0](https://github.com/microsoftgraph/msgraph-beta-sdk-go/commit/b671cf71e0300b7f3d90c24df5d62be52d735f6a) - 2026-12-03T00:22:24Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(main): release 0.170.0 #707](https://github.com/microsoftgraph/msgraph-beta-sdk-go/pull/707)
+  - [Merge pull request #706 from microsoftgraph/beta/pipelinebuild/269961](https://github.com/microsoftgraph/msgraph-beta-sdk-go/commit/d70ef7f10e9b7b25e203000d4cac910c8236138d) - 2026-12-03T00:21:31Z - Peter Ombwa (@peombwa) - PR: [Generated beta models and request builders #706](https://github.com/microsoftgraph/msgraph-beta-sdk-go/pull/706)
+
+- **microsoftgraph/msgraph-sdk-java** (`main`) - **3** commit(s)
+  - [Merge pull request #2728 from microsoftgraph/release-please--branches…](https://github.com/microsoftgraph/msgraph-sdk-java/commit/63e27b0bfc0081fae394d232e75f8372dce16f07) - 2026-12-03T00:35:30Z - Peter Ombwa (@peombwa) - PR: [chore(main): release 6.75.0 #2728](https://github.com/microsoftgraph/msgraph-sdk-java/pull/2728)
+  - [chore(main): release 6.75.0](https://github.com/microsoftgraph/msgraph-sdk-java/commit/62bf5a1fd3dc60b33abb9c4987048f7a0301e568) - 2026-12-03T00:09:47Z - release-please-token-provider[bot] (@release-please-token-provider[bot]) - PR: [chore(main): release 6.75.0 #2728](https://github.com/microsoftgraph/msgraph-sdk-java/pull/2728)
+  - [Merge pull request #2727 from microsoftgraph/v1.0/pipelinebuild/269961](https://github.com/microsoftgraph/msgraph-sdk-java/commit/06a348651f5d754eed91a0e202cf59550ad7a08c) - 2026-12-03T00:08:59Z - Peter Ombwa (@peombwa) - PR: [Generated  models and request builders #2727](https://github.com/microsoftgraph/msgraph-sdk-java/pull/2727)
 
 ## samples
 
 ### Azure
 
-- **Azure/azure-dev** (`main`) - **10** commit(s)
-  - [fix: classify non-HTTP Azure errors and preflight GetAgent (#11000)](https://github.com/Azure/azure-dev/commit/f1b5fd836db41b05de769e79e112484f60a56118) - 2026-12-02T08:46:39Z - Hui Miao (@huimiu) - PR: [fix: classify non-HTTP Azure errors and preflight GetAgent #11000](https://github.com/Azure/azure-dev/pull/11000)
-  - [feat(agents): add durable Tasks inspection (#11025)](https://github.com/Azure/azure-dev/commit/2c95b064dcc91794d3195fb3ad217649b0a0a19c) - 2026-12-02T07:56:30Z - Wei Meng (@m5i-work) - PR: [feat(agents): add durable Tasks inspection #11025](https://github.com/Azure/azure-dev/pull/11025)
-  - [fix(agents): remove long-running invocation preview gate (#11066)](https://github.com/Azure/azure-dev/commit/ad3f738625c3a5b91df304dfb453a1b96f5bf1c9) - 2026-12-02T06:30:13Z - Wei Meng (@m5i-work) - PR: [fix(agents): remove long-running invocation preview gate #11066](https://github.com/Azure/azure-dev/pull/11066)
-  - [Fix reduce_cost optimization and gaps in GA v1 API (#11054)](https://github.com/Azure/azure-dev/commit/c66ef4cd7cc85a5cffe1c1499c934bbc99d5a4b6) - 2026-12-02T06:24:26Z - zyying (@Zyysurely) - PR: [Fix reduce_cost optimization and gaps in GA v1 API #11054](https://github.com/Azure/azure-dev/pull/11054)
-  - [fix(pipeline): stop on a rejected Azure DevOps push and report queue …](https://github.com/Azure/azure-dev/commit/cce05d02a39bbe04006632d9f056b2dde57bdfba) - 2026-12-02T00:36:27Z - Ming (@MaxonT) - PR: [fix(pipeline): stop on a rejected Azure DevOps push and report queue failures as such #11051](https://github.com/Azure/azure-dev/pull/11051)
+- **Azure/azure-dev** (`main`) - **13** commit(s)
+  - [Add microsoft.foundry 1.3.0 to extension registry (#11076)](https://github.com/Azure/azure-dev/commit/e1d93abde3c166a080a598d2dfef4fb73fc5501d) - 2026-12-03T08:04:47Z - Hui Miao (@huimiu) - PR: [Add microsoft.foundry 1.3.0 to extension registry #11076](https://github.com/Azure/azure-dev/pull/11076)
+  - [[azure.ai.agents] Registry update for 1.3.0 (#11081)](https://github.com/Azure/azure-dev/commit/98f6aeb7c6228c0ee2f433a0a4a325f03fe6fc5c) - 2026-12-03T07:47:35Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[azure.ai.agents] Registry update for 1.3.0 #11081](https://github.com/Azure/azure-dev/pull/11081)
+  - [[azure.ai.toolboxes] Registry update for 1.1.1 (#11080)](https://github.com/Azure/azure-dev/commit/5f5c0171f3da1d8a6fa9cad59234901534e86d3b) - 2026-12-03T07:18:25Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[azure.ai.toolboxes] Registry update for 1.1.1 #11080](https://github.com/Azure/azure-dev/pull/11080)
+  - [[azure.ai.connections] Registry update for 1.0.2 (#11079)](https://github.com/Azure/azure-dev/commit/1ca4139075d5c82fe52f2dac4907eb29c357cb3a) - 2026-12-03T06:57:23Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[azure.ai.connections] Registry update for 1.0.2 #11079](https://github.com/Azure/azure-dev/pull/11079)
+  - [[azure.ai.skills] Registry update for 1.0.1 (#11078)](https://github.com/Azure/azure-dev/commit/409b6070f29324790608aac3d4babc58fdb7b500) - 2026-12-03T06:44:06Z - azure-sdk-automation[bot] (@azure-sdk-automation[bot]) - PR: [[azure.ai.skills] Registry update for 1.0.1 #11078](https://github.com/Azure/azure-dev/pull/11078)
 
-- **Azure/SAP-automation-samples** (`main`) - **3** commit(s)
-  - [Update SWPM dependency in SAP S/4HANA 2025 YAML configuration to vers…](https://github.com/Azure/SAP-automation-samples/commit/d03fc584cb1963096f00315836697afa92ff6b48) - 2026-12-02T07:46:22Z - Kimmo Forss
-  - [Update HANA 2.0 SPS08 YAML configurations to version 2 with new archi…](https://github.com/Azure/SAP-automation-samples/commit/4b0d2f1603f89a6741ff225c1a1a088f4c7d8013) - 2026-12-01T11:03:53Z - Kimmo Forss
-  - [Update SWPM20SP25 YAML configuration to version 1 with new archive an…](https://github.com/Azure/SAP-automation-samples/commit/ec8b7b1a42120e9168906fdc15a22a2c8831d8f0) - 2026-12-01T09:40:14Z - Kimmo Forss
+- **Azure/homebrew-azd** (`main`) - **6** commit(s)
+  - [Update for azd release 1.40.1-daily.7137464](https://github.com/Azure/homebrew-azd/commit/e888e7e402d081a3fa0848227099f4d3964c63b0) - 2026-12-03T03:26:30Z - azure-sdk (@azure-sdk)
+  - [Update for azd release 1.40.1-daily.7137427](https://github.com/Azure/homebrew-azd/commit/76915ffbeadb5c33bf7e6119ecdae0d9c10c4bc9) - 2026-12-03T03:13:03Z - azure-sdk (@azure-sdk)
+  - [Update for azd release 1.40.1-daily.7136756](https://github.com/Azure/homebrew-azd/commit/ecccc003f60260ee6932ccbb58666c431dadb83a) - 2026-12-03T00:30:41Z - azure-sdk (@azure-sdk)
+  - [Update for azd release 1.40.1-daily.7136585](https://github.com/Azure/homebrew-azd/commit/bc88c94ed8cc737f355cb4212aa979cda9ec5639) - 2026-12-02T23:51:40Z - azure-sdk (@azure-sdk)
+  - [Update for azd release 1.40.1](https://github.com/Azure/homebrew-azd/commit/3ef2c097f7ddd2e9a3b2f28fa48313017b1a6f92) - 2026-12-02T21:40:47Z - azure-sdk (@azure-sdk)
 
-- **Azure/setup-azd** (`main`) - **3** commit(s)
-  - [Update glob to 14.0.6 to address ignore-pattern CPU exhaustion (#659)](https://github.com/Azure/setup-azd/commit/ce40d70851cea69b583bbfb7703b123e9a3ba0b6) - 2026-12-01T21:20:43Z - hemarina (@hemarina) - PR: [Update glob to 14.0.6 to address ignore-pattern CPU exhaustion #659](https://github.com/Azure/setup-azd/pull/659)
-  - [build(deps-dev): Bump cross-spawn from 7.0.6 to 7.1.2 (#658)](https://github.com/Azure/setup-azd/commit/d045dc6d4619f9445558bcc490e40aa3c002d1af) - 2026-12-01T17:44:14Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps-dev): Bump cross-spawn from 7.0.6 to 7.1.2 #658](https://github.com/Azure/setup-azd/pull/658)
-  - [Bump the "all-dependencies" group with 1 update across multiple ecosy…](https://github.com/Azure/setup-azd/commit/55de0bb7f977b41a7e97cc9f8f241ee837cf8d5d) - 2026-12-01T17:40:53Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump the "all-dependencies" group with 1 update across multiple ecosystems #657](https://github.com/Azure/setup-azd/pull/657)
+- **Azure/EdgeActionsSamples** (`main`) - **5** commit(s)
+  - [Merge pull request #22 from Azure/antonzheng-microsoft-sample-runtime…](https://github.com/Azure/EdgeActionsSamples/commit/0a0e2641a7b6c2f9fa2ef32d4ab5171c850cdca1) - 2026-12-02T23:48:43Z - Anton Zheng (@AntonZheng) - PR: [Validate samples with edgeaction CLI in CI #22](https://github.com/Azure/EdgeActionsSamples/pull/22)
+  - [Use latest edgeactiondev image](https://github.com/Azure/EdgeActionsSamples/commit/684a9e7a9ac2a02cbdbe2ab0e480e63fa96734ad) - 2026-12-02T22:29:30Z - Anton Zheng (@antonzheng96) - PR: [Validate samples with edgeaction CLI in CI #22](https://github.com/Azure/EdgeActionsSamples/pull/22)
+  - [Drop KVM udev step](https://github.com/Azure/EdgeActionsSamples/commit/644bd290f7d9b8012cec5179b4d549f435810317) - 2026-12-02T22:28:41Z - Anton Zheng (@antonzheng96) - PR: [Validate samples with edgeaction CLI in CI #22](https://github.com/Azure/EdgeActionsSamples/pull/22)
+  - [Use actions/checkout@v5](https://github.com/Azure/EdgeActionsSamples/commit/668f73bf3a1a390c05c72173886df495ba2bbba9) - 2026-12-02T22:27:22Z - Anton Zheng (@antonzheng96) - PR: [Validate samples with edgeaction CLI in CI #22](https://github.com/Azure/EdgeActionsSamples/pull/22)
+  - [Add workflow to validate samples with edgeaction CLI](https://github.com/Azure/EdgeActionsSamples/commit/3fa2d3f459c2b9fa7d61dbd8f7a06fc1dc8a22b6) - 2026-12-02T22:17:44Z - Anton Zheng (@antonzheng96) - PR: [Validate samples with edgeaction CLI in CI #22](https://github.com/Azure/EdgeActionsSamples/pull/22)
 
-- **Azure/homebrew-azd** (`main`) - **2** commit(s)
-  - [Update for azd release 1.41.0-beta.1-daily.7132233](https://github.com/Azure/homebrew-azd/commit/b20c2b8127d3720b083e5b64b409b261fa084823) - 2026-12-02T02:20:09Z - azure-sdk (@azure-sdk)
-  - [Update for azd release 1.41.0-beta.1-daily.7131202](https://github.com/Azure/homebrew-azd/commit/11a3e456ab4c545e31d23a59162dced044787237) - 2026-12-01T22:49:11Z - azure-sdk (@azure-sdk)
+- **Azure/dacs** (`main`) - **4** commit(s)
+  - [Merge pull request #208 from Azure/dependabot/github_actions/github-a…](https://github.com/Azure/dacs/commit/e751f4c6179347a95bef5dc8edde9d17ddbcce3b) - 2026-12-03T13:57:23Z - Simon Croome (@croomes) - PR: [ci(deps): bump the github-actions group with 4 updates #208](https://github.com/Azure/dacs/pull/208)
+  - [Merge pull request #210 from Azure/fix-prereq-missing-nvme-mount](https://github.com/Azure/dacs/commit/42378483041e8cfd7bb9884cb6788ff5436111b1) - 2026-12-03T11:18:53Z - Hrishikesh Kashyap (@Hrishikeshkashyap) - PR: [fix(prereq): warn when NVMe cache storage is unavailable #210](https://github.com/Azure/dacs/pull/210)
+  - [fix(prereq): warn when NVMe cache storage is unavailable](https://github.com/Azure/dacs/commit/a3aee19d0b3aab136449c32840531168c9810373) - 2026-12-03T10:37:22Z - Hrishikesh Kashyap (@Hrishikeshkashyap) - PR: [fix(prereq): warn when NVMe cache storage is unavailable #210](https://github.com/Azure/dacs/pull/210)
+  - [Merge pull request #209 from Azure/dependabot/pip/dot-github/workflow…](https://github.com/Azure/dacs/commit/7bffa390224bd6729c84022526e392b0202ee258) - 2026-12-02T17:53:14Z - Simon Croome (@croomes) - PR: [build(deps): bump the pip-version-updates group across 3 directories with 2 updates #209](https://github.com/Azure/dacs/pull/209)
 
-- **Azure/terraform-azurerm-avm-ptn-commercial-marketplace** (`main`) - **2** commit(s)
-  - [chore: rename required example to defaults (#72)](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/commit/78cf03df6669ec8851c6d2e26ea05e2d45d54aa1) - 2026-12-01T19:09:27Z - Jared Holgate (@jaredfholgate) - PR: [chore: rename required example to defaults #72](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/pull/72)
-  - [chore: run avm pre-commit [skip ci]](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/commit/62fdcb5e42e887d38fb5f54135f41cdd553670a5) - 2026-12-01T17:58:22Z - azure-verified-modules[bot] (@azure-verified-modules[bot]) - PR: [chore: run avm pre-commit [skip ci] #79](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/pull/79)
+- **Azure/confidential-computing-cvm-guest-attestation** (`main`) - **2** commit(s)
+  - [Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master…](https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/761b08474eaf2bdaa3f5e7b743f82946434fa60e) - 2026-12-03T11:56:02Z - CVMPS Pipeline
+  - [Pin GitHub Actions to full-length commit SHAs (#98)](https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/102e154d2a736958b3f2f484264b03d304067b28) - 2026-12-02T17:03:34Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #98](https://github.com/Azure/confidential-computing-cvm-guest-attestation/pull/98)
 
-- **Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment** (`main`) - **1** commit(s)
-  - [chore: run avm pre-commit [skip ci]](https://github.com/Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment/commit/f05c260d029bd4c9d692f4f0950a6a99ca6470dc) - 2026-12-01T17:27:46Z - azure-verified-modules[bot] (@azure-verified-modules[bot]) - PR: [chore: run avm pre-commit [skip ci] #122](https://github.com/Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment/pull/122)
+- **Azure/terraform-ai-gateway-landing-zone** (`main`) - **2** commit(s)
+  - [Merge pull request #18 from Azure/fix-workflows](https://github.com/Azure/terraform-ai-gateway-landing-zone/commit/f87e3a72b0bb79bc7794b9ad13cc409067c7423c) - 2026-12-03T04:24:20Z - nadeemis (@nadeemis) - PR: [chore(workflows): remove obsolete workflow files for CI, apply, drift… #18](https://github.com/Azure/terraform-ai-gateway-landing-zone/pull/18)
+  - [chore(workflows): remove obsolete workflow files for CI, apply, drift…](https://github.com/Azure/terraform-ai-gateway-landing-zone/commit/5976e6ee3bc2da42af49dad4866198cc4f35e4bb) - 2026-12-03T04:23:26Z - Nadeem Ishqair (@nadeemis) - PR: [chore(workflows): remove obsolete workflow files for CI, apply, drift… #18](https://github.com/Azure/terraform-ai-gateway-landing-zone/pull/18)
+
+- **Azure/terraform-azurerm-avm-ptn-commercial-marketplace** (`main`) - **1** commit(s)
+  - [chore: retire ModTM dependencies (#80)](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/commit/bd9fb7aed1b98c45bc06d17d19eddc066b146d25) - 2026-12-03T10:54:19Z - Jared Holgate (@jaredfholgate) - PR: [chore: retire ModTM dependencies #80](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/pull/80)
+
+- **Azure/accelerator-bootstrap-modules** (`main`) - **1** commit(s)
+  - [fix: update terraform CLI version to latest in ci/cd pipelines (#155)](https://github.com/Azure/accelerator-bootstrap-modules/commit/b04969687674c83b7667388adca7fb31e8ae543f) - 2026-12-03T08:09:22Z - Qi Zhang (@Zhangqi910) - PR: [fix: update terraform CLI version to latest in ci/cd pipelines #155](https://github.com/Azure/accelerator-bootstrap-modules/pull/155)
+
+- **Azure/setup-azd** (`main`) - **1** commit(s)
+  - [Bump the "all-dependencies" group with 2 updates across multiple ecos…](https://github.com/Azure/setup-azd/commit/7f9897a2e5b3a0a39b953c4718657f46d0ebc3b6) - 2026-12-02T23:37:46Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump the "all-dependencies" group with 2 updates across multiple ecosystems #660](https://github.com/Azure/setup-azd/pull/660)
+
+- **Azure/azure-quickstart-templates** (`master`) - **1** commit(s)
+  - [Add Azure Pipelines bootstrap for validation migration  (#14930)](https://github.com/Azure/azure-quickstart-templates/commit/270af5de9b6996f2f8e9d3a906dc261d40b637d2) - 2026-12-02T18:25:47Z - Ould (@ouldsid) - PR: [Add Azure Pipelines bootstrap for validation migration #14930](https://github.com/Azure/azure-quickstart-templates/pull/14930)
 
 ### Azure-Samples
 
-- **Azure-Samples/iot-edge-opc-plc** (`main`) - **4** commit(s)
+- **Azure-Samples/Legacy-Modernization-Agents** (`main`) - **6** commit(s)
+  - [Merge pull request #239 from Azure-Samples/feat/starforge-assisted-gr…](https://github.com/Azure-Samples/Legacy-Modernization-Agents/commit/dcd149981c6df0aba80311a9060044a1149df2e1) - 2026-12-03T09:58:31Z - Gustav Kaleta (@gkaleta) - PR: [feat: Starforge .NET parser, teach-parser loop, assisted conversion gate, and graph-enabled Chat/MCP #239](https://github.com/Azure-Samples/Legacy-Modernization-Agents/pull/239)
+  - [test: normalize TestEstate paths for Windows separator compatibility](https://github.com/Azure-Samples/Legacy-Modernization-Agents/commit/2bf0a94805f0c60439b5c379c5a54ffbe512beea) - 2026-12-03T09:45:12Z - Gustav Kaleta (@gkaleta) - PR: [feat: Starforge .NET parser, teach-parser loop, assisted conversion gate, and graph-enabled Chat/MCP #239](https://github.com/Azure-Samples/Legacy-Modernization-Agents/pull/239)
+  - [fix: address PR 239 Windows CI, CodeQL, Code Quality, and Copilot rev…](https://github.com/Azure-Samples/Legacy-Modernization-Agents/commit/7873d8548508efa2c5c85e3fbf6a74713db20289) - 2026-12-03T09:33:58Z - Gustav Kaleta (@gkaleta) - PR: [feat: Starforge .NET parser, teach-parser loop, assisted conversion gate, and graph-enabled Chat/MCP #239](https://github.com/Azure-Samples/Legacy-Modernization-Agents/pull/239)
+  - [docs: add Quick Start workflow colors, teach-parser demo GIF, and Doc…](https://github.com/Azure-Samples/Legacy-Modernization-Agents/commit/9bec988fe8ef4ca67693979fc746b49e30c90957) - 2026-12-03T09:01:22Z - Gustav Kaleta (@gkaleta) - PR: [feat: Starforge .NET parser, teach-parser loop, assisted conversion gate, and graph-enabled Chat/MCP #239](https://github.com/Azure-Samples/Legacy-Modernization-Agents/pull/239)
+  - [Add EstateReadiness snapshot, graph-enabled Chat/MCP, MIT copybooks, …](https://github.com/Azure-Samples/Legacy-Modernization-Agents/commit/ba18b62a47b20ccf1277d682e3da6d7ee35afb89) - 2026-12-02T18:02:15Z - Gustav Kaleta (@gkaleta) - PR: [feat: Starforge .NET parser, teach-parser loop, assisted conversion gate, and graph-enabled Chat/MCP #239](https://github.com/Azure-Samples/Legacy-Modernization-Agents/pull/239)
+
+- **Azure-Samples/foundry-hosted-agents-workshop** (`main`) - **5** commit(s)
+  - [Step 4: use plain wording for the main.py change (#37)](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/commit/21c8b27a5b53de51e10371105faa0e885dee099b) - 2026-12-03T14:05:49Z - Pierre Malarme (@pmalarme) - PR: [Step 4: use plain wording for the main.py change #37](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/pull/37)
+  - [Align the Step 5 environment block with the workshop guide (#36)](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/commit/90f6b267e4248c95642daf5fbeabcc9102b3ada5) - 2026-12-03T06:47:07Z - Pierre Malarme (@pmalarme) - PR: [Align the Step 5 environment block with the workshop guide #36](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/pull/36)
+  - [Step 5: retrieve destination facts with Foundry IQ through the toolbo…](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/commit/92b7f6db8fa7655e35dcbdd55f5cf5386c4dbcdd) - 2026-12-03T00:41:40Z - Pierre Malarme (@pmalarme) - PR: [Step 5: retrieve destination facts with Foundry IQ through the toolbox #35](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/pull/35)
+  - [Merge pull request #34 from Azure-Samples/pmalarme-dependabot-templat…](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/commit/149a8819190199da94e16b7eda9fb2d6a28f9c96) - 2026-12-02T16:15:41Z - Pierre Malarme (@pmalarme) - PR: [Prevent Dependabot version updates in workshop instances #34](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/pull/34)
+  - [Prevent Dependabot updates in workshop instances](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/commit/2244e283c0be620500a4b65a1620e93c1c9375dd) - 2026-12-02T15:58:31Z - Pierre Malarme (@pmalarme) - PR: [Prevent Dependabot version updates in workshop instances #34](https://github.com/Azure-Samples/foundry-hosted-agents-workshop/pull/34)
+
+- **Azure-Samples/portability-patterns-library** (`main`) - **4** commit(s)
+  - [Merge pull request #56 from Azure-Samples/dependabot/nuget/samples/Or…](https://github.com/Azure-Samples/portability-patterns-library/commit/68ddda45892de289c45f3e2d6703ff9204546ef4) - 2026-12-03T08:35:18Z - Shriyansh Singh Sengar (@sshriyansh) - PR: [Bump Microsoft.Data.SqlClient from 7.1.2 to 8.0.0 #56](https://github.com/Azure-Samples/portability-patterns-library/pull/56)
+  - [Merge pull request #55 from Azure-Samples/dependabot/nuget/samples/Or…](https://github.com/Azure-Samples/portability-patterns-library/commit/945763e9ca9d0bb63006a005e8d308bf787d3314) - 2026-12-03T08:18:57Z - Shriyansh Singh Sengar (@sshriyansh) - PR: [Bump the nuget group with 1 update #55](https://github.com/Azure-Samples/portability-patterns-library/pull/55)
+  - [Bump Microsoft.Data.SqlClient from 7.1.2 to 8.0.0](https://github.com/Azure-Samples/portability-patterns-library/commit/b02520e9f0d3f8765024be99eeefa1420a57e3fc) - 2026-12-03T04:27:39Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump Microsoft.Data.SqlClient from 7.1.2 to 8.0.0 #56](https://github.com/Azure-Samples/portability-patterns-library/pull/56)
+  - [Bump the nuget group with 1 update](https://github.com/Azure-Samples/portability-patterns-library/commit/2b4318229b964390dc272caac014a1e276f824e7) - 2026-12-03T04:27:06Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump the nuget group with 1 update #55](https://github.com/Azure-Samples/portability-patterns-library/pull/55)
+
+- **Azure-Samples/Apim-Samples** (`main`) - **4** commit(s)
+  - [Add preflight checks for AI model samples (#357)](https://github.com/Azure-Samples/Apim-Samples/commit/33662291c20a49a5719536c4dc10e66393f5b8f9) - 2026-12-02T21:15:21Z - Simon Kurtz (@simonkurtz-MSFT) - PR: [Add preflight checks for AI model samples #357](https://github.com/Azure-Samples/Apim-Samples/pull/357)
+  - [Update AI models for inference-failover sample (#356)](https://github.com/Azure-Samples/Apim-Samples/commit/810f07ee2484ee5e9116c3b53fa422d8384b193f) - 2026-12-02T19:41:40Z - Simon Kurtz (@simonkurtz-MSFT) - PR: [Update AI models for inference-failover sample #356](https://github.com/Azure-Samples/Apim-Samples/pull/356)
+  - [Bump coverage from 7.17.4 to 7.17.5 in the python-packages group (#354)](https://github.com/Azure-Samples/Apim-Samples/commit/e9194658f59867ae02f6595d531b6887b8be81e6) - 2026-12-02T19:25:29Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump coverage from 7.17.4 to 7.17.5 in the python-packages group #354](https://github.com/Azure-Samples/Apim-Samples/pull/354)
+  - [Bump the github-actions group with 4 updates (#355)](https://github.com/Azure-Samples/Apim-Samples/commit/5851e9a4ff34f8aa081b6f4313a03e8268c5bc09) - 2026-12-02T18:31:35Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump the github-actions group with 4 updates #355](https://github.com/Azure-Samples/Apim-Samples/pull/355)
+
+- **Azure-Samples/modernize-bootcamp** (`main`) - **4** commit(s)
+  - [Merge pull request #109 from Azure-Samples/sojorgensen/removestuff](https://github.com/Azure-Samples/modernize-bootcamp/commit/0d8d4dd0892d1fb36774285d6bed4d24a3f30b7f) - 2026-12-02T20:33:13Z - Sophie Jorgensen (@sophiejorgensen) - PR: [Remove bundled application source and lab deployment workflows #109](https://github.com/Azure-Samples/modernize-bootcamp/pull/109)
+  - [Remove bundled application source and lab deployment workflows](https://github.com/Azure-Samples/modernize-bootcamp/commit/c090b20320c76032b1f5dd0f724fde1865cd2ff6) - 2026-12-02T20:31:05Z - Sophie Jorgensen - PR: [Remove bundled application source and lab deployment workflows #109](https://github.com/Azure-Samples/modernize-bootcamp/pull/109)
+  - [Merge pull request #108 from Azure-Samples/sumit/modify-sql-hyperscale](https://github.com/Azure-Samples/modernize-bootcamp/commit/4eb98ce7259f16d27af569992fefe470cf26e6e5) - 2026-12-02T15:18:24Z - Sumit Sengupta (@sumitsengupta) - PR: [Lab5 - remove skillable naming convention at the top #108](https://github.com/Azure-Samples/modernize-bootcamp/pull/108)
+  - [Lab5 - remove skillable naming convention at the top](https://github.com/Azure-Samples/modernize-bootcamp/commit/46a4786760b31ecb751ee513bd31f406fa0f97f0) - 2026-12-02T15:17:36Z - sumitdatabase (@sumitdatabase) - PR: [Lab5 - remove skillable naming convention at the top #108](https://github.com/Azure-Samples/modernize-bootcamp/pull/108)
+
+- **Azure-Samples/call-center-voice-agent-accelerator** (`main`) - **3** commit(s)
+  - [Merge pull request #86 from Azure-Samples/fix/pin-template-validation…](https://github.com/Azure-Samples/call-center-voice-agent-accelerator/commit/f9f6efbcba1b5301b12438f3e6d62974babcde40) - 2026-12-02T22:58:09Z - Emma-ms (@Emma-ms) - PR: [Pin template validation action and its dependencies #86](https://github.com/Azure-Samples/call-center-voice-agent-accelerator/pull/86)
+  - [Pin template validation action and its dependencies](https://github.com/Azure-Samples/call-center-voice-agent-accelerator/commit/4872fff5cb6f5bddc0409e9083a8157d0b622002) - 2026-12-02T22:43:59Z - enchen (@Emma-ms) - PR: [Pin template validation action and its dependencies #86](https://github.com/Azure-Samples/call-center-voice-agent-accelerator/pull/86)
+  - [Merge pull request #72 from danfiedler-msft/danfiedler/pin-actions](https://github.com/Azure-Samples/call-center-voice-agent-accelerator/commit/8dd24c429efc767c8db3302f3095464b6be11515) - 2026-12-02T21:48:54Z - Emma-ms (@Emma-ms) - PR: [Pin GitHub Actions to full-length commit SHAs #72](https://github.com/Azure-Samples/call-center-voice-agent-accelerator/pull/72)
+
+- **Azure-Samples/AzureLocal** (`main`) - **3** commit(s)
+  - [Merge pull request #116 from carlosmayol/fix-2610-clearpagefile-key](https://github.com/Azure-Samples/AzureLocal/commit/463c1cace1e0a90952e975fb4f2db1b4ab96c082) - 2026-12-02T21:03:44Z - Manika Dhiman (@ManikaDhiman) - PR: [Fix ClearVirtualMemoryPageFile registry key in the 2610 security baseline CSVs #116](https://github.com/Azure-Samples/AzureLocal/pull/116)
+  - [Fix ClearVirtualMemoryPageFile registry key in the 2610 security base…](https://github.com/Azure-Samples/AzureLocal/commit/51797483bdb221346dcf0709ad08355a7d15fe20) - 2026-12-02T20:08:21Z - Carlos Mayol (MSFT) (@carlosmayol) - PR: [Fix ClearVirtualMemoryPageFile registry key in the 2610 security baseline CSVs #116](https://github.com/Azure-Samples/AzureLocal/pull/116)
+  - [Fix ClearVirtualMemoryPageFile registry key in the 2610 security base…](https://github.com/Azure-Samples/AzureLocal/commit/8a48e873b2e4d43544ec60308bd554114a798519) - 2026-12-02T20:08:18Z - Carlos Mayol (MSFT) (@carlosmayol) - PR: [Fix ClearVirtualMemoryPageFile registry key in the 2610 security baseline CSVs #116](https://github.com/Azure-Samples/AzureLocal/pull/116)
+
+- **Azure-Samples/ms-identity-ciam-native-auth-ios-sample** (`main`) - **3** commit(s)
+  - [Merge pull request #54 from Azure-Samples/spetrescu/native-auth-v2-re…](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample/commit/e0afbcdf9e5513b90a0a093e7b7f0fb054e5d473) - 2026-12-02T15:55:23Z - Sergei Demchenko (@antrix1989) - PR: [Remove experimental and preview wording from native auth sample #54](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample/pull/54)
+  - [update readme to match latest version](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample/commit/a1c2f3b187b27fc8b823429dea42fafb6631545b) - 2026-12-02T14:22:27Z - Silviu Petrescu (@spetrescu84) - PR: [Remove experimental and preview wording from native auth sample #54](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample/pull/54)
+  - [update to lastest](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample/commit/c46add54aa4b698c035b839f26f880f2df9f7e29) - 2026-12-02T14:20:14Z - Silviu Petrescu (@spetrescu84) - PR: [Remove experimental and preview wording from native auth sample #54](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-ios-sample/pull/54)
+
+- **Azure-Samples/azure_support_ticket_mcp** (`main`) - **2** commit(s)
+  - [Merge pull request #28 from Azure-Samples/ci/pin-actions-2026-12-02](https://github.com/Azure-Samples/azure_support_ticket_mcp/commit/4836f61aaf3a3fd13bac6d052498c01bc06a8828) - 2026-12-03T13:17:36Z - Artem Lovan (@artlovan) - PR: [ci: pin GitHub Actions while preserving existing behavior #28](https://github.com/Azure-Samples/azure_support_ticket_mcp/pull/28)
+  - [ci: pin actions without changing effective revisions](https://github.com/Azure-Samples/azure_support_ticket_mcp/commit/cd59c512df8dbe0b176527e8857522b66d3bcbc8) - 2026-12-02T17:10:21Z - Artem Lovan (@artlovan) - PR: [ci: pin GitHub Actions while preserving existing behavior #28](https://github.com/Azure-Samples/azure_support_ticket_mcp/pull/28)
+
+- **Azure-Samples/AI-Gateway** (`main`) - **2** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#395)](https://github.com/Azure-Samples/AI-Gateway/commit/caa5f145a8fa60714e3063663601b26f86a288f2) - 2026-12-03T10:54:55Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #395](https://github.com/Azure-Samples/AI-Gateway/pull/395)
+  - [Harden lab jumpbox access: Bastion-only and per-run VM passwords (#413)](https://github.com/Azure-Samples/AI-Gateway/commit/d48f0769d77cee0801d3a260169ef6746ccfeb8e) - 2026-12-02T17:27:06Z - ethanlao-microsoft (@ethanlao-microsoft) - PR: [Harden lab jumpbox access: Bastion-only and per-run VM passwords #413](https://github.com/Azure-Samples/AI-Gateway/pull/413)
+
+- **Azure-Samples/functions-connectors-python** (`main`) - **2** commit(s)
+  - [Bump ruff from 0.17.5 to 0.17.6 in /.github (#25)](https://github.com/Azure-Samples/functions-connectors-python/commit/09f5b71be8b22dd1e95e05690c7693578f96a6cc) - 2026-12-03T05:26:18Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump ruff from 0.17.5 to 0.17.6 in /.github #25](https://github.com/Azure-Samples/functions-connectors-python/pull/25)
+  - [Add MIT license (#26)](https://github.com/Azure-Samples/functions-connectors-python/commit/41174323012fede4a05018beb7f8b2de02cc1eb1) - 2026-12-03T03:06:14Z - pdthummar (@pdthummar) - PR: [Add MIT license to the Python Polling Connectors sample #26](https://github.com/Azure-Samples/functions-connectors-python/pull/26)
+
+- **Azure-Samples/functions-quickstart-javascript-azd-cosmosdb** (`main`) - **2** commit(s)
+  - [fix: add leases container to Bicep, set createLeaseContainerIfNotExis…](https://github.com/Azure-Samples/functions-quickstart-javascript-azd-cosmosdb/commit/9bee98c4eaaebfa46a245610ae1d0e7c3f6eb348) - 2026-12-03T05:22:02Z - Glenn Gailey (@ggailey777) - PR: [Fix Cosmos DB trigger: add leases container and update to Node.js 22 #1](https://github.com/Azure-Samples/functions-quickstart-javascript-azd-cosmosdb/pull/1)
+  - [Update README documentation links (#4)](https://github.com/Azure-Samples/functions-quickstart-javascript-azd-cosmosdb/commit/51cc784c82de51061ab9d2b2692d7793846f0605) - 2026-12-03T03:44:19Z - Madhura Bharadwaj (@MadhuraBharadwaj-MSFT) - PR: [Update README links to Microsoft Learn #4](https://github.com/Azure-Samples/functions-quickstart-javascript-azd-cosmosdb/pull/4)
+
+- **Azure-Samples/functions-quickstart-dotnet-azd-eventhub** (`main`) - **2** commit(s)
+  - [Add synthesis descriptor for the Event Hubs QuickStart (#6)](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-eventhub/commit/a05335b719f7c79da53d9e7cc89ad4624def9727) - 2026-12-03T03:54:53Z - pdthummar (@pdthummar) - PR: [Add synthesis descriptor for the Event Hubs QuickStart #6](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-eventhub/pull/6)
+  - [Add MIT license to the .NET Event Hubs sample (#5)](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-eventhub/commit/27aa5e4f71d9bec8483b3056e33e2afe573188e8) - 2026-12-02T22:41:38Z - pdthummar (@pdthummar) - PR: [Add MIT license to the .NET Event Hubs sample #5](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-eventhub/pull/5)
+
+- **Azure-Samples/image-search-aisearch** (`main`) - **2** commit(s)
+  - [Add private image demo, MAI image generation, MCP Apps viewers, and F…](https://github.com/Azure-Samples/image-search-aisearch/commit/439509665d1488dbd2b7f66d6a5abc0b3f4c9d4d) - 2026-12-03T00:51:17Z - Pamela Fox (@pamelafox) - PR: [Add private image demo, MAI image generation, MCP Apps viewers, and FastMCP 4 #132](https://github.com/Azure-Samples/image-search-aisearch/pull/132)
+  - [Drop Python 3.10 support, add 3.14 (#133)](https://github.com/Azure-Samples/image-search-aisearch/commit/7f290741f0e040f803b29b6065814948c2f6645c) - 2026-12-02T21:37:43Z - Pamela Fox (@pamelafox) - PR: [Drop Python 3.10 support, add 3.14 #133](https://github.com/Azure-Samples/image-search-aisearch/pull/133)
+
+- **Azure-Samples/ai-policy-engine** (`main`) - **2** commit(s)
+  - [Merge pull request #116 from Azure-Samples/feature/foundry-gateway-tr…](https://github.com/Azure-Samples/ai-policy-engine/commit/1e6d558190e8cf7f25399675b11a034776b04ed0) - 2026-12-02T21:03:45Z - Zack Way (@seiggy) - PR: [Add Foundry model gateway and OTEL trace dashboard #116](https://github.com/Azure-Samples/ai-policy-engine/pull/116)
+  - [Add Foundry gateway and trace dashboard](https://github.com/Azure-Samples/ai-policy-engine/commit/ab17599854f303a3db60e9df579e97282ca7d12d) - 2026-12-02T17:38:05Z - Zack Way (@seiggy) - PR: [Add Foundry model gateway and OTEL trace dashboard #116](https://github.com/Azure-Samples/ai-policy-engine/pull/116)
+
+- **Azure-Samples/azure-monitor-lab** (`main`) - **2** commit(s)
+  - [Merge pull request #92 from Azure-Samples/integration](https://github.com/Azure-Samples/azure-monitor-lab/commit/9ddfa1dc089854c8d12f8f28c5a871b578ba714d) - 2026-12-02T16:42:50Z - claestom (@claestom) - PR: [ci: pin GitHub Actions to full commit SHAs #92](https://github.com/Azure-Samples/azure-monitor-lab/pull/92)
+  - [ci: pin GitHub Actions to full commit SHAs](https://github.com/Azure-Samples/azure-monitor-lab/commit/76ecd47a9165df75af1e1ac5751465e01e891f83) - 2026-12-02T16:24:27Z - Tom Claes (@claestom) - PR: [ci: pin GitHub Actions to full commit SHAs #92](https://github.com/Azure-Samples/azure-monitor-lab/pull/92)
+
+- **Azure-Samples/voicelive-api-salescoach** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#44)](https://github.com/Azure-Samples/voicelive-api-salescoach/commit/3c2eeef4597698e8126facbe0a066231e0eeb333) - 2026-12-03T12:33:42Z - Aymen (@aymenfurter) - PR: [Pin GitHub Actions to full-length commit SHAs #44](https://github.com/Azure-Samples/voicelive-api-salescoach/pull/44)
+
+- **Azure-Samples/azure-spring-apps-samples** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#85)](https://github.com/Azure-Samples/azure-spring-apps-samples/commit/47b103264f6f084c0f8ef041ec75ad04e5b2bfe8) - 2026-12-03T07:54:50Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #85](https://github.com/Azure-Samples/azure-spring-apps-samples/pull/85)
+
+- **Azure-Samples/serverless-chat-langchainjs-purview** (`main`) - **1** commit(s)
+  - [Merge pull request #57 from danfiedler-msft/danfiedler/pin-actions](https://github.com/Azure-Samples/serverless-chat-langchainjs-purview/commit/fe16bbb65a11bd864b95a045a9e58f75a86d12df) - 2026-12-03T04:26:17Z - Pramod HK (@PramodKumarHK89) - PR: [Pin GitHub Actions to full-length commit SHAs #57](https://github.com/Azure-Samples/serverless-chat-langchainjs-purview/pull/57)
+
+- **Azure-Samples/Durable-Functions-Order-Processing** (`main`) - **1** commit(s)
+  - [Add template descriptor for the .NET Durable Functions Order Processi…](https://github.com/Azure-Samples/Durable-Functions-Order-Processing/commit/aabc46db57c89a28c077c8b2abdc28b4284476c7) - 2026-12-03T04:02:04Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the .NET Durable Functions Order Processing QuickStart #7](https://github.com/Azure-Samples/Durable-Functions-Order-Processing/pull/7)
+
+- **Azure-Samples/functions-quickstart-powershell-azd-timer** (`main`) - **1** commit(s)
+  - [Add template descriptor for the PowerShell Timer Trigger (#6)](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-timer/commit/381a3f6bd44ef52d4136ab586e8a2ca8e309f154) - 2026-12-03T04:01:32Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the PowerShell Timer Trigger #6](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-timer/pull/6)
+
+- **Azure-Samples/functions-quickstart-powershell-azd-eventgrid-blob** (`main`) - **1** commit(s)
+  - [Add template descriptor for the PowerShell Event Grid Blob Trigger (#4)](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-eventgrid-blob/commit/a8090265793b87ce02299d0d81d93f8e3be5b0e5) - 2026-12-03T03:56:44Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the PowerShell Event Grid Blob Trigger #4](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-eventgrid-blob/pull/4)
+
+- **Azure-Samples/functions-quickstart-powershell-azd** (`main`) - **1** commit(s)
+  - [Add template descriptor for the PowerShell HTTP Trigger (#13)](https://github.com/Azure-Samples/functions-quickstart-powershell-azd/commit/a37dad3b6ebfe75f54bcb0fda2aeee408bfe3cb2) - 2026-12-03T03:56:35Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the PowerShell HTTP Trigger #13](https://github.com/Azure-Samples/functions-quickstart-powershell-azd/pull/13)
+
+- **Azure-Samples/functions-quickstart-powershell-azd-cosmosdb** (`main`) - **1** commit(s)
+  - [Clarify Windows PowerShell setup instructions (#3)](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-cosmosdb/commit/85216c4c9c08e4e4fb798a49e6afa233ef60706b) - 2026-12-03T03:44:23Z - Madhura Bharadwaj (@MadhuraBharadwaj-MSFT) - PR: [Clarify Windows PowerShell setup instructions #3](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-cosmosdb/pull/3)
+
+- **Azure-Samples/functions-quickstart-java-azd-cosmosdb** (`main`) - **1** commit(s)
+  - [Refresh Microsoft Learn links (#3)](https://github.com/Azure-Samples/functions-quickstart-java-azd-cosmosdb/commit/96db164fa08207ec29a564b35e3a984039a0ab24) - 2026-12-03T03:44:16Z - Madhura Bharadwaj (@MadhuraBharadwaj-MSFT) - PR: [Refresh Microsoft Learn links #3](https://github.com/Azure-Samples/functions-quickstart-java-azd-cosmosdb/pull/3)
+
+- **Azure-Samples/m365-inbox-serverless-agent-python** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#30)](https://github.com/Azure-Samples/m365-inbox-serverless-agent-python/commit/15357a601fc5e67f031a10a795927659ea6cdd99) - 2026-12-03T03:30:53Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #30](https://github.com/Azure-Samples/m365-inbox-serverless-agent-python/pull/30)
+
+- **Azure-Samples/m365-inbox-agent-functions-markdown** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#13)](https://github.com/Azure-Samples/m365-inbox-agent-functions-markdown/commit/b6e8177cdc8d1a0c6cf207f21ca46dd25cfe4c56) - 2026-12-03T03:30:18Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #13](https://github.com/Azure-Samples/m365-inbox-agent-functions-markdown/pull/13)
+
+- **Azure-Samples/simple-agent-functions-java** (`main`) - **1** commit(s)
+  - [Add MIT license (#1)](https://github.com/Azure-Samples/simple-agent-functions-java/commit/e0c05afbef7b03f59a63ebaef33d759d9c399f7b) - 2026-12-03T03:06:30Z - pdthummar (@pdthummar) - PR: [Add MIT license to the Java Simple Agent sample #1](https://github.com/Azure-Samples/simple-agent-functions-java/pull/1)
+
+- **Azure-Samples/functions-quickstart-java-azd-eventhub** (`main`) - **1** commit(s)
+  - [Add MIT license (#1)](https://github.com/Azure-Samples/functions-quickstart-java-azd-eventhub/commit/a94d4668636d98ddca4ba3cf71b45dc8b4e02263) - 2026-12-03T03:06:21Z - pdthummar (@pdthummar) - PR: [Add MIT license to the Java Event Hubs sample #1](https://github.com/Azure-Samples/functions-quickstart-java-azd-eventhub/pull/1)
+
+- **Azure-Samples/simple-agent-functions-python** (`main`) - **1** commit(s)
+  - [Add MIT license (#9)](https://github.com/Azure-Samples/simple-agent-functions-python/commit/f7c0e3859259d194f3a6737ce3488bafba8cfadd) - 2026-12-03T03:06:06Z - pdthummar (@pdthummar) - PR: [Add MIT license to the Python Simple Agent sample #9](https://github.com/Azure-Samples/simple-agent-functions-python/pull/9)
+
+- **Azure-Samples/functions-quickstart-python-azd-sql** (`main`) - **1** commit(s)
+  - [Add MIT license (#6)](https://github.com/Azure-Samples/functions-quickstart-python-azd-sql/commit/b9ca486de1557e0fb615845968d33c4af3a67648) - 2026-12-03T03:05:59Z - pdthummar (@pdthummar) - PR: [Add MIT license to the Python SQL sample #6](https://github.com/Azure-Samples/functions-quickstart-python-azd-sql/pull/6)
+
+- **Azure-Samples/functions-quickstart-python-azd-eventhub** (`main`) - **1** commit(s)
+  - [Add MIT license (#4)](https://github.com/Azure-Samples/functions-quickstart-python-azd-eventhub/commit/180a5018749bf8b12b291f20c1032db582edae3a) - 2026-12-03T03:05:53Z - pdthummar (@pdthummar) - PR: [Add MIT license to the Python Event Hubs sample #4](https://github.com/Azure-Samples/functions-quickstart-python-azd-eventhub/pull/4)
+
+- **Azure-Samples/simple-agent-functions-dotnet** (`main`) - **1** commit(s)
+  - [Add MIT license (#2)](https://github.com/Azure-Samples/simple-agent-functions-dotnet/commit/c633c576fa432dde044ee11718d9ea4ed1a799f2) - 2026-12-03T02:29:38Z - pdthummar (@pdthummar) - PR: [Add MIT license to the .NET Simple Agent sample #2](https://github.com/Azure-Samples/simple-agent-functions-dotnet/pull/2)
+
+- **Azure-Samples/functions-quickstart-dotnet-azd-sql** (`main`) - **1** commit(s)
+  - [Add MIT license (#17)](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-sql/commit/4ba6f796ca7aa30c49f890286ab53d0ad2f777bf) - 2026-12-03T02:29:12Z - pdthummar (@pdthummar) - PR: [Add MIT license to the .NET SQL sample #17](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-sql/pull/17)
+
+- **Azure-Samples/functions-quickstart-powershell-azd-eventhub** (`main`) - **1** commit(s)
+  - [Add MIT license (#2)](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-eventhub/commit/0063f2a43f65123caf7ebb1bf1900525e988859a) - 2026-12-03T02:28:53Z - pdthummar (@pdthummar) - PR: [Add MIT license to the PowerShell Event Hubs sample #2](https://github.com/Azure-Samples/functions-quickstart-powershell-azd-eventhub/pull/2)
+
+- **Azure-Samples/functions-quickstart-typescript-azd-eventhub** (`main`) - **1** commit(s)
+  - [Add MIT license (#9)](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-eventhub/commit/8c10494f6672b94af0672d55e036920c84616b33) - 2026-12-03T02:28:36Z - pdthummar (@pdthummar) - PR: [Add MIT license to the TypeScript Event Hubs sample #9](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-eventhub/pull/9)
+
+- **Azure-Samples/functions-quickstart-javascript-azd-eventhub** (`main`) - **1** commit(s)
+  - [Add MIT license (#2)](https://github.com/Azure-Samples/functions-quickstart-javascript-azd-eventhub/commit/19c501163bb2a128ea247e62136108cc0c4f21a7) - 2026-12-03T02:28:28Z - pdthummar (@pdthummar) - PR: [Add MIT license to the JavaScript Event Hubs sample #2](https://github.com/Azure-Samples/functions-quickstart-javascript-azd-eventhub/pull/2)
+
+- **Azure-Samples/functions-quickstart-typescript-azd-cosmosdb** (`main`) - **1** commit(s)
+  - [Add MIT license (#13)](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-cosmosdb/commit/f6bd930ba892b6d21ecd2055ae5a76dad2df13c8) - 2026-12-03T02:28:13Z - pdthummar (@pdthummar) - PR: [Add MIT license to the TypeScript Cosmos DB sample #13](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-cosmosdb/pull/13)
+
+- **Azure-Samples/simple-agent-functions-typescript** (`main`) - **1** commit(s)
+  - [Add MIT license (#5)](https://github.com/Azure-Samples/simple-agent-functions-typescript/commit/382b95c2ae53b3a6b71de39efc33cb70522f0e06) - 2026-12-03T02:28:08Z - pdthummar (@pdthummar) - PR: [Add MIT license to the TypeScript Simple Agent sample #5](https://github.com/Azure-Samples/simple-agent-functions-typescript/pull/5)
+
+- **Azure-Samples/functions-connectors-typescript** (`main`) - **1** commit(s)
+  - [Add MIT license (#17)](https://github.com/Azure-Samples/functions-connectors-typescript/commit/b915f9c40b1e7a17a7c88e3a2d0cfee89acf1a70) - 2026-12-03T02:28:03Z - pdthummar (@pdthummar) - PR: [Add MIT license to the TypeScript Polling Connectors sample #17](https://github.com/Azure-Samples/functions-connectors-typescript/pull/17)
+
+- **Azure-Samples/functions-quickstart-typescript-azd-sql** (`main`) - **1** commit(s)
+  - [Add MIT license (#4)](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-sql/commit/b67e6f071ba8bfde78bad09edf8a544c5faa0328) - 2026-12-03T02:27:58Z - pdthummar (@pdthummar) - PR: [Add MIT license to the TypeScript SQL sample #4](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-sql/pull/4)
+
+- **Azure-Samples/azure-genesys-audiohook** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#71)](https://github.com/Azure-Samples/azure-genesys-audiohook/commit/1016088c1f4dcd6428016ffb6c6abadc6acd6046) - 2026-12-02T23:47:04Z - Emma-ms (@Emma-ms) - PR: [Pin GitHub Actions to full-length commit SHAs #71](https://github.com/Azure-Samples/azure-genesys-audiohook/pull/71)
+
+- **Azure-Samples/azure-search-python-samples** (`main`) - **1** commit(s)
+  - [Add earnings topic intelligence sample (topic graphs, 12.2.0b1) (#196)](https://github.com/Azure-Samples/azure-search-python-samples/commit/28f7bfa0a6b9e2e7bed19aeb7393fa5ddcadc7bf) - 2026-12-02T21:43:07Z - Matt (@mattgotteiner) - PR: [Add earnings topic intelligence sample (topic graphs, 12.2.0b1) #196](https://github.com/Azure-Samples/azure-search-python-samples/pull/196)
+
+- **Azure-Samples/durable-functions-quickstart-dotnet-azd** (`main`) - **1** commit(s)
+  - [Add template descriptor for the .NET Durable Functions Fan-Out/Fan-In…](https://github.com/Azure-Samples/durable-functions-quickstart-dotnet-azd/commit/d789371ed6e13e23d507cfa55d8d6645b4f8f017) - 2026-12-02T20:51:44Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the .NET Durable Functions Fan-Out/Fan-In QuickStart #16](https://github.com/Azure-Samples/durable-functions-quickstart-dotnet-azd/pull/16)
+
+- **Azure-Samples/functions-quickstart-dotnet-azd-cosmosdb** (`main`) - **1** commit(s)
+  - [Add template descriptor for the .NET Cosmos DB Trigger QuickStart (#10)](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-cosmosdb/commit/ba9a8b495a86be554216606056e2c6eacbe20692) - 2026-12-02T20:51:35Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the .NET Cosmos DB Trigger QuickStart #10](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-cosmosdb/pull/10)
+
+- **Azure-Samples/functions-quickstart-dotnet-azd-eventgrid-blob** (`main`) - **1** commit(s)
+  - [Add template descriptor for the .NET Event Grid Blob Trigger QuickSta…](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-eventgrid-blob/commit/98a6dcff62e6db4530542bcc533728fc21c53fdb) - 2026-12-02T20:51:26Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the .NET Event Grid Blob Trigger QuickStart #19](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-eventgrid-blob/pull/19)
+
+- **Azure-Samples/functions-quickstart-dotnet-azd-tf** (`main`) - **1** commit(s)
+  - [Add template descriptor for the .NET HTTP Trigger (Terraform) QuickSt…](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-tf/commit/6323ff360e1d5344418015a73ff7cbaf9d359e5f) - 2026-12-02T20:51:20Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the .NET HTTP Trigger (Terraform) QuickStart #9](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-tf/pull/9)
+
+- **Azure-Samples/functions-quickstart-dotnet-azd** (`main`) - **1** commit(s)
+  - [Add template descriptor for the .NET HTTP Trigger (Bicep) QuickStart …](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd/commit/c93125599f4da579213919f9a5dceca6f5df45dc) - 2026-12-02T20:51:11Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the .NET HTTP Trigger (Bicep) QuickStart #34](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd/pull/34)
+
+- **Azure-Samples/functions-quickstart-dotnet-azd-timer** (`main`) - **1** commit(s)
+  - [Add template descriptor for the .NET Timer Trigger QuickStart (#19)](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-timer/commit/6078017bfe7f95058cb150ec0707ced1b1f0e904) - 2026-12-02T20:50:18Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the .NET Timer Trigger QuickStart #19](https://github.com/Azure-Samples/functions-quickstart-dotnet-azd-timer/pull/19)
+
+- **Azure-Samples/azure-open-ai-rag-oyd-text-images** (`main`) - **1** commit(s)
+  - [Merge pull request #11 from danfiedler-msft/danfiedler/pin-actions](https://github.com/Azure-Samples/azure-open-ai-rag-oyd-text-images/commit/01dcf6064f932315f1b0b011bf4f1732cccbe001) - 2026-12-02T17:06:26Z - Artem Lovan (@artlovan) - PR: [Pin GitHub Actions to full-length commit SHAs #11](https://github.com/Azure-Samples/azure-open-ai-rag-oyd-text-images/pull/11)
+
+- **Azure-Samples/communication-services-openai-sample** (`main`) - **1** commit(s)
+  - [Merge pull request #12 from danfiedler-msft/danfiedler/pin-actions](https://github.com/Azure-Samples/communication-services-openai-sample/commit/c4c1bf9ded5ba4653c9462800baf6d8975148cce) - 2026-12-02T16:53:10Z - edwardlee-msft (@edwardlee-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #12](https://github.com/Azure-Samples/communication-services-openai-sample/pull/12)
+
+- **Azure-Samples/eventgrid-viewer-blazor** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#29)](https://github.com/Azure-Samples/eventgrid-viewer-blazor/commit/b38397cb6a2d2558ee6618801dbd8e4e6070ef61) - 2026-12-02T16:28:47Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #29](https://github.com/Azure-Samples/eventgrid-viewer-blazor/pull/29)
+
+- **Azure-Samples/ms-identity-ciam-native-auth-android-sample** (`main`) - **1** commit(s)
+  - [Merge pull request #66 from Azure-Samples/spetrescu/native-auth-v2-re…](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-android-sample/commit/fb85fa73b11b07aaeb3ab81f5bca69e2ad962698) - 2026-12-02T15:55:53Z - Sergei Demchenko (@antrix1989) - PR: [Remove experimental and preview wording from native auth sample #66](https://github.com/Azure-Samples/ms-identity-ciam-native-auth-android-sample/pull/66)
+
+- **Azure-Samples/iot-edge-opc-plc** (`main`) - **1** commit(s)
   - [Skip image build stage for PR validation builds (#611)](https://github.com/Azure-Samples/iot-edge-opc-plc/commit/25bd194c479fd51dae660421e034ebe1eb04cace) - 2026-12-02T10:30:21Z - Luis Cantero (@luiscantero) - PR: [Skip image build stage for PR validation builds #611](https://github.com/Azure-Samples/iot-edge-opc-plc/pull/611)
-  - [Update NuGet dependencies within their current major versions (#608)](https://github.com/Azure-Samples/iot-edge-opc-plc/commit/f059f63f061e1837b90e8cacf6292e7124a15254) - 2026-12-01T16:24:26Z - Luis Cantero (@luiscantero) - PR: [Update NuGet packages within their current major versions #608](https://github.com/Azure-Samples/iot-edge-opc-plc/pull/608)
-  - [Bump OpenTelemetry and 2 others (#593)](https://github.com/Azure-Samples/iot-edge-opc-plc/commit/f9a0cd5ad44d31a2b9c75b44594e1b83317203c6) - 2026-12-01T16:00:33Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump OpenTelemetry and 2 others #593](https://github.com/Azure-Samples/iot-edge-opc-plc/pull/593)
-  - [Bump the github-actions group across 1 directory with 3 updates (#589)](https://github.com/Azure-Samples/iot-edge-opc-plc/commit/3a7344362d53b29644f242ad659a0157852f07a9) - 2026-12-01T15:58:22Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump the github-actions group across 1 directory with 3 updates #589](https://github.com/Azure-Samples/iot-edge-opc-plc/pull/589)
-
-- **Azure-Samples/foundry-hosted-agents-on-your-aks** (`main`) - **3** commit(s)
-  - [Add copyright and license headers](https://github.com/Azure-Samples/foundry-hosted-agents-on-your-aks/commit/7f7e4c31ae7ceb8e5c33a1b4d346e67d57de24fe) - 2026-12-02T03:25:33Z - seal (@seanli1988)
-  - [Merge pull request #6 from Azure-Samples/seanli1988-byo-aks-sample-co…](https://github.com/Azure-Samples/foundry-hosted-agents-on-your-aks/commit/785084fa71bf463742a1ecab9e31774d3cf0d33d) - 2026-12-02T02:12:05Z - sean li (@seanli1988) - PR: [Add repository release documentation #6](https://github.com/Azure-Samples/foundry-hosted-agents-on-your-aks/pull/6)
-  - [Add repository release documentation](https://github.com/Azure-Samples/foundry-hosted-agents-on-your-aks/commit/64110ee2c06eee7af40a9a72ae88feca6dd2cd8b) - 2026-12-02T02:09:50Z - seal (@seanli1988) - PR: [Add repository release documentation #6](https://github.com/Azure-Samples/foundry-hosted-agents-on-your-aks/pull/6)
-
-- **Azure-Samples/modernize-bootcamp** (`main`) - **2** commit(s)
-  - [Merge pull request #107 from Azure-Samples/sumit/modify-sql-hyperscale](https://github.com/Azure-Samples/modernize-bootcamp/commit/0d90878c08954924863e454043c2626a3a009916) - 2026-12-02T03:21:38Z - Sumit Sengupta (@sumitsengupta) - PR: [first pass of completion for SQLDB offline migration #107](https://github.com/Azure-Samples/modernize-bootcamp/pull/107)
-  - [first pass of completion for SQLDB offline migration](https://github.com/Azure-Samples/modernize-bootcamp/commit/887453ea51a932dc03908d726b854c4704605d22) - 2026-12-02T03:19:41Z - sumitdatabase (@sumitdatabase) - PR: [first pass of completion for SQLDB offline migration #107](https://github.com/Azure-Samples/modernize-bootcamp/pull/107)
-
-- **Azure-Samples/Spec2Cloud** (`main`) - **2** commit(s)
-  - [Update templates.json [automated]](https://github.com/Azure-Samples/Spec2Cloud/commit/57c2b5f025d0a23d714d67679c7d337d5d82b36b) - 2026-12-01T16:07:25Z - github-actions[bot] (@github-actions[bot])
-  - [Update templates.json [automated]](https://github.com/Azure-Samples/Spec2Cloud/commit/23695bb50cacdd54cef627850ca3b2ec3f722802) - 2026-12-01T15:06:52Z - github-actions[bot] (@github-actions[bot])
-
-- **Azure-Samples/azure-app-platform-templates** (`main`) - **1** commit(s)
-  - [Fix template streaming, Windows startup, and sandbox payload staging …](https://github.com/Azure-Samples/azure-app-platform-templates/commit/753c2cac360f3edec5c6f30e1c505f2b4b05e77d) - 2026-12-02T04:00:04Z - Paul Yuknewicz (@paulyuk) - PR: [Fix template streaming, Windows startup, and sandbox payload staging #14](https://github.com/Azure-Samples/azure-app-platform-templates/pull/14)
-
-- **Azure-Samples/functions-quickstart-typescript-azd-eventgrid-blob** (`main`) - **1** commit(s)
-  - [Bump glob from 14.0.5 to 14.0.7 in /src (#30)](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-eventgrid-blob/commit/6683d2b6c57327181d76d3deacaa7431793cb0cd) - 2026-12-01T23:41:27Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump glob from 14.0.5 to 14.0.7 in /src #30](https://github.com/Azure-Samples/functions-quickstart-typescript-azd-eventgrid-blob/pull/30)
-
-- **Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2** (`master`) - **1** commit(s)
-  - [Merge pull request #831 from hossnrabbit/cleanup/remove-b2c-sovereign…](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2/commit/3d6c5f0f2252d853a777182493d683351fb6e1c1) - 2026-12-01T19:18:49Z - hossnrabbit (@hossnrabbit) - PR: [Retire B2C samples and consolidate national-cloud guidance #831](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2/pull/831)
-
-- **Azure-Samples/functions-quickstart-python-azd-timer** (`main`) - **1** commit(s)
-  - [Add template descriptor for the Python Timer Trigger (#7)](https://github.com/Azure-Samples/functions-quickstart-python-azd-timer/commit/856f3edc091c51e4873e4ef8253db919a7592bb8) - 2026-12-01T18:26:35Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the Python Timer Trigger #7](https://github.com/Azure-Samples/functions-quickstart-python-azd-timer/pull/7)
-
-- **Azure-Samples/functions-quickstart-python-azd-eventgrid-blob** (`main`) - **1** commit(s)
-  - [Add template descriptor for the Python Event Grid Blob Trigger (#5)](https://github.com/Azure-Samples/functions-quickstart-python-azd-eventgrid-blob/commit/aa3a11cb4f146597ac6c480e05eb3eb50d54b458) - 2026-12-01T18:26:32Z - pdthummar (@pdthummar) - PR: [Add template descriptor for the Python Event Grid Blob Trigger #5](https://github.com/Azure-Samples/functions-quickstart-python-azd-eventgrid-blob/pull/5)
-
-- **Azure-Samples/chat-with-your-data-solution-accelerator** (`main`) - **1** commit(s)
-  - [chore: Dev To Main (#2410)](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator/commit/f54ac8f4cb73935f5eb464c503e340ccf60809bb) - 2026-12-01T17:36:09Z - PadhiAjit-Microsoft (@PadhiAjit-Microsoft) - PR: [chore: Dev To Main #2410](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator/pull/2410)
-
-- **Azure-Samples/azuresandbox** (`main`) - **1** commit(s)
-  - [Merge pull request #1126 from Azure-Samples/vnext](https://github.com/Azure-Samples/azuresandbox/commit/3400a3b32fb7b3b48a878149fd6c5a3a96945983) - 2026-12-01T14:53:45Z - Roger Doherty (MSFT) (@doherty100) - PR: [Release vnext to main #1126](https://github.com/Azure-Samples/azuresandbox/pull/1126)
-
-- **Azure-Samples/octocat-supply** (`main`) - **1** commit(s)
-  - [Merge pull request #65 from danfiedler-msft/danfiedler/pin-actions](https://github.com/Azure-Samples/octocat-supply/commit/7dc4c7117a1089645a4b5db9020e73bc68186fb6) - 2026-12-01T05:06:05Z - Sekar Shanmugam (@sekar3s) - PR: [Pin GitHub Actions to full-length commit SHAs #65](https://github.com/Azure-Samples/octocat-supply/pull/65)
-
-- **Azure-Samples/aks-investigator** (`main`) - **1** commit(s)
-  - [docs(catalog): publish AKS Investigator user documentation](https://github.com/Azure-Samples/aks-investigator/commit/1891065c0ce24e9d1e4cf8c0ded3e4c93d8e5e2f) - 2026-12-01T02:35:40Z - Qingchuan Hao (@mainred)
 
 ### OfficeDev
 
-- **OfficeDev/Microsoft-Teams-Samples** (`main`) - **22** commit(s)
-  - [Merge pull request #2522 from OfficeDev/copilot/fix-teamsjs-high-depe…](https://github.com/OfficeDev/Microsoft-Teams-Samples/commit/8fae83111c68f0d117b88440e07e0564200751d1) - 2026-12-02T09:00:13Z - Harikrishnan-MSFT (@Harikrishnan-MSFT) - PR: [Fix supplied high-severity dependency alerts in active TeamsJS samples #2522](https://github.com/OfficeDev/Microsoft-Teams-Samples/pull/2522)
-  - [Merge remote-tracking branch 'refs/remotes/origin/main' into copilot/…](https://github.com/OfficeDev/Microsoft-Teams-Samples/commit/6755b68b3329b6af6bcdc6ebcc482bcb83265cf3) - 2026-12-02T07:51:07Z - Harikrishnan-MSFT (@Harikrishnan-MSFT) - PR: [Fix supplied high-severity dependency alerts in active TeamsJS samples #2522](https://github.com/OfficeDev/Microsoft-Teams-Samples/pull/2522)
-  - [Merge pull request #2527 from OfficeDev/dependabot/npm_and_yarn/sampl…](https://github.com/OfficeDev/Microsoft-Teams-Samples/commit/2a5aa10bada4a2fcbbb039ea626fb99c6980acd2) - 2026-12-02T07:38:47Z - Harikrishnan-MSFT (@Harikrishnan-MSFT) - PR: [build(deps): bump minimatch and react-scripts in /samples/TeamsJS/app-sso/nodejs/client #2527](https://github.com/OfficeDev/Microsoft-Teams-Samples/pull/2527)
-  - [Merge pull request #2531 from OfficeDev/dependabot/npm_and_yarn/sampl…](https://github.com/OfficeDev/Microsoft-Teams-Samples/commit/590bb71203f91047ac93b77a0c5377135d11ffb0) - 2026-12-02T07:38:21Z - Harikrishnan-MSFT (@Harikrishnan-MSFT) - PR: [build(deps): bump react-router and react-router-dom in /samples/TeamsJS/app-anonymous-users/csharp/ClientApp #2531](https://github.com/OfficeDev/Microsoft-Teams-Samples/pull/2531)
-  - [build(deps): bump react-router and react-router-dom](https://github.com/OfficeDev/Microsoft-Teams-Samples/commit/3c92a92370f22c8008e2edd52c45285179d1d1dd) - 2026-12-02T07:37:48Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump react-router and react-router-dom in /samples/TeamsJS/app-anonymous-users/csharp/ClientApp #2531](https://github.com/OfficeDev/Microsoft-Teams-Samples/pull/2531)
+- **OfficeDev/Office-Add-in-samples** (`main`) - **2** commit(s)
+  - [Automatically run npm audit fix (#1637)](https://github.com/OfficeDev/Office-Add-in-samples/commit/fc7816f74a4a34f342332b91c55f74af5821fdeb) - 2026-12-02T22:03:18Z - Alex Jerabek (@AlexJerabek) - PR: [Automatically run npm audit fix #1637](https://github.com/OfficeDev/Office-Add-in-samples/pull/1637)
+  - [[Word] Move and update sample (#1636)](https://github.com/OfficeDev/Office-Add-in-samples/commit/abd7751cdedf3091378f357b0a53c7e083a98439) - 2026-12-02T21:33:56Z - Sam Ramon (@samantharamon) - PR: [[Word] Move and update sample #1636](https://github.com/OfficeDev/Office-Add-in-samples/pull/1636)
 
-- **OfficeDev/Office-Add-in-samples** (`main`) - **16** commit(s)
-  - [Fix available Dependabot alerts across samples (#1633)](https://github.com/OfficeDev/Office-Add-in-samples/commit/1949ed75bb19b9aaab4c37267e87598b398f1c3c) - 2026-12-01T23:49:03Z - Alex Jerabek (@AlexJerabek) - PR: [Fix available Dependabot alerts across samples #1633](https://github.com/OfficeDev/Office-Add-in-samples/pull/1633)
-  - [Bump fast-xml-parser from 5.11.2 to 5.12.0 in /Samples/office-visibil…](https://github.com/OfficeDev/Office-Add-in-samples/commit/600bed8e3e105a2b3142d9d725764a24b1008315) - 2026-12-01T18:05:05Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump fast-xml-parser from 5.11.2 to 5.12.0 in /Samples/office-visibility #1605](https://github.com/OfficeDev/Office-Add-in-samples/pull/1605)
-  - [Bump @hono/node-server in /Samples/excel-data-types-explorer (#1606)](https://github.com/OfficeDev/Office-Add-in-samples/commit/a1f9985004a9372d34bdbc47c8e9d9c606c38847) - 2026-12-01T18:04:54Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump @hono/node-server from 2.1.5 to 2.1.8 in /Samples/excel-data-types-explorer #1606](https://github.com/OfficeDev/Office-Add-in-samples/pull/1606)
-  - [Bump hono (#1608)](https://github.com/OfficeDev/Office-Add-in-samples/commit/ce93f3bd3b9d1e390b1402b763cc904ab7027ac1) - 2026-12-01T18:04:40Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump hono from 4.13.13 to 4.13.18 in /Excel-custom-functions/CopilotExtensions/custom-functions-skill #1608](https://github.com/OfficeDev/Office-Add-in-samples/pull/1608)
-  - [Bump hono in /Samples/outlook-encrypt-attachments (#1609)](https://github.com/OfficeDev/Office-Add-in-samples/commit/99e1e7ba2670602191e6a67d142e6e377503ddd8) - 2026-12-01T18:04:29Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump hono from 4.13.13 to 4.13.18 in /Samples/outlook-encrypt-attachments #1609](https://github.com/OfficeDev/Office-Add-in-samples/pull/1609)
+### aspnet
+
+- **aspnet/AzureSignalR-samples** (`main`) - **6** commit(s)
+  - [Bump glob in /samples/ServerlessChatWithAuth/v4-model (#388)](https://github.com/aspnet/AzureSignalR-samples/commit/cc6d09f490f9e70d4cd830cf9760a92850ee6e99) - 2026-12-03T06:03:37Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump glob from 14.0.4 to 14.0.7 in /samples/ServerlessChatWithAuth/v4-model #388](https://github.com/aspnet/AzureSignalR-samples/pull/388)
+  - [Bump minimatch and rimraf (#386)](https://github.com/aspnet/AzureSignalR-samples/commit/e4d64e14aa0a3b2b6efa776a4afeb48069ee83b8) - 2026-12-03T05:36:02Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump minimatch and rimraf in /samples/QuickStartServerless/javascript/v4-programming-model #386](https://github.com/aspnet/AzureSignalR-samples/pull/386)
+  - [Bump ws from 7.5.11 to 7.5.14 in /samples/Whiteboard/MCPServer (#390)](https://github.com/aspnet/AzureSignalR-samples/commit/38555acb6a1004d580e0a52d663ea96f1b898ff1) - 2026-12-03T05:35:35Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump ws from 7.5.11 to 7.5.14 in /samples/Whiteboard/MCPServer #390](https://github.com/aspnet/AzureSignalR-samples/pull/390)
+  - [Bump cross-spawn from 7.0.6 to 7.1.2 in /samples/Whiteboard/MCPServer…](https://github.com/aspnet/AzureSignalR-samples/commit/a6e0a3f9606c5f8fa589adb1f8351eb4bd0bf1ff) - 2026-12-03T05:34:52Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump cross-spawn from 7.0.6 to 7.1.2 in /samples/Whiteboard/MCPServer #392](https://github.com/aspnet/AzureSignalR-samples/pull/392)
+  - [Bump fast-xml-parser in /samples/EventGridIntegration/javascript (#391)](https://github.com/aspnet/AzureSignalR-samples/commit/f485b40bcfef35bb245aa5ee11a55e4779f42fcb) - 2026-12-03T05:32:50Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump fast-xml-parser from 5.12.0 to 5.12.1 in /samples/EventGridIntegration/javascript #391](https://github.com/aspnet/AzureSignalR-samples/pull/391)
+
+### dotnet
+
+- **dotnet/blazor-samples** (`main`) - **1** commit(s)
+  - [Removed invalid 'checked' options (#695)](https://github.com/dotnet/blazor-samples/commit/71a1e6b8e4f28760d6ac998da4ce2cd3de9a77d2) - 2026-12-02T16:49:12Z - Luke Latham (@guardrex) - PR: [Removed invalid 'checked' options #695](https://github.com/dotnet/blazor-samples/pull/695)
 
 ### microsoft
 
+- **microsoft/AZD-for-beginners** (`main`) - **13** commit(s)
+  - [Merge pull request #166 from hyoshioka0128/patch-52](https://github.com/microsoft/AZD-for-beginners/commit/724b655c68938d96111e386e78381d97490bdc0b) - 2026-12-02T21:58:04Z - Lee Stott (@leestott) - PR: [Update Japanese changelog for name change #166](https://github.com/microsoft/AZD-for-beginners/pull/166)
+  - [Merge pull request #165 from hyoshioka0128/patch-51](https://github.com/microsoft/AZD-for-beginners/commit/387612856f6b7c869a1932303c618274fb5f474a) - 2026-12-02T21:57:40Z - Lee Stott (@leestott) - PR: [Update title and text for Japanese CONTRIBUTING.md #165](https://github.com/microsoft/AZD-for-beginners/pull/165)
+  - [Merge pull request #164 from hyoshioka0128/patch-50](https://github.com/microsoft/AZD-for-beginners/commit/711071f23c81901e894a68cd6506e4c1426e3db1) - 2026-12-02T21:57:27Z - Lee Stott (@leestott) - PR: [Update wrap-up section with formatted takeaway messages #164](https://github.com/microsoft/AZD-for-beginners/pull/164)
+  - [Merge pull request #163 from hyoshioka0128/patch-49](https://github.com/microsoft/AZD-for-beginners/commit/1ef8a43f9fd0b0fa8b83e21a97af59eac24994b1) - 2026-12-02T21:57:18Z - Lee Stott (@leestott) - PR: [Revise formatting for teardown infrastructure instructions #163](https://github.com/microsoft/AZD-for-beginners/pull/163)
+  - [Merge pull request #162 from hyoshioka0128/patch-48](https://github.com/microsoft/AZD-for-beginners/commit/4c88942f6b19df67a7889c080a7d8c0b9b983d92) - 2026-12-02T21:57:04Z - Lee Stott (@leestott) - PR: [Update markdown formatting for instructions #162](https://github.com/microsoft/AZD-for-beginners/pull/162)
+
 - **microsoft/BuildXL** (`main`) - **5** commit(s)
-  - [Merged PR 978115: Use a BuildXL-specific reviewer for Agency PR reviews](https://github.com/microsoft/BuildXL/commit/dba7ca6af202c328d20e76c60d14803c2c4f368c) - 2026-12-02T08:50:48Z - Semih Okur (@semihokur)
-  - [Merged PR 980437: Run Agency jobs on the BuildXL Agency pipeline](https://github.com/microsoft/BuildXL/commit/b52ffb4312674d2627072d5d89fd8afd8cedb0ef) - 2026-12-02T00:28:56Z - Semih Okur (@semihokur)
-  - [Merged PR 980429: Remove ChooseWorkerQueue and always use DispatcherQ…](https://github.com/microsoft/BuildXL/commit/fbe033cd250d98970e075a9e7396d3fd94dee9ca) - 2026-12-01T23:48:34Z - Semih Okur (@semihokur)
-  - [Merged PR 979991: Rolling build: Allow RunCheckinTests in parallel wi…](https://github.com/microsoft/BuildXL/commit/6f42ebd2a2a0f453ad14a3dad82263a43e3e57e1) - 2026-12-01T04:46:10Z - Michael Pysson (@mpysson)
-  - [Merged PR 980018: Consolidate Linux eBPF builds into bootstrap in rol…](https://github.com/microsoft/BuildXL/commit/080bbb96ff61a73956f1c8c87f7640f1fe1d9b2a) - 2026-12-01T04:46:04Z - Michael Pysson (@mpysson)
+  - [Merged PR 980861: Init.cmd: install the credential provider only when…](https://github.com/microsoft/BuildXL/commit/3371c3be24feb2921c942272b4a648d15f3474aa) - 2026-12-03T00:52:00Z - Oleksii Kononenko (@olkononenko)
+  - [Merged PR 980794: Upgrade minimatch](https://github.com/microsoft/BuildXL/commit/824f358a504f05828dbc575e5b3b8cea6061bbb5) - 2026-12-03T00:37:26Z - Agency
+  - [Merged PR 980529: Classify locked copy destinations as infrastructure…](https://github.com/microsoft/BuildXL/commit/5635f0194e7cf822f884f9f70215d3641788be30) - 2026-12-03T00:22:37Z - Michael Pysson (@mpysson)
+  - [Merged PR 980795: Upgrade Microsoft.IdentityModel packages to 8.23.0](https://github.com/microsoft/BuildXL/commit/338952b25b6103e08cabd94a884635d81e5da5a1) - 2026-12-02T20:32:56Z - Agency
+  - [Merged PR 980439: [BlobDaemon] Match Content-Type extensions by exact…](https://github.com/microsoft/BuildXL/commit/999220be6e3096ff0c0c779f8414fbea2bf18da7) - 2026-12-02T18:51:41Z - Oleksii Kononenko (@olkononenko)
 
-- **microsoft/viva-insights-sample-code** (`main`) - **2** commit(s)
+- **microsoft/SharePoint-Embedded-Samples** (`main`) - **4** commit(s)
+  - [Merge pull request #270 from microsoft/marcwindle-deprecate-mcp-sample](https://github.com/microsoft/SharePoint-Embedded-Samples/commit/4454ff2c917dcaf0b5761e6cd0cf1d1b64218a1a) - 2026-12-02T21:26:46Z - Gregory Joseph (@gnjoseph) - PR: [Remove deprecated MCP sample and point to @microsoft/spe-mcp #270](https://github.com/microsoft/SharePoint-Embedded-Samples/pull/270)
+  - [Remove deprecated MCP sample implementation](https://github.com/microsoft/SharePoint-Embedded-Samples/commit/66290a4d9b3e41efcfb5f4b485f46ee210eaf407) - 2026-12-02T21:13:47Z - Marc Windle (@marcwindle) - PR: [Remove deprecated MCP sample and point to @microsoft/spe-mcp #270](https://github.com/microsoft/SharePoint-Embedded-Samples/pull/270)
+  - [Deprecate legacy SPE MCP sample in favor of official server](https://github.com/microsoft/SharePoint-Embedded-Samples/commit/94412870c986863ae34969b99183c76b3e506262) - 2026-12-02T21:01:52Z - Marc Windle (@marcwindle) - PR: [Remove deprecated MCP sample and point to @microsoft/spe-mcp #270](https://github.com/microsoft/SharePoint-Embedded-Samples/pull/270)
+  - [Fix Bruno OAuth callback and import guidance (#269)](https://github.com/microsoft/SharePoint-Embedded-Samples/commit/5e5985fb7743d3f5d9bd6c0cee59661c0ecfdcff) - 2026-12-02T17:23:13Z - Alex Jordache (@therealAJ) - PR: [Fix Bruno OAuth callback and import guidance #269](https://github.com/microsoft/SharePoint-Embedded-Samples/pull/269)
+
+- **microsoft/ai-regulatory-inspection-accelerator** (`main`) - **3** commit(s)
+  - [Merge pull request #71 from microsoft/dependabot/github_actions/githu…](https://github.com/microsoft/ai-regulatory-inspection-accelerator/commit/2af58e399410e7f83a78055ace2df12336be0ae5) - 2026-12-03T03:17:42Z - M V Nishant (@nishantmv) - PR: [build(deps): bump the github-actions group with 4 updates #71](https://github.com/microsoft/ai-regulatory-inspection-accelerator/pull/71)
+  - [build(deps): bump the github-actions group with 4 updates](https://github.com/microsoft/ai-regulatory-inspection-accelerator/commit/3d4b7e253af30ccc8ad5d92b91b0181b8bc280de) - 2026-12-02T16:32:48Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump the github-actions group with 4 updates #71](https://github.com/microsoft/ai-regulatory-inspection-accelerator/pull/71)
+  - [Merge pull request #70 from msftgits/action-pinning/pin-actions](https://github.com/microsoft/ai-regulatory-inspection-accelerator/commit/26f1b28e4cdad4872d8d89140a1581bf6fd18cab) - 2026-12-02T16:31:59Z - Gauri-11-MS (@Gauri-11-MS) - PR: [Pin GitHub Actions to full-length commit SHAs #70](https://github.com/microsoft/ai-regulatory-inspection-accelerator/pull/70)
+
+- **microsoft/CopilotAnalyticsLabs** (`main`) - **2** commit(s)
+  - [Merge pull request #52 from microsoft/users/martinct/add-cowork-super…](https://github.com/microsoft/CopilotAnalyticsLabs/commit/8c0a01183ce98d9df662faed3c006fe29ced8a61) - 2026-12-03T15:08:21Z - Martin Chan (@martinctc) - PR: [feat(templates): add Cowork Super User Report #52](https://github.com/microsoft/CopilotAnalyticsLabs/pull/52)
+  - [feat(templates): add Cowork Super User Report](https://github.com/microsoft/CopilotAnalyticsLabs/commit/3fa0b5f37be694b427a8c913ebbf713ddf8ab17d) - 2026-12-03T09:59:42Z - Martin Chan (@martinctc) - PR: [feat(templates): add Cowork Super User Report #52](https://github.com/microsoft/CopilotAnalyticsLabs/pull/52)
+
+- **microsoft/react-native-windows-samples** (`main`) - **2** commit(s)
+  - [📦 Bump the all-dependencies group across 3 directories with 2 updates…](https://github.com/microsoft/react-native-windows-samples/commit/6c134935c1b9751149ea5b91efc990815192d838) - 2026-12-03T01:55:35Z - dependabot[bot] (@dependabot[bot]) - PR: [📦 Bump the all-dependencies group across 3 directories with 2 updates #1373](https://github.com/microsoft/react-native-windows-samples/pull/1373)
+  - [Group Dependabot security updates and apply the usual title prefix (#…](https://github.com/microsoft/react-native-windows-samples/commit/820d001614b84b0c7cf0aee9e84e65fe0abe7867) - 2026-12-03T00:06:41Z - Vladimir Morozov (@vmoroz) - PR: [Group Dependabot security updates and apply the usual title prefix #1372](https://github.com/microsoft/react-native-windows-samples/pull/1372)
+
+- **microsoft/perfview** (`main`) - **2** commit(s)
+  - [Pass the full map buffer size to every TdhGetEventMapInformation call…](https://github.com/microsoft/perfview/commit/f3b925198f7695d15276bf7c9ba258f3157d55a0) - 2026-12-02T22:24:52Z - John U (@jdu2600) - PR: [Pass the full map buffer size to every TdhGetEventMapInformation call #2513](https://github.com/microsoft/perfview/pull/2513)
+  - [Name the counted inTypes after their winmeta.xml names (#2511)](https://github.com/microsoft/perfview/commit/eceb844630a7ff6ee98246e4b092dbfcc22569f8) - 2026-12-02T21:04:03Z - John U (@jdu2600) - PR: [Name the counted inTypes after their winmeta.xml names #2511](https://github.com/microsoft/perfview/pull/2511)
+
+- **microsoft/Windows-driver-samples** (`main`) - **2** commit(s)
+  - [Merge pull request #1432 from microsoft/user/5an7y-Microsoft/wdk-2800…](https://github.com/microsoft/Windows-driver-samples/commit/bc620750290b6bd463a8168ade5e54255ab9cac7) - 2026-12-02T20:34:41Z - 5an7y-Microsoft (@5an7y-Microsoft) - PR: [Update WDK and SDK NuGet references to 10.0.28000.3231 #1432](https://github.com/microsoft/Windows-driver-samples/pull/1432)
+  - [Exclude MSVC backward-compatibility failures for WDK build 28000](https://github.com/microsoft/Windows-driver-samples/commit/9fd66d0ab37b5d09f09dbc88501f99577f876ced) - 2026-12-02T19:25:58Z - 5an7y (@5an7y) - PR: [Update WDK and SDK NuGet references to 10.0.28000.3231 #1432](https://github.com/microsoft/Windows-driver-samples/pull/1432)
+
+- **microsoft/jbpf-protobuf** (`main`) - **1** commit(s)
+  - [Update checkout action to specific commit (#35)](https://github.com/microsoft/jbpf-protobuf/commit/8f82d6f564d41176769164c23b5650f9168aed53) - 2026-12-02T21:59:38Z - Connor Settle (@connorsettle) - PR: [Update checkout action to specific commit #35](https://github.com/microsoft/jbpf-protobuf/pull/35)
+
+- **microsoft/XBOX-Godot-Sample** (`main`) - **1** commit(s)
+  - [Restrict main to the April 2026 GDK family (#224)](https://github.com/microsoft/XBOX-Godot-Sample/commit/dd41425fa36139b3ebe214077e0a167bfbc2f95d) - 2026-12-02T21:33:15Z - James Lenell (@jameslen-atg) - PR: [Restrict main to the April 2026 GDK family #224](https://github.com/microsoft/XBOX-Godot-Sample/pull/224)
+
+- **microsoft/Federal-Business-Applications** (`main`) - **1** commit(s)
+  - [Pin GitHub Actions to full-length commit SHAs (#91)](https://github.com/microsoft/Federal-Business-Applications/commit/795b03a0ad3fa622bb858b4eb4cf02dc3d025511) - 2026-12-02T21:31:47Z - Dan Fiedler (@danfiedler-msft) - PR: [Pin GitHub Actions to full-length commit SHAs #91](https://github.com/microsoft/Federal-Business-Applications/pull/91)
+
+- **microsoft/CopilotStudioSamples** (`main`) - **1** commit(s)
+  - [docs: announce Employee Self-Service samples retirement (#558)](https://github.com/microsoft/CopilotStudioSamples/commit/6a2b3db625cbb1e9364412aa9fa566bc20521a95) - 2026-12-02T18:42:03Z - roohyfatima2026 (@roohyfatima2026) - PR: [docs: announce Employee Self-Service samples retirement #558](https://github.com/microsoft/CopilotStudioSamples/pull/558)
+
+- **microsoft/msbuild-extractor-sample** (`main`) - **1** commit(s)
+  - [Merge pull request #11 from danfiedler-msft/danfiedler/pin-actions](https://github.com/microsoft/msbuild-extractor-sample/commit/490fe4ccfb44afc39ee7668608fc92996e94ac9d) - 2026-12-02T16:42:54Z - Ion Todirel (@itodirel) - PR: [Pin GitHub Actions to full-length commit SHAs #11](https://github.com/microsoft/msbuild-extractor-sample/pull/11)
+
+- **microsoft/webiq-samples** (`main`) - **1** commit(s)
+  - [Add Auto base prompt skill and guidance (#29)](https://github.com/microsoft/webiq-samples/commit/5691b1f11c6a4830a6d9488a8dc26db2943cb814) - 2026-12-02T14:37:25Z - Jayanth Janardhan (@jayanth-janardhan) - PR: [Add Auto base prompt skill and guidance #29](https://github.com/microsoft/webiq-samples/pull/29)
+
+- **microsoft/viva-insights-sample-code** (`main`) - **1** commit(s)
   - [Merge pull request #50 from microsoft/dependabot/github_actions/githu…](https://github.com/microsoft/viva-insights-sample-code/commit/9e2c3020f6641e4777e9c211ce63767d4d326a9e) - 2026-12-02T10:39:50Z - Martin Chan (@martinctc) - PR: [build(deps): bump ruby/setup-ruby from 1.339.0 to 1.344.0 in the github-actions group #50](https://github.com/microsoft/viva-insights-sample-code/pull/50)
-  - [build(deps): bump ruby/setup-ruby](https://github.com/microsoft/viva-insights-sample-code/commit/a6bb3f73c6e8d8d0600025c84fd33016c4644e99) - 2026-12-01T23:31:25Z - dependabot[bot] (@dependabot[bot]) - PR: [build(deps): bump ruby/setup-ruby from 1.339.0 to 1.344.0 in the github-actions group #50](https://github.com/microsoft/viva-insights-sample-code/pull/50)
-
-- **microsoft/Conversation-Knowledge-Mining-Solution-Accelerator** (`main`) - **2** commit(s)
-  - [Merge pull request #1085 from microsoft/dev](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator/commit/832b1b2eaf87bd4924412b9830adc55e81728a52) - 2026-12-02T05:50:53Z - Prajwal-Microsoft (@Prajwal-Microsoft) - PR: [fix: dev to main - Enhance authentication #1085](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator/pull/1085)
-  - [Merge pull request #1083 from microsoft/AK-bugfix](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator/commit/4ecc36d0a70d0ca11cb36a2fe25eb6db0aa0f4bf) - 2026-12-01T04:58:48Z - Roopan-Microsoft (@Roopan-Microsoft) - PR: [fix: script fix for roles #1083](https://github.com/microsoft/Conversation-Knowledge-Mining-Solution-Accelerator/pull/1083)
-
-- **microsoft/DirectX-Graphics-Samples** (`master`) - **2** commit(s)
-  - [Merge pull request #981 from llvm-beanz/linalg-samples](https://github.com/microsoft/DirectX-Graphics-Samples/commit/f07dd946f12850a735847a3eff51e1245a2327aa) - 2026-12-01T22:01:21Z - Jesse Natalie (@jenatali) - PR: [[LinAlg] Add Linear Algebra Samples #981](https://github.com/microsoft/DirectX-Graphics-Samples/pull/981)
-  - [Fix nuget package versions](https://github.com/microsoft/DirectX-Graphics-Samples/commit/777e704950cf66492e20d25ec81ce4988bb4f682) - 2026-12-01T17:08:24Z - Chris B (@llvm-beanz) - PR: [[LinAlg] Add Linear Algebra Samples #981](https://github.com/microsoft/DirectX-Graphics-Samples/pull/981)
-
-- **microsoft/powerbi-desktop-samples** (`main`) - **2** commit(s)
-  - [Merge pull request #163 from yoon7824/themeSchemaUpdate/2026.11.1](https://github.com/microsoft/powerbi-desktop-samples/commit/5b70f4219e748558394ecec59ba08c8fdd05e964) - 2026-12-01T05:41:53Z - YoonK (@yoon7824) - PR: [November 2026 report theme schema update #163](https://github.com/microsoft/powerbi-desktop-samples/pull/163)
-  - [November 2026 report theme schema update](https://github.com/microsoft/powerbi-desktop-samples/commit/1130d5bb8e58da13136028e9896d8d5a8ec9d887) - 2026-12-01T05:28:15Z - Yoon Kim (@yoon7824) - PR: [November 2026 report theme schema update #163](https://github.com/microsoft/powerbi-desktop-samples/pull/163)
-
-- **microsoft/WindowsAppSDK-Samples** (`main`) - **1** commit(s)
-  - [Add version-gated experimental extensions to Windows AI Foundry (#663)](https://github.com/microsoft/WindowsAppSDK-Samples/commit/87e6982b5fad443a2918430b6802456efda7926b) - 2026-12-02T01:38:19Z - shisan (@qiutongMS) - PR: [Add version-gated experimental extensions to Windows AI Foundry #663](https://github.com/microsoft/WindowsAppSDK-Samples/pull/663)
-
-- **microsoft/Windows-driver-samples** (`main`) - **1** commit(s)
-  - [Merge pull request #1435 from microsoft/dependabot/github_actions/git…](https://github.com/microsoft/Windows-driver-samples/commit/39e0588ea6fed6b58ae127f3ffed33c9ef7d0b98) - 2026-12-01T23:47:59Z - 5an7y-Microsoft (@5an7y-Microsoft) - PR: [Bump the github-actions group with 2 updates #1435](https://github.com/microsoft/Windows-driver-samples/pull/1435)
-
-- **microsoft/Agent365-Samples** (`main`) - **1** commit(s)
-  - [Add W365 pool targeting and MCP protocol selection (#358)](https://github.com/microsoft/Agent365-Samples/commit/0292fb285577e82c619228dd146b821b610e3631) - 2026-12-01T23:18:06Z - Denzel Pfeifer (@denzelpfeifer) - PR: [Add W365 pool targeting and MCP protocol selection #358](https://github.com/microsoft/Agent365-Samples/pull/358)
-
-- **microsoft/react-native-windows-samples** (`main`) - **1** commit(s)
-  - [Bump cross-spawn from 6.0.6 to 6.0.10 in /samples/Calculator/cppwinrt…](https://github.com/microsoft/react-native-windows-samples/commit/ddd6d9576ed16bb1d31bf712c8f276bf83f05f0d) - 2026-12-01T05:54:45Z - dependabot[bot] (@dependabot[bot]) - PR: [Bump cross-spawn from 6.0.6 to 6.0.10 in /samples/Calculator/cppwinrt #1371](https://github.com/microsoft/react-native-windows-samples/pull/1371)
-
-### microsoftgraph
-
-- **microsoftgraph/msgraph-sample-reactspa** (`main`) - **48** commit(s)
-  - [Merge pull request #411 from microsoftgraph/dependabot/npm_and_yarn/g…](https://github.com/microsoftgraph/msgraph-sample-reactspa/commit/494c4c3157f387dbbfab47b28b78c1f653e9fd97) - 2026-12-02T08:43:57Z - github-actions[bot] (@github-actions[bot]) - PR: [build(deps): bump rollup from 2.79.2 to 2.80.0 in /graph-tutorial #411](https://github.com/microsoftgraph/msgraph-sample-reactspa/pull/411)
-  - [Merge pull request #408 from microsoftgraph/dependabot/npm_and_yarn/g…](https://github.com/microsoftgraph/msgraph-sample-reactspa/commit/79253ab9cf3b21bcb021ea531116fac18d38eadd) - 2026-12-02T08:43:50Z - github-actions[bot] (@github-actions[bot]) - PR: [build(deps): bump webpack from 5.94.0 to 5.113.0 in /graph-tutorial #408](https://github.com/microsoftgraph/msgraph-sample-reactspa/pull/408)
-  - [Merge pull request #409 from microsoftgraph/dependabot/npm_and_yarn/g…](https://github.com/microsoftgraph/msgraph-sample-reactspa/commit/307bcb9c155ba4a285ac04a5bf0c73daceca7c55) - 2026-12-02T08:43:46Z - github-actions[bot] (@github-actions[bot]) - PR: [build(deps): bump flatted from 3.2.9 to 3.5.1 in /graph-tutorial #409](https://github.com/microsoftgraph/msgraph-sample-reactspa/pull/409)
-  - [Merge pull request #410 from microsoftgraph/dependabot/npm_and_yarn/g…](https://github.com/microsoftgraph/msgraph-sample-reactspa/commit/a7ef479ff0e0feab3b823977281ede52adb4cab7) - 2026-12-02T08:43:43Z - github-actions[bot] (@github-actions[bot]) - PR: [build(deps): bump jsonpath from 1.1.1 to 1.3.0 in /graph-tutorial #410](https://github.com/microsoftgraph/msgraph-sample-reactspa/pull/410)
-  - [Merge pull request #407 from microsoftgraph/dependabot/npm_and_yarn/g…](https://github.com/microsoftgraph/msgraph-sample-reactspa/commit/e20e9eadc4f29d8af08b84303e512dd7091f235c) - 2026-12-02T08:43:39Z - github-actions[bot] (@github-actions[bot]) - PR: [build(deps): bump ajv from 6.12.6 to 6.15.0 in /graph-tutorial #407](https://github.com/microsoftgraph/msgraph-sample-reactspa/pull/407)
 
 ## training
 
 ### Azure
 
-- **Azure/aca-dotnet-workshop** (`main`) - **2** commit(s)
-  - [Format Markdown files (#188)](https://github.com/Azure/aca-dotnet-workshop/commit/9b1779bb2b36ef392f55b43ff5c03090dca0f555) - 2026-12-01T22:53:38Z - Simon Kurtz (@simonkurtz-MSFT) - PR: [Format Markdown files #188](https://github.com/Azure/aca-dotnet-workshop/pull/188)
-  - [Add .NET 10 (#187)](https://github.com/Azure/aca-dotnet-workshop/commit/7779ba5ca0e71ada48a970cb4204e7318d9c20de) - 2026-12-01T22:24:49Z - Simon Kurtz (@simonkurtz-MSFT) - PR: [Add .NET 10 #187](https://github.com/Azure/aca-dotnet-workshop/pull/187)
-
-- **Azure/terraform-azurerm-avm-res-devtestlab-lab** (`main`) - **1** commit(s)
-  - [chore: run avm pre-commit [skip ci]](https://github.com/Azure/terraform-azurerm-avm-res-devtestlab-lab/commit/1d03848d3e7a8e8e0c0cb800411f7d752b1da1a8) - 2026-12-01T17:55:06Z - azure-verified-modules[bot] (@azure-verified-modules[bot]) - PR: [chore: run avm pre-commit [skip ci] #95](https://github.com/Azure/terraform-azurerm-avm-res-devtestlab-lab/pull/95)
+- **Azure/aca-dotnet-workshop** (`main`) - **1** commit(s)
+  - [Feature/add dotnet 11 (#190)](https://github.com/Azure/aca-dotnet-workshop/commit/0a03edb3fb912a46a493c96259f918cef2f49d59) - 2026-12-02T20:42:10Z - Simon Kurtz (@simonkurtz-MSFT) - PR: [Feature/add dotnet 11 #190](https://github.com/Azure/aca-dotnet-workshop/pull/190)
 
 ### MicrosoftLearning
 
-- **MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals** (`master`) - **4** commit(s)
-  - [Merge pull request #101 from MicrosoftLearning/fix-space-chars](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/commit/e62f9d7cb18ac5957931611cf0aed76ac68ca3bc) - 2026-12-01T07:28:49Z - Wesley De Bolster (@weslbo) - PR: [Fix space chars in lab 6 #101](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/pull/101)
-  - [fix chars (4 to 3)](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/commit/da317b00aa94b5bf518aa7befa987839b62640d7) - 2026-12-01T07:26:26Z - Wesley De Bolster (@weslbo) - PR: [Fix space chars in lab 6 #101](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/pull/101)
-  - [fix space chars](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/commit/2708a79f93101607ba5e15e2bc6297209bc89ed0) - 2026-12-01T07:21:30Z - Wesley De Bolster (@weslbo) - PR: [Fix space chars in lab 6 #101](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/pull/101)
-  - [fix space chars](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/commit/dd259d2f93fc218b39c9341faa0b95e917b28290) - 2026-12-01T07:17:40Z - Wesley De Bolster (@weslbo) - PR: [Fix space chars in lab 6 #101](https://github.com/MicrosoftLearning/DP-900T00A-Azure-Data-Fundamentals/pull/101)
+- **MicrosoftLearning/mslearn-fabric** (`main`) - **1** commit(s)
+  - [Clarify lab instructions and improve Activator scenario details (#479)](https://github.com/MicrosoftLearning/mslearn-fabric/commit/81e75d077d0990bb9b050bbdba16bbd4cd2936ed) - 2026-12-03T15:50:34Z - v-vfarias (@v-vfarias) - PR: [Clarify lab instructions and improve Activator scenario details #479](https://github.com/MicrosoftLearning/mslearn-fabric/pull/479)
+
+- **MicrosoftLearning/MD-102T00-Microsoft-365-Endpoint-Administrator** (`main`) - **1** commit(s)
+  - [Merge pull request #265 from WigF1/master](https://github.com/MicrosoftLearning/MD-102T00-Microsoft-365-Endpoint-Administrator/commit/bc9a4ca30d78eafdc46aa02dcbd1e8a695df49ea) - 2026-12-02T18:32:26Z - AnikaMicrosoft (@AnikaMicrosoft) - PR: [Post-delivery changes #265](https://github.com/MicrosoftLearning/MD-102T00-Microsoft-365-Endpoint-Administrator/pull/265)
 
 - **MicrosoftLearning/mslearn-ai-agent-impact** (`main`) - **1** commit(s)
-  - [Merge pull request #2 from okalb/l400-caldova-exercises-0-2](https://github.com/MicrosoftLearning/mslearn-ai-agent-impact/commit/afd295da771cf07eebe5343a35158231f241c5ea) - 2026-12-01T17:11:31Z - Hope Rosen (@hopero929) - PR: [Update Caldova Exercises 0–2 for hands-on delivery #2](https://github.com/MicrosoftLearning/mslearn-ai-agent-impact/pull/2)
+  - [Merge pull request #3 from okalb/l400-caldova-exercises-3-4](https://github.com/MicrosoftLearning/mslearn-ai-agent-impact/commit/a496b2505b382ff16ad633d8f2933eec37604d81) - 2026-12-02T14:29:32Z - Simon DIckenson (@salisburysimon) - PR: [Update Caldova Exercises 3 and 4 for local hands-on delivery #3](https://github.com/MicrosoftLearning/mslearn-ai-agent-impact/pull/3)
 
 ### OfficeDev
 
 - **OfficeDev/office-js-snippets** (`main`) - **1** commit(s)
-  - [Expand Word.Range snippet coverage (#1168)](https://github.com/OfficeDev/office-js-snippets/commit/5b726a3bdf178b9625264c77b07a06e4c027729e) - 2026-12-01T23:30:47Z - Alex Jerabek (@AlexJerabek) - PR: [[word] (Range) Expand Word.Range snippet coverage #1168](https://github.com/OfficeDev/office-js-snippets/pull/1168)
+  - [Fix security alerts and strengthen repository checks (#1169)](https://github.com/OfficeDev/office-js-snippets/commit/29641c14adb37c789803cace19bb871f45c5b6bc) - 2026-12-02T22:03:22Z - Alex Jerabek (@AlexJerabek) - PR: [Fix security alerts and strengthen repository checks #1169](https://github.com/OfficeDev/office-js-snippets/pull/1169)
+
+### dotnet
+
+- **dotnet/cli-lab** (`main`) - **1** commit(s)
+  - [Update dependencies from https://github.com/dotnet/arcade build 20261…](https://github.com/dotnet/cli-lab/commit/ec3ad55c127606713c2fa884f4b5fda1a83d3608) - 2026-12-03T00:29:23Z - dotnet-maestro[bot] (@dotnet-maestro[bot]) - PR: [[main] Update dependencies from dotnet/arcade #452](https://github.com/dotnet/cli-lab/pull/452)
 
 ### microsoft
 
-- **microsoft/moaw** (`main`) - **1** commit(s)
-  - [docs: Add workshop for Python hosted agent with LangChain (#196)](https://github.com/microsoft/moaw/commit/168a70e38ac04d6bfa0cc96940ed17ce9313b01a) - 2026-12-01T08:30:58Z - Christophe GIGAX (@ChristopheGigax-Microsoft) - PR: [Add workshop for Python hosted agent with LangChain #196](https://github.com/microsoft/moaw/pull/196)
+- **microsoft/SPARROW** (`main`) - **2** commit(s)
+  - [Merge pull request #96 from microsoft/fix-setup-no-gui-exit](https://github.com/microsoft/SPARROW/commit/81e791665a1dd09c99ae1165cbad082c4bf1ccb6) - 2026-12-02T14:38:14Z - Bruno Demuro (@brucedemuro) - PR: [setup: fix silent exit 1 when run with --no-gui #96](https://github.com/microsoft/SPARROW/pull/96)
+  - [setup: fix silent exit 1 when run with --no-gui](https://github.com/microsoft/SPARROW/commit/faa984d244562e8e694ede2b3e15d397773c7b93) - 2026-12-02T10:54:52Z - Carl Chalmers - PR: [setup: fix silent exit 1 when run with --no-gui #96](https://github.com/microsoft/SPARROW/pull/96)
+
+- **microsoft/forge-lab** (`main`) - **1** commit(s)
+  - [Configure automated blog publication at microsoft.github.io/forge-lab](https://github.com/microsoft/forge-lab/commit/66983de50364ee698ba1c68505299041da82c2cb) - 2026-12-03T14:01:42Z - Taesoo Kim (@tsgates)
+
+- **microsoft/azure-monitor-lab** (`main`) - **1** commit(s)
+  - [Merge pull request #11 from danfiedler-msft/danfiedler/pin-actions](https://github.com/microsoft/azure-monitor-lab/commit/536280b53b975ca8586062935ee8fdd1ca020653) - 2026-12-02T20:18:08Z - Orin Thomas (@Orin-Thomas) - PR: [Pin GitHub Actions to full-length commit SHAs #11](https://github.com/microsoft/azure-monitor-lab/pull/11)
+
+- **microsoft/MegaDetector** (`main`) - **1** commit(s)
+  - [fix(ci): pin actions to immutable commits before enforcement](https://github.com/microsoft/MegaDetector/commit/54d50c3a84d968cc1e21be49284440d4aef788d6) - 2026-12-02T20:11:16Z - zhmiao (@zhmiao)
+
+- **microsoft/MegaDetector-Classifier** (`main`) - **1** commit(s)
+  - [fix(ci): pin actions to immutable commits before enforcement](https://github.com/microsoft/MegaDetector-Classifier/commit/5bff8cbb441c38aa59295367cf2b455f76f322b9) - 2026-12-02T20:10:49Z - zhmiao (@zhmiao)
 

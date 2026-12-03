@@ -1,0 +1,602 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-03.consumer.md",
+    "dated_event_stream": "reports/2026-12-03.events.ndjson",
+    "dated_markdown": "reports/2026-12-03.md",
+    "dated_report_json": "reports/2026-12-03.json",
+    "dated_summary_json": "reports/2026-12-03.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 444,
+    "dated_path": "reports/2026-12-03.events.ndjson",
+    "event_count": 468,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 24,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-03T15:57:30.055412Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 27,
+      "bot": 86,
+      "human": 71
+    },
+    "change_types": {
+      "ci_infra": 44,
+      "dependency_update": 77,
+      "docs_update": 48,
+      "release": 4,
+      "sample_update": 4,
+      "sdk_generation": 7
+    },
+    "event_count": 184,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "microsoft/kiota-typescript"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoft/kiota-ruby"
+      },
+      {
+        "event_count": 5,
+        "repo": "aspnet/AzureSignalR-samples"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoftgraph/msgraph-snippets-typescript"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoft/MultiAgent-Accelerator"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, Microsoft Graph led the visible product-area activity in this window.",
+    "24 release item(s) were detected during the window.",
+    "Security-related changes appeared in dotnet/AspNetCore.Docs, Azure/confidential-computing-cvm-guest-attestation, OfficeDev/office-js-snippets.",
+    "Start with human-authored changes in dotnet/AspNetCore.Docs, Azure/confidential-computing-cvm-guest-attestation, OfficeDev/office-js-snippets, Azure-Samples/AzureLocal.",
+    "184 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 251,
+      "noisy_event_count": 91,
+      "notable_event_count": 162,
+      "product_area": "Azure",
+      "release_count": 22,
+      "repo_count": 96,
+      "security_event_count": 4,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-03T11:56:02Z",
+          "headline": "Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master\u2026",
+          "notability_score": 100,
+          "repo": "Azure/confidential-computing-cvm-guest-attestation",
+          "url": "https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/761b08474eaf2bdaa3f5e7b743f82946434fa60e"
+        },
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-02T21:03:44Z",
+          "headline": "Fix ClearVirtualMemoryPageFile registry key in the 2610 security baseline CSVs",
+          "notability_score": 100,
+          "repo": "Azure-Samples/AzureLocal",
+          "url": "https://github.com/Azure-Samples/AzureLocal/pull/116"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-03T10:55:19Z",
+          "headline": "v0.1.2",
+          "notability_score": 100,
+          "repo": "Azure/terraform-azurerm-avm-ptn-commercial-marketplace",
+          "url": "https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/releases/tag/v0.1.2"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-dev"
+        },
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-net"
+        },
+        {
+          "event_count": 8,
+          "repo": "Azure/azure-sdk-for-python"
+        },
+        {
+          "event_count": 8,
+          "repo": "Azure/EdgeActionsSamples"
+        },
+        {
+          "event_count": 7,
+          "repo": "Azure/azure-sdk-for-js"
+        }
+      ]
+    },
+    {
+      "event_count": 81,
+      "noisy_event_count": 30,
+      "notable_event_count": 55,
+      "product_area": "Unmapped Activity",
+      "release_count": 1,
+      "repo_count": 35,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-03T00:52:00Z",
+          "headline": "Merged PR 980861: Init.cmd: install the credential provider only when\u2026",
+          "notability_score": 95,
+          "repo": "microsoft/BuildXL",
+          "url": "https://github.com/microsoft/BuildXL/commit/3371c3be24feb2921c942272b4a648d15f3474aa"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-03T15:08:21Z",
+          "headline": "feat(templates): add Cowork Super User Report",
+          "notability_score": 90,
+          "repo": "microsoft/CopilotAnalyticsLabs",
+          "url": "https://github.com/microsoft/CopilotAnalyticsLabs/pull/52"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-02T23:15:37Z",
+          "headline": "Add three Azure Serial Console regions (#13006)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/SupportArticles-docs",
+          "url": "https://github.com/MicrosoftDocs/SupportArticles-docs/commit/e422631db772320d6f57742975363db1a9a5e532"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/aspire-samples"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/SupportArticles-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/powerapps-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/BuildXL"
+        }
+      ]
+    },
+    {
+      "event_count": 43,
+      "noisy_event_count": 37,
+      "notable_event_count": 21,
+      "product_area": "Microsoft Graph",
+      "release_count": 1,
+      "repo_count": 16,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-03T01:27:51Z",
+          "headline": "chore(main): release 1.108.0",
+          "notability_score": 100,
+          "repo": "microsoftgraph/msgraph-sdk-go",
+          "url": "https://github.com/microsoftgraph/msgraph-sdk-go/pull/1084"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-03T01:25:40Z",
+          "headline": "chore(main): release 6.68.0",
+          "notability_score": 100,
+          "repo": "microsoftgraph/msgraph-beta-sdk-java",
+          "url": "https://github.com/microsoftgraph/msgraph-beta-sdk-java/pull/1447"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-03T00:38:42Z",
+          "headline": "chore(main): release 0.170.0",
+          "notability_score": 100,
+          "repo": "microsoftgraph/msgraph-beta-sdk-go",
+          "url": "https://github.com/microsoftgraph/msgraph-beta-sdk-go/pull/707"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/kiota-typescript"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/kiota-ruby"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoftgraph/msgraph-snippets-typescript"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoftgraph/microsoft-graph-docs-contrib"
+        },
+        {
+          "event_count": 4,
+          "repo": "microsoftgraph/msgraph-sdk-java"
+        }
+      ]
+    },
+    {
+      "event_count": 42,
+      "noisy_event_count": 14,
+      "notable_event_count": 19,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 16,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-03T14:53:37Z",
+          "headline": "Document OpenApiSecurityScheme for interactive Swagger UI documentation",
+          "notability_score": 100,
+          "repo": "dotnet/AspNetCore.Docs",
+          "url": "https://github.com/dotnet/AspNetCore.Docs/pull/37945"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-02T17:23:13Z",
+          "headline": "Fix Bruno OAuth callback and import guidance",
+          "notability_score": 90,
+          "repo": "microsoft/SharePoint-Embedded-Samples",
+          "url": "https://github.com/microsoft/SharePoint-Embedded-Samples/pull/269"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-03T12:31:53Z",
+          "headline": "Implement changes from API review",
+          "notability_score": 90,
+          "repo": "dotnet/efcore",
+          "url": "https://github.com/dotnet/efcore/pull/39888"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/AspNetCore.Docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/msbuild"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/efcore"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/docs"
+        },
+        {
+          "event_count": 4,
+          "repo": "dotnet/roslyn"
+        }
+      ]
+    },
+    {
+      "event_count": 21,
+      "noisy_event_count": 5,
+      "notable_event_count": 18,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 5,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-02T20:29:06Z",
+          "headline": "CI: move the Pages upload to a release that pins its own inner action",
+          "notability_score": 100,
+          "repo": "microsoft/entrabot",
+          "url": "https://github.com/microsoft/entrabot/pull/183"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-03T13:03:49Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/dynamics\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dynamics365smb-docs",
+          "url": "https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/b2e0c9423497aaf662cba8fcb43c05e167c463c1"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-03T13:03:27Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/dynamics\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+          "url": "https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/d2e47261430c2e45c84c0923c5ef586461bba7d5"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/entra-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/entrabot"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/dynamics365smb-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoft/GlobalSecureAccess"
+        }
+      ]
+    },
+    {
+      "event_count": 12,
+      "noisy_event_count": 2,
+      "notable_event_count": 12,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 6,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-03T15:03:15Z",
+          "headline": "feat(finops-hub): Add support for new price sheet schemas",
+          "notability_score": 90,
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2318"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-02T19:50:43Z",
+          "headline": "Add LTIMindtree case study (#12293)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/a42c1f594d6914c331f7e59aacbbe53253b78db1"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-03T12:05:19Z",
+          "headline": "fix(finops-hub): Grant Data Factory Fabric admin and warn on storage firewall",
+          "notability_score": 90,
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2366"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/finops-toolkit"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/power-platform"
+        },
+        {
+          "event_count": 1,
+          "repo": "MicrosoftDocs/PowerShell-Docs-DSC"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/winget-cli"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/Federal-Business-Applications"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 3,
+      "notable_event_count": 6,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 4,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-02T21:01:59Z",
+          "headline": "Update WinDbg December Release Notes",
+          "notability_score": 100,
+          "repo": "MicrosoftDocs/windows-driver-docs",
+          "url": "https://github.com/MicrosoftDocs/windows-driver-docs/commit/1d2d38aff2d37261c48615ed33dd93bf0c4d1c3d"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-03T15:54:24Z",
+          "headline": "Revise technical support instructions for Partner Center (#3339)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windows-driver-docs",
+          "url": "https://github.com/MicrosoftDocs/windows-driver-docs/commit/9b24163ddfe7406961ccf9f362382b1fe49c3495"
+        },
+        {
+          "change_type": "sample_update",
+          "committed_at": "2026-12-02T20:34:41Z",
+          "headline": "Update WDK and SDK NuGet references to 10.0.28000.3231",
+          "notability_score": 90,
+          "repo": "microsoft/Windows-driver-samples",
+          "url": "https://github.com/microsoft/Windows-driver-samples/pull/1432"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/windows-driver-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/react-native-windows-samples"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/Windows-driver-samples"
+        },
+        {
+          "event_count": 1,
+          "repo": "MicrosoftDocs/winrt-api"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 2,
+      "notable_event_count": 4,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-03T10:35:03Z",
+          "headline": "Update Insiders release notes",
+          "notability_score": 100,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10815"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-03T15:53:00Z",
+          "headline": "Add scenario-specific customization cross-references to agent guides",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10820"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-03T14:44:36Z",
+          "headline": "Update refactor-safely guide, add demo video, and refine docs-media learnings",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10819"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-docs"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "ef095db6c664a4948c74e131560a98c2a0ef4673",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "47144583846",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/47144583846"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "dotnet/AspNetCore.Docs",
+      "url": "https://github.com/dotnet/AspNetCore.Docs/pull/37945",
+      "why": "Security-related change: Document OpenApiSecurityScheme for interactive Swagger UI documentation"
+    },
+    {
+      "priority": 2,
+      "repo": "Azure/confidential-computing-cvm-guest-attestation",
+      "url": "https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/761b08474eaf2bdaa3f5e7b743f82946434fa60e",
+      "why": "Security-related change: Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master\u2026"
+    },
+    {
+      "priority": 3,
+      "repo": "OfficeDev/office-js-snippets",
+      "url": "https://github.com/OfficeDev/office-js-snippets/pull/1169",
+      "why": "Security-related change: Fix security alerts and strengthen repository checks"
+    },
+    {
+      "priority": 4,
+      "repo": "Azure-Samples/AzureLocal",
+      "url": "https://github.com/Azure-Samples/AzureLocal/pull/116",
+      "why": "Security-related change: Fix ClearVirtualMemoryPageFile registry key in the 2610 security baseline CSVs"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure/terraform-azurerm-avm-ptn-commercial-marketplace",
+      "url": "https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace/releases/tag/v0.1.2",
+      "why": "Release activity: v0.1.2"
+    },
+    {
+      "priority": 6,
+      "repo": "microsoft/vscode-docs",
+      "url": "https://github.com/microsoft/vscode-docs/pull/10815",
+      "why": "Release activity: Update Insiders release notes"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/azure-sdk-for-java",
+      "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute_2.63.2",
+      "why": "Release activity: com.azure.resourcemanager+azure-resourcemanager-compute_2.63.2"
+    },
+    {
+      "priority": 8,
+      "repo": "Azure/EdgeActionsSamples",
+      "url": "https://github.com/Azure/EdgeActionsSamples/releases/tag/samples-34fb20c",
+      "why": "Release activity: samples-34fb20c"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 252,
+    "default_branch_commits": 737,
+    "filtered_repos": 2510,
+    "inventory_repos": 16809,
+    "pushed_at_candidate_repos": 252,
+    "release_count": 24,
+    "repos_with_movement": 181,
+    "repos_with_releases": 11
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-02T09:52:43.836956Z",
+    "state_window_enabled": true,
+    "until": "2026-12-03T15:57:30.055412Z"
+  }
+}
