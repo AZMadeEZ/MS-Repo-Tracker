@@ -1,0 +1,600 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-04.consumer.md",
+    "dated_event_stream": "reports/2026-12-04.events.ndjson",
+    "dated_markdown": "reports/2026-12-04.md",
+    "dated_report_json": "reports/2026-12-04.json",
+    "dated_summary_json": "reports/2026-12-04.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 396,
+    "dated_path": "reports/2026-12-04.events.ndjson",
+    "event_count": 419,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 23,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-04T21:31:44.169870Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 35,
+      "bot": 59,
+      "human": 46
+    },
+    "change_types": {
+      "bulk_automation": 1,
+      "ci_infra": 18,
+      "dependency_update": 67,
+      "docs_update": 44,
+      "release": 3,
+      "sample_update": 3,
+      "sdk_generation": 2,
+      "training_update": 1
+    },
+    "event_count": 140,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure/azure-sdk"
+      },
+      {
+        "event_count": 5,
+        "repo": "Azure-Samples/postgres-like-a-pro-vs-code"
+      },
+      {
+        "event_count": 5,
+        "repo": "OfficeDev/Microsoft-Teams-Samples"
+      },
+      {
+        "event_count": 4,
+        "repo": "microsoftgraph/msgraph-snippets-go"
+      },
+      {
+        "event_count": 4,
+        "repo": "MicrosoftDocs/entra-docs"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, .NET led the visible product-area activity in this window.",
+    "23 release item(s) were detected during the window.",
+    "Security-related changes appeared in Azure/azure-sdk-for-net, microsoft/amplifier-app-cli, dotnet/dotnet-api-docs.",
+    "Start with human-authored changes in Azure/azure-sdk-for-net, microsoft/amplifier-app-cli, dotnet/dotnet-api-docs, dotnet/AspNetCore.Docs.",
+    "140 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 204,
+      "noisy_event_count": 68,
+      "notable_event_count": 142,
+      "product_area": "Azure",
+      "release_count": 18,
+      "repo_count": 75,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-04T19:54:41Z",
+          "headline": "Promote System.ClientModel configuration and DI APIs to GA; keep the credential resolver APIs experimental",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-net",
+          "url": "https://github.com/Azure/azure-sdk-for-net/pull/65245"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-04T20:57:22Z",
+          "headline": "@azure/ai-voicelive_1.1.1",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-js",
+          "url": "https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/ai-voicelive_1.1.1"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-04T20:49:26Z",
+          "headline": "com.azure+azure-core-serializer-json-jackson_1.7.1",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-java",
+          "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-core-serializer-json-jackson_1.7.1"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 9,
+          "repo": "Azure/azure-sdk-for-java"
+        },
+        {
+          "event_count": 8,
+          "repo": "Azure/azure-sdk-for-js"
+        },
+        {
+          "event_count": 8,
+          "repo": "Azure/azure-sdk-for-rust"
+        },
+        {
+          "event_count": 8,
+          "repo": "Azure/LogicAppsUX"
+        },
+        {
+          "event_count": 6,
+          "repo": "Azure/azure-sdk-for-python"
+        }
+      ]
+    },
+    {
+      "event_count": 90,
+      "noisy_event_count": 22,
+      "notable_event_count": 63,
+      "product_area": "Unmapped Activity",
+      "release_count": 4,
+      "repo_count": 34,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-04T16:20:52Z",
+          "headline": "security: enforce 'select, never define' for folder settings at run time",
+          "notability_score": 100,
+          "repo": "microsoft/amplifier-app-cli",
+          "url": "https://github.com/microsoft/amplifier-app-cli/pull/203"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-04T21:13:29Z",
+          "headline": "docs: correct editable-install, narrowing, and Copilot tool guidance for Pylance 2026.4.102",
+          "notability_score": 100,
+          "repo": "microsoft/pylance-release",
+          "url": "https://github.com/microsoft/pylance-release/pull/8344"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-04T21:06:30Z",
+          "headline": "Remove the version from the README banner and add a release badge",
+          "notability_score": 100,
+          "repo": "microsoft/XBOX-MonoGame-NetRumble",
+          "url": "https://github.com/microsoft/XBOX-MonoGame-NetRumble/pull/30"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "microsoft/simplechat"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/aspire-samples"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/BuildXL"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/sql-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 43,
+      "noisy_event_count": 4,
+      "notable_event_count": 26,
+      "product_area": ".NET",
+      "release_count": 1,
+      "repo_count": 12,
+      "security_event_count": 4,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-04T06:57:22Z",
+          "headline": "Clarify security guidance for restrictive XamlReader.Load and LoadAsync overloads",
+          "notability_score": 100,
+          "repo": "dotnet/dotnet-api-docs",
+          "url": "https://github.com/dotnet/dotnet-api-docs/pull/13308"
+        },
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-04T06:55:21Z",
+          "headline": "Add security caution to Frame.SandboxExternalContent",
+          "notability_score": 100,
+          "repo": "dotnet/dotnet-api-docs",
+          "url": "https://github.com/dotnet/dotnet-api-docs/pull/13309"
+        },
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-03T16:57:30Z",
+          "headline": "Archive remaining security docs",
+          "notability_score": 100,
+          "repo": "dotnet/AspNetCore.Docs",
+          "url": "https://github.com/dotnet/AspNetCore.Docs/pull/38254"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "dotnet/docfx"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/efcore"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/roslyn"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/msbuild"
+        }
+      ]
+    },
+    {
+      "event_count": 15,
+      "noisy_event_count": 7,
+      "notable_event_count": 15,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 4,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-03T20:28:26Z",
+          "headline": "Prevent DIY polling loops with server-side circuit breaker",
+          "notability_score": 90,
+          "repo": "microsoft/entrabot",
+          "url": "https://github.com/microsoft/entrabot/pull/187"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T19:04:52Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/dynamics\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dynamics365smb-docs",
+          "url": "https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/0626b58c9e58b2a06d331d2957d174626abcd661"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T19:04:09Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/dynamics\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb",
+          "url": "https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/89822389febeb1c3d674f096c414f0e28f5f83ef"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/entra-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/dynamics365smb-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/entrabot"
+        }
+      ]
+    },
+    {
+      "event_count": 12,
+      "noisy_event_count": 4,
+      "notable_event_count": 11,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 5,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-03T15:03:15Z",
+          "headline": "feat(finops-hub): Add support for new price sheet schemas",
+          "notability_score": 90,
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2318"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-03T17:49:30Z",
+          "headline": "Fix package name matching to ignore symbols like \u00ae when omitted from query",
+          "notability_score": 90,
+          "repo": "microsoft/winget-cli",
+          "url": "https://github.com/microsoft/winget-cli/pull/6559"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T19:05:28Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/power-platform",
+          "url": "https://github.com/MicrosoftDocs/power-platform/commit/8b05fdfaa3345dfca0467eb416215671ff5660c9"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/power-platform"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoft/finops-toolkit"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/winget-cli"
+        },
+        {
+          "event_count": 1,
+          "repo": "SharePoint/sp-dev-docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/ps-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 10,
+      "noisy_event_count": 2,
+      "notable_event_count": 10,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-03T15:53:00Z",
+          "headline": "Add scenario-specific customization cross-references to agent guides",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10820"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-03T14:44:36Z",
+          "headline": "Update refactor-safely guide, add demo video, and refine docs-media learnings",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10819"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T17:50:05Z",
+          "headline": "Update C# Dev Kit feedback instructions",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10824"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/visualstudio-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 15,
+      "noisy_event_count": 6,
+      "notable_event_count": 5,
+      "product_area": "Microsoft 365",
+      "release_count": 0,
+      "repo_count": 5,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T18:41:43Z",
+          "headline": "[Doc Improvement] Migrating content from Teams SDK -3",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/msteams-docs",
+          "url": "https://github.com/MicrosoftDocs/msteams-docs/pull/14817"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T18:03:02Z",
+          "headline": "[Doc Improvement] Migrating content from Teams SDK -2",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/msteams-docs",
+          "url": "https://github.com/MicrosoftDocs/msteams-docs/pull/14815"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T17:57:07Z",
+          "headline": "[Doc Improvement] Migrating content from Teams SDK -1",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/msteams-docs",
+          "url": "https://github.com/MicrosoftDocs/msteams-docs/pull/14814"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/msteams-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "OfficeDev/Microsoft-Teams-Samples"
+        },
+        {
+          "event_count": 2,
+          "repo": "OfficeDev/Office-Add-in-samples"
+        },
+        {
+          "event_count": 2,
+          "repo": "OfficeDev/office-js-docs-pr"
+        },
+        {
+          "event_count": 1,
+          "repo": "OfficeDev/office-js-docs-reference"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 2,
+      "notable_event_count": 4,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-03T23:35:27Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/windowss\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windowsserverdocs",
+          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/cadbfed605b566125b8a41402e7e375e37238ed1"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-03T21:47:23Z",
+          "headline": "Correct HotPatch table size example (#10767)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windowsserverdocs",
+          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/739ab6090781862ba217befc4b610d22d8f96135"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-03T15:54:24Z",
+          "headline": "Revise technical support instructions for Partner Center (#3339)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windows-driver-docs",
+          "url": "https://github.com/MicrosoftDocs/windows-driver-docs/commit/9b24163ddfe7406961ccf9f362382b1fe49c3495"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/windowsserverdocs"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/react-native-windows-samples"
+        },
+        {
+          "event_count": 1,
+          "repo": "MicrosoftDocs/windows-driver-docs"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "5a04c76cb2402fd84106d619152957b960d9ff80",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "47429316386",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/47429316386"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "Azure/azure-sdk-for-net",
+      "url": "https://github.com/Azure/azure-sdk-for-net/pull/65245",
+      "why": "Security-related change: Promote System.ClientModel configuration and DI APIs to GA; keep the credential resolver APIs experimental"
+    },
+    {
+      "priority": 2,
+      "repo": "microsoft/amplifier-app-cli",
+      "url": "https://github.com/microsoft/amplifier-app-cli/pull/203",
+      "why": "Security-related change: security: enforce 'select, never define' for folder settings at run time"
+    },
+    {
+      "priority": 3,
+      "repo": "dotnet/dotnet-api-docs",
+      "url": "https://github.com/dotnet/dotnet-api-docs/pull/13308",
+      "why": "Security-related change: Clarify security guidance for restrictive XamlReader.Load and LoadAsync overloads"
+    },
+    {
+      "priority": 4,
+      "repo": "dotnet/AspNetCore.Docs",
+      "url": "https://github.com/dotnet/AspNetCore.Docs/pull/38254",
+      "why": "Security-related change: Archive remaining security docs"
+    },
+    {
+      "priority": 5,
+      "repo": "microsoft/pylance-release",
+      "url": "https://github.com/microsoft/pylance-release/pull/8344",
+      "why": "Release activity: docs: correct editable-install, narrowing, and Copilot tool guidance for Pylance 2026.4.102"
+    },
+    {
+      "priority": 6,
+      "repo": "microsoft/XBOX-MonoGame-NetRumble",
+      "url": "https://github.com/microsoft/XBOX-MonoGame-NetRumble/pull/30",
+      "why": "Release activity: Remove the version from the README banner and add a release badge"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/azure-sdk-for-js",
+      "url": "https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/ai-voicelive_1.1.1",
+      "why": "Release activity: @azure/ai-voicelive_1.1.1"
+    },
+    {
+      "priority": 8,
+      "repo": "Azure/azure-sdk-for-java",
+      "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-core-serializer-json-jackson_1.7.1",
+      "why": "Release activity: com.azure+azure-core-serializer-json-jackson_1.7.1"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 268,
+    "default_branch_commits": 693,
+    "filtered_repos": 2511,
+    "inventory_repos": 16814,
+    "pushed_at_candidate_repos": 268,
+    "release_count": 23,
+    "repos_with_movement": 149,
+    "repos_with_releases": 13
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-03T13:57:30.055412Z",
+    "state_window_enabled": true,
+    "until": "2026-12-04T21:31:44.169870Z"
+  }
+}
