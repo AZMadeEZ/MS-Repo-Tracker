@@ -1,0 +1,485 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-05.consumer.md",
+    "dated_event_stream": "reports/2026-12-05.events.ndjson",
+    "dated_markdown": "reports/2026-12-05.md",
+    "dated_report_json": "reports/2026-12-05.json",
+    "dated_summary_json": "reports/2026-12-05.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 194,
+    "dated_path": "reports/2026-12-05.events.ndjson",
+    "event_count": 202,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 8,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-05T21:21:09.203071Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 19,
+      "bot": 40,
+      "human": 13
+    },
+    "change_types": {
+      "bulk_automation": 1,
+      "ci_infra": 5,
+      "dependency_update": 14,
+      "docs_update": 49,
+      "release": 2,
+      "sdk_generation": 1
+    },
+    "event_count": 72,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "MicrosoftLearning/EshopOnWebDN11"
+      },
+      {
+        "event_count": 5,
+        "repo": "Azure/azure-sdk-for-java"
+      },
+      {
+        "event_count": 5,
+        "repo": "Azure/azure-sdk"
+      },
+      {
+        "event_count": 4,
+        "repo": "microsoftgraph/msgraph-sample-reactspa"
+      },
+      {
+        "event_count": 4,
+        "repo": "Azure/azure-sdk-for-cpp"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, .NET led the visible product-area activity in this window.",
+    "8 release item(s) were detected during the window.",
+    "Security-related changes appeared in Azure/confidential-computing-cvm-guest-attestation.",
+    "Start with human-authored changes in Azure/confidential-computing-cvm-guest-attestation, Azure/AI-Landing-Zones, Azure/azure-cli-extensions, microsoft/pylance-release.",
+    "72 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 82,
+      "noisy_event_count": 41,
+      "notable_event_count": 66,
+      "product_area": "Azure",
+      "release_count": 4,
+      "repo_count": 25,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-04T22:17:54Z",
+          "headline": "Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master\u2026",
+          "notability_score": 100,
+          "repo": "Azure/confidential-computing-cvm-guest-attestation",
+          "url": "https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/161b856e5df5b93f1cc2818327bd036ed7d4fa4c"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-05T15:24:15Z",
+          "headline": "docs: publish capability-host naming and validated release guidance",
+          "notability_score": 100,
+          "repo": "Azure/AI-Landing-Zones",
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/e4abeaa569cf20993a89cd69b3d588e065089e15"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-05T00:46:40Z",
+          "headline": "arcappliance 1.9.0",
+          "notability_score": 100,
+          "repo": "Azure/azure-cli-extensions",
+          "url": "https://github.com/Azure/azure-cli-extensions/releases/tag/arcappliance-1.9.0"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 7,
+          "repo": "Azure/azure-sdk-for-java"
+        },
+        {
+          "event_count": 6,
+          "repo": "Azure/azure-sdk-for-js"
+        },
+        {
+          "event_count": 5,
+          "repo": "Azure/azure-sdk-for-net"
+        },
+        {
+          "event_count": 5,
+          "repo": "Azure/azure-sdk-for-rust"
+        },
+        {
+          "event_count": 5,
+          "repo": "Azure/azure-sdk"
+        }
+      ]
+    },
+    {
+      "event_count": 75,
+      "noisy_event_count": 17,
+      "notable_event_count": 60,
+      "product_area": "Unmapped Activity",
+      "release_count": 4,
+      "repo_count": 25,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-04T21:13:29Z",
+          "headline": "docs: correct editable-install, narrowing, and Copilot tool guidance for Pylance 2026.4.102",
+          "notability_score": 100,
+          "repo": "microsoft/pylance-release",
+          "url": "https://github.com/microsoft/pylance-release/pull/8344"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-04T21:06:30Z",
+          "headline": "Remove the version from the README banner and add a release badge",
+          "notability_score": 100,
+          "repo": "microsoft/XBOX-MonoGame-NetRumble",
+          "url": "https://github.com/microsoft/XBOX-MonoGame-NetRumble/pull/30"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-04T20:19:19Z",
+          "headline": "Add test fixtures for embedded Python in YAML",
+          "notability_score": 100,
+          "repo": "microsoft/pylance-release",
+          "url": "https://github.com/microsoft/pylance-release/pull/8342"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "microsoft/simplechat"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftLearning/EshopOnWebDN11"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/aspire-samples"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/Xandr-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 22,
+      "noisy_event_count": 1,
+      "notable_event_count": 5,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 7,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-05T01:10:08Z",
+          "headline": "Enable ProjectData/.lscache on build for Roslyn",
+          "notability_score": 90,
+          "repo": "dotnet/roslyn",
+          "url": "https://github.com/dotnet/roslyn/pull/86685"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-04T21:48:33Z",
+          "headline": "Suppress diagnostic fixes when multiple members are selected",
+          "notability_score": 90,
+          "repo": "dotnet/roslyn",
+          "url": "https://github.com/dotnet/roslyn/pull/86635"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T22:54:48Z",
+          "headline": "Handle connection resets during JSON-RPC test teardown",
+          "notability_score": 90,
+          "repo": "dotnet/roslyn",
+          "url": "https://github.com/dotnet/roslyn/pull/86682"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/efcore"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/roslyn"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/docs"
+        },
+        {
+          "event_count": 4,
+          "repo": "dotnet/android-api-docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/docs-maui"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 3,
+      "notable_event_count": 5,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-05T14:36:11Z",
+          "headline": "Remove E5 license claims from developer tenant guidance",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/93f08bc7419e5fc718a4897e13ed7d0251b1df72"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-05T03:22:23Z",
+          "headline": "Clean up Global Secure Access file-level ownership metadata (#15170)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/f3618f18ef15433c6467c3e8cc03d05b57842ed3"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-05T18:32:56Z",
+          "headline": "Merge pull request #15206 from MicrosoftDocs/main",
+          "notability_score": 70,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/557a2fe0cb2b9deaf5b886c9d1c62e7c9b35e739"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/entra-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 10,
+      "noisy_event_count": 9,
+      "notable_event_count": 4,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 4,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-05T00:47:28Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "microsoftgraph/microsoft-graph-docs-contrib",
+          "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10123"
+        },
+        {
+          "change_type": "sdk_generation",
+          "committed_at": "2026-12-04T22:49:07Z",
+          "headline": "fix: Verify file paths on the plugin generation service",
+          "notability_score": 75,
+          "repo": "microsoft/kiota",
+          "url": "https://github.com/microsoft/kiota/pull/8680"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 4,
+          "repo": "microsoftgraph/msgraph-sample-reactspa"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoftgraph/microsoft-graph-docs-contrib"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/kiota-java"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/kiota"
+        }
+      ]
+    },
+    {
+      "event_count": 3,
+      "noisy_event_count": 0,
+      "notable_event_count": 3,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "training_update",
+          "committed_at": "2026-12-05T17:28:09Z",
+          "headline": "Pdt eshoponwebdn11 move",
+          "notability_score": 90,
+          "repo": "MicrosoftLearning/mslearn-devops",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/pull/59"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "MicrosoftLearning/mslearn-devops"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 1,
+      "notable_event_count": 2,
+      "product_area": "Microsoft 365",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T21:38:35Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/m365copi\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/m365copilot-docs",
+          "url": "https://github.com/MicrosoftDocs/m365copilot-docs/commit/a11b2301abf0184c18784140c75740af724a0f40"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-04T21:38:10Z",
+          "headline": "Merge pull request #1873 from MicrosoftDocs/main",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/m365copilot-docs",
+          "url": "https://github.com/MicrosoftDocs/m365copilot-docs/commit/1752162beb213511a341a11fc4c4be75a6a45ec8"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "OfficeDev/Office-Add-in-samples"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/m365copilot-docs"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "4118549d0aa11c9c15c21e9e7f78f2bf7bd8e768",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "47570579649",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/47570579649"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "Azure/confidential-computing-cvm-guest-attestation",
+      "url": "https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/161b856e5df5b93f1cc2818327bd036ed7d4fa4c",
+      "why": "Security-related change: Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master\u2026"
+    },
+    {
+      "priority": 2,
+      "repo": "Azure/AI-Landing-Zones",
+      "url": "https://github.com/Azure/AI-Landing-Zones/commit/e4abeaa569cf20993a89cd69b3d588e065089e15",
+      "why": "Release activity: docs: publish capability-host naming and validated release guidance"
+    },
+    {
+      "priority": 3,
+      "repo": "Azure/azure-cli-extensions",
+      "url": "https://github.com/Azure/azure-cli-extensions/releases/tag/arcappliance-1.9.0",
+      "why": "Release activity: arcappliance 1.9.0"
+    },
+    {
+      "priority": 4,
+      "repo": "microsoft/pylance-release",
+      "url": "https://github.com/microsoft/pylance-release/pull/8344",
+      "why": "Release activity: docs: correct editable-install, narrowing, and Copilot tool guidance for Pylance 2026.4.102"
+    },
+    {
+      "priority": 5,
+      "repo": "microsoft/XBOX-MonoGame-NetRumble",
+      "url": "https://github.com/microsoft/XBOX-MonoGame-NetRumble/pull/30",
+      "why": "Release activity: Remove the version from the README banner and add a release badge"
+    },
+    {
+      "priority": 6,
+      "repo": "Azure/azure-sdk-for-js",
+      "url": "https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/ai-voicelive_1.1.1",
+      "why": "Release activity: @azure/ai-voicelive_1.1.1"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/azure-sdk-for-java",
+      "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-core-serializer-json-jackson_1.7.1",
+      "why": "Release activity: com.azure+azure-core-serializer-json-jackson_1.7.1"
+    },
+    {
+      "priority": 8,
+      "repo": "Azure/LogicAppsUX",
+      "url": "https://github.com/Azure/LogicAppsUX/pull/9791",
+      "why": "Release activity: chore(pipeline): migrate release pipeline to azdo-pipelines template"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 125,
+    "default_branch_commits": 303,
+    "filtered_repos": 2512,
+    "inventory_repos": 16816,
+    "pushed_at_candidate_repos": 125,
+    "release_count": 8,
+    "repos_with_movement": 62,
+    "repos_with_releases": 7
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-04T19:31:44.169870Z",
+    "state_window_enabled": true,
+    "until": "2026-12-05T21:21:09.203071Z"
+  }
+}
