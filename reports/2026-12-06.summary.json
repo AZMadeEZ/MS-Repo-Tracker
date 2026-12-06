@@ -1,0 +1,360 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-06.consumer.md",
+    "dated_event_stream": "reports/2026-12-06.events.ndjson",
+    "dated_markdown": "reports/2026-12-06.md",
+    "dated_report_json": "reports/2026-12-06.json",
+    "dated_summary_json": "reports/2026-12-06.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 54,
+    "dated_path": "reports/2026-12-06.events.ndjson",
+    "event_count": 54,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 0,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-06T21:22:47.550713Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 12,
+      "bot": 17,
+      "human": 8
+    },
+    "change_types": {
+      "dependency_update": 24,
+      "docs_update": 12,
+      "release": 1
+    },
+    "event_count": 37,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure-Samples/semantic-kernel-customer-assistant-demo-java"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoftgraph/msgraph-docs-validation"
+      },
+      {
+        "event_count": 5,
+        "repo": "MicrosoftLearning/EshopOnWebDN11"
+      },
+      {
+        "event_count": 4,
+        "repo": "microsoft/aspire-samples"
+      },
+      {
+        "event_count": 3,
+        "repo": "MicrosoftDocs/azure-docs"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, Identity led the visible product-area activity in this window.",
+    "Start with human-authored changes in MicrosoftDocs/fabric-docs, MicrosoftDocs/entra-docs, MicrosoftDocs/dataexplorer-docs, MicrosoftDocs/azure-docs.",
+    "37 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 22,
+      "noisy_event_count": 13,
+      "notable_event_count": 15,
+      "product_area": "Azure",
+      "release_count": 0,
+      "repo_count": 7,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-06T12:17:34Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dataexplorer-docs",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-06T18:09:34Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22"
+        },
+        {
+          "change_type": "sample_update",
+          "committed_at": "2026-12-06T17:34:08Z",
+          "headline": "Enhance README with detailed quickstart guide for AZD deployment",
+          "notability_score": 90,
+          "repo": "Azure-Samples/modernize-bootcamp",
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "Azure-Samples/semantic-kernel-customer-assistant-demo-java"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/dataexplorer-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "Azure-Samples/modernize-bootcamp"
+        },
+        {
+          "event_count": 2,
+          "repo": "Azure/azure-sdk-for-python"
+        }
+      ]
+    },
+    {
+      "event_count": 16,
+      "noisy_event_count": 12,
+      "notable_event_count": 6,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 4,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-06T14:52:52Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/fabric-docs",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577"
+        },
+        {
+          "change_type": "training_update",
+          "committed_at": "2026-12-06T17:20:54Z",
+          "headline": "Updated to wllama v4",
+          "notability_score": 90,
+          "repo": "MicrosoftLearning/ai-apps",
+          "url": "https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/aspire-samples"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftLearning/EshopOnWebDN11"
+        },
+        {
+          "event_count": 1,
+          "repo": "MicrosoftLearning/ai-apps"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 3,
+      "notable_event_count": 5,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-05T22:10:07Z",
+          "headline": "Merge pull request #15207 from aricrowe57/release-identifier-uri-admi\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-06T11:50:21Z",
+          "headline": "Add resilient access planning concept for Global Secure Access (#15171)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ebc3650aa6337863bd6432f4df982b24ce1b7200"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-05T21:48:07Z",
+          "headline": "Use admin center for identifier URI policy guidance",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/89114f7f8a47af14ecc66e307377609a78b91404"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/entra-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 7,
+      "noisy_event_count": 7,
+      "notable_event_count": 0,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoftgraph/msgraph-docs-validation"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoftgraph/msgraph-sample-github-connector-typescript"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 2,
+      "notable_event_count": 0,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "microsoft/react-native-windows-samples"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 0,
+      "notable_event_count": 0,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "dotnet/android-api-docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/docs-maui"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "66fd340d75c7fbb5cfaed77070c57785dad041a3",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "47703417029",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/47703417029"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "MicrosoftDocs/entra-docs",
+      "url": "https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542",
+      "why": "Release activity: Merge pull request #15207 from aricrowe57/release-identifier-uri-admi\u2026"
+    },
+    {
+      "priority": 2,
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+      "why": "Feature or capability signal: Repo sync for protected branch"
+    },
+    {
+      "priority": 3,
+      "repo": "MicrosoftDocs/dataexplorer-docs",
+      "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+      "why": "Fix signal: Repo sync for protected branch"
+    },
+    {
+      "priority": 4,
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22",
+      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure-Samples/modernize-bootcamp",
+      "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0",
+      "why": "Sample update: Enhance README with detailed quickstart guide for AZD deployment"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftLearning/ai-apps",
+      "url": "https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8",
+      "why": "Training update: Updated to wllama v4"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/azure-sdk-for-python",
+      "url": "https://github.com/Azure/azure-sdk-for-python/pull/50260",
+      "why": "Docs update: Stage TypeSpec input for azure-ai-projects regenerations in Copilot setup steps"
+    },
+    {
+      "priority": 8,
+      "repo": "dotnet/docs-maui",
+      "url": "https://github.com/dotnet/docs-maui/pull/3666",
+      "why": "Fix signal: Supported platforms (.NET 11): fix iOS and Mac Catalyst minimum versions"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 85,
+    "default_branch_commits": 84,
+    "filtered_repos": 2488,
+    "inventory_repos": 16791,
+    "pushed_at_candidate_repos": 85,
+    "release_count": 0,
+    "repos_with_movement": 17,
+    "repos_with_releases": 0
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-05T19:21:09.203071Z",
+    "state_window_enabled": true,
+    "until": "2026-12-06T21:22:47.550713Z"
+  }
+}

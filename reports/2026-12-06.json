@@ -1,0 +1,3610 @@
+{
+  "activities": [
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;category:docs;org:microsoftgraph;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 14,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T08:48:39Z",
+          "headline": "Merge pull request #246 from microsoftgraph/dependabot/npm_and_yarn/b\u2026",
+          "oid": "496c48c244fd34f497a8b543e885a614145a2a3a",
+          "pr_number": 246,
+          "pr_title": "Bump @babel/core from 7.23.7 to 7.29.17",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/246",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/496c48c244fd34f497a8b543e885a614145a2a3a"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T08:46:58Z",
+          "headline": "Bump @babel/core from 7.23.7 to 7.29.17",
+          "oid": "d18d59d7b5c6251d1c65b6c7e9af016cfc0044eb",
+          "pr_number": 246,
+          "pr_title": "Bump @babel/core from 7.23.7 to 7.29.17",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/246",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/d18d59d7b5c6251d1c65b6c7e9af016cfc0044eb"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T08:44:25Z",
+          "headline": "Merge pull request #247 from microsoftgraph/dependabot/npm_and_yarn/b\u2026",
+          "oid": "51d4b167379b036aeac6ab4c17ca1dcfd816753f",
+          "pr_number": 247,
+          "pr_title": "Bump browserslist from 4.22.2 to 4.29.6",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/247",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/51d4b167379b036aeac6ab4c17ca1dcfd816753f"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T08:42:46Z",
+          "headline": "Bump browserslist from 4.22.2 to 4.29.6",
+          "oid": "5e757ec3fa232b2ff6a72d13ed5a75a49d69005f",
+          "pr_number": 247,
+          "pr_title": "Bump browserslist from 4.22.2 to 4.29.6",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/247",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/5e757ec3fa232b2ff6a72d13ed5a75a49d69005f"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T08:40:16Z",
+          "headline": "Merge pull request #244 from microsoftgraph/dependabot/npm_and_yarn/y\u2026",
+          "oid": "fb7ac23aa4eb29a4b6ed5a84bbe53f53b87c75a7",
+          "pr_number": 244,
+          "pr_title": "Bump yaml from 2.5.1 to 2.8.3",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/244",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/fb7ac23aa4eb29a4b6ed5a84bbe53f53b87c75a7"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoftgraph/msgraph-docs-validation",
+      "name": "msgraph-docs-validation",
+      "newest_commit_date": "2026-12-06T08:48:39Z",
+      "org": "microsoftgraph",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 5,
+        "human_commit_count": 0,
+        "score": 29,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "product:Microsoft Graph",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph",
+            "msgraph"
+          ],
+          "orgs": [
+            "microsoftgraph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 11,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:06:41Z",
+          "headline": "Merge pull request #3577 from MicrosoftDocs/main639321771832980352syn\u2026",
+          "oid": "41f3b492b83553b3e7ab65196da2a618c7d9783f",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/41f3b492b83553b3e7ab65196da2a618c7d9783f"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-06T18:06:20Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "e91151da33e005f5d6546bb584af97d1090ea5f5",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/e91151da33e005f5d6546bb584af97d1090ea5f5"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:02:39Z",
+          "headline": "Merge pull request #17723 from MicrosoftDocs/main",
+          "oid": "66e41df2d761ffc2bcef73be7dcb45548e1becfe",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/66e41df2d761ffc2bcef73be7dcb45548e1becfe"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T14:58:53Z",
+          "headline": "Merge pull request #17721 from cicd06/github-sha256-limitation",
+          "oid": "5a0badb74a66b1c3e1a721c28c77b2a5cb39bdfa",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/5a0badb74a66b1c3e1a721c28c77b2a5cb39bdfa"
+        },
+        {
+          "author": "Yaron",
+          "committed_date": "2026-12-06T14:52:52Z",
+          "headline": "Add GitHub SHA-256 repository limitation to Git integration",
+          "oid": "a44814570eeca1caf73d389faab597dad6bc8760",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/a44814570eeca1caf73d389faab597dad6bc8760"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-12-06T18:06:41Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 86,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:MicrosoftLearning;category:training;fallback:Unknown;org:MicrosoftLearning",
+      "classification_version": "2026-06-08",
+      "commit_count": 11,
+      "commits": [
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T20:00:40Z",
+          "headline": "Merge pull request #8 from MicrosoftLearning/dependabot/nuget/Ardalis\u2026",
+          "oid": "a69b35274d423e3be5ba5bbe7c3a618ec6f7e8b9",
+          "pr_number": 8,
+          "pr_title": "Bump Ardalis.Specification.EntityFrameworkCore from 9.3.1 to 10.0.0",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/8",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/a69b35274d423e3be5ba5bbe7c3a618ec6f7e8b9"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T20:00:17Z",
+          "headline": "Merge pull request #10 from MicrosoftLearning/dependabot/nuget/coverl\u2026",
+          "oid": "1e9cf51b30db91b2cfc003dff90df16356d66417",
+          "pr_number": 10,
+          "pr_title": "Bump coverlet.collector from 6.0.2 to 10.1.1",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/10",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/1e9cf51b30db91b2cfc003dff90df16356d66417"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T19:59:59Z",
+          "headline": "Merge pull request #9 from MicrosoftLearning/dependabot/nuget/Azure.E\u2026",
+          "oid": "048cbcf0b3a29c02ab3ba5c46c45147343f16e7b",
+          "pr_number": 9,
+          "pr_title": "Bump Azure.Extensions.AspNetCore.Configuration.Secrets from 1.4.0 to 1.5.2",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/9",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/048cbcf0b3a29c02ab3ba5c46c45147343f16e7b"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T19:59:13Z",
+          "headline": "Merge branch 'main' into dependabot/nuget/Ardalis.Specification.Entit\u2026",
+          "oid": "a64b66fbbabdba986694f81e0c6c10d3d14d70f3",
+          "pr_number": 8,
+          "pr_title": "Bump Ardalis.Specification.EntityFrameworkCore from 9.3.1 to 10.0.0",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/8",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/a64b66fbbabdba986694f81e0c6c10d3d14d70f3"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T19:58:39Z",
+          "headline": "Merge pull request #7 from MicrosoftLearning/dependabot/nuget/Ardalis\u2026",
+          "oid": "39d726ba5955b169bfd7bc89cc29628c1920e40c",
+          "pr_number": 7,
+          "pr_title": "Bump Ardalis.Specification from 9.3.1 to 10.0.0",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/7",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/39d726ba5955b169bfd7bc89cc29628c1920e40c"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftLearning/EshopOnWebDN11",
+      "name": "EshopOnWebDN11",
+      "newest_commit_date": "2026-12-05T20:00:40Z",
+      "org": "MicrosoftLearning",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "training",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 111,
+        "tags": [
+          "human-authored",
+          "security",
+          "training",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftLearning"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 10,
+      "commits": [
+        {
+          "author": "David Pine (@IEvangelist)",
+          "committed_date": "2026-12-06T04:59:25Z",
+          "headline": "Run PR CI per affected sample, in parallel (#2298)",
+          "oid": "e8166de7416822269f8bd67251b16336029749c5",
+          "pr_number": 2298,
+          "pr_title": "Run PR CI per affected sample, in parallel",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2298",
+          "url": "https://github.com/microsoft/aspire-samples/commit/e8166de7416822269f8bd67251b16336029749c5"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:34:36Z",
+          "headline": "build(deps-dev): bump the vite-tooling group (#2302)",
+          "oid": "002e1b12120eebec3c62638b06aad7c44d3c0a16",
+          "pr_number": 2302,
+          "pr_title": "build(deps-dev): bump the vite-tooling group in /samples/aspire-with-javascript/AspireJavaScript.Vite with 3 updates",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2302",
+          "url": "https://github.com/microsoft/aspire-samples/commit/002e1b12120eebec3c62638b06aad7c44d3c0a16"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:08:11Z",
+          "headline": "Bump Microsoft.OpenApi from 2.13.0 to 2.13.1 (#2304)",
+          "oid": "3c015ea720e7d30d7ef725b2cc1250eafbfb13e1",
+          "pr_number": 2304,
+          "pr_title": "Bump Microsoft.OpenApi from 2.13.0 to 2.13.1",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2304",
+          "url": "https://github.com/microsoft/aspire-samples/commit/3c015ea720e7d30d7ef725b2cc1250eafbfb13e1"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:08:05Z",
+          "headline": "build(deps-dev): bump the angular-tooling group (#2303)",
+          "oid": "fd8aa25dae5314dfd12972b293cc80b907d013f3",
+          "pr_number": 2303,
+          "pr_title": "build(deps-dev): bump the angular-tooling group in /samples/aspire-with-javascript/AspireJavaScript.Angular with 3 updates",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2303",
+          "url": "https://github.com/microsoft/aspire-samples/commit/fd8aa25dae5314dfd12972b293cc80b907d013f3"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:07:59Z",
+          "headline": "build(deps): bump actions/create-github-app-token (#2301)",
+          "oid": "b85b37eb6bc7113b3922debfaddf3ddd4dfae889",
+          "pr_number": 2301,
+          "pr_title": "build(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 in the github-actions group",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2301",
+          "url": "https://github.com/microsoft/aspire-samples/commit/b85b37eb6bc7113b3922debfaddf3ddd4dfae889"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/aspire-samples",
+      "name": "aspire-samples",
+      "newest_commit_date": "2026-12-06T04:59:25Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 4,
+        "human_commit_count": 1,
+        "score": 50,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;keyword:bicep;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 8,
+      "commits": [
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-06T20:29:12Z",
+          "headline": "Merge pull request #104 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "76d5c542d46ba687de0a958bc78ef29ffad1529b",
+          "pr_number": 104,
+          "pr_title": "Bump ws in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/104",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/76d5c542d46ba687de0a958bc78ef29ffad1529b"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T20:28:33Z",
+          "headline": "Bump ws in /src/main/webapp",
+          "oid": "72805dcb7afdfff9de12f63f397f6563e7c98584",
+          "pr_number": 104,
+          "pr_title": "Bump ws in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/104",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/72805dcb7afdfff9de12f63f397f6563e7c98584"
+        },
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-06T20:27:01Z",
+          "headline": "Merge pull request #105 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "d517397ba1aeeb2e9e99de64531af5cdcffd7e46",
+          "pr_number": 105,
+          "pr_title": "Bump node-forge from 1.4.3 to 1.4.4 in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/105",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/d517397ba1aeeb2e9e99de64531af5cdcffd7e46"
+        },
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-06T20:25:56Z",
+          "headline": "Merge pull request #102 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "0fcce915f6ceb52c5e2af700becabb6adff79ff8",
+          "pr_number": 102,
+          "pr_title": "Bump terser from 5.31.3 to 5.51.4 in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/102",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/0fcce915f6ceb52c5e2af700becabb6adff79ff8"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T20:25:43Z",
+          "headline": "Bump node-forge from 1.4.3 to 1.4.4 in /src/main/webapp",
+          "oid": "ce5c39e6d298d49ed4d226f5939704afac4c792e",
+          "pr_number": 105,
+          "pr_title": "Bump node-forge from 1.4.3 to 1.4.4 in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/105",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/ce5c39e6d298d49ed4d226f5939704afac4c792e"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/semantic-kernel-customer-assistant-demo-java",
+      "name": "semantic-kernel-customer-assistant-demo-java",
+      "newest_commit_date": "2026-12-06T20:29:12Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 3,
+        "score": 48,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 6,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:02:35Z",
+          "headline": "Merge pull request #2960 from MicrosoftDocs/main639321769455404909syn\u2026",
+          "oid": "fb57fa0d4eb624efcf4090034ad9f6aaf7e4f478",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/fb57fa0d4eb624efcf4090034ad9f6aaf7e4f478"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-06T18:02:23Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/dataexpl\u2026",
+          "oid": "3017f961eef3cc2b407b4f4cdf607050218f3c1c",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/3017f961eef3cc2b407b4f4cdf607050218f3c1c"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:01:38Z",
+          "headline": "Merge pull request #7650 from MicrosoftDocs/main",
+          "oid": "585398859f757e79859878d162bc4c36835c312e",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/585398859f757e79859878d162bc4c36835c312e"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T12:21:34Z",
+          "headline": "Merge pull request #7649 from MrLederer/patch-9",
+          "oid": "db0f72f47bdc65e677a63442f64004c5a49be96a",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/db0f72f47bdc65e677a63442f64004c5a49be96a"
+        },
+        {
+          "author": "Carmel Lederer (@MrLederer)",
+          "committed_date": "2026-12-06T12:17:34Z",
+          "headline": "Fix formatting in query weak consistency policy document",
+          "oid": "a192fc2d72c46ac91f896fca3383c83d6020965b",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/a192fc2d72c46ac91f896fca3383c83d6020965b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/dataexplorer-docs",
+      "name": "dataexplorer-docs",
+      "newest_commit_date": "2026-12-06T18:02:35Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 81,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 5,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-06T18:09:34Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "3f4cc0fdb17f7bf8e9d0224917531dc375656d22",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:08:55Z",
+          "headline": "Merge pull request #323474 from MicrosoftDocs/main",
+          "oid": "6fc5ea4f03b62f4f6680c5ba45ccd82d7323584f",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/6fc5ea4f03b62f4f6680c5ba45ccd82d7323584f"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T16:10:27Z",
+          "headline": "Merge pull request #323443 from preranaprajapat/patch-8",
+          "oid": "87c8b25a89dfc2053bda2ab93dea2adeb9528a27",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/87c8b25a89dfc2053bda2ab93dea2adeb9528a27"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T14:45:47Z",
+          "headline": "Merge pull request #323473 from yuvalpery/patch-21",
+          "oid": "ce65bce59c91f055df55d947a834a9eb2f73eded",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/ce65bce59c91f055df55d947a834a9eb2f73eded"
+        },
+        {
+          "author": "yuvalpery (@yuvalpery)",
+          "committed_date": "2026-12-06T14:27:47Z",
+          "headline": "Update CVEs for remote code execution and content types",
+          "oid": "612943ebb45cd0022a28895cc860e33aa6cefbb5",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/612943ebb45cd0022a28895cc860e33aa6cefbb5"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-12-06T18:09:34Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 80,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:entra;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 5,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T13:33:13Z",
+          "headline": "Merge pull request #15210 from MicrosoftDocs/main",
+          "oid": "20ca3c684ac4ac641dc2e2024c538f7d2ba86bde",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/20ca3c684ac4ac641dc2e2024c538f7d2ba86bde"
+        },
+        {
+          "author": "Alexander Pavlovsky (@idMdev)",
+          "committed_date": "2026-12-06T11:50:21Z",
+          "headline": "Add resilient access planning concept for Global Secure Access (#15171)",
+          "oid": "ebc3650aa6337863bd6432f4df982b24ce1b7200",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ebc3650aa6337863bd6432f4df982b24ce1b7200"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-05T23:33:23Z",
+          "headline": "Merge pull request #15209 from MicrosoftDocs/main",
+          "oid": "047206d2e818b9eb7f65450d7cc8b05a5fb1fa18",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/047206d2e818b9eb7f65450d7cc8b05a5fb1fa18"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-05T22:10:07Z",
+          "headline": "Merge pull request #15207 from aricrowe57/release-identifier-uri-admi\u2026",
+          "oid": "db9accd2302fdf6c6278bc0266b713259cea5542",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542"
+        },
+        {
+          "author": "Ari Crowe (@aricrowe57)",
+          "committed_date": "2026-12-05T21:48:07Z",
+          "headline": "Use admin center for identifier URI policy guidance",
+          "oid": "89114f7f8a47af14ecc66e307377609a78b91404",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/89114f7f8a47af14ecc66e307377609a78b91404"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/entra-docs",
+      "name": "entra-docs",
+      "newest_commit_date": "2026-12-06T13:33:13Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Identity",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 90,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release-language",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "entra",
+            "release"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "AdonisLL (@AdonisLL)",
+          "committed_date": "2026-12-06T17:34:08Z",
+          "headline": "Enhance README with detailed quickstart guide for AZD deployment",
+          "oid": "5b5836679317360cd6fa836322b68d2cba37ace0",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0"
+        },
+        {
+          "author": "Adonis (@AdonisLL)",
+          "committed_date": "2026-12-06T17:10:04Z",
+          "headline": "Merge pull request #113 from Azure-Samples/agents/sql-deployment-erro\u2026",
+          "oid": "a8fb59bb666d8c3eb0279b9278b8abf865b7bb47",
+          "pr_number": 113,
+          "pr_title": "Agent Host changes for agents/sql-deployment-error-handling",
+          "pr_url": "https://github.com/Azure-Samples/modernize-bootcamp/pull/113",
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/a8fb59bb666d8c3eb0279b9278b8abf865b7bb47"
+        },
+        {
+          "author": "AdonisLL (@AdonisLL)",
+          "committed_date": "2026-12-06T15:38:30Z",
+          "headline": "Agent Host changes for agents/sql-deployment-error-handling",
+          "oid": "3ab6e401aa280e24506f8d4c7f53ea0f85ecf191",
+          "pr_number": 113,
+          "pr_title": "Agent Host changes for agents/sql-deployment-error-handling",
+          "pr_url": "https://github.com/Azure-Samples/modernize-bootcamp/pull/113",
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/3ab6e401aa280e24506f8d4c7f53ea0f85ecf191"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/modernize-bootcamp",
+      "name": "modernize-bootcamp",
+      "newest_commit_date": "2026-12-06T17:34:08Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 78,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:sdk;org:Azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Glenn Harper (@glharper)",
+          "committed_date": "2026-12-06T16:34:42Z",
+          "headline": "Stage TypeSpec input for azure-ai-projects regenerations in Copilot s\u2026",
+          "oid": "f5b4401627f1b995a1ed3de4b8554e50a064c9e5",
+          "pr_number": 50260,
+          "pr_title": "Stage TypeSpec input for azure-ai-projects regenerations in Copilot setup steps",
+          "pr_url": "https://github.com/Azure/azure-sdk-for-python/pull/50260",
+          "url": "https://github.com/Azure/azure-sdk-for-python/commit/f5b4401627f1b995a1ed3de4b8554e50a064c9e5"
+        },
+        {
+          "author": "Swarup Chanda (@swarupecenits)",
+          "committed_date": "2026-12-06T15:06:04Z",
+          "headline": "[azure-ai-ml] Validate workspace discovery URLs before authenticated \u2026",
+          "oid": "c122b797f3f47c673da37caf05e546162d9e658b",
+          "pr_number": 50160,
+          "pr_title": "[azure-ai-ml] Validate workspace discovery URLs before authenticated requests",
+          "pr_url": "https://github.com/Azure/azure-sdk-for-python/pull/50160",
+          "url": "https://github.com/Azure/azure-sdk-for-python/commit/c122b797f3f47c673da37caf05e546162d9e658b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/azure-sdk-for-python",
+      "name": "azure-sdk-for-python",
+      "newest_commit_date": "2026-12-06T16:34:42Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "copilot",
+            "sdk"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure SDK"
+          ],
+          "repos": [
+            "Azure/azure-sdk-for-python"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;org:microsoftgraph;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T06:27:16Z",
+          "headline": "Merge pull request #319 from microsoftgraph/dependabot/npm_and_yarn/c\u2026",
+          "oid": "96f6b2c8fa737a3ed65a86b910c82276b5274e83",
+          "pr_number": 319,
+          "pr_title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/pull/319",
+          "url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/commit/96f6b2c8fa737a3ed65a86b910c82276b5274e83"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T06:26:28Z",
+          "headline": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "oid": "f8bc8e8540666ef329f81eed80bd44df87acc66c",
+          "pr_number": 319,
+          "pr_title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/pull/319",
+          "url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/commit/f8bc8e8540666ef329f81eed80bd44df87acc66c"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoftgraph/msgraph-sample-github-connector-typescript",
+      "name": "msgraph-sample-github-connector-typescript",
+      "newest_commit_date": "2026-12-06T06:27:16Z",
+      "org": "microsoftgraph",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 0,
+        "score": 17,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "product:Microsoft Graph",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph",
+            "msgraph"
+          ],
+          "orgs": [
+            "microsoftgraph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;keyword:windows;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-05T23:24:15Z",
+          "headline": "\ud83d\udce6 Bump the security-updates group across 4 directories with 6 updates\u2026",
+          "oid": "f486e37472f666e36b6aaf68c8a3ac726f75199c",
+          "pr_number": 1376,
+          "pr_title": "\ud83d\udce6 Bump the security-updates group across 4 directories with 6 updates",
+          "pr_url": "https://github.com/microsoft/react-native-windows-samples/pull/1376",
+          "url": "https://github.com/microsoft/react-native-windows-samples/commit/f486e37472f666e36b6aaf68c8a3ac726f75199c"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-05T23:23:00Z",
+          "headline": "\ud83d\udce6 Bump the all-dependencies group across 3 directories with 1 update \u2026",
+          "oid": "6cd9ab24130bccfaa241d4526815bb18c17897e2",
+          "pr_number": 1377,
+          "pr_title": "\ud83d\udce6 Bump the all-dependencies group across 3 directories with 1 update",
+          "pr_url": "https://github.com/microsoft/react-native-windows-samples/pull/1377",
+          "url": "https://github.com/microsoft/react-native-windows-samples/commit/6cd9ab24130bccfaa241d4526815bb18c17897e2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/react-native-windows-samples",
+      "name": "react-native-windows-samples",
+      "newest_commit_date": "2026-12-05T23:24:15Z",
+      "org": "microsoft",
+      "product_area": "Windows",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 0,
+        "score": 42,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples",
+          "security",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:MicrosoftLearning;category:training;fallback:Unknown;org:MicrosoftLearning",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "GraemeMalcolm (@GraemeMalcolm)",
+          "committed_date": "2026-12-06T17:20:54Z",
+          "headline": "Updated to wllama v4",
+          "oid": "a220acd67a865630179f992d2f093af5da4725b8",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftLearning/ai-apps",
+      "name": "ai-apps",
+      "newest_commit_date": "2026-12-06T17:20:54Z",
+      "org": "MicrosoftLearning",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "training",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "training",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftLearning"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "MicrosoftLearning/ai-apps"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T00:28:52Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "88c360a154f76f226069ab8f5a35863adcdada3c",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/88c360a154f76f226069ab8f5a35863adcdada3c"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-12-06T00:28:52Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 26,
+        "tags": [
+          "bot-only",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:api;org:dotnet;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-12-05T22:56:58Z",
+          "headline": "Link Java member references in Android Telecom, Accessibility, Java.T\u2026",
+          "oid": "6b1c5411559efcd951f816281032e507dc396092",
+          "pr_number": 2099,
+          "pr_title": "Link Java member references in Android Telecom, Accessibility, Java.Time and related docs (java-member-crefs group 10)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2099",
+          "url": "https://github.com/dotnet/android-api-docs/commit/6b1c5411559efcd951f816281032e507dc396092"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/android-api-docs",
+      "name": "android-api-docs",
+      "newest_commit_date": "2026-12-05T22:56:58Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "operator",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;category:samples;org:Azure;keyword:policy",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-05T21:51:34Z",
+          "headline": "Bump cross-spawn from 7.0.6 to 7.1.2 (#1625)",
+          "oid": "f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e",
+          "pr_number": 1625,
+          "pr_title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "pr_url": "https://github.com/Azure/azure-policy/pull/1625",
+          "url": "https://github.com/Azure/azure-policy/commit/f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e"
+        }
+      ],
+      "default_branch": "master",
+      "full_name": "Azure/azure-policy",
+      "name": "azure-policy",
+      "newest_commit_date": "2026-12-05T21:51:34Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Ahmed Mohamed (@AhmedMohamedGaber)",
+          "committed_date": "2026-12-05T19:45:00Z",
+          "headline": "Fix .NET 11 iOS and Mac Catalyst minimum versions in supported platfo\u2026",
+          "oid": "0440b378b60581fb1a89ba6fc3cbd0a469169793",
+          "pr_number": 3666,
+          "pr_title": "Supported platforms (.NET 11): fix iOS and Mac Catalyst minimum versions",
+          "pr_url": "https://github.com/dotnet/docs-maui/pull/3666",
+          "url": "https://github.com/dotnet/docs-maui/commit/0440b378b60581fb1a89ba6fc3cbd0a469169793"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/docs-maui",
+      "name": "docs-maui",
+      "newest_commit_date": "2026-12-05T19:45:00Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 51,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release-language"
+        ],
+        "watchlist_matches": {}
+      }
+    }
+  ],
+  "artifact_type": "tracker-report",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 54,
+    "dated_path": "reports/2026-12-06.events.ndjson",
+    "event_count": 54,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 0,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "events_calibration": {},
+  "events_prefilter": {
+    "enabled": false,
+    "mode": "off"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "generated_at": "2026-12-06T21:22:47.550713Z",
+  "graphql": {
+    "batch_size": 35,
+    "candidate_repos": 85,
+    "count_batches": 3,
+    "detail_batches": 1,
+    "max_commits": 5,
+    "mode": "two-stage",
+    "remaining_at_start": 5000,
+    "repos_counted": 85,
+    "repos_enriched": 17,
+    "repos_with_count": 17,
+    "repos_with_movement": 17,
+    "requested_batch_size": 0,
+    "stage_one_total_commits": 84,
+    "strategy": "balanced"
+  },
+  "lifecycle": {
+    "archived_changed": [],
+    "available": true,
+    "category_changed": [],
+    "completed_at": "2026-12-06T21:22:14.523764Z",
+    "counts": {
+      "archived_changed": 0,
+      "category_changed": 0,
+      "default_branch_changed": 0,
+      "fork_changed": 0,
+      "new_repos": 0,
+      "removed_repos": 0
+    },
+    "default_branch_changed": [],
+    "fork_changed": [],
+    "mode": "incremental",
+    "new_repos": [],
+    "orgs_completed": [
+      "Azure",
+      "Azure-Samples",
+      "MicrosoftDocs",
+      "MicrosoftLearning",
+      "OfficeDev",
+      "PowerShell",
+      "SharePoint",
+      "aspnet",
+      "dotnet",
+      "microsoft",
+      "microsoftgraph"
+    ],
+    "removed_repos": []
+  },
+  "noise_summary": {
+    "actor_types": {
+      "automation": 12,
+      "bot": 17,
+      "human": 8
+    },
+    "change_types": {
+      "dependency_update": 24,
+      "docs_update": 12,
+      "release": 1
+    },
+    "event_count": 37,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure-Samples/semantic-kernel-customer-assistant-demo-java"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoftgraph/msgraph-docs-validation"
+      },
+      {
+        "event_count": 5,
+        "repo": "MicrosoftLearning/EshopOnWebDN11"
+      },
+      {
+        "event_count": 4,
+        "repo": "microsoft/aspire-samples"
+      },
+      {
+        "event_count": 3,
+        "repo": "MicrosoftDocs/azure-docs"
+      }
+    ]
+  },
+  "notable_changes": [
+    {
+      "actor_type": "bot",
+      "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+      "category": "docs",
+      "change_type": "release",
+      "commit_url": "https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542",
+      "committed_at": "2026-12-05T22:10:07Z",
+      "customer_visible": "true",
+      "event_id": "github_commit:MicrosoftDocs/entra-docs:db9accd2302fdf6c6278bc0266b713259cea5542",
+      "headline": "Merge pull request #15207 from aricrowe57/release-identifier-uri-admi\u2026",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "release",
+        "automation_or_bot"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Identity",
+      "repo": "MicrosoftDocs/entra-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Yaron",
+      "category": "docs",
+      "change_type": "feature",
+      "commit_url": "https://github.com/MicrosoftDocs/fabric-docs/commit/a44814570eeca1caf73d389faab597dad6bc8760",
+      "committed_at": "2026-12-06T14:52:52Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/fabric-docs:a44814570eeca1caf73d389faab597dad6bc8760",
+      "headline": "Add GitHub SHA-256 repository limitation to Git integration",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 3577,
+      "pr_title": "Repo sync for protected branch",
+      "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/fabric-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Alexander Pavlovsky (@idMdev)",
+      "category": "docs",
+      "change_type": "feature",
+      "commit_url": "https://github.com/MicrosoftDocs/entra-docs/commit/ebc3650aa6337863bd6432f4df982b24ce1b7200",
+      "committed_at": "2026-12-06T11:50:21Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/entra-docs:ebc3650aa6337863bd6432f4df982b24ce1b7200",
+      "headline": "Add resilient access planning concept for Global Secure Access (#15171)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Identity",
+      "repo": "MicrosoftDocs/entra-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Carmel Lederer (@MrLederer)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/a192fc2d72c46ac91f896fca3383c83d6020965b",
+      "committed_at": "2026-12-06T12:17:34Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/dataexplorer-docs:a192fc2d72c46ac91f896fca3383c83d6020965b",
+      "headline": "Fix formatting in query weak consistency policy document",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 2960,
+      "pr_title": "Repo sync for protected branch",
+      "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/dataexplorer-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22",
+      "committed_at": "2026-12-06T18:09:34Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:3f4cc0fdb17f7bf8e9d0224917531dc375656d22",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "AdonisLL (@AdonisLL)",
+      "category": "samples",
+      "change_type": "sample_update",
+      "commit_url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0",
+      "committed_at": "2026-12-06T17:34:08Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure-Samples/modernize-bootcamp:5b5836679317360cd6fa836322b68d2cba37ace0",
+      "headline": "Enhance README with detailed quickstart guide for AZD deployment",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "Azure-Samples/modernize-bootcamp"
+    },
+    {
+      "actor_type": "human",
+      "author": "GraemeMalcolm (@GraemeMalcolm)",
+      "category": "training",
+      "change_type": "training_update",
+      "commit_url": "https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8",
+      "committed_at": "2026-12-06T17:20:54Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftLearning/ai-apps:a220acd67a865630179f992d2f093af5da4725b8",
+      "headline": "Updated to wllama v4",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Unknown",
+      "repo": "MicrosoftLearning/ai-apps"
+    },
+    {
+      "actor_type": "human",
+      "author": "Adonis (@AdonisLL)",
+      "category": "samples",
+      "change_type": "sample_update",
+      "commit_url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/a8fb59bb666d8c3eb0279b9278b8abf865b7bb47",
+      "committed_at": "2026-12-06T17:10:04Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure-Samples/modernize-bootcamp:a8fb59bb666d8c3eb0279b9278b8abf865b7bb47",
+      "headline": "Merge pull request #113 from Azure-Samples/agents/sql-deployment-erro\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 113,
+      "pr_title": "Agent Host changes for agents/sql-deployment-error-handling",
+      "pr_url": "https://github.com/Azure-Samples/modernize-bootcamp/pull/113",
+      "product_area": "Azure",
+      "repo": "Azure-Samples/modernize-bootcamp"
+    },
+    {
+      "actor_type": "human",
+      "author": "Glenn Harper (@glharper)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/Azure/azure-sdk-for-python/commit/f5b4401627f1b995a1ed3de4b8554e50a064c9e5",
+      "committed_at": "2026-12-06T16:34:42Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure/azure-sdk-for-python:f5b4401627f1b995a1ed3de4b8554e50a064c9e5",
+      "headline": "Stage TypeSpec input for azure-ai-projects regenerations in Copilot s\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 50260,
+      "pr_title": "Stage TypeSpec input for azure-ai-projects regenerations in Copilot setup steps",
+      "pr_url": "https://github.com/Azure/azure-sdk-for-python/pull/50260",
+      "product_area": "Azure",
+      "repo": "Azure/azure-sdk-for-python"
+    },
+    {
+      "actor_type": "human",
+      "author": "Swarup Chanda (@swarupecenits)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/Azure/azure-sdk-for-python/commit/c122b797f3f47c673da37caf05e546162d9e658b",
+      "committed_at": "2026-12-06T15:06:04Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure/azure-sdk-for-python:c122b797f3f47c673da37caf05e546162d9e658b",
+      "headline": "[azure-ai-ml] Validate workspace discovery URLs before authenticated \u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 50160,
+      "pr_title": "[azure-ai-ml] Validate workspace discovery URLs before authenticated requests",
+      "pr_url": "https://github.com/Azure/azure-sdk-for-python/pull/50160",
+      "product_area": "Azure",
+      "repo": "Azure/azure-sdk-for-python"
+    },
+    {
+      "actor_type": "human",
+      "author": "yuvalpery (@yuvalpery)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/612943ebb45cd0022a28895cc860e33aa6cefbb5",
+      "committed_at": "2026-12-06T14:27:47Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:612943ebb45cd0022a28895cc860e33aa6cefbb5",
+      "headline": "Update CVEs for remote code execution and content types",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Ari Crowe (@aricrowe57)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/entra-docs/commit/89114f7f8a47af14ecc66e307377609a78b91404",
+      "committed_at": "2026-12-05T21:48:07Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/entra-docs:89114f7f8a47af14ecc66e307377609a78b91404",
+      "headline": "Use admin center for identifier URI policy guidance",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Identity",
+      "repo": "MicrosoftDocs/entra-docs"
+    },
+    {
+      "actor_type": "automation",
+      "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/6fc5ea4f03b62f4f6680c5ba45ccd82d7323584f",
+      "committed_at": "2026-12-06T18:08:55Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:6fc5ea4f03b62f4f6680c5ba45ccd82d7323584f",
+      "headline": "Merge pull request #323474 from MicrosoftDocs/main",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "bot",
+      "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/87c8b25a89dfc2053bda2ab93dea2adeb9528a27",
+      "committed_at": "2026-12-06T16:10:27Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:87c8b25a89dfc2053bda2ab93dea2adeb9528a27",
+      "headline": "Merge pull request #323443 from preranaprajapat/patch-8",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "automation",
+      "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/entra-docs/commit/20ca3c684ac4ac641dc2e2024c538f7d2ba86bde",
+      "committed_at": "2026-12-06T13:33:13Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/entra-docs:20ca3c684ac4ac641dc2e2024c538f7d2ba86bde",
+      "headline": "Merge pull request #15210 from MicrosoftDocs/main",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Identity",
+      "repo": "MicrosoftDocs/entra-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Ahmed Mohamed (@AhmedMohamedGaber)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/docs-maui/commit/0440b378b60581fb1a89ba6fc3cbd0a469169793",
+      "committed_at": "2026-12-05T19:45:00Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/docs-maui:0440b378b60581fb1a89ba6fc3cbd0a469169793",
+      "headline": "Fix .NET 11 iOS and Mac Catalyst minimum versions in supported platfo\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 61,
+      "pr_number": 3666,
+      "pr_title": "Supported platforms (.NET 11): fix iOS and Mac Catalyst minimum versions",
+      "pr_url": "https://github.com/dotnet/docs-maui/pull/3666",
+      "product_area": ".NET",
+      "repo": "dotnet/docs-maui"
+    },
+    {
+      "actor_type": "human",
+      "author": "David Pine (@IEvangelist)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/microsoft/aspire-samples/commit/e8166de7416822269f8bd67251b16336029749c5",
+      "committed_at": "2026-12-06T04:59:25Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/aspire-samples:e8166de7416822269f8bd67251b16336029749c5",
+      "headline": "Run PR CI per affected sample, in parallel (#2298)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 60,
+      "pr_number": 2298,
+      "pr_title": "Run PR CI per affected sample, in parallel",
+      "pr_url": "https://github.com/microsoft/aspire-samples/pull/2298",
+      "product_area": "Unknown",
+      "repo": "microsoft/aspire-samples"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jonathan Peppers (@jonathanpeppers)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/dotnet/android-api-docs/commit/6b1c5411559efcd951f816281032e507dc396092",
+      "committed_at": "2026-12-05T22:56:58Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/android-api-docs:6b1c5411559efcd951f816281032e507dc396092",
+      "headline": "Link Java member references in Android Telecom, Accessibility, Java.T\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 51,
+      "pr_number": 2099,
+      "pr_title": "Link Java member references in Android Telecom, Accessibility, Java.Time and related docs (java-member-crefs group 10)",
+      "pr_url": "https://github.com/dotnet/android-api-docs/pull/2099",
+      "product_area": ".NET",
+      "repo": "dotnet/android-api-docs"
+    }
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 22,
+      "noisy_event_count": 13,
+      "notable_event_count": 15,
+      "product_area": "Azure",
+      "release_count": 0,
+      "repo_count": 7,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-06T12:17:34Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dataexplorer-docs",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-06T18:09:34Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22"
+        },
+        {
+          "change_type": "sample_update",
+          "committed_at": "2026-12-06T17:34:08Z",
+          "headline": "Enhance README with detailed quickstart guide for AZD deployment",
+          "notability_score": 90,
+          "repo": "Azure-Samples/modernize-bootcamp",
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "Azure-Samples/semantic-kernel-customer-assistant-demo-java"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/dataexplorer-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "Azure-Samples/modernize-bootcamp"
+        },
+        {
+          "event_count": 2,
+          "repo": "Azure/azure-sdk-for-python"
+        }
+      ]
+    },
+    {
+      "event_count": 16,
+      "noisy_event_count": 12,
+      "notable_event_count": 6,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 4,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-06T14:52:52Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/fabric-docs",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577"
+        },
+        {
+          "change_type": "training_update",
+          "committed_at": "2026-12-06T17:20:54Z",
+          "headline": "Updated to wllama v4",
+          "notability_score": 90,
+          "repo": "MicrosoftLearning/ai-apps",
+          "url": "https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/aspire-samples"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftLearning/EshopOnWebDN11"
+        },
+        {
+          "event_count": 1,
+          "repo": "MicrosoftLearning/ai-apps"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 3,
+      "notable_event_count": 5,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-05T22:10:07Z",
+          "headline": "Merge pull request #15207 from aricrowe57/release-identifier-uri-admi\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-06T11:50:21Z",
+          "headline": "Add resilient access planning concept for Global Secure Access (#15171)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ebc3650aa6337863bd6432f4df982b24ce1b7200"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-05T21:48:07Z",
+          "headline": "Use admin center for identifier URI policy guidance",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/89114f7f8a47af14ecc66e307377609a78b91404"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/entra-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 7,
+      "noisy_event_count": 7,
+      "notable_event_count": 0,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoftgraph/msgraph-docs-validation"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoftgraph/msgraph-sample-github-connector-typescript"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 2,
+      "notable_event_count": 0,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "microsoft/react-native-windows-samples"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 0,
+      "notable_event_count": 0,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "dotnet/android-api-docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/docs-maui"
+        }
+      ]
+    }
+  ],
+  "recent_repo_creations": [],
+  "releases": {
+    "items": [],
+    "summary": {
+      "candidate_repo_cap": 150,
+      "enabled": true,
+      "error_count": 0,
+      "errors": [],
+      "max_releases_per_repo": 5,
+      "mode": "candidates-and-watched",
+      "repos_checked": 150,
+      "repos_with_releases": 0,
+      "requests_changed": 150,
+      "requests_checked": 150,
+      "requests_not_modified": 0
+    }
+  },
+  "schema_url": "schemas/report.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "66fd340d75c7fbb5cfaed77070c57785dad041a3",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "47703417029",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/47703417029"
+  },
+  "summaries": {
+    "by_category": {
+      "docs": 10,
+      "samples": 5,
+      "training": 2
+    },
+    "by_org": {
+      "Azure": 3,
+      "Azure-Samples": 2,
+      "MicrosoftDocs": 4,
+      "MicrosoftLearning": 2,
+      "dotnet": 2,
+      "microsoft": 2,
+      "microsoftgraph": 2
+    },
+    "signals": {
+      "bot_or_dependency_noise": [
+        {
+          "full_name": "microsoft/react-native-windows-samples",
+          "score": 42,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples",
+            "security",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "security"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoftgraph/msgraph-docs-validation",
+          "score": 29,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "product:Microsoft Graph",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph",
+              "msgraph"
+            ],
+            "orgs": [
+              "microsoftgraph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 26,
+          "tags": [
+            "bot-only",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoftgraph/msgraph-sample-github-connector-typescript",
+          "score": 17,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "product:Microsoft Graph",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph",
+              "msgraph"
+            ],
+            "orgs": [
+              "microsoftgraph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/azure-policy",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        }
+      ],
+      "high_signal": [
+        {
+          "full_name": "MicrosoftLearning/EshopOnWebDN11",
+          "score": 111,
+          "tags": [
+            "human-authored",
+            "security",
+            "training",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftLearning"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/entra-docs",
+          "score": 90,
+          "tags": [
+            "docs",
+            "human-authored",
+            "release-language",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "entra",
+              "release"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 86,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/dataexplorer-docs",
+          "score": 81,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 80,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/modernize-bootcamp",
+          "score": 78,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/azure-sdk-for-python",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "copilot",
+              "sdk"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure SDK"
+            ],
+            "repos": [
+              "Azure/azure-sdk-for-python"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftLearning/ai-apps",
+          "score": 76,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "training",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftLearning"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "MicrosoftLearning/ai-apps"
+            ]
+          }
+        },
+        {
+          "full_name": "dotnet/docs-maui",
+          "score": 51,
+          "tags": [
+            "docs",
+            "human-authored",
+            "release-language"
+          ],
+          "watchlist_matches": {}
+        },
+        {
+          "full_name": "microsoft/aspire-samples",
+          "score": 50,
+          "tags": [
+            "docs",
+            "human-authored"
+          ],
+          "watchlist_matches": {}
+        }
+      ],
+      "tag_counts": {
+        "bot-only": 5,
+        "dependency-noise": 4,
+        "docs": 10,
+        "human-authored": 12,
+        "product:Azure AI": 2,
+        "product:Azure SDK": 1,
+        "product:Microsoft Graph": 2,
+        "release-language": 2,
+        "samples": 5,
+        "security": 2,
+        "training": 2,
+        "watchlist": 13
+      },
+      "watched": [
+        {
+          "full_name": "MicrosoftLearning/EshopOnWebDN11",
+          "score": 111,
+          "tags": [
+            "human-authored",
+            "security",
+            "training",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftLearning"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/entra-docs",
+          "score": 90,
+          "tags": [
+            "docs",
+            "human-authored",
+            "release-language",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "entra",
+              "release"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 86,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/dataexplorer-docs",
+          "score": 81,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 80,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/modernize-bootcamp",
+          "score": 78,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/azure-sdk-for-python",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure SDK",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "copilot",
+              "sdk"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure SDK"
+            ],
+            "repos": [
+              "Azure/azure-sdk-for-python"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftLearning/ai-apps",
+          "score": 76,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "training",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftLearning"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "MicrosoftLearning/ai-apps"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/react-native-windows-samples",
+          "score": 42,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples",
+            "security",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "security"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoftgraph/msgraph-docs-validation",
+          "score": 29,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "product:Microsoft Graph",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph",
+              "msgraph"
+            ],
+            "orgs": [
+              "microsoftgraph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 26,
+          "tags": [
+            "bot-only",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoftgraph/msgraph-sample-github-connector-typescript",
+          "score": 17,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "product:Microsoft Graph",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph",
+              "msgraph"
+            ],
+            "orgs": [
+              "microsoftgraph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/azure-policy",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "MicrosoftDocs/entra-docs",
+      "url": "https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542",
+      "why": "Release activity: Merge pull request #15207 from aricrowe57/release-identifier-uri-admi\u2026"
+    },
+    {
+      "priority": 2,
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+      "why": "Feature or capability signal: Repo sync for protected branch"
+    },
+    {
+      "priority": 3,
+      "repo": "MicrosoftDocs/dataexplorer-docs",
+      "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+      "why": "Fix signal: Repo sync for protected branch"
+    },
+    {
+      "priority": 4,
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22",
+      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure-Samples/modernize-bootcamp",
+      "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0",
+      "why": "Sample update: Enhance README with detailed quickstart guide for AZD deployment"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftLearning/ai-apps",
+      "url": "https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8",
+      "why": "Training update: Updated to wllama v4"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/azure-sdk-for-python",
+      "url": "https://github.com/Azure/azure-sdk-for-python/pull/50260",
+      "why": "Docs update: Stage TypeSpec input for azure-ai-projects regenerations in Copilot setup steps"
+    },
+    {
+      "priority": 8,
+      "repo": "dotnet/docs-maui",
+      "url": "https://github.com/dotnet/docs-maui/pull/3666",
+      "why": "Fix signal: Supported platforms (.NET 11): fix iOS and Mac Catalyst minimum versions"
+    }
+  ],
+  "top_repos": [
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:MicrosoftLearning;category:training;fallback:Unknown;org:MicrosoftLearning",
+      "classification_version": "2026-06-08",
+      "commit_count": 11,
+      "commits": [
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T20:00:40Z",
+          "headline": "Merge pull request #8 from MicrosoftLearning/dependabot/nuget/Ardalis\u2026",
+          "oid": "a69b35274d423e3be5ba5bbe7c3a618ec6f7e8b9",
+          "pr_number": 8,
+          "pr_title": "Bump Ardalis.Specification.EntityFrameworkCore from 9.3.1 to 10.0.0",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/8",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/a69b35274d423e3be5ba5bbe7c3a618ec6f7e8b9"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T20:00:17Z",
+          "headline": "Merge pull request #10 from MicrosoftLearning/dependabot/nuget/coverl\u2026",
+          "oid": "1e9cf51b30db91b2cfc003dff90df16356d66417",
+          "pr_number": 10,
+          "pr_title": "Bump coverlet.collector from 6.0.2 to 10.1.1",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/10",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/1e9cf51b30db91b2cfc003dff90df16356d66417"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T19:59:59Z",
+          "headline": "Merge pull request #9 from MicrosoftLearning/dependabot/nuget/Azure.E\u2026",
+          "oid": "048cbcf0b3a29c02ab3ba5c46c45147343f16e7b",
+          "pr_number": 9,
+          "pr_title": "Bump Azure.Extensions.AspNetCore.Configuration.Secrets from 1.4.0 to 1.5.2",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/9",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/048cbcf0b3a29c02ab3ba5c46c45147343f16e7b"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T19:59:13Z",
+          "headline": "Merge branch 'main' into dependabot/nuget/Ardalis.Specification.Entit\u2026",
+          "oid": "a64b66fbbabdba986694f81e0c6c10d3d14d70f3",
+          "pr_number": 8,
+          "pr_title": "Bump Ardalis.Specification.EntityFrameworkCore from 9.3.1 to 10.0.0",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/8",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/a64b66fbbabdba986694f81e0c6c10d3d14d70f3"
+        },
+        {
+          "author": "Peter De Tender (@petender)",
+          "committed_date": "2026-12-05T19:58:39Z",
+          "headline": "Merge pull request #7 from MicrosoftLearning/dependabot/nuget/Ardalis\u2026",
+          "oid": "39d726ba5955b169bfd7bc89cc29628c1920e40c",
+          "pr_number": 7,
+          "pr_title": "Bump Ardalis.Specification from 9.3.1 to 10.0.0",
+          "pr_url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/pull/7",
+          "url": "https://github.com/MicrosoftLearning/EshopOnWebDN11/commit/39d726ba5955b169bfd7bc89cc29628c1920e40c"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftLearning/EshopOnWebDN11",
+      "name": "EshopOnWebDN11",
+      "newest_commit_date": "2026-12-05T20:00:40Z",
+      "org": "MicrosoftLearning",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "training",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 111,
+        "tags": [
+          "human-authored",
+          "security",
+          "training",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftLearning"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:entra;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 5,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T13:33:13Z",
+          "headline": "Merge pull request #15210 from MicrosoftDocs/main",
+          "oid": "20ca3c684ac4ac641dc2e2024c538f7d2ba86bde",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/20ca3c684ac4ac641dc2e2024c538f7d2ba86bde"
+        },
+        {
+          "author": "Alexander Pavlovsky (@idMdev)",
+          "committed_date": "2026-12-06T11:50:21Z",
+          "headline": "Add resilient access planning concept for Global Secure Access (#15171)",
+          "oid": "ebc3650aa6337863bd6432f4df982b24ce1b7200",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ebc3650aa6337863bd6432f4df982b24ce1b7200"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-05T23:33:23Z",
+          "headline": "Merge pull request #15209 from MicrosoftDocs/main",
+          "oid": "047206d2e818b9eb7f65450d7cc8b05a5fb1fa18",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/047206d2e818b9eb7f65450d7cc8b05a5fb1fa18"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-05T22:10:07Z",
+          "headline": "Merge pull request #15207 from aricrowe57/release-identifier-uri-admi\u2026",
+          "oid": "db9accd2302fdf6c6278bc0266b713259cea5542",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542"
+        },
+        {
+          "author": "Ari Crowe (@aricrowe57)",
+          "committed_date": "2026-12-05T21:48:07Z",
+          "headline": "Use admin center for identifier URI policy guidance",
+          "oid": "89114f7f8a47af14ecc66e307377609a78b91404",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/89114f7f8a47af14ecc66e307377609a78b91404"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/entra-docs",
+      "name": "entra-docs",
+      "newest_commit_date": "2026-12-06T13:33:13Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Identity",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 90,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release-language",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "entra",
+            "release"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 11,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:06:41Z",
+          "headline": "Merge pull request #3577 from MicrosoftDocs/main639321771832980352syn\u2026",
+          "oid": "41f3b492b83553b3e7ab65196da2a618c7d9783f",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/41f3b492b83553b3e7ab65196da2a618c7d9783f"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-06T18:06:20Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "e91151da33e005f5d6546bb584af97d1090ea5f5",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/e91151da33e005f5d6546bb584af97d1090ea5f5"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:02:39Z",
+          "headline": "Merge pull request #17723 from MicrosoftDocs/main",
+          "oid": "66e41df2d761ffc2bcef73be7dcb45548e1becfe",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/66e41df2d761ffc2bcef73be7dcb45548e1becfe"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T14:58:53Z",
+          "headline": "Merge pull request #17721 from cicd06/github-sha256-limitation",
+          "oid": "5a0badb74a66b1c3e1a721c28c77b2a5cb39bdfa",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/5a0badb74a66b1c3e1a721c28c77b2a5cb39bdfa"
+        },
+        {
+          "author": "Yaron",
+          "committed_date": "2026-12-06T14:52:52Z",
+          "headline": "Add GitHub SHA-256 repository limitation to Git integration",
+          "oid": "a44814570eeca1caf73d389faab597dad6bc8760",
+          "pr_number": 3577,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3577",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/a44814570eeca1caf73d389faab597dad6bc8760"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-12-06T18:06:41Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 86,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 6,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:02:35Z",
+          "headline": "Merge pull request #2960 from MicrosoftDocs/main639321769455404909syn\u2026",
+          "oid": "fb57fa0d4eb624efcf4090034ad9f6aaf7e4f478",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/fb57fa0d4eb624efcf4090034ad9f6aaf7e4f478"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-06T18:02:23Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/dataexpl\u2026",
+          "oid": "3017f961eef3cc2b407b4f4cdf607050218f3c1c",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/3017f961eef3cc2b407b4f4cdf607050218f3c1c"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:01:38Z",
+          "headline": "Merge pull request #7650 from MicrosoftDocs/main",
+          "oid": "585398859f757e79859878d162bc4c36835c312e",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/585398859f757e79859878d162bc4c36835c312e"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T12:21:34Z",
+          "headline": "Merge pull request #7649 from MrLederer/patch-9",
+          "oid": "db0f72f47bdc65e677a63442f64004c5a49be96a",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/db0f72f47bdc65e677a63442f64004c5a49be96a"
+        },
+        {
+          "author": "Carmel Lederer (@MrLederer)",
+          "committed_date": "2026-12-06T12:17:34Z",
+          "headline": "Fix formatting in query weak consistency policy document",
+          "oid": "a192fc2d72c46ac91f896fca3383c83d6020965b",
+          "pr_number": 2960,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960",
+          "url": "https://github.com/MicrosoftDocs/dataexplorer-docs/commit/a192fc2d72c46ac91f896fca3383c83d6020965b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/dataexplorer-docs",
+      "name": "dataexplorer-docs",
+      "newest_commit_date": "2026-12-06T18:02:35Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 81,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 5,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-06T18:09:34Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "3f4cc0fdb17f7bf8e9d0224917531dc375656d22",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-06T18:08:55Z",
+          "headline": "Merge pull request #323474 from MicrosoftDocs/main",
+          "oid": "6fc5ea4f03b62f4f6680c5ba45ccd82d7323584f",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/6fc5ea4f03b62f4f6680c5ba45ccd82d7323584f"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T16:10:27Z",
+          "headline": "Merge pull request #323443 from preranaprajapat/patch-8",
+          "oid": "87c8b25a89dfc2053bda2ab93dea2adeb9528a27",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/87c8b25a89dfc2053bda2ab93dea2adeb9528a27"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-06T14:45:47Z",
+          "headline": "Merge pull request #323473 from yuvalpery/patch-21",
+          "oid": "ce65bce59c91f055df55d947a834a9eb2f73eded",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/ce65bce59c91f055df55d947a834a9eb2f73eded"
+        },
+        {
+          "author": "yuvalpery (@yuvalpery)",
+          "committed_date": "2026-12-06T14:27:47Z",
+          "headline": "Update CVEs for remote code execution and content types",
+          "oid": "612943ebb45cd0022a28895cc860e33aa6cefbb5",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/612943ebb45cd0022a28895cc860e33aa6cefbb5"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-12-06T18:09:34Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 80,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "AdonisLL (@AdonisLL)",
+          "committed_date": "2026-12-06T17:34:08Z",
+          "headline": "Enhance README with detailed quickstart guide for AZD deployment",
+          "oid": "5b5836679317360cd6fa836322b68d2cba37ace0",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0"
+        },
+        {
+          "author": "Adonis (@AdonisLL)",
+          "committed_date": "2026-12-06T17:10:04Z",
+          "headline": "Merge pull request #113 from Azure-Samples/agents/sql-deployment-erro\u2026",
+          "oid": "a8fb59bb666d8c3eb0279b9278b8abf865b7bb47",
+          "pr_number": 113,
+          "pr_title": "Agent Host changes for agents/sql-deployment-error-handling",
+          "pr_url": "https://github.com/Azure-Samples/modernize-bootcamp/pull/113",
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/a8fb59bb666d8c3eb0279b9278b8abf865b7bb47"
+        },
+        {
+          "author": "AdonisLL (@AdonisLL)",
+          "committed_date": "2026-12-06T15:38:30Z",
+          "headline": "Agent Host changes for agents/sql-deployment-error-handling",
+          "oid": "3ab6e401aa280e24506f8d4c7f53ea0f85ecf191",
+          "pr_number": 113,
+          "pr_title": "Agent Host changes for agents/sql-deployment-error-handling",
+          "pr_url": "https://github.com/Azure-Samples/modernize-bootcamp/pull/113",
+          "url": "https://github.com/Azure-Samples/modernize-bootcamp/commit/3ab6e401aa280e24506f8d4c7f53ea0f85ecf191"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/modernize-bootcamp",
+      "name": "modernize-bootcamp",
+      "newest_commit_date": "2026-12-06T17:34:08Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 78,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:sdk;org:Azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Glenn Harper (@glharper)",
+          "committed_date": "2026-12-06T16:34:42Z",
+          "headline": "Stage TypeSpec input for azure-ai-projects regenerations in Copilot s\u2026",
+          "oid": "f5b4401627f1b995a1ed3de4b8554e50a064c9e5",
+          "pr_number": 50260,
+          "pr_title": "Stage TypeSpec input for azure-ai-projects regenerations in Copilot setup steps",
+          "pr_url": "https://github.com/Azure/azure-sdk-for-python/pull/50260",
+          "url": "https://github.com/Azure/azure-sdk-for-python/commit/f5b4401627f1b995a1ed3de4b8554e50a064c9e5"
+        },
+        {
+          "author": "Swarup Chanda (@swarupecenits)",
+          "committed_date": "2026-12-06T15:06:04Z",
+          "headline": "[azure-ai-ml] Validate workspace discovery URLs before authenticated \u2026",
+          "oid": "c122b797f3f47c673da37caf05e546162d9e658b",
+          "pr_number": 50160,
+          "pr_title": "[azure-ai-ml] Validate workspace discovery URLs before authenticated requests",
+          "pr_url": "https://github.com/Azure/azure-sdk-for-python/pull/50160",
+          "url": "https://github.com/Azure/azure-sdk-for-python/commit/c122b797f3f47c673da37caf05e546162d9e658b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/azure-sdk-for-python",
+      "name": "azure-sdk-for-python",
+      "newest_commit_date": "2026-12-06T16:34:42Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "sdk",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure SDK",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "copilot",
+            "sdk"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure SDK"
+          ],
+          "repos": [
+            "Azure/azure-sdk-for-python"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "training",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:MicrosoftLearning;category:training;fallback:Unknown;org:MicrosoftLearning",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "GraemeMalcolm (@GraemeMalcolm)",
+          "committed_date": "2026-12-06T17:20:54Z",
+          "headline": "Updated to wllama v4",
+          "oid": "a220acd67a865630179f992d2f093af5da4725b8",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftLearning/ai-apps",
+      "name": "ai-apps",
+      "newest_commit_date": "2026-12-06T17:20:54Z",
+      "org": "MicrosoftLearning",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "training",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "training",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftLearning"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "MicrosoftLearning/ai-apps"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Ahmed Mohamed (@AhmedMohamedGaber)",
+          "committed_date": "2026-12-05T19:45:00Z",
+          "headline": "Fix .NET 11 iOS and Mac Catalyst minimum versions in supported platfo\u2026",
+          "oid": "0440b378b60581fb1a89ba6fc3cbd0a469169793",
+          "pr_number": 3666,
+          "pr_title": "Supported platforms (.NET 11): fix iOS and Mac Catalyst minimum versions",
+          "pr_url": "https://github.com/dotnet/docs-maui/pull/3666",
+          "url": "https://github.com/dotnet/docs-maui/commit/0440b378b60581fb1a89ba6fc3cbd0a469169793"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/docs-maui",
+      "name": "docs-maui",
+      "newest_commit_date": "2026-12-05T19:45:00Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 51,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release-language"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;category:docs;fallback:Unknown;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 10,
+      "commits": [
+        {
+          "author": "David Pine (@IEvangelist)",
+          "committed_date": "2026-12-06T04:59:25Z",
+          "headline": "Run PR CI per affected sample, in parallel (#2298)",
+          "oid": "e8166de7416822269f8bd67251b16336029749c5",
+          "pr_number": 2298,
+          "pr_title": "Run PR CI per affected sample, in parallel",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2298",
+          "url": "https://github.com/microsoft/aspire-samples/commit/e8166de7416822269f8bd67251b16336029749c5"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:34:36Z",
+          "headline": "build(deps-dev): bump the vite-tooling group (#2302)",
+          "oid": "002e1b12120eebec3c62638b06aad7c44d3c0a16",
+          "pr_number": 2302,
+          "pr_title": "build(deps-dev): bump the vite-tooling group in /samples/aspire-with-javascript/AspireJavaScript.Vite with 3 updates",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2302",
+          "url": "https://github.com/microsoft/aspire-samples/commit/002e1b12120eebec3c62638b06aad7c44d3c0a16"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:08:11Z",
+          "headline": "Bump Microsoft.OpenApi from 2.13.0 to 2.13.1 (#2304)",
+          "oid": "3c015ea720e7d30d7ef725b2cc1250eafbfb13e1",
+          "pr_number": 2304,
+          "pr_title": "Bump Microsoft.OpenApi from 2.13.0 to 2.13.1",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2304",
+          "url": "https://github.com/microsoft/aspire-samples/commit/3c015ea720e7d30d7ef725b2cc1250eafbfb13e1"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:08:05Z",
+          "headline": "build(deps-dev): bump the angular-tooling group (#2303)",
+          "oid": "fd8aa25dae5314dfd12972b293cc80b907d013f3",
+          "pr_number": 2303,
+          "pr_title": "build(deps-dev): bump the angular-tooling group in /samples/aspire-with-javascript/AspireJavaScript.Angular with 3 updates",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2303",
+          "url": "https://github.com/microsoft/aspire-samples/commit/fd8aa25dae5314dfd12972b293cc80b907d013f3"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T03:07:59Z",
+          "headline": "build(deps): bump actions/create-github-app-token (#2301)",
+          "oid": "b85b37eb6bc7113b3922debfaddf3ddd4dfae889",
+          "pr_number": 2301,
+          "pr_title": "build(deps): bump actions/create-github-app-token from 3.3.0 to 3.4.0 in the github-actions group",
+          "pr_url": "https://github.com/microsoft/aspire-samples/pull/2301",
+          "url": "https://github.com/microsoft/aspire-samples/commit/b85b37eb6bc7113b3922debfaddf3ddd4dfae889"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/aspire-samples",
+      "name": "aspire-samples",
+      "newest_commit_date": "2026-12-06T04:59:25Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 4,
+        "human_commit_count": 1,
+        "score": 50,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;keyword:bicep;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 8,
+      "commits": [
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-06T20:29:12Z",
+          "headline": "Merge pull request #104 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "76d5c542d46ba687de0a958bc78ef29ffad1529b",
+          "pr_number": 104,
+          "pr_title": "Bump ws in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/104",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/76d5c542d46ba687de0a958bc78ef29ffad1529b"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T20:28:33Z",
+          "headline": "Bump ws in /src/main/webapp",
+          "oid": "72805dcb7afdfff9de12f63f397f6563e7c98584",
+          "pr_number": 104,
+          "pr_title": "Bump ws in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/104",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/72805dcb7afdfff9de12f63f397f6563e7c98584"
+        },
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-06T20:27:01Z",
+          "headline": "Merge pull request #105 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "d517397ba1aeeb2e9e99de64531af5cdcffd7e46",
+          "pr_number": 105,
+          "pr_title": "Bump node-forge from 1.4.3 to 1.4.4 in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/105",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/d517397ba1aeeb2e9e99de64531af5cdcffd7e46"
+        },
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-06T20:25:56Z",
+          "headline": "Merge pull request #102 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "0fcce915f6ceb52c5e2af700becabb6adff79ff8",
+          "pr_number": 102,
+          "pr_title": "Bump terser from 5.31.3 to 5.51.4 in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/102",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/0fcce915f6ceb52c5e2af700becabb6adff79ff8"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T20:25:43Z",
+          "headline": "Bump node-forge from 1.4.3 to 1.4.4 in /src/main/webapp",
+          "oid": "ce5c39e6d298d49ed4d226f5939704afac4c792e",
+          "pr_number": 105,
+          "pr_title": "Bump node-forge from 1.4.3 to 1.4.4 in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/105",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/ce5c39e6d298d49ed4d226f5939704afac4c792e"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/semantic-kernel-customer-assistant-demo-java",
+      "name": "semantic-kernel-customer-assistant-demo-java",
+      "newest_commit_date": "2026-12-06T20:29:12Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 3,
+        "score": 48,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;keyword:windows;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-05T23:24:15Z",
+          "headline": "\ud83d\udce6 Bump the security-updates group across 4 directories with 6 updates\u2026",
+          "oid": "f486e37472f666e36b6aaf68c8a3ac726f75199c",
+          "pr_number": 1376,
+          "pr_title": "\ud83d\udce6 Bump the security-updates group across 4 directories with 6 updates",
+          "pr_url": "https://github.com/microsoft/react-native-windows-samples/pull/1376",
+          "url": "https://github.com/microsoft/react-native-windows-samples/commit/f486e37472f666e36b6aaf68c8a3ac726f75199c"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-05T23:23:00Z",
+          "headline": "\ud83d\udce6 Bump the all-dependencies group across 3 directories with 1 update \u2026",
+          "oid": "6cd9ab24130bccfaa241d4526815bb18c17897e2",
+          "pr_number": 1377,
+          "pr_title": "\ud83d\udce6 Bump the all-dependencies group across 3 directories with 1 update",
+          "pr_url": "https://github.com/microsoft/react-native-windows-samples/pull/1377",
+          "url": "https://github.com/microsoft/react-native-windows-samples/commit/6cd9ab24130bccfaa241d4526815bb18c17897e2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/react-native-windows-samples",
+      "name": "react-native-windows-samples",
+      "newest_commit_date": "2026-12-05T23:24:15Z",
+      "org": "microsoft",
+      "product_area": "Windows",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 0,
+        "score": 42,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples",
+          "security",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "security"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:api;org:dotnet;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Jonathan Peppers (@jonathanpeppers)",
+          "committed_date": "2026-12-05T22:56:58Z",
+          "headline": "Link Java member references in Android Telecom, Accessibility, Java.T\u2026",
+          "oid": "6b1c5411559efcd951f816281032e507dc396092",
+          "pr_number": 2099,
+          "pr_title": "Link Java member references in Android Telecom, Accessibility, Java.Time and related docs (java-member-crefs group 10)",
+          "pr_url": "https://github.com/dotnet/android-api-docs/pull/2099",
+          "url": "https://github.com/dotnet/android-api-docs/commit/6b1c5411559efcd951f816281032e507dc396092"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/android-api-docs",
+      "name": "android-api-docs",
+      "newest_commit_date": "2026-12-05T22:56:58Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;category:docs;org:microsoftgraph;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 14,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T08:48:39Z",
+          "headline": "Merge pull request #246 from microsoftgraph/dependabot/npm_and_yarn/b\u2026",
+          "oid": "496c48c244fd34f497a8b543e885a614145a2a3a",
+          "pr_number": 246,
+          "pr_title": "Bump @babel/core from 7.23.7 to 7.29.17",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/246",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/496c48c244fd34f497a8b543e885a614145a2a3a"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T08:46:58Z",
+          "headline": "Bump @babel/core from 7.23.7 to 7.29.17",
+          "oid": "d18d59d7b5c6251d1c65b6c7e9af016cfc0044eb",
+          "pr_number": 246,
+          "pr_title": "Bump @babel/core from 7.23.7 to 7.29.17",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/246",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/d18d59d7b5c6251d1c65b6c7e9af016cfc0044eb"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T08:44:25Z",
+          "headline": "Merge pull request #247 from microsoftgraph/dependabot/npm_and_yarn/b\u2026",
+          "oid": "51d4b167379b036aeac6ab4c17ca1dcfd816753f",
+          "pr_number": 247,
+          "pr_title": "Bump browserslist from 4.22.2 to 4.29.6",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/247",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/51d4b167379b036aeac6ab4c17ca1dcfd816753f"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T08:42:46Z",
+          "headline": "Bump browserslist from 4.22.2 to 4.29.6",
+          "oid": "5e757ec3fa232b2ff6a72d13ed5a75a49d69005f",
+          "pr_number": 247,
+          "pr_title": "Bump browserslist from 4.22.2 to 4.29.6",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/247",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/5e757ec3fa232b2ff6a72d13ed5a75a49d69005f"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T08:40:16Z",
+          "headline": "Merge pull request #244 from microsoftgraph/dependabot/npm_and_yarn/y\u2026",
+          "oid": "fb7ac23aa4eb29a4b6ed5a84bbe53f53b87c75a7",
+          "pr_number": 244,
+          "pr_title": "Bump yaml from 2.5.1 to 2.8.3",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-docs-validation/pull/244",
+          "url": "https://github.com/microsoftgraph/msgraph-docs-validation/commit/fb7ac23aa4eb29a4b6ed5a84bbe53f53b87c75a7"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoftgraph/msgraph-docs-validation",
+      "name": "msgraph-docs-validation",
+      "newest_commit_date": "2026-12-06T08:48:39Z",
+      "org": "microsoftgraph",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 5,
+        "human_commit_count": 0,
+        "score": 29,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "product:Microsoft Graph",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph",
+            "msgraph"
+          ],
+          "orgs": [
+            "microsoftgraph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T00:28:52Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "88c360a154f76f226069ab8f5a35863adcdada3c",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/88c360a154f76f226069ab8f5a35863adcdada3c"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-12-06T00:28:52Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 26,
+        "tags": [
+          "bot-only",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;org:microsoftgraph;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-06T06:27:16Z",
+          "headline": "Merge pull request #319 from microsoftgraph/dependabot/npm_and_yarn/c\u2026",
+          "oid": "96f6b2c8fa737a3ed65a86b910c82276b5274e83",
+          "pr_number": 319,
+          "pr_title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/pull/319",
+          "url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/commit/96f6b2c8fa737a3ed65a86b910c82276b5274e83"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-06T06:26:28Z",
+          "headline": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "oid": "f8bc8e8540666ef329f81eed80bd44df87acc66c",
+          "pr_number": 319,
+          "pr_title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "pr_url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/pull/319",
+          "url": "https://github.com/microsoftgraph/msgraph-sample-github-connector-typescript/commit/f8bc8e8540666ef329f81eed80bd44df87acc66c"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoftgraph/msgraph-sample-github-connector-typescript",
+      "name": "msgraph-sample-github-connector-typescript",
+      "newest_commit_date": "2026-12-06T06:27:16Z",
+      "org": "microsoftgraph",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 0,
+        "score": 17,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "product:Microsoft Graph",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph",
+            "msgraph"
+          ],
+          "orgs": [
+            "microsoftgraph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "operator",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;category:samples;org:Azure;keyword:policy",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-05T21:51:34Z",
+          "headline": "Bump cross-spawn from 7.0.6 to 7.1.2 (#1625)",
+          "oid": "f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e",
+          "pr_number": 1625,
+          "pr_title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+          "pr_url": "https://github.com/Azure/azure-policy/pull/1625",
+          "url": "https://github.com/Azure/azure-policy/commit/f00a11fea9d0ed9db48f9eed7d1fa04ff7a9810e"
+        }
+      ],
+      "default_branch": "master",
+      "full_name": "Azure/azure-policy",
+      "name": "azure-policy",
+      "newest_commit_date": "2026-12-05T21:51:34Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    }
+  ],
+  "totals": {
+    "candidate_repos": 85,
+    "default_branch_commits": 84,
+    "filtered_repos": 2488,
+    "inventory_repos": 16791,
+    "pushed_at_candidate_repos": 85,
+    "release_count": 0,
+    "repos_with_movement": 17,
+    "repos_with_releases": 0
+  },
+  "watchlist": {
+    "keyword_count": 21,
+    "org_count": 5,
+    "products": [
+      "Azure AI",
+      "Microsoft Graph",
+      "PowerShell",
+      "Azure SDK"
+    ],
+    "repo_count": 17
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-05T19:21:09.203071Z",
+    "state_window_enabled": true,
+    "until": "2026-12-06T21:22:47.550713Z"
+  }
+}

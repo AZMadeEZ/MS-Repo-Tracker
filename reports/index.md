@@ -1,6 +1,6 @@
 # Microsoft Ecosystem Change Reports
 
-Generated: `2026-12-05T21:22:08.358179Z`
+Generated: `2026-12-06T21:23:39.585885Z`
 
 ## Latest Brief
 
@@ -9,55 +9,55 @@ Generated: `2026-12-05T21:22:08.358179Z`
 ## Current Status
 
 - Status: Fresh at latest report generation. Current status lives in `status.json`.
-- Last generated: `2026-12-05 21:21 UTC`
+- Last generated: `2026-12-06 21:22 UTC`
 - Latest artifacts: [Daily brief](latest.md), [Consumer brief](latest.consumer.md), [JSON](latest.json), [Summary](latest.summary.json), [Events](latest.events.ndjson)
 
 ## 7-Day Snapshot
 
 - Reports: 7
-- Repositories with movement: 668
-- Default-branch commits: 3394
+- Repositories with movement: 666
+- Default-branch commits: 3366
 - Releases: 100
 
 ## 30-Day Snapshot
 
 - Reports: 30
-- Repositories with movement: 3149
-- Default-branch commits: 17561
-- Releases: 651
+- Repositories with movement: 3027
+- Default-branch commits: 16786
+- Releases: 612
 
 ## Latest Product Areas
 
 | Product area | Signal | Repos | Events | Releases | Security |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Azure | 66 | 25 | 82 | 4 | 1 |
-| Unmapped Activity | 60 | 25 | 75 | 4 | 0 |
-| .NET | 5 | 7 | 22 | 0 | 0 |
+| Azure | 15 | 7 | 22 | 0 | 0 |
+| Unmapped Activity | 6 | 4 | 16 | 0 | 0 |
 | Identity | 5 | 1 | 5 | 0 | 0 |
-| Microsoft Graph | 4 | 4 | 10 | 0 | 0 |
-| PowerShell | 3 | 1 | 3 | 0 | 0 |
-| Microsoft 365 | 2 | 2 | 5 | 0 | 0 |
+| Microsoft Graph | 0 | 2 | 7 | 0 | 0 |
+| Windows | 0 | 1 | 2 | 0 | 0 |
+| .NET | 0 | 2 | 2 | 0 | 0 |
 
 ## Most Active Product Areas
 
 | Product area | Activity score |
 | --- | ---: |
-| Azure | 27614 |
-| Unmapped Activity | 10883 |
-| Microsoft Graph | 5133 |
-| .NET | 4479 |
-| Azure SDK | 4303 |
+| Azure | 27636 |
+| Unmapped Activity | 10889 |
+| Microsoft Graph | 5144 |
+| .NET | 4483 |
+| Azure SDK | 4304 |
 | PowerShell | 3221 |
-| Azure AI | 2124 |
-| Identity | 1692 |
+| Azure AI | 2126 |
+| Identity | 1698 |
 | Microsoft 365 | 1642 |
 | Developer Tools | 1127 |
-| Windows | 850 |
+| Windows | 853 |
 
 ## Daily Reports
 
 | Date | Repositories | Commits | Releases | High-signal | Links |
 | --- | ---: | ---: | ---: | ---: | --- |
+| 2026-12-06 | 17 | 84 | 0 | 10 | [md](2026-12-06.md) / [json](2026-12-06.json) |
 | 2026-12-05 | 62 | 303 | 8 | 25 | [md](2026-12-05.md) / [json](2026-12-05.json) |
 | 2026-12-04 | 149 | 693 | 23 | 25 | [md](2026-12-04.md) / [json](2026-12-04.json) |
 | 2026-12-03 | 181 | 737 | 24 | 25 | [md](2026-12-03.md) / [json](2026-12-03.json) |
@@ -239,17 +239,17 @@ Generated: `2026-12-05T21:22:08.358179Z`
 | --- | ---: |
 | [dotnet/runtime](https://github.com/dotnet/runtime) | 173 |
 | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | 165 |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 162 |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 163 |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 154 |
 | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | 153 |
-| [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | 151 |
-| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 149 |
+| [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | 152 |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 150 |
 | [Azure/azure-dev](https://github.com/Azure/azure-dev) | 146 |
 | [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 146 |
 | [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | 145 |
+| [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) | 145 |
 | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | 144 |
 | [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 144 |
-| [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) | 144 |
 | [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 143 |
 | [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 143 |
 | [dotnet/docs](https://github.com/dotnet/docs) | 139 |

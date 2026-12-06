@@ -1,83 +1,71 @@
-# Microsoft Ecosystem Brief - 2026-12-05
+# Microsoft Ecosystem Brief - 2026-12-06
 
-> Fresh as of 2026-12-05 21:21 UTC. 62 repos moved, 303 commits, 8 releases, 202 tracked events.
+> Fresh as of 2026-12-06 21:22 UTC. 17 repos moved, 84 commits, 0 releases, 54 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master…](https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/161b856e5df5b93f1cc2818327bd036ed7d4fa4c)
+### 1. [Release activity: Merge pull request #15207 from aricrowe57/release-identifier-uri-admi…](https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542)
 
-- Repository: [Azure/confidential-computing-cvm-guest-attestation](https://github.com/Azure/confidential-computing-cvm-guest-attestation)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
-
-### 2. [Release activity: docs: publish capability-host naming and validated release guidance](https://github.com/Azure/AI-Landing-Zones/commit/e4abeaa569cf20993a89cd69b3d588e065089e15)
-
-- Repository: [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
+- Repository: [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 3. [Release activity: arcappliance 1.9.0](https://github.com/Azure/azure-cli-extensions/releases/tag/arcappliance-1.9.0)
+### 2. [Feature or capability signal: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3577)
 
-- Repository: [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs)
+- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
-### 4. [Release activity: docs: correct editable-install, narrowing, and Copilot tool guidance for Pylance 2026.4.102](https://github.com/microsoft/pylance-release/pull/8344)
+### 3. [Fix signal: Repo sync for protected branch](https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960)
 
-- Repository: [microsoft/pylance-release](https://github.com/microsoft/pylance-release)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [MicrosoftDocs/dataexplorer-docs](https://github.com/MicrosoftDocs/dataexplorer-docs)
+- Why it matters: Review if you depend on this area; it may remove a known rough edge.
 
-### 5. [Release activity: Remove the version from the README banner and add a release badge](https://github.com/microsoft/XBOX-MonoGame-NetRumble/pull/30)
+### 4. [Docs update: Merging changes synced from https://github.com/MicrosoftDocs/azure-do…](https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22)
 
-- Repository: [microsoft/XBOX-MonoGame-NetRumble](https://github.com/microsoft/XBOX-MonoGame-NetRumble)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 6. [Release activity: @azure/ai-voicelive_1.1.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/ai-voicelive_1.1.1)
+### 5. [Sample update: Enhance README with detailed quickstart guide for AZD deployment](https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0)
 
-- Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [Azure-Samples/modernize-bootcamp](https://github.com/Azure-Samples/modernize-bootcamp)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 7. [Release activity: com.azure+azure-core-serializer-json-jackson_1.7.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-core-serializer-json-jackson_1.7.1)
+### 6. [Training update: Updated to wllama v4](https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8)
 
-- Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [MicrosoftLearning/ai-apps](https://github.com/MicrosoftLearning/ai-apps)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 8. [Release activity: chore(pipeline): migrate release pipeline to azdo-pipelines template](https://github.com/Azure/LogicAppsUX/pull/9791)
+### 7. [Docs update: Stage TypeSpec input for azure-ai-projects regenerations in Copilot setup steps](https://github.com/Azure/azure-sdk-for-python/pull/50260)
 
-- Repository: [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+
+### 8. [Fix signal: Supported platforms (.NET 11): fix iOS and Mac Catalyst minimum versions](https://github.com/dotnet/docs-maui/pull/3666)
+
+- Repository: [dotnet/docs-maui](https://github.com/dotnet/docs-maui)
+- Why it matters: Review if you depend on this area; it may remove a known rough edge.
 
 ## Product Area Briefings
 
 ### Azure
-
-25 repos, 82 tracked events, 4 releases, 1 security/admin signal.
-
-- Likely audience: Developers, Learners, Admins.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
-- Most useful links:
-  - [Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master…](https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/161b856e5df5b93f1cc2818327bd036ed7d4fa4c) (Azure/confidential-computing-cvm-guest-attestation)
-  - [docs: publish capability-host naming and validated release guidance](https://github.com/Azure/AI-Landing-Zones/commit/e4abeaa569cf20993a89cd69b3d588e065089e15) (Azure/AI-Landing-Zones)
-  - [arcappliance 1.9.0](https://github.com/Azure/azure-cli-extensions/releases/tag/arcappliance-1.9.0) (Azure/azure-cli-extensions)
-
-### Unmapped Activity
-
-25 repos, 75 tracked events, 4 releases, 0 security/admin signals.
-
-- Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Start with releases; consumers may need version or sample awareness.
-- Most useful links:
-  - [docs: correct editable-install, narrowing, and Copilot tool guidance for Pylance 2026.4.102](https://github.com/microsoft/pylance-release/pull/8344) (microsoft/pylance-release)
-  - [Remove the version from the README banner and add a release badge](https://github.com/microsoft/XBOX-MonoGame-NetRumble/pull/30) (microsoft/XBOX-MonoGame-NetRumble)
-  - [Add test fixtures for embedded Python in YAML](https://github.com/microsoft/pylance-release/pull/8342) (microsoft/pylance-release)
-
-### .NET
 
 7 repos, 22 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Learners, Developers, General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Enable ProjectData/.lscache on build for Roslyn](https://github.com/dotnet/roslyn/pull/86685) (dotnet/roslyn)
-  - [Suppress diagnostic fixes when multiple members are selected](https://github.com/dotnet/roslyn/pull/86635) (dotnet/roslyn)
-  - [Handle connection resets during JSON-RPC test teardown](https://github.com/dotnet/roslyn/pull/86682) (dotnet/roslyn)
+  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/dataexplorer-docs/pull/2960) (MicrosoftDocs/dataexplorer-docs)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/azure-do…](https://github.com/MicrosoftDocs/azure-docs/commit/3f4cc0fdb17f7bf8e9d0224917531dc375656d22) (MicrosoftDocs/azure-docs)
+  - [Enhance README with detailed quickstart guide for AZD deployment](https://github.com/Azure-Samples/modernize-bootcamp/commit/5b5836679317360cd6fa836322b68d2cba37ace0) (Azure-Samples/modernize-bootcamp)
+
+### Unmapped Activity
+
+4 repos, 16 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Learners, Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3577) (MicrosoftDocs/fabric-docs)
+  - [Updated to wllama v4](https://github.com/MicrosoftLearning/ai-apps/commit/a220acd67a865630179f992d2f093af5da4725b8) (MicrosoftLearning/ai-apps)
 
 ### Identity
 
@@ -86,76 +74,59 @@
 - Likely audience: General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Remove E5 license claims from developer tenant guidance](https://github.com/MicrosoftDocs/entra-docs/commit/93f08bc7419e5fc718a4897e13ed7d0251b1df72) (MicrosoftDocs/entra-docs)
-  - [Clean up Global Secure Access file-level ownership metadata (#15170)](https://github.com/MicrosoftDocs/entra-docs/commit/f3618f18ef15433c6467c3e8cc03d05b57842ed3) (MicrosoftDocs/entra-docs)
-  - [Merge pull request #15206 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/557a2fe0cb2b9deaf5b886c9d1c62e7c9b35e739) (MicrosoftDocs/entra-docs)
+  - [Merge pull request #15207 from aricrowe57/release-identifier-uri-admi…](https://github.com/MicrosoftDocs/entra-docs/commit/db9accd2302fdf6c6278bc0266b713259cea5542) (MicrosoftDocs/entra-docs)
+  - [Add resilient access planning concept for Global Secure Access (#15171)](https://github.com/MicrosoftDocs/entra-docs/commit/ebc3650aa6337863bd6432f4df982b24ce1b7200) (MicrosoftDocs/entra-docs)
+  - [Use admin center for identifier URI policy guidance](https://github.com/MicrosoftDocs/entra-docs/commit/89114f7f8a47af14ecc66e307377609a78b91404) (MicrosoftDocs/entra-docs)
 
 ### Microsoft Graph
 
-4 repos, 10 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 7 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers, Admins.
+- Likely audience: General MS consumers, Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Repo sync for protected branch](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10123) (microsoftgraph/microsoft-graph-docs-contrib)
-  - [fix: Verify file paths on the plugin generation service](https://github.com/microsoft/kiota/pull/8680) (microsoft/kiota)
 
-### PowerShell
+### Windows
 
-1 repo, 3 tracked events, 0 releases, 0 security/admin signals.
+1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
-- Most useful links:
-  - [Pdt eshoponwebdn11 move](https://github.com/MicrosoftLearning/mslearn-devops/pull/59) (MicrosoftLearning/mslearn-devops)
+- Likely audience: Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 
-### Microsoft 365
+### .NET
 
-2 repos, 5 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 2 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Developers, General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Merging changes synced from https://github.com/MicrosoftDocs/m365copi…](https://github.com/MicrosoftDocs/m365copilot-docs/commit/a11b2301abf0184c18784140c75740af724a0f40) (MicrosoftDocs/m365copilot-docs)
-  - [Merge pull request #1873 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/m365copilot-docs/commit/1752162beb213511a341a11fc4c4be75a6a45ec8) (MicrosoftDocs/m365copilot-docs)
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
 
 ## Release Radar
 
-| Product area | Repository | Release | Why it matters |
-| --- | --- | --- | --- |
-| Unmapped Activity | [Azure-Samples/azure-ai-vision-sdk](https://github.com/Azure-Samples/azure-ai-vision-sdk) | [Azure AI Vision SDK 1.6.0 Release](https://github.com/Azure-Samples/azure-ai-vision-sdk/releases/tag/1.6.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [arcappliance 1.9.0](https://github.com/Azure/azure-cli-extensions/releases/tag/arcappliance-1.9.0) | New release available for consumers of this repo. |
-| Unmapped Activity | [microsoft/dbt-fabricspark](https://github.com/microsoft/dbt-fabricspark) | [v1.13.15](https://github.com/microsoft/dbt-fabricspark/releases/tag/v1.13.15) | New release available for consumers of this repo. |
-| Unmapped Activity | [microsoft/jaz](https://github.com/microsoft/jaz) | [v1.0.7](https://github.com/microsoft/jaz/releases/tag/v1.0.7) | New release available for consumers of this repo. |
-| Unknown | [microsoft/simplechat](https://github.com/microsoft/simplechat) | [SimpleChat 1.0.0](https://github.com/microsoft/simplechat/releases/tag/V1.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/ai-voicelive_1.1.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/ai-voicelive_1.1.1) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-core-serializer-json-jackson_1.7.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-core-serializer-json-jackson_1.7.1) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-core_1.62.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-core_1.62.0) | New release available for consumers of this repo. |
+No release items were detected in this window.
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [Azure/confidential-computing-cvm-guest-attestation](https://github.com/Azure/confidential-computing-cvm-guest-attestation): [Sync SecretsProvisioningLibrary from ADO PR branch 'refs/heads/master…](https://github.com/Azure/confidential-computing-cvm-guest-attestation/commit/161b856e5df5b93f1cc2818327bd036ed7d4fa4c)
+- No security/admin-sensitive notable changes were selected.
 
 ## What Was Mostly Noise
 
-72 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+37 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
+- [Azure-Samples/semantic-kernel-customer-assistant-demo-java](https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java) - 5 events
+- [microsoftgraph/msgraph-docs-validation](https://github.com/microsoftgraph/msgraph-docs-validation) - 5 events
 - [MicrosoftLearning/EshopOnWebDN11](https://github.com/MicrosoftLearning/EshopOnWebDN11) - 5 events
-- [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) - 5 events
-- [Azure/azure-sdk](https://github.com/Azure/azure-sdk) - 5 events
-- [microsoftgraph/msgraph-sample-reactspa](https://github.com/microsoftgraph/msgraph-sample-reactspa) - 4 events
-- [Azure/azure-sdk-for-cpp](https://github.com/Azure/azure-sdk-for-cpp) - 4 events
+- [microsoft/aspire-samples](https://github.com/microsoft/aspire-samples) - 4 events
+- [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) - 3 events
 
-Noise mix: Docs: 49, Dependency: 14, CI/Infra: 5, Release: 2, SDK: 1, Automation: 1.
+Noise mix: Dependency: 24, Docs: 12, Release: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 25.8 hours from `2026-12-04T19:31:44.169870Z` to `2026-12-05T21:21:09.203071Z`.
-- Event stream: 194 commits, 8 releases.
+- Window: 26 hours from `2026-12-05T19:21:09.203071Z` to `2026-12-06T21:22:47.550713Z`.
+- Event stream: 54 commits, 0 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
