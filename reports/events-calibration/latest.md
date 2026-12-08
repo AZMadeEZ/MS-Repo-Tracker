@@ -1,104 +1,104 @@
-# Events API Calibration - 2026-12-01
+# Events API Calibration - 2026-12-08
 
-Generated: `2026-12-01T05:10:43.699479Z`
+Generated: `2026-12-08T03:49:33.866438Z`
 
-Window since: `2026-11-30T05:10:43.699479Z`
+Window since: `2026-12-07T03:49:33.866438Z`
 
 ## Summary
 
 | Metric | Value |
 | --- | ---: |
-| Inventory repositories | 16798 |
-| Filtered repositories | 2509 |
-| `pushed_at` candidates | 159 |
-| Events candidates in report scope | 160 |
-| Events candidates outside report scope | 256 |
-| Intersection candidates | 67 |
-| Union candidates | 252 |
-| Intersect candidate savings | 92 |
-| Intersect potential misses | 92 |
+| Inventory repositories | 16796 |
+| Filtered repositories | 2490 |
+| `pushed_at` candidates | 163 |
+| Events candidates in report scope | 147 |
+| Events candidates outside report scope | 215 |
+| Intersection candidates | 83 |
+| Union candidates | 227 |
+| Intersect candidate savings | 80 |
+| Intersect potential misses | 80 |
 
 ## Pushed-Only Sample
 
-- [Azure-Samples/app-service-javascript-sap-cloud-sdk-quickstart](https://github.com/Azure-Samples/app-service-javascript-sap-cloud-sdk-quickstart)
-- [Azure-Samples/azure-finops-agent](https://github.com/Azure-Samples/azure-finops-agent)
+- [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents)
+- [Azure-Samples/azure-monitor-lab](https://github.com/Azure-Samples/azure-monitor-lab)
+- [Azure-Samples/azure-typescript-langchainjs](https://github.com/Azure-Samples/azure-typescript-langchainjs)
 - [Azure-Samples/image-search-aisearch](https://github.com/Azure-Samples/image-search-aisearch)
+- [Azure-Samples/simple-foundry-hosted-agent-dotnet-aigateway](https://github.com/Azure-Samples/simple-foundry-hosted-agent-dotnet-aigateway)
+- [Azure-Samples/sovereign-chat-experience-starter](https://github.com/Azure-Samples/sovereign-chat-experience-starter)
 - [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
-- [Azure/ALZ-Bicep](https://github.com/Azure/ALZ-Bicep)
-- [Azure/aca-dotnet-workshop](https://github.com/Azure/aca-dotnet-workshop)
+- [Azure/APICenter-Portal-Starter](https://github.com/Azure/APICenter-Portal-Starter)
+- [Azure/AppConfiguration](https://github.com/Azure/AppConfiguration)
+- [Azure/EdgeActionsSamples](https://github.com/Azure/EdgeActionsSamples)
 - [Azure/alz-bicep-accelerator](https://github.com/Azure/alz-bicep-accelerator)
-- [Azure/arc-k8s-demo](https://github.com/Azure/arc-k8s-demo)
 - [Azure/awesome-azd](https://github.com/Azure/awesome-azd)
-- [Azure/azure-dev](https://github.com/Azure/azure-dev)
-- [Azure/azure-quickstart-templates](https://github.com/Azure/azure-quickstart-templates)
-- [Azure/azure-sdk-for-cpp](https://github.com/Azure/azure-sdk-for-cpp)
-- [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust)
-- [Azure/azureml-examples](https://github.com/Azure/azureml-examples)
-- [Azure/dacs](https://github.com/Azure/dacs)
-- [Azure/data-api-builder](https://github.com/Azure/data-api-builder)
+- [Azure/azure-sdk](https://github.com/Azure/azure-sdk)
+- [Azure/homebrew-azd](https://github.com/Azure/homebrew-azd)
+- [Azure/iot-operations-sdks](https://github.com/Azure/iot-operations-sdks)
+- [Azure/kars](https://github.com/Azure/kars)
 - [Azure/logicapps](https://github.com/Azure/logicapps)
 - [Azure/sap-automation](https://github.com/Azure/sap-automation)
-- [Azure/sap-edge-integration-cell-on-azure-accelerator](https://github.com/Azure/sap-edge-integration-cell-on-azure-accelerator)
+- [Azure/setup-azd](https://github.com/Azure/setup-azd)
+- [Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment](https://github.com/Azure/terraform-azurerm-avm-ptn-aca-lza-hosting-environment)
 - [Azure/terraform-azurerm-avm-ptn-commercial-marketplace](https://github.com/Azure/terraform-azurerm-avm-ptn-commercial-marketplace)
-- [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs)
-- [MicrosoftDocs/Virtualization-Documentation](https://github.com/MicrosoftDocs/Virtualization-Documentation)
-- [MicrosoftDocs/azure-compute-docs](https://github.com/MicrosoftDocs/azure-compute-docs)
-- [MicrosoftDocs/azure-dev-docs](https://github.com/MicrosoftDocs/azure-dev-docs)
+- [Azure/workload-orchestration](https://github.com/Azure/workload-orchestration)
+- [MicrosoftDocs/PowerShell-Docs-DSC](https://github.com/MicrosoftDocs/PowerShell-Docs-DSC)
+- [MicrosoftDocs/Xandr-docs](https://github.com/MicrosoftDocs/Xandr-docs)
 - [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp)
 
 ## Events-Only Sample
 
 - [Azure-Samples/AI-Gateway](https://github.com/Azure-Samples/AI-Gateway)
-- [Azure-Samples/AzureMapsCodeSamples](https://github.com/Azure-Samples/AzureMapsCodeSamples)
-- [Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents)
-- [Azure-Samples/PhotoAlbum-Java](https://github.com/Azure-Samples/PhotoAlbum-Java)
 - [Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2)
-- [Azure-Samples/azd-deployment-environments](https://github.com/Azure-Samples/azd-deployment-environments)
-- [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents)
-- [Azure-Samples/azure-ai-vercel-rag-starter](https://github.com/Azure-Samples/azure-ai-vercel-rag-starter)
-- [Azure-Samples/azure-sdk-for-js-docs](https://github.com/Azure-Samples/azure-sdk-for-js-docs)
-- [Azure-Samples/azure-search-openai-demo](https://github.com/Azure-Samples/azure-search-openai-demo)
-- [Azure-Samples/azure-search-static-web-app](https://github.com/Azure-Samples/azure-search-static-web-app)
-- [Azure-Samples/blockchain](https://github.com/Azure-Samples/blockchain)
-- [Azure-Samples/claude](https://github.com/Azure-Samples/claude)
+- [Azure-Samples/aks-store-demo](https://github.com/Azure-Samples/aks-store-demo)
+- [Azure-Samples/azure-ai-vision-sdk](https://github.com/Azure-Samples/azure-ai-vision-sdk)
+- [Azure-Samples/azure-container-storage-samples](https://github.com/Azure-Samples/azure-container-storage-samples)
+- [Azure-Samples/azure-iot-central-samples-csharp](https://github.com/Azure-Samples/azure-iot-central-samples-csharp)
 - [Azure-Samples/contoso-air](https://github.com/Azure-Samples/contoso-air)
 - [Azure-Samples/dotnetcore-docs-hello-world](https://github.com/Azure-Samples/dotnetcore-docs-hello-world)
-- [Azure-Samples/get-started-with-ai-chat](https://github.com/Azure-Samples/get-started-with-ai-chat)
-- [Azure-Samples/java-microservices-aks-lab](https://github.com/Azure-Samples/java-microservices-aks-lab)
-- [Azure-Samples/laravel-tasks](https://github.com/Azure-Samples/laravel-tasks)
-- [Azure-Samples/mcp-agent-langchainjs](https://github.com/Azure-Samples/mcp-agent-langchainjs)
-- [Azure-Samples/msdocs-django-postgresql-sample-app](https://github.com/Azure-Samples/msdocs-django-postgresql-sample-app)
-- [Azure-Samples/msdocs-nodejs-mongodb-azure-sample-app](https://github.com/Azure-Samples/msdocs-nodejs-mongodb-azure-sample-app)
-- [Azure-Samples/nodejs-app-service-cosmos-redis-infra](https://github.com/Azure-Samples/nodejs-app-service-cosmos-redis-infra)
-- [Azure-Samples/nodejs-docs-hello-world](https://github.com/Azure-Samples/nodejs-docs-hello-world)
+- [Azure-Samples/explore-iot-operations](https://github.com/Azure-Samples/explore-iot-operations)
+- [Azure-Samples/html-docs-hello-world](https://github.com/Azure-Samples/html-docs-hello-world)
+- [Azure-Samples/iot-middleware-freertos-samples](https://github.com/Azure-Samples/iot-middleware-freertos-samples)
+- [Azure-Samples/java-on-aca-quarkus](https://github.com/Azure-Samples/java-on-aca-quarkus)
+- [Azure-Samples/llama-index-azure-code-interpreter](https://github.com/Azure-Samples/llama-index-azure-code-interpreter)
+- [Azure-Samples/llama-index-vector-search-javascript](https://github.com/Azure-Samples/llama-index-vector-search-javascript)
+- [Azure-Samples/msdocs-app-service-sqldb-dotnetcore](https://github.com/Azure-Samples/msdocs-app-service-sqldb-dotnetcore)
 - [Azure-Samples/octocat-supply](https://github.com/Azure-Samples/octocat-supply)
-- [Azure-Samples/openai](https://github.com/Azure-Samples/openai)
+- [Azure-Samples/snippy](https://github.com/Azure-Samples/snippy)
+- [Azure/data-api-builder](https://github.com/Azure/data-api-builder)
+- [MicrosoftDocs/Agent-Skills](https://github.com/MicrosoftDocs/Agent-Skills)
+- [MicrosoftDocs/CommunityToolkit](https://github.com/MicrosoftDocs/CommunityToolkit)
+- [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs)
+- [MicrosoftDocs/WSL](https://github.com/MicrosoftDocs/WSL)
+- [MicrosoftDocs/m365copilot-docs](https://github.com/MicrosoftDocs/m365copilot-docs)
+- [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp)
+- [MicrosoftDocs/mslearn-advanced-copilot](https://github.com/MicrosoftDocs/mslearn-advanced-copilot)
 
 ## Events Outside Report Scope Sample
 
-- [Azure-Samples/DTDL-Validator](https://github.com/Azure-Samples/DTDL-Validator)
-- [Azure-Samples/azure-ai](https://github.com/Azure-Samples/azure-ai)
+- [Azure-Samples/azure-iot-starter-kits](https://github.com/Azure-Samples/azure-iot-starter-kits)
 - [Azure-Samples/contoso-real-estate](https://github.com/Azure-Samples/contoso-real-estate)
-- [Azure-Samples/gov-intelligent-mission](https://github.com/Azure-Samples/gov-intelligent-mission)
+- [Azure-Samples/iot-hub-c-raspberrypi-client-app](https://github.com/Azure-Samples/iot-hub-c-raspberrypi-client-app)
+- [Azure-Samples/iot-hub-python-raspberrypi-client-app](https://github.com/Azure-Samples/iot-hub-python-raspberrypi-client-app)
 - [Azure/ARO-HCP](https://github.com/Azure/ARO-HCP)
-- [Azure/ARO-RP](https://github.com/Azure/ARO-RP)
+- [Azure/ARO-Tools](https://github.com/Azure/ARO-Tools)
 - [Azure/AgentBaker](https://github.com/Azure/AgentBaker)
-- [Azure/Azure-Sentinel](https://github.com/Azure/Azure-Sentinel)
-- [Azure/AzureLocal-Supportability](https://github.com/Azure/AzureLocal-Supportability)
-- [Azure/Microsoft.Extensions.Caching.Postgres](https://github.com/Azure/Microsoft.Extensions.Caching.Postgres)
-- [Azure/azclips](https://github.com/Azure/azclips)
+- [Azure/AppConfiguration-KubernetesProvider](https://github.com/Azure/AppConfiguration-KubernetesProvider)
+- [Azure/Azure-Verified-Modules](https://github.com/Azure/Azure-Verified-Modules)
+- [Azure/GuestProxyAgent](https://github.com/Azure/GuestProxyAgent)
 - [Azure/azure-cli](https://github.com/Azure/azure-cli)
-- [Azure/azure-cosmos-dotnet-v3](https://github.com/Azure/azure-cosmos-dotnet-v3)
+- [Azure/azure-container-networking](https://github.com/Azure/azure-container-networking)
 - [Azure/azure-functions-core-tools](https://github.com/Azure/azure-functions-core-tools)
-- [Azure/azure-functions-java-worker](https://github.com/Azure/azure-functions-java-worker)
-- [Azure/azure-iot-sdk](https://github.com/Azure/azure-iot-sdk)
+- [Azure/azure-functions-durable-js](https://github.com/Azure/azure-functions-durable-js)
+- [Azure/azure-functions-host](https://github.com/Azure/azure-functions-host)
+- [Azure/azure-functions-python-extensions](https://github.com/Azure/azure-functions-python-extensions)
+- [Azure/azure-iot-sdk-csharp](https://github.com/Azure/azure-iot-sdk-csharp)
+- [Azure/azure-kusto-java](https://github.com/Azure/azure-kusto-java)
 - [Azure/azure-powershell](https://github.com/Azure/azure-powershell)
 - [Azure/azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs)
 - [Azure/azure-sdk-tools](https://github.com/Azure/azure-sdk-tools)
-- [Azure/c-build-tools](https://github.com/Azure/c-build-tools)
-- [Azure/c-pal](https://github.com/Azure/c-pal)
+- [Azure/azure-service-operator](https://github.com/Azure/azure-service-operator)
+- [Azure/azure-verified-modules-tools](https://github.com/Azure/azure-verified-modules-tools)
 - [Azure/cetirun](https://github.com/Azure/cetirun)
-- [Azure/eviction-autoscaler](https://github.com/Azure/eviction-autoscaler)
-- [Azure/functions-action](https://github.com/Azure/functions-action)
-- [Azure/git-ape](https://github.com/Azure/git-ape)
+- [Azure/contentflow](https://github.com/Azure/contentflow)
 
