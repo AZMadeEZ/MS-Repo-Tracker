@@ -86,33 +86,33 @@
     {
       "artifact_type": "markdown",
       "name": "dated_human_report",
-      "path": "reports/2026-12-08.md",
+      "path": "reports/2026-12-09.md",
       "required": true
     },
     {
       "artifact_type": "markdown",
       "name": "dated_consumer_report",
-      "path": "reports/2026-12-08.consumer.md",
+      "path": "reports/2026-12-09.consumer.md",
       "required": true
     },
     {
       "artifact_type": "json",
       "name": "dated_machine_report",
-      "path": "reports/2026-12-08.json",
+      "path": "reports/2026-12-09.json",
       "required": true,
       "schema_url": "schemas/report.v1.schema.json"
     },
     {
       "artifact_type": "json",
       "name": "dated_summary",
-      "path": "reports/2026-12-08.summary.json",
+      "path": "reports/2026-12-09.summary.json",
       "required": true,
       "schema_url": "schemas/summary.v1.schema.json"
     },
     {
       "artifact_type": "ndjson",
       "name": "dated_event_stream",
-      "path": "reports/2026-12-08.events.ndjson",
+      "path": "reports/2026-12-09.events.ndjson",
       "required": true,
       "schema_url": "schemas/event.v1.schema.json"
     },
@@ -136,18 +136,18 @@
     "max_age_hours": 30,
     "state": "fresh"
   },
-  "generated_at": "2026-12-08T03:03:37.818873Z",
+  "generated_at": "2026-12-09T00:10:59.846501Z",
   "schema_url": "schemas/manifest.v1.schema.json",
   "schema_version": 1,
   "source": {
-    "commit": "e20bc2f0663c840b03265f97db34eb3bfafb67fe",
+    "commit": "e16a775b3df017923fb32d76d178a187636b2307",
     "repository": "AZMadeEZ/MS-Repo-Tracker",
     "workflow": "Microsoft Repo Change Digest",
-    "workflow_run_id": "47975633107",
-    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/47975633107"
+    "workflow_run_id": "48193504090",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/48193504090"
   },
   "status": {
-    "latest_report_generated_at": "2026-12-08T03:03:37.818873Z",
+    "latest_report_generated_at": "2026-12-09T00:10:59.846501Z",
     "latest_report_stale": false,
     "reason": "success",
     "status": "complete"

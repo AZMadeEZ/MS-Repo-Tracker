@@ -1,181 +1,180 @@
-# Microsoft Ecosystem Brief - 2026-12-08
+# Microsoft Ecosystem Brief - 2026-12-09
 
-> Fresh as of 2026-12-08 03:03 UTC. 96 repos moved, 596 commits, 13 releases, 316 tracked events.
+> Fresh as of 2026-12-09 00:10 UTC. 103 repos moved, 674 commits, 43 releases, 349 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: Update database security documentation with Environment Maker details…](https://github.com/MicrosoftDocs/power-platform/commit/de92c5e6db7b6c32ca1139d4baa48badc9ffdc89)
+### 1. [Security-related change: Added security notice](https://github.com/Azure-Samples/georedundantquickstart/commit/541143d4136f525efbd6d145a3884c4785deba0b)
 
-- Repository: [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform)
+- Repository: [Azure-Samples/georedundantquickstart](https://github.com/Azure-Samples/georedundantquickstart)
 - Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
 
-### 2. [Security-related change: docs: modernize php encryption and security guidance (#38810)](https://github.com/MicrosoftDocs/sql-docs/commit/c5722d8b7e9769e8eaba6c9cedd8ac471e2bf3c6)
-
-- Repository: [MicrosoftDocs/sql-docs](https://github.com/MicrosoftDocs/sql-docs)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
-
-### 3. [Release activity: sdk/data/aztables/v1.4.2](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/data/aztables/v1.4.2)
-
-- Repository: [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 4. [Release activity: Azure.ResourceManager.DigitalAssets_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DigitalAssets_1.0.0-beta.1)
-
-- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 5. [Release activity: @azure/arm-computeworkloadmanager_1.0.0-beta.2](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-computeworkloadmanager_1.0.0-beta.2)
+### 2. [Release activity: Prepare Web PubSub Chat 1.0.0 GA release](https://github.com/Azure/azure-sdk-for-js/pull/40904)
 
 - Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 6. [Release activity: confcom 2.5.0](https://github.com/Azure/azure-cli-extensions/releases/tag/confcom-2.5.0)
+### 3. [Release activity: Prepare Web PubSub Chat 1.0.0 GA release](https://github.com/Azure/azure-sdk-for-python/pull/50149)
+
+- Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 4. [Release activity: .NET 10.0.16](https://github.com/dotnet/efcore/releases/tag/v10.0.16)
+
+- Repository: [dotnet/efcore](https://github.com/dotnet/efcore)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 5. [Release activity: VS Code release 1.150](https://github.com/microsoft/vscode-docs/pull/10857)
+
+- Repository: [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 6. [Release activity: managednetworkfabric 10.0.0b5](https://github.com/Azure/azure-cli-extensions/releases/tag/managednetworkfabric-10.0.0b5)
 
 - Repository: [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 7. [Release activity: Merged PR 982663: Update Release-Notes.md for 0.1.0-20261202.7](https://github.com/microsoft/BuildXL/commit/0ec7fa96311522d062504d07768db5efb5c89341)
+### 7. [Release activity: com.azure+azure-security-keyvault-secrets_4.13.2](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-security-keyvault-secrets_4.13.2)
 
-- Repository: [microsoft/BuildXL](https://github.com/microsoft/BuildXL)
+- Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 8. [Release activity: Update release notes](https://github.com/Azure/logicapps/pull/1581)
+### 8. [Release activity: Fix release pipeline: upgrade ESRP Release task off Node16](https://github.com/microsoft/azure-quantum-python/pull/779)
 
-- Repository: [Azure/logicapps](https://github.com/Azure/logicapps)
+- Repository: [microsoft/azure-quantum-python](https://github.com/microsoft/azure-quantum-python)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
 ## Product Area Briefings
 
 ### Azure
 
-43 repos, 138 tracked events, 10 releases, 0 security/admin signals.
+41 repos, 152 tracked events, 21 releases, 1 security/admin signal.
 
 - Likely audience: Developers, Learners, Admins.
-- Reader takeaway: Start with releases; consumers may need version or sample awareness.
+- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
 - Most useful links:
-  - [sdk/data/aztables/v1.4.2](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/data/aztables/v1.4.2) (Azure/azure-sdk-for-go)
-  - [Azure.ResourceManager.DigitalAssets_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DigitalAssets_1.0.0-beta.1) (Azure/azure-sdk-for-net)
-  - [@azure/arm-computeworkloadmanager_1.0.0-beta.2](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-computeworkloadmanager_1.0.0-beta.2) (Azure/azure-sdk-for-js)
+  - [Added security notice](https://github.com/Azure-Samples/georedundantquickstart/commit/541143d4136f525efbd6d145a3884c4785deba0b) (Azure-Samples/georedundantquickstart)
+  - [Prepare Web PubSub Chat 1.0.0 GA release](https://github.com/Azure/azure-sdk-for-js/pull/40904) (Azure/azure-sdk-for-js)
+  - [Prepare Web PubSub Chat 1.0.0 GA release](https://github.com/Azure/azure-sdk-for-python/pull/50149) (Azure/azure-sdk-for-python)
 
 ### Unmapped Activity
 
-25 repos, 79 tracked events, 3 releases, 1 security/admin signal.
+31 repos, 80 tracked events, 3 releases, 0 security/admin signals.
 
 - Likely audience: Learners, General MS consumers, Developers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [docs: modernize php encryption and security guidance (#38810)](https://github.com/MicrosoftDocs/sql-docs/commit/c5722d8b7e9769e8eaba6c9cedd8ac471e2bf3c6) (MicrosoftDocs/sql-docs)
-  - [Merged PR 982663: Update Release-Notes.md for 0.1.0-20261202.7](https://github.com/microsoft/BuildXL/commit/0ec7fa96311522d062504d07768db5efb5c89341) (microsoft/BuildXL)
-  - [cli/v0.2.0](https://github.com/microsoft/dragon-copilot-extension-samples/releases/tag/cli/v0.2.0) (microsoft/dragon-copilot-extension-samples)
+  - [[Release] Module 13: AI sovereignty and emerging requirements (#57062…](https://github.com/MicrosoftDocs/learn/commit/a3a4b85174f4f49aba0bf77f50e10a6fb7f74e01) (MicrosoftDocs/learn)
+  - [release notes (#981)](https://github.com/MicrosoftDocs/data-tools/commit/47fbb1aefe62f7b1af51c617fa2808dbab5934b4) (MicrosoftDocs/data-tools)
+  - [Correct the SAMPLED values of the heap fragmentation columns](https://github.com/MicrosoftDocs/sql-docs/pull/10533) (MicrosoftDocs/sql-docs)
+
+### Microsoft Graph
+
+13 repos, 49 tracked events, 16 releases, 0 security/admin signals.
+
+- Likely audience: Developers, General MS consumers, Architects.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
+- Most useful links:
+  - [v1.11.1](https://github.com/microsoft/kiota-java/releases/tag/v1.11.1) (microsoft/kiota-java)
+  - [microsoft-kiota-serialization-multipart: v1.19.1](https://github.com/microsoft/kiota-python/releases/tag/microsoft-kiota-serialization-multipart-v1.19.1) (microsoft/kiota-python)
+  - [microsoft-kiota-serialization-text: v1.19.1](https://github.com/microsoft/kiota-python/releases/tag/microsoft-kiota-serialization-text-v1.19.1) (microsoft/kiota-python)
 
 ### .NET
 
-10 repos, 37 tracked events, 0 releases, 0 security/admin signals.
+11 repos, 43 tracked events, 2 releases, 0 security/admin signals.
 
-- Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Likely audience: Developers, General MS consumers, Learners.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [[automated] Merge branch 'release/11.0' => 'main'](https://github.com/dotnet/efcore/pull/39796) (dotnet/efcore)
-  - [Add standup](https://github.com/dotnet/EntityFramework.Docs/pull/5558) (dotnet/EntityFramework.Docs)
-  - [Clarify member resolution hierarchy between extension methods and default interface methods (Fixes #56626)](https://github.com/dotnet/docs/pull/56643) (dotnet/docs)
-
-### PowerShell
-
-4 repos, 14 tracked events, 0 releases, 1 security/admin signal.
-
-- Likely audience: Learners, Admins.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
-- Most useful links:
-  - [Update database security documentation with Environment Maker details…](https://github.com/MicrosoftDocs/power-platform/commit/de92c5e6db7b6c32ca1139d4baa48badc9ffdc89) (MicrosoftDocs/power-platform)
-  - [ci: Add Release PR workflow to open the dev-to-main release PR](https://github.com/microsoft/finops-toolkit/pull/2453) (microsoft/finops-toolkit)
-  - [Add October 2026 programmability updates (#12308)](https://github.com/MicrosoftDocs/power-platform/commit/d176474a4023db6ae3c85fa9096bbd28bb498981) (MicrosoftDocs/power-platform)
+  - [.NET 10.0.16](https://github.com/dotnet/efcore/releases/tag/v10.0.16) (dotnet/efcore)
+  - [2026-12B-release-notes](https://github.com/dotnet/docs/pull/57140) (dotnet/docs)
+  - [.NET 10.0.16](https://github.com/dotnet/runtime/releases/tag/v10.0.16) (dotnet/runtime)
 
 ### Identity
 
-2 repos, 10 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 7 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Add author details to CAPTCHA documentation](https://github.com/MicrosoftDocs/entra-docs/commit/5167406eaccacb417ac23301324843cee7fa1b18) (MicrosoftDocs/entra-docs)
+  - [fix(daily-summary): select completed UTC day and deduplicate sends](https://github.com/microsoft/entrabot/pull/190) (microsoft/entrabot)
+  - [Avoid unverified daily summary recipients](https://github.com/microsoft/entrabot/pull/189) (microsoft/entrabot)
+
+### PowerShell
+
+2 repos, 5 tracked events, 1 release, 0 security/admin signals.
+
+- Likely audience: Learners, Admins.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
+- Most useful links:
+  - [Windows Package Manager 1.30.320](https://github.com/microsoft/winget-cli/releases/tag/v1.30.320) (microsoft/winget-cli)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/power-pl…](https://github.com/MicrosoftDocs/power-platform/commit/be47160c66820c0bc81771a46241d11c7b8f81bc) (MicrosoftDocs/power-platform)
+  - [Move ReleaseDate to API contract 30](https://github.com/microsoft/winget-cli/pull/6729) (microsoft/winget-cli)
+
+### Microsoft 365
+
+4 repos, 8 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: General MS consumers, Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Merge branch 'main' into akgoel23-sms-single-factor-guidance](https://github.com/MicrosoftDocs/entra-docs/commit/c780fd8662377410fba0f14a2e5aae2913cae220) (MicrosoftDocs/entra-docs)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/c699572bcb300ebedb235b28d3faab959c2d1b68) (MicrosoftDocs/dynamics365smb-devitpro-pb)
-  - [Update known guids (#15212)](https://github.com/MicrosoftDocs/entra-docs/commit/c8284326a395fc9e76a32b08baabdb63d0cce876) (MicrosoftDocs/entra-docs)
-
-### Windows
-
-3 repos, 8 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Developers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Add WAC version 2611 to release history](https://github.com/MicrosoftDocs/windowsserverdocs/commit/2f55a323500a93aabd9bd5c2690365419abef31f) (MicrosoftDocs/windowsserverdocs)
-  - [ApplicationData.GetForUnpackaged() API spec](https://github.com/microsoft/WindowsAppSDK/pull/6946) (microsoft/WindowsAppSDK)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/4dc51609d4d3ff94d8152f20b73495d3d9789520) (MicrosoftDocs/windowsserverdocs)
-
-### Microsoft Graph
-
-7 repos, 22 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Developers, General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [fix(vscode): show OAS URLs in search result hovers](https://github.com/microsoft/kiota/pull/8717) (microsoft/kiota)
-  - [fix: preserve precision when reading int64 strings](https://github.com/microsoft/kiota-serialization-json-go/pull/252) (microsoft/kiota-serialization-json-go)
-  - [fix(form): raise for nested objects instead of writing them into the parent body](https://github.com/microsoft/kiota-python/pull/947) (microsoft/kiota-python)
+  - [Remove the dead TeamsFx release notification workflow](https://github.com/OfficeDev/microsoft-teams-library-js/pull/3233) (OfficeDev/microsoft-teams-library-js)
+  - [Update launch source](https://github.com/OfficeDev/microsoft-teams-library-js/pull/3237) (OfficeDev/microsoft-teams-library-js)
+  - [Document rich change notifications for Copilot AI insights](https://github.com/MicrosoftDocs/m365copilot-docs/pull/153) (MicrosoftDocs/m365copilot-docs)
 
 ### Developer Tools
 
-1 repo, 5 tracked events, 0 releases, 0 security/admin signals.
+1 repo, 4 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Developers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
 - Most useful links:
-  - [release-notes: update 1.150 Insiders changelog](https://github.com/microsoft/vscode-docs/pull/10846) (microsoft/vscode-docs)
-  - [Node.js tutorial: show the first breakpoint on line 1](https://github.com/microsoft/vscode-docs/pull/10849) (microsoft/vscode-docs)
-  - [docs: remove references to the removed chat.copilot.memory.enabled setting](https://github.com/microsoft/vscode-docs/pull/10845) (microsoft/vscode-docs)
+  - [VS Code release 1.150](https://github.com/microsoft/vscode-docs/pull/10857) (microsoft/vscode-docs)
+  - [Add recovery release 1.149.1](https://github.com/microsoft/vscode-docs/pull/10853) (microsoft/vscode-docs)
+  - [revert urls update of Foundry Toolkit](https://github.com/microsoft/vscode-docs/pull/10852) (microsoft/vscode-docs)
 
 ## Release Radar
 
 | Product area | Repository | Release | Why it matters |
 | --- | --- | --- | --- |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/data/aztables/v1.4.2](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/data/aztables/v1.4.2) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.DigitalAssets_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.DigitalAssets_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-computeworkloadmanager_1.0.0-beta.2](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-computeworkloadmanager_1.0.0-beta.2) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [confcom 2.5.0](https://github.com/Azure/azure-cli-extensions/releases/tag/confcom-2.5.0) | New release available for consumers of this repo. |
-| Unmapped Activity | [Azure/kars](https://github.com/Azure/kars) | [v0.1.28-interim.1](https://github.com/Azure/kars/releases/tag/v0.1.28-interim.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/azcore/v1.24.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/azcore/v1.24.1) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/internal/v1.13.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/internal/v1.13.1) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/compute/armbulkactions/v1.0.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/compute/armbulkactions/v1.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-compute-bulkactions_1.0.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-compute-bulkactions_1.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/compute/armcompute/v9.0.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/compute/armcompute/v9.0.1) | New release available for consumers of this repo. |
-| Unknown | [microsoft/dragon-copilot-extension-samples](https://github.com/microsoft/dragon-copilot-extension-samples) | [cli/v0.2.0](https://github.com/microsoft/dragon-copilot-extension-samples/releases/tag/cli/v0.2.0) | New release available for consumers of this repo. |
-| Unknown | [microsoft/simplechat](https://github.com/microsoft/simplechat) | [SimpleChat 1.0.72](https://github.com/microsoft/simplechat/releases/tag/v1.0.72) | New release available for consumers of this repo. |
+| Unmapped Activity | [dotnet/templating](https://github.com/dotnet/templating) | [.NET 10.0.16](https://github.com/dotnet/templating/releases/tag/v10.0.405) | New release available for consumers of this repo. |
+| .NET | [dotnet/runtime](https://github.com/dotnet/runtime) | [.NET 10.0.16](https://github.com/dotnet/runtime/releases/tag/v10.0.16) | New release available for consumers of this repo. |
+| .NET | [dotnet/efcore](https://github.com/dotnet/efcore) | [.NET 10.0.16](https://github.com/dotnet/efcore/releases/tag/v10.0.16) | New release available for consumers of this repo. |
+| Unmapped Activity | [microsoft/WindowsAppSDK](https://github.com/microsoft/WindowsAppSDK) | [Windows App SDK 2.7.2](https://github.com/microsoft/WindowsAppSDK/releases/tag/v2.7.2) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [managednetworkfabric 10.0.0b5](https://github.com/Azure/azure-cli-extensions/releases/tag/managednetworkfabric-10.0.0b5) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-security-keyvault-secrets_4.13.2](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-security-keyvault-secrets_4.13.2) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-security-keyvault-keys_4.13.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-security-keyvault-keys_4.13.1) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-appnetwork_1.0.0](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-appnetwork_1.0.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-resourcehealth_1.1.0](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-resourcehealth_1.1.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/resourcehealth/armresourcehealth/v1.5.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/resourcehealth/armresourcehealth/v1.5.0) | New release available for consumers of this repo. |
+| Unmapped Activity | [microsoft/AziHSM-Guest](https://github.com/microsoft/AziHSM-Guest) | [libazihsmr/v0.0.1 mock](https://github.com/microsoft/AziHSM-Guest/releases/tag/libazihsmr/v0.0.1) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/compute/armworkloadmanager/v0.2.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/compute/armworkloadmanager/v0.2.0) | Pre-release; inspect before adopting broadly. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [MicrosoftDocs/power-platform](https://github.com/MicrosoftDocs/power-platform): [Update database security documentation with Environment Maker details…](https://github.com/MicrosoftDocs/power-platform/commit/de92c5e6db7b6c32ca1139d4baa48badc9ffdc89)
-- [MicrosoftDocs/sql-docs](https://github.com/MicrosoftDocs/sql-docs): [docs: modernize php encryption and security guidance (#38810)](https://github.com/MicrosoftDocs/sql-docs/commit/c5722d8b7e9769e8eaba6c9cedd8ac471e2bf3c6)
+- [Azure-Samples/georedundantquickstart](https://github.com/Azure-Samples/georedundantquickstart): [Added security notice](https://github.com/Azure-Samples/georedundantquickstart/commit/541143d4136f525efbd6d145a3884c4785deba0b)
 
 ## What Was Mostly Noise
 
-116 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+94 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) - 5 events
+- [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) - 5 events
 - [microsoft/sql-server-samples](https://github.com/microsoft/sql-server-samples) - 5 events
-- [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) - 5 events
-- [microsoft/kiota](https://github.com/microsoft/kiota) - 5 events
-- [microsoft/kiota-samples](https://github.com/microsoft/kiota-samples) - 5 events
+- [microsoftgraph/msgraph-sample-android](https://github.com/microsoftgraph/msgraph-sample-android) - 4 events
+- [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) - 4 events
+- [microsoft/kiota-python](https://github.com/microsoft/kiota-python) - 4 events
 
-Noise mix: Dependency: 45, Docs: 43, SDK: 15, CI/Infra: 10, Release: 2, Sample: 1.
+Noise mix: Dependency: 34, Docs: 26, SDK: 15, CI/Infra: 9, Release: 8, Sample: 2.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 31.7 hours from `2026-12-06T19:22:47.550713Z` to `2026-12-08T03:03:37.818873Z`.
-- Event stream: 303 commits, 13 releases.
+- Window: 24 hours from `2026-12-08T00:10:59.846501Z` to `2026-12-09T00:10:59.846501Z`.
+- Event stream: 306 commits, 43 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
