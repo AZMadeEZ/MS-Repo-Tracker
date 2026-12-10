@@ -1771,120 +1771,130 @@
       "report_json": "2026-12-09.json",
       "report_md": "2026-12-09.md",
       "repos_with_movement": 103
+    },
+    {
+      "date": "2026-12-10",
+      "default_branch_commits": 715,
+      "generated_at": "2026-12-10T04:18:57.475698Z",
+      "high_signal_count": 25,
+      "release_count": 28,
+      "report_json": "2026-12-10.json",
+      "report_md": "2026-12-10.md",
+      "repos_with_movement": 110
     }
   ],
-  "generated_at": "2026-12-09T00:12:28.665630Z",
+  "generated_at": "2026-12-10T04:20:12.158190Z",
   "latest": {
     "consumer_md": "latest.consumer.md",
-    "date": "2026-12-09",
-    "default_branch_commits": 674,
+    "date": "2026-12-10",
+    "default_branch_commits": 715,
     "event_stream": "latest.events.ndjson",
-    "generated_at": "2026-12-09T00:10:59.846501Z",
+    "generated_at": "2026-12-10T04:18:57.475698Z",
     "high_signal_count": 25,
     "product_area_summary": [
       {
-        "event_count": 152,
-        "noisy_event_count": 34,
-        "notable_event_count": 118,
+        "event_count": 179,
+        "noisy_event_count": 60,
+        "notable_event_count": 134,
         "product_area": "Azure",
-        "release_count": 21,
-        "repo_count": 41,
+        "release_count": 22,
+        "repo_count": 52,
         "security_event_count": 1,
         "top_events": [
           {
             "change_type": "security_fix",
-            "committed_at": "2026-12-08T20:56:44Z",
-            "headline": "Added security notice",
+            "committed_at": "2026-12-10T00:51:08Z",
+            "headline": "[Identity] Remove GitHubActionsCredential",
             "notability_score": 100,
-            "repo": "Azure-Samples/georedundantquickstart",
-            "url": "https://github.com/Azure-Samples/georedundantquickstart/commit/541143d4136f525efbd6d145a3884c4785deba0b"
+            "repo": "Azure/azure-sdk-for-java",
+            "url": "https://github.com/Azure/azure-sdk-for-java/pull/51468"
           },
           {
             "change_type": "release",
-            "committed_at": "2026-12-08T23:59:54Z",
-            "headline": "Prepare Web PubSub Chat 1.0.0 GA release",
+            "committed_at": "2026-12-10T04:06:00Z",
+            "headline": "Add release notes for K8s Provider v2.6.9",
             "notability_score": 100,
-            "repo": "Azure/azure-sdk-for-js",
-            "url": "https://github.com/Azure/azure-sdk-for-js/pull/40904"
+            "repo": "Azure/AppConfiguration",
+            "url": "https://github.com/Azure/AppConfiguration/pull/1190"
           },
           {
             "change_type": "release",
-            "committed_at": "2026-12-08T23:57:02Z",
-            "headline": "Prepare Web PubSub Chat 1.0.0 GA release",
+            "committed_at": "2026-12-10T03:20:43Z",
+            "headline": "Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1",
             "notability_score": 100,
-            "repo": "Azure/azure-sdk-for-python",
-            "url": "https://github.com/Azure/azure-sdk-for-python/pull/50149"
+            "repo": "Azure/azure-sdk-for-net",
+            "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.ApplicationInsights_1.2.0-beta.1"
           }
         ],
         "top_repos": [
-          {
-            "event_count": 10,
-            "repo": "Azure/azure-sdk-for-java"
-          },
-          {
-            "event_count": 9,
-            "repo": "Azure/azure-cli-extensions"
-          },
           {
             "event_count": 9,
             "repo": "Azure/azure-sdk-for-net"
           },
           {
-            "event_count": 7,
+            "event_count": 9,
             "repo": "Azure/azure-sdk-for-python"
           },
           {
-            "event_count": 7,
-            "repo": "Azure/azure-sdk-for-go"
+            "event_count": 8,
+            "repo": "Azure/azure-sdk-for-java"
+          },
+          {
+            "event_count": 8,
+            "repo": "Azure/azure-sdk-for-rust"
+          },
+          {
+            "event_count": 8,
+            "repo": "Azure/azure-cli-extensions"
           }
         ]
       },
       {
-        "event_count": 80,
-        "noisy_event_count": 16,
+        "event_count": 78,
+        "noisy_event_count": 24,
         "notable_event_count": 49,
         "product_area": "Unmapped Activity",
-        "release_count": 3,
-        "repo_count": 31,
-        "security_event_count": 0,
+        "release_count": 4,
+        "repo_count": 28,
+        "security_event_count": 1,
         "top_events": [
           {
-            "change_type": "release",
-            "committed_at": "2026-12-08T19:57:21Z",
-            "headline": "[Release] Module 13: AI sovereignty and emerging requirements (#57062\u2026",
+            "change_type": "security_fix",
+            "committed_at": "2026-12-09T23:16:37Z",
+            "headline": "Publish Sovereignty Module 10: Operational resilience, security, and \u2026",
             "notability_score": 100,
             "repo": "MicrosoftDocs/learn",
-            "url": "https://github.com/MicrosoftDocs/learn/commit/a3a4b85174f4f49aba0bf77f50e10a6fb7f74e01"
+            "url": "https://github.com/MicrosoftDocs/learn/commit/b547a016a187d4edbbca7b154fc648e0c867d2a6"
           },
           {
             "change_type": "release",
-            "committed_at": "2026-12-08T19:52:01Z",
-            "headline": "release notes (#981)",
+            "committed_at": "2026-12-09T23:58:21Z",
+            "headline": "December 2026 Sysinternals release",
             "notability_score": 100,
-            "repo": "MicrosoftDocs/data-tools",
-            "url": "https://github.com/MicrosoftDocs/data-tools/commit/47fbb1aefe62f7b1af51c617fa2808dbab5934b4"
+            "repo": "MicrosoftDocs/sysinternals",
+            "url": "https://github.com/MicrosoftDocs/sysinternals/pull/1032"
           },
           {
-            "change_type": "bug_fix",
-            "committed_at": "2026-12-08T23:00:15Z",
-            "headline": "Correct the SAMPLED values of the heap fragmentation columns",
+            "change_type": "release",
+            "committed_at": "2026-12-09T15:59:06Z",
+            "headline": "v0.1.4",
             "notability_score": 90,
-            "repo": "MicrosoftDocs/sql-docs",
-            "url": "https://github.com/MicrosoftDocs/sql-docs/pull/10533"
+            "repo": "microsoft/fabric-analytics-roadshow-lab",
+            "url": "https://github.com/microsoft/fabric-analytics-roadshow-lab/releases/tag/v0.1.4"
           }
         ],
         "top_repos": [
           {
-            "event_count": 5,
-            "repo": "MicrosoftDocs/sql-docs"
+            "event_count": 6,
+            "repo": "microsoft/fabric-analytics-roadshow-lab"
           },
           {
             "event_count": 5,
-            "repo": "MicrosoftDocs/learn"
+            "repo": "MicrosoftDocs/SupportArticles-docs"
           },
           {
             "event_count": 5,
-            "repo": "MicrosoftDocs/fabric-docs"
+            "repo": "MicrosoftDocs/powerapps-docs"
           },
           {
             "event_count": 5,
@@ -1892,91 +1902,26 @@
           },
           {
             "event_count": 5,
-            "repo": "MicrosoftDocs/SupportArticles-docs"
+            "repo": "MicrosoftDocs/sql-docs"
           }
         ]
       },
       {
-        "event_count": 49,
-        "noisy_event_count": 26,
-        "notable_event_count": 38,
-        "product_area": "Microsoft Graph",
-        "release_count": 16,
-        "repo_count": 13,
-        "security_event_count": 0,
-        "top_events": [
-          {
-            "change_type": "release",
-            "committed_at": "2026-12-08T15:53:08Z",
-            "headline": "v1.11.1",
-            "notability_score": 100,
-            "repo": "microsoft/kiota-java",
-            "url": "https://github.com/microsoft/kiota-java/releases/tag/v1.11.1"
-          },
-          {
-            "change_type": "release",
-            "committed_at": "2026-12-08T15:52:39Z",
-            "headline": "microsoft-kiota-serialization-multipart: v1.19.1",
-            "notability_score": 100,
-            "repo": "microsoft/kiota-python",
-            "url": "https://github.com/microsoft/kiota-python/releases/tag/microsoft-kiota-serialization-multipart-v1.19.1"
-          },
-          {
-            "change_type": "release",
-            "committed_at": "2026-12-08T15:52:37Z",
-            "headline": "microsoft-kiota-serialization-text: v1.19.1",
-            "notability_score": 100,
-            "repo": "microsoft/kiota-python",
-            "url": "https://github.com/microsoft/kiota-python/releases/tag/microsoft-kiota-serialization-text-v1.19.1"
-          }
-        ],
-        "top_repos": [
-          {
-            "event_count": 10,
-            "repo": "microsoft/kiota-python"
-          },
-          {
-            "event_count": 9,
-            "repo": "microsoft/kiota-typescript"
-          },
-          {
-            "event_count": 6,
-            "repo": "microsoft/kiota-abstractions-go"
-          },
-          {
-            "event_count": 5,
-            "repo": "microsoft/kiota-http-go"
-          },
-          {
-            "event_count": 4,
-            "repo": "microsoftgraph/msgraph-sample-android"
-          }
-        ]
-      },
-      {
-        "event_count": 43,
-        "noisy_event_count": 10,
-        "notable_event_count": 23,
+        "event_count": 38,
+        "noisy_event_count": 4,
+        "notable_event_count": 22,
         "product_area": ".NET",
         "release_count": 2,
-        "repo_count": 11,
-        "security_event_count": 0,
+        "repo_count": 13,
+        "security_event_count": 1,
         "top_events": [
           {
-            "change_type": "release",
-            "committed_at": "2026-12-08T23:45:15Z",
-            "headline": ".NET 10.0.16",
-            "notability_score": 100,
-            "repo": "dotnet/efcore",
-            "url": "https://github.com/dotnet/efcore/releases/tag/v10.0.16"
-          },
-          {
-            "change_type": "release",
-            "committed_at": "2026-12-08T18:04:33Z",
-            "headline": "2026-12B-release-notes",
+            "change_type": "security_fix",
+            "committed_at": "2026-12-09T21:14:32Z",
+            "headline": "Add CA3005 to the Security rules table",
             "notability_score": 100,
             "repo": "dotnet/docs",
-            "url": "https://github.com/dotnet/docs/pull/57140"
+            "url": "https://github.com/dotnet/docs/pull/57171"
           },
           {
             "change_type": "release",
@@ -1985,6 +1930,14 @@
             "notability_score": 90,
             "repo": "dotnet/runtime",
             "url": "https://github.com/dotnet/runtime/releases/tag/v10.0.16"
+          },
+          {
+            "change_type": "release",
+            "committed_at": "2026-12-08T23:45:15Z",
+            "headline": ".NET 10.0.16",
+            "notability_score": 90,
+            "repo": "dotnet/efcore",
+            "url": "https://github.com/dotnet/efcore/releases/tag/v10.0.16"
           }
         ],
         "top_repos": [
@@ -1998,50 +1951,50 @@
           },
           {
             "event_count": 5,
-            "repo": "dotnet/roslyn"
-          },
-          {
-            "event_count": 5,
             "repo": "dotnet/msbuild"
           },
           {
             "event_count": 5,
-            "repo": "dotnet/dotnet-api-docs"
+            "repo": "dotnet/roslyn"
+          },
+          {
+            "event_count": 5,
+            "repo": "dotnet/docs"
           }
         ]
       },
       {
-        "event_count": 7,
-        "noisy_event_count": 3,
-        "notable_event_count": 7,
+        "event_count": 14,
+        "noisy_event_count": 6,
+        "notable_event_count": 14,
         "product_area": "Identity",
         "release_count": 0,
-        "repo_count": 2,
+        "repo_count": 4,
         "security_event_count": 0,
         "top_events": [
           {
-            "change_type": "feature",
-            "committed_at": "2026-12-08T22:56:53Z",
-            "headline": "Add author details to CAPTCHA documentation",
-            "notability_score": 90,
-            "repo": "MicrosoftDocs/entra-docs",
-            "url": "https://github.com/MicrosoftDocs/entra-docs/commit/5167406eaccacb417ac23301324843cee7fa1b18"
-          },
-          {
             "change_type": "bug_fix",
-            "committed_at": "2026-12-08T22:04:07Z",
-            "headline": "fix(daily-summary): select completed UTC day and deduplicate sends",
+            "committed_at": "2026-12-09T16:36:26Z",
+            "headline": "fix(daily-summary): prevent duplicate sends from stale claims",
             "notability_score": 90,
             "repo": "microsoft/entrabot",
-            "url": "https://github.com/microsoft/entrabot/pull/190"
+            "url": "https://github.com/microsoft/entrabot/pull/191"
           },
           {
             "change_type": "docs_update",
-            "committed_at": "2026-12-08T22:04:28Z",
-            "headline": "Avoid unverified daily summary recipients",
+            "committed_at": "2026-12-09T23:26:01Z",
+            "headline": "Learn Editor: Update reference-sla-performance.md",
             "notability_score": 90,
-            "repo": "microsoft/entrabot",
-            "url": "https://github.com/microsoft/entrabot/pull/189"
+            "repo": "MicrosoftDocs/entra-docs",
+            "url": "https://github.com/MicrosoftDocs/entra-docs/commit/e6a7665b896f16d56fe98186038e58163759c30a"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-09T23:25:48Z",
+            "headline": "Learn Editor: Update reference-sla-performance.md",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/entra-docs",
+            "url": "https://github.com/MicrosoftDocs/entra-docs/commit/7e624cad8cd7a43385249cd623d7abd5c5efcca8"
           }
         ],
         "top_repos": [
@@ -2050,112 +2003,177 @@
             "repo": "MicrosoftDocs/entra-docs"
           },
           {
-            "event_count": 2,
+            "event_count": 5,
+            "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb"
+          },
+          {
+            "event_count": 3,
+            "repo": "MicrosoftDocs/dynamics365smb-docs"
+          },
+          {
+            "event_count": 1,
             "repo": "microsoft/entrabot"
           }
         ]
       },
       {
-        "event_count": 5,
+        "event_count": 12,
         "noisy_event_count": 2,
-        "notable_event_count": 5,
+        "notable_event_count": 12,
         "product_area": "PowerShell",
-        "release_count": 1,
-        "repo_count": 2,
-        "security_event_count": 0,
-        "top_events": [
-          {
-            "change_type": "release",
-            "committed_at": "2026-12-08T16:47:55Z",
-            "headline": "Windows Package Manager 1.30.320",
-            "notability_score": 100,
-            "repo": "microsoft/winget-cli",
-            "url": "https://github.com/microsoft/winget-cli/releases/tag/v1.30.320"
-          },
-          {
-            "change_type": "docs_update",
-            "committed_at": "2026-12-08T01:05:42Z",
-            "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
-            "notability_score": 90,
-            "repo": "MicrosoftDocs/power-platform",
-            "url": "https://github.com/MicrosoftDocs/power-platform/commit/be47160c66820c0bc81771a46241d11c7b8f81bc"
-          },
-          {
-            "change_type": "docs_update",
-            "committed_at": "2026-12-08T00:32:22Z",
-            "headline": "Move ReleaseDate to API contract 30",
-            "notability_score": 90,
-            "repo": "microsoft/winget-cli",
-            "url": "https://github.com/microsoft/winget-cli/pull/6729"
-          }
-        ],
-        "top_repos": [
-          {
-            "event_count": 3,
-            "repo": "microsoft/winget-cli"
-          },
-          {
-            "event_count": 2,
-            "repo": "MicrosoftDocs/power-platform"
-          }
-        ]
-      },
-      {
-        "event_count": 8,
-        "noisy_event_count": 3,
-        "notable_event_count": 4,
-        "product_area": "Microsoft 365",
         "release_count": 0,
         "repo_count": 4,
         "security_event_count": 0,
         "top_events": [
           {
-            "change_type": "release",
-            "committed_at": "2026-12-08T17:41:23Z",
-            "headline": "Remove the dead TeamsFx release notification workflow",
-            "notability_score": 100,
-            "repo": "OfficeDev/microsoft-teams-library-js",
-            "url": "https://github.com/OfficeDev/microsoft-teams-library-js/pull/3233"
+            "change_type": "docs_update",
+            "committed_at": "2026-12-10T01:04:12Z",
+            "headline": "Merging changes synced from https://github.com/MicrosoftDocs/power-pl\u2026",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/power-platform",
+            "url": "https://github.com/MicrosoftDocs/power-platform/commit/b04b67d94a6e7582c8f395ca7abda6328d5419c0"
           },
           {
             "change_type": "docs_update",
-            "committed_at": "2026-12-08T23:21:45Z",
-            "headline": "Update launch source",
+            "committed_at": "2026-12-09T23:00:58Z",
+            "headline": "Human review required for draft content: Manage FedRAMP compliance se\u2026",
             "notability_score": 90,
-            "repo": "OfficeDev/microsoft-teams-library-js",
-            "url": "https://github.com/OfficeDev/microsoft-teams-library-js/pull/3237"
+            "repo": "MicrosoftDocs/power-platform",
+            "url": "https://github.com/MicrosoftDocs/power-platform/commit/df994913ec797a352533b816f660dffe1f04210c"
           },
           {
             "change_type": "docs_update",
-            "committed_at": "2026-12-08T10:10:31Z",
-            "headline": "Document rich change notifications for Copilot AI insights",
+            "committed_at": "2026-12-09T16:45:56Z",
+            "headline": "Assign storage access to managed identities of Cost Management exports",
             "notability_score": 90,
-            "repo": "MicrosoftDocs/m365copilot-docs",
-            "url": "https://github.com/MicrosoftDocs/m365copilot-docs/pull/153"
+            "repo": "microsoft/finops-toolkit",
+            "url": "https://github.com/microsoft/finops-toolkit/pull/2440"
           }
         ],
         "top_repos": [
           {
-            "event_count": 3,
-            "repo": "OfficeDev/microsoft-teams-library-js"
+            "event_count": 5,
+            "repo": "MicrosoftDocs/power-platform"
           },
           {
-            "event_count": 3,
-            "repo": "microsoft/atlas-design"
-          },
-          {
-            "event_count": 1,
-            "repo": "OfficeDev/office-js-docs-reference"
+            "event_count": 5,
+            "repo": "microsoft/finops-toolkit"
           },
           {
             "event_count": 1,
-            "repo": "MicrosoftDocs/m365copilot-docs"
+            "repo": "MicrosoftDocs/PowerShell-Docs"
+          },
+          {
+            "event_count": 1,
+            "repo": "microsoft/winget-cli"
           }
         ]
       },
       {
-        "event_count": 4,
-        "noisy_event_count": 0,
+        "event_count": 14,
+        "noisy_event_count": 11,
+        "notable_event_count": 8,
+        "product_area": "Microsoft Graph",
+        "release_count": 0,
+        "repo_count": 4,
+        "security_event_count": 0,
+        "top_events": [
+          {
+            "change_type": "feature",
+            "committed_at": "2026-12-09T22:19:20Z",
+            "headline": "Repo sync for protected branch",
+            "notability_score": 90,
+            "repo": "microsoftgraph/microsoft-graph-docs-contrib",
+            "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10132"
+          },
+          {
+            "change_type": "sdk_generation",
+            "committed_at": "2026-12-09T19:40:02Z",
+            "headline": "feat: confirm resolved OpenAPI download URLs",
+            "notability_score": 75,
+            "repo": "microsoft/kiota",
+            "url": "https://github.com/microsoft/kiota/pull/8716"
+          },
+          {
+            "change_type": "sdk_generation",
+            "committed_at": "2026-12-09T19:11:13Z",
+            "headline": "test: add deserialization boundary assurance",
+            "notability_score": 75,
+            "repo": "microsoft/kiota",
+            "url": "https://github.com/microsoft/kiota/pull/8699"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 5,
+            "repo": "microsoftgraph/microsoft-graph-docs-contrib"
+          },
+          {
+            "event_count": 5,
+            "repo": "microsoftgraph/msgraph-snippets-typescript"
+          },
+          {
+            "event_count": 3,
+            "repo": "microsoft/kiota"
+          },
+          {
+            "event_count": 1,
+            "repo": "microsoft/kiota-typescript"
+          }
+        ]
+      },
+      {
+        "event_count": 7,
+        "noisy_event_count": 3,
+        "notable_event_count": 6,
+        "product_area": "Windows",
+        "release_count": 0,
+        "repo_count": 3,
+        "security_event_count": 1,
+        "top_events": [
+          {
+            "change_type": "security_fix",
+            "committed_at": "2026-12-09T22:16:33Z",
+            "headline": "Remove secret-like values from security samples",
+            "notability_score": 100,
+            "repo": "MicrosoftDocs/windowsserverdocs",
+            "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/e7fec8db01bfac5ce847a22039b539f605a774ac"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-09T23:33:54Z",
+            "headline": "Merging changes synced from https://github.com/MicrosoftDocs/windowss\u2026",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/windowsserverdocs",
+            "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/5f46f30b9a07ccdf588a7ccd6897fff9dc1bb556"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-09T18:34:47Z",
+            "headline": "Merging changes synced from https://github.com/MicrosoftDocs/windowss\u2026",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/windowsserverdocs",
+            "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/dfe41ec0fce18ec8c39041c43fa473c4121ce58a"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 5,
+            "repo": "MicrosoftDocs/windowsserverdocs"
+          },
+          {
+            "event_count": 1,
+            "repo": "MicrosoftDocs/windows-driver-docs"
+          },
+          {
+            "event_count": 1,
+            "repo": "microsoft/foundry-local-on-windowsserver-samples"
+          }
+        ]
+      },
+      {
+        "event_count": 5,
+        "noisy_event_count": 1,
         "notable_event_count": 4,
         "product_area": "Developer Tools",
         "release_count": 0,
@@ -2163,189 +2181,189 @@
         "security_event_count": 0,
         "top_events": [
           {
-            "change_type": "release",
-            "committed_at": "2026-12-08T23:29:10Z",
-            "headline": "VS Code release 1.150",
-            "notability_score": 100,
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-09T10:49:57Z",
+            "headline": "Add cross-references to debugging user guide",
+            "notability_score": 90,
             "repo": "microsoft/vscode-docs",
-            "url": "https://github.com/microsoft/vscode-docs/pull/10857"
-          },
-          {
-            "change_type": "release",
-            "committed_at": "2026-12-08T12:01:05Z",
-            "headline": "Add recovery release 1.149.1",
-            "notability_score": 100,
-            "repo": "microsoft/vscode-docs",
-            "url": "https://github.com/microsoft/vscode-docs/pull/10853"
+            "url": "https://github.com/microsoft/vscode-docs/pull/10863"
           },
           {
             "change_type": "docs_update",
-            "committed_at": "2026-12-08T10:55:08Z",
-            "headline": "revert urls update of Foundry Toolkit",
+            "committed_at": "2026-12-09T17:00:29Z",
+            "headline": "docs(enterprise): document AllowedExtensions GPO and Windows Registry formats",
             "notability_score": 90,
             "repo": "microsoft/vscode-docs",
-            "url": "https://github.com/microsoft/vscode-docs/pull/10852"
+            "url": "https://github.com/microsoft/vscode-docs/pull/10811"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-09T16:10:40Z",
+            "headline": "Update Vue tutorial Peek Definition steps to match screenshot",
+            "notability_score": 90,
+            "repo": "microsoft/vscode-docs",
+            "url": "https://github.com/microsoft/vscode-docs/pull/10837"
           }
         ],
         "top_repos": [
           {
-            "event_count": 4,
+            "event_count": 5,
             "repo": "microsoft/vscode-docs"
           }
         ]
       }
     ],
-    "release_count": 43,
+    "release_count": 28,
     "report_json": "latest.json",
     "report_md": "latest.md",
-    "repos_with_movement": 103,
+    "repos_with_movement": 110,
     "summary_json": "latest.summary.json"
   },
-  "report_count": 177,
+  "report_count": 178,
   "schema_url": "schemas/report-index.v1.schema.json",
   "schema_version": 1,
   "top_products": [
     {
       "product": "Azure",
-      "report_count": 27930
+      "report_count": 28116
     },
     {
       "product": "Unmapped Activity",
-      "report_count": 11004
+      "report_count": 11053
     },
     {
       "product": "Microsoft Graph",
-      "report_count": 5233
+      "report_count": 5249
     },
     {
       "product": ".NET",
-      "report_count": 4550
+      "report_count": 4585
     },
     {
       "product": "Azure SDK",
-      "report_count": 4354
+      "report_count": 4376
     },
     {
       "product": "PowerShell",
-      "report_count": 3252
+      "report_count": 3273
     },
     {
       "product": "Azure AI",
-      "report_count": 2141
+      "report_count": 2146
     },
     {
       "product": "Identity",
-      "report_count": 1719
+      "report_count": 1737
     },
     {
       "product": "Microsoft 365",
-      "report_count": 1652
+      "report_count": 1655
     },
     {
       "product": "Developer Tools",
-      "report_count": 1137
+      "report_count": 1142
     },
     {
       "product": "Windows",
-      "report_count": 865
+      "report_count": 874
     }
   ],
   "top_recurring_repos": [
     {
       "full_name": "dotnet/runtime",
-      "report_count": 174
+      "report_count": 175
     },
     {
       "full_name": "Azure/azure-sdk-for-net",
-      "report_count": 167
+      "report_count": 168
     },
     {
       "full_name": "MicrosoftDocs/azure-docs",
-      "report_count": 165
+      "report_count": 166
     },
     {
       "full_name": "dotnet/roslyn",
-      "report_count": 156
+      "report_count": 157
     },
     {
       "full_name": "Azure/azure-sdk-for-java",
-      "report_count": 155
+      "report_count": 156
     },
     {
       "full_name": "Azure/azure-sdk-for-python",
-      "report_count": 154
+      "report_count": 155
     },
     {
       "full_name": "MicrosoftDocs/fabric-docs",
-      "report_count": 152
+      "report_count": 153
     },
     {
       "full_name": "Azure/azure-dev",
-      "report_count": 148
+      "report_count": 149
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-java",
-      "report_count": 148
+      "report_count": 149
     },
     {
       "full_name": "microsoft/onnxruntime",
-      "report_count": 147
+      "report_count": 148
     },
     {
       "full_name": "MicrosoftDocs/entra-docs",
-      "report_count": 147
+      "report_count": 148
     },
     {
       "full_name": "Azure/azure-sdk-for-js",
-      "report_count": 146
+      "report_count": 147
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-node",
-      "report_count": 146
+      "report_count": 147
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
-      "report_count": 145
+      "report_count": 146
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-python",
-      "report_count": 145
+      "report_count": 146
     },
     {
       "full_name": "dotnet/docs",
-      "report_count": 141
+      "report_count": 142
     },
     {
       "full_name": "Azure/azure-sdk-for-go",
-      "report_count": 140
+      "report_count": 141
     },
     {
       "full_name": "MicrosoftDocs/learn",
-      "report_count": 137
+      "report_count": 138
     },
     {
       "full_name": "MicrosoftDocs/azure-monitor-docs",
-      "report_count": 136
+      "report_count": 137
     },
     {
       "full_name": "microsoft/vscode-docs",
-      "report_count": 135
+      "report_count": 136
     },
     {
       "full_name": "MicrosoftDocs/SupportArticles-docs",
-      "report_count": 135
+      "report_count": 136
     },
     {
       "full_name": "microsoft/TypeAgent",
-      "report_count": 134
+      "report_count": 135
     },
     {
       "full_name": "dotnet/msbuild",
-      "report_count": 133
+      "report_count": 134
     },
     {
       "full_name": "Azure/azure-sdk-for-rust",
-      "report_count": 133
+      "report_count": 134
     },
     {
       "full_name": "dotnet/AspNetCore.Docs",
@@ -2354,16 +2372,16 @@
   ],
   "trends": {
     "last_30_days": {
-      "default_branch_commits": 15666,
-      "release_count": 576,
+      "default_branch_commits": 15941,
+      "release_count": 591,
       "report_count": 30,
-      "repos_with_movement": 2900
+      "repos_with_movement": 2913
     },
     "last_7_days": {
-      "default_branch_commits": 3842,
-      "release_count": 134,
+      "default_branch_commits": 3802,
+      "release_count": 139,
       "report_count": 7,
-      "repos_with_movement": 735
+      "repos_with_movement": 718
     }
   }
 }
