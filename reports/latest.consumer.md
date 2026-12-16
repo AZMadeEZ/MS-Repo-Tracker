@@ -1,105 +1,116 @@
 # Microsoft Ecosystem Brief - 2026-12-16
 
-> Fresh as of 2026-12-16 06:40 UTC. 88 repos moved, 544 commits, 29 releases, 287 tracked events.
+> Fresh as of 2026-12-16 21:51 UTC. 109 repos moved, 599 commits, 22 releases, 346 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: Close remaining security gaps in the public repository](https://github.com/Azure-Samples/ARGUS/pull/70)
+### 1. [Release activity: Add MIT file headers and the project name to LICENSE](https://github.com/microsoft/customer-innovation/pull/3)
 
-- Repository: [Azure-Samples/ARGUS](https://github.com/Azure-Samples/ARGUS)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+- Repository: [microsoft/customer-innovation](https://github.com/microsoft/customer-innovation)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 2. [Release activity: [Cosmos] Update changelog for release](https://github.com/Azure/azure-sdk-for-python/pull/50437)
+### 2. [Release activity: - bumps version for release of 1.40.0](https://github.com/microsoft/kiota/pull/8755)
+
+- Repository: [microsoft/kiota](https://github.com/microsoft/kiota)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 3. [Release activity: Azure.Template_1.0.3-beta.7188033](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7188033)
+
+- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 4. [Release activity: com.azure+azure-sdk-template-three_1.0.0-beta.7188019](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7188019)
+
+- Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 5. [Release activity: @azure/template_1.0.13-beta.7188030](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/template_1.0.13-beta.7188030)
+
+- Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 6. [Release activity: azure-template_1.0.0b7188048](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-template_1.0.0b7188048)
 
 - Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 3. [Release activity: Prepare azd v1.41.0 release changelog](https://github.com/Azure/azure-dev/pull/11191)
+### 7. [Release activity: Update for azd release 1.42.0-beta.1-daily.7191046](https://github.com/Azure/homebrew-azd/commit/bd9d221713626d22b59a806c83eade248ea7386b)
 
-- Repository: [Azure/azure-dev](https://github.com/Azure/azure-dev)
+- Repository: [Azure/homebrew-azd](https://github.com/Azure/homebrew-azd)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 4. [Release activity: azure_core_macros@1.0.1](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_core_macros%401.0.1)
+### 8. [Release activity: v6.69.0](https://github.com/microsoftgraph/msgraph-beta-sdk-java/releases/tag/v6.69.0)
 
-- Repository: [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 5. [Release activity: @microsoft/kiota-serialization-text: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-text%401.0.0-preview.117)
-
-- Repository: [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 6. [Release activity: Azure Sandbox v6.5.2](https://github.com/Azure-Samples/azuresandbox/releases/tag/v6.5.2)
-
-- Repository: [Azure-Samples/azuresandbox](https://github.com/Azure-Samples/azuresandbox)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 7. [Release activity: v1.2.3](https://github.com/Azure-Samples/azure-functions-hosted-skills-samples/releases/tag/v1.2.3)
-
-- Repository: [Azure-Samples/azure-functions-hosted-skills-samples](https://github.com/Azure-Samples/azure-functions-hosted-skills-samples)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 8. [Release activity: Enable PR builds in release branches](https://github.com/microsoft/winget-cli/pull/6760)
-
-- Repository: [microsoft/winget-cli](https://github.com/microsoft/winget-cli)
+- Repository: [microsoftgraph/msgraph-beta-sdk-java](https://github.com/microsoftgraph/msgraph-beta-sdk-java)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
 ## Product Area Briefings
 
 ### Azure
 
-37 repos, 155 tracked events, 23 releases, 2 security/admin signals.
+44 repos, 142 tracked events, 13 releases, 0 security/admin signals.
 
 - Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [Close remaining security gaps in the public repository](https://github.com/Azure-Samples/ARGUS/pull/70) (Azure-Samples/ARGUS)
-  - [[Cosmos] Update changelog for release](https://github.com/Azure/azure-sdk-for-python/pull/50437) (Azure/azure-sdk-for-python)
-  - [Prepare azd v1.41.0 release changelog](https://github.com/Azure/azure-dev/pull/11191) (Azure/azure-dev)
+  - [Azure.Template_1.0.3-beta.7188033](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7188033) (Azure/azure-sdk-for-net)
+  - [[SCM] Prepare System.ClientModel 1.18.0 release](https://github.com/Azure/azure-sdk-for-net/pull/65712) (Azure/azure-sdk-for-net)
+  - [com.azure+azure-sdk-template-three_1.0.0-beta.7188019](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7188019) (Azure/azure-sdk-for-java)
 
 ### Unmapped Activity
 
-19 repos, 44 tracked events, 1 release, 0 security/admin signals.
+24 repos, 66 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Learners, General MS consumers, Developers.
-- Reader takeaway: Start with releases; consumers may need version or sample awareness.
-- Most useful links:
-  - [Add content for third December 2026 publish](https://github.com/MicrosoftDocs/sysinternals/pull/1044) (MicrosoftDocs/sysinternals)
-  - [Add Learn samples front matter to scenario READMEs](https://github.com/microsoft/Agent365-Samples/pull/367) (microsoft/Agent365-Samples)
-  - [Fix PsExec article link](https://github.com/MicrosoftDocs/sysinternals/pull/1045) (MicrosoftDocs/sysinternals)
-
-### .NET
-
-12 repos, 33 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Learners, Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Fix query filter coalesce evaluation for context properties](https://github.com/dotnet/efcore/pull/39857) (dotnet/efcore)
-  - [Count NULL as a value in Distinct().Count() over a grouping](https://github.com/dotnet/efcore/pull/39766) (dotnet/efcore)
-  - [Skip missing props imports during VS insertion](https://github.com/dotnet/roslyn/pull/86855) (dotnet/roslyn)
+  - [Add MIT file headers and the project name to LICENSE](https://github.com/microsoft/customer-innovation/pull/3) (microsoft/customer-innovation)
+  - [Add authoritative connections documentation](https://github.com/MicrosoftDocs/copilot-connectors/pull/99) (MicrosoftDocs/copilot-connectors)
+  - [Add HTTP action troubleshooting for Azure Logic Apps (#13050)](https://github.com/MicrosoftDocs/SupportArticles-docs/commit/243d8c23b71a44d281b8256ab2b77c69effce7c4) (MicrosoftDocs/SupportArticles-docs)
 
 ### Microsoft Graph
 
-8 repos, 21 tracked events, 5 releases, 0 security/admin signals.
+17 repos, 69 tracked events, 9 releases, 0 security/admin signals.
 
-- Likely audience: Developers, Admins, Learners.
+- Likely audience: Developers, General MS consumers, Admins.
 - Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [@microsoft/kiota-serialization-text: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-text%401.0.0-preview.117) (microsoft/kiota-typescript)
-  - [@microsoft/kiota-serialization-multipart: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-multipart%401.0.0-preview.117) (microsoft/kiota-typescript)
-  - [@microsoft/kiota-serialization-json: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-json%401.0.0-preview.117) (microsoft/kiota-typescript)
+  - [- bumps version for release of 1.40.0](https://github.com/microsoft/kiota/pull/8755) (microsoft/kiota)
+  - [v6.69.0](https://github.com/microsoftgraph/msgraph-beta-sdk-java/releases/tag/v6.69.0) (microsoftgraph/msgraph-beta-sdk-java)
+  - [v6.76.0](https://github.com/microsoftgraph/msgraph-sdk-java/releases/tag/v6.76.0) (microsoftgraph/msgraph-sdk-java)
+
+### .NET
+
+12 repos, 36 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers, Learners, General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Update Copilot instructions for cross-release coverage](https://github.com/dotnet/AspNetCore.Docs/pull/38326) (dotnet/AspNetCore.Docs)
+  - [Add details about [MaybeNullWhen] attribute (#57220)](https://github.com/dotnet/docs/pull/57221) (dotnet/docs)
+  - [Add LogBrew to ASP.NET Core third-party logging providers](https://github.com/dotnet/AspNetCore.Docs/pull/38333) (dotnet/AspNetCore.Docs)
 
 ### Identity
 
-4 repos, 15 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 10 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners, General MS consumers, Developers.
+- Likely audience: General MS consumers, Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Assistive agent policies in Conditional Access guidance (#14889)](https://github.com/MicrosoftDocs/entra-docs/commit/56bebdbe25897ea88e01248bc53086bd4af3085d) (MicrosoftDocs/entra-docs)
-  - [Document entitlement management delegated role assignment limits (#15…](https://github.com/MicrosoftDocs/entra-docs/commit/369ba22bd95e273aa02443d85f48b061bbc630f9) (MicrosoftDocs/entra-docs)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/ec5935d7b6106652a059322bdcddc71a1130f136) (MicrosoftDocs/dynamics365smb-docs)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/dynamics…](https://github.com/MicrosoftDocs/dynamics365smb-devitpro-pb/commit/fc3fb277d4416ec011a5bde2d93a4992e06d74c1) (MicrosoftDocs/dynamics365smb-devitpro-pb)
+  - [External ID: Document embedded native authentication V2 on iOS (#15285)](https://github.com/MicrosoftDocs/entra-docs/commit/2be8b44d23999f5caad51aa209f339b7ebc37bcc) (MicrosoftDocs/entra-docs)
+  - [Merge upstream main into erp-fetch-warnings](https://github.com/MicrosoftDocs/entra-docs/commit/70726ec3721aec8f7a96dd825a58fd77c17f3da5) (MicrosoftDocs/entra-docs)
+
+### Windows
+
+2 repos, 6 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers, Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Fix accessibility in top affected articles (#10795)](https://github.com/MicrosoftDocs/windowsserverdocs/commit/8589bc604f301dae0eec7e1f6381d6fbb6486f61) (MicrosoftDocs/windowsserverdocs)
+  - [Fix accessibility issues in three high-priority articles (#10794)](https://github.com/MicrosoftDocs/windowsserverdocs/commit/6b957eccba310938e09e6d603118d06cc4b2d83a) (MicrosoftDocs/windowsserverdocs)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/bb5a3389815f73303059d2dd3778c9a74b2b5f6c) (MicrosoftDocs/windowsserverdocs)
 
 ### Developer Tools
 
@@ -108,71 +119,62 @@
 - Likely audience: Developers.
 - Reader takeaway: Scan top links for meaningful guidance or sample movement.
 - Most useful links:
-  - [Add common AI developer scenario guidance across guides, best practices, FAQ, and prompts](https://github.com/microsoft/vscode-docs/pull/10925) (microsoft/vscode-docs)
-  - [Add cetra to the OpenTelemetry observability backends](https://github.com/microsoft/vscode-docs/pull/10870) (microsoft/vscode-docs)
-  - [Restructure OpenTelemetry monitoring guide with tabs](https://github.com/microsoft/vscode-docs/pull/10923) (microsoft/vscode-docs)
+  - [Update VS Code 1.152 Insiders release notes](https://github.com/microsoft/vscode-docs/pull/10927) (microsoft/vscode-docs)
+  - [Add open file or workspace intro video](https://github.com/microsoft/vscode-docs/pull/10929) (microsoft/vscode-docs)
+  - [Fix the TensorBoard log directory setting name on the PyTorch page](https://github.com/microsoft/vscode-docs/pull/10933) (microsoft/vscode-docs)
 
 ### Microsoft 365
 
-6 repos, 9 tracked events, 0 releases, 1 security/admin signal.
+5 repos, 8 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners, Developers, General MS consumers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
-- Most useful links:
-  - [[Admin] Restrict credential exposure and script execution in npm audit automation](https://github.com/OfficeDev/Office-Add-in-samples/pull/1660) (OfficeDev/Office-Add-in-samples)
-  - [[All hosts] Reorganize Excel custom function samples and complete the sample catalog](https://github.com/OfficeDev/Office-Add-in-samples/pull/1659) (OfficeDev/Office-Add-in-samples)
-
-### PowerShell
-
-1 repo, 3 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Learners.
+- Likely audience: Learners, General MS consumers, Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Enable PR builds in release branches](https://github.com/microsoft/winget-cli/pull/6760) (microsoft/winget-cli)
-  - [Ignore .copilot directory used for personal kits](https://github.com/microsoft/winget-cli/pull/6737) (microsoft/winget-cli)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/m365copi…](https://github.com/MicrosoftDocs/m365copilot-docs/commit/8debe7defa0506a3f33a0390632f6bc24481f8b8) (MicrosoftDocs/m365copilot-docs)
+  - [Merge pull request #1882 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/m365copilot-docs/commit/6d66f18156b7b42000a1e13a44ec5ad6147abcee) (MicrosoftDocs/m365copilot-docs)
+  - [Update cloud support status (#1881)](https://github.com/MicrosoftDocs/m365copilot-docs/commit/f6ec1b3dc0aba813106ae9807fcfdf341fa653ab) (MicrosoftDocs/m365copilot-docs)
 
 ## Release Radar
 
 | Product area | Repository | Release | Why it matters |
 | --- | --- | --- | --- |
-| Azure | [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust) | [azure_core_macros@1.0.1](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_core_macros%401.0.1) | New release available for consumers of this repo. |
-| Microsoft Graph | [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) | [@microsoft/kiota-serialization-text: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-text%401.0.0-preview.117) | Pre-release; inspect before adopting broadly. |
-| Microsoft Graph | [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) | [@microsoft/kiota-serialization-multipart: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-multipart%401.0.0-preview.117) | Pre-release; inspect before adopting broadly. |
-| Microsoft Graph | [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) | [@microsoft/kiota-serialization-json: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-json%401.0.0-preview.117) | Pre-release; inspect before adopting broadly. |
-| Microsoft Graph | [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) | [@microsoft/kiota-serialization-form: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-serialization-form%401.0.0-preview.117) | Pre-release; inspect before adopting broadly. |
-| Microsoft Graph | [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) | [@microsoft/kiota-http-fetchlibrary: v1.0.0-preview.117](https://github.com/microsoft/kiota-typescript/releases/tag/%40microsoft/kiota-http-fetchlibrary%401.0.0-preview.117) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure-Samples/azuresandbox](https://github.com/Azure-Samples/azuresandbox) | [Azure Sandbox v6.5.2](https://github.com/Azure-Samples/azuresandbox/releases/tag/v6.5.2) | New release available for consumers of this repo. |
-| Azure | [Azure-Samples/azure-functions-hosted-skills-samples](https://github.com/Azure-Samples/azure-functions-hosted-skills-samples) | [v1.2.3](https://github.com/Azure-Samples/azure-functions-hosted-skills-samples/releases/tag/v1.2.3) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-dev](https://github.com/Azure/azure-dev) | [azd-ext-azure-springboot_0.1.0](https://github.com/Azure/azure-dev/releases/tag/azd-ext-azure-springboot_0.1.0) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.Windows365.ServiceConnector_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Windows365.ServiceConnector_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Unmapped Activity | [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit) | [Azure SRE Agent (v16 preview)](https://github.com/microsoft/finops-toolkit/releases/tag/v16-preview) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX) | [Release v5.1030.0](https://github.com/Azure/LogicAppsUX/releases/tag/v5.1030.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.Template_1.0.3-beta.7188033](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7188033) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-sdk-template-three_1.0.0-beta.7188019](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7188019) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-sdk-template-two_1.0.0-beta.7188019](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-two_1.0.0-beta.7188019) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-sdk-template_1.2.1-beta.7188019](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template_1.2.1-beta.7188019) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/template_1.0.13-beta.7188030](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/template_1.0.13-beta.7188030) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-template_1.0.0b7188048](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-template_1.0.0b7188048) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-template-two_1.0.0b7188048](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-template-two_1.0.0b7188048) | Pre-release; inspect before adopting broadly. |
+| Microsoft Graph | [microsoftgraph/msgraph-beta-sdk-java](https://github.com/microsoftgraph/msgraph-beta-sdk-java) | [v6.69.0](https://github.com/microsoftgraph/msgraph-beta-sdk-java/releases/tag/v6.69.0) | New release available for consumers of this repo. |
+| Microsoft Graph | [microsoftgraph/msgraph-sdk-java](https://github.com/microsoftgraph/msgraph-sdk-java) | [v6.76.0](https://github.com/microsoftgraph/msgraph-sdk-java/releases/tag/v6.76.0) | New release available for consumers of this repo. |
+| Microsoft Graph | [microsoftgraph/msgraph-sdk-go](https://github.com/microsoftgraph/msgraph-sdk-go) | [v1.109.0](https://github.com/microsoftgraph/msgraph-sdk-go/releases/tag/v1.109.0) | New release available for consumers of this repo. |
+| Microsoft Graph | [microsoftgraph/msgraph-beta-sdk-go](https://github.com/microsoftgraph/msgraph-beta-sdk-go) | [v0.171.0](https://github.com/microsoftgraph/msgraph-beta-sdk-go/releases/tag/v0.171.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-cosmos_4.17.2](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-cosmos_4.17.2) | New release available for consumers of this repo. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [Azure-Samples/ARGUS](https://github.com/Azure-Samples/ARGUS): [Close remaining security gaps in the public repository](https://github.com/Azure-Samples/ARGUS/pull/70)
+- No security/admin-sensitive notable changes were selected.
 
 ## What Was Mostly Noise
 
-83 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+128 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [Azure/azure-sdk](https://github.com/Azure/azure-sdk) - 5 events
-- [microsoft/contoso-real-estate-power-platform](https://github.com/microsoft/contoso-real-estate-power-platform) - 5 events
-- [Azure-Samples/app-service-javascript-sap-cloud-sdk-quickstart](https://github.com/Azure-Samples/app-service-javascript-sap-cloud-sdk-quickstart) - 5 events
-- [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) - 4 events
-- [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) - 3 events
+- [microsoftgraph/msgraph-snippets-typescript](https://github.com/microsoftgraph/msgraph-snippets-typescript) - 5 events
+- [microsoft/kiota-authentication-azure-go](https://github.com/microsoft/kiota-authentication-azure-go) - 5 events
+- [microsoft/kiota-typescript](https://github.com/microsoft/kiota-typescript) - 5 events
+- [microsoft/kiota-http-go](https://github.com/microsoft/kiota-http-go) - 5 events
+- [Azure-Samples/load-testing-restricted-public-access](https://github.com/Azure-Samples/load-testing-restricted-public-access) - 5 events
 
-Noise mix: Dependency: 33, Docs: 30, SDK: 8, CI/Infra: 7, Release: 5.
+Noise mix: Dependency: 81, Docs: 33, Release: 7, CI/Infra: 3, SDK: 3, Sample: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 24 hours from `2026-12-15T06:40:29.321405Z` to `2026-12-16T06:40:29.321405Z`.
-- Event stream: 258 commits, 29 releases.
+- Window: 24 hours from `2026-12-15T21:51:03.549102Z` to `2026-12-16T21:51:03.549102Z`.
+- Event stream: 324 commits, 22 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
