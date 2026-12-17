@@ -1,0 +1,586 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-17.consumer.md",
+    "dated_event_stream": "reports/2026-12-17.events.ndjson",
+    "dated_markdown": "reports/2026-12-17.md",
+    "dated_report_json": "reports/2026-12-17.json",
+    "dated_summary_json": "reports/2026-12-17.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 292,
+    "dated_path": "reports/2026-12-17.events.ndjson",
+    "event_count": 325,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 33,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-17T18:31:18.590880Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 22,
+      "bot": 78,
+      "human": 24
+    },
+    "change_types": {
+      "ci_infra": 3,
+      "dependency_update": 75,
+      "docs_update": 30,
+      "release": 2,
+      "sample_update": 2,
+      "sdk_generation": 12
+    },
+    "event_count": 124,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure/azure-sdk-for-go"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoftgraph/msgraph-snippets-typescript"
+      },
+      {
+        "event_count": 4,
+        "repo": "microsoft/kiota"
+      },
+      {
+        "event_count": 4,
+        "repo": "Azure/azure-sdk-for-net"
+      },
+      {
+        "event_count": 4,
+        "repo": "microsoft/kiota-authentication-azure-go"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, .NET led the visible product-area activity in this window.",
+    "33 release item(s) were detected during the window.",
+    "Security-related changes appeared in dotnet/android-api-docs, MicrosoftLearning/SC-401T00-Information-Security-Administrator, microsoftgraph/microsoft-graph-docs-contrib.",
+    "Start with human-authored changes in dotnet/android-api-docs, MicrosoftLearning/SC-401T00-Information-Security-Administrator, microsoftgraph/microsoft-graph-docs-contrib, OfficeDev/microsoft-teams-library-js.",
+    "124 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 157,
+      "noisy_event_count": 58,
+      "notable_event_count": 116,
+      "product_area": "Azure",
+      "release_count": 30,
+      "repo_count": 43,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-17T17:05:52Z",
+          "headline": "Release v5.1032.0",
+          "notability_score": 100,
+          "repo": "Azure/LogicAppsUX",
+          "url": "https://github.com/Azure/LogicAppsUX/releases/tag/v5.1032.0"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-17T15:59:45Z",
+          "headline": "Update for azd release 1.42.0-beta.1-daily.7196705",
+          "notability_score": 100,
+          "repo": "Azure/homebrew-azd",
+          "url": "https://github.com/Azure/homebrew-azd/commit/4529936ad277357d472d4a0a2359e95880318d8b"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-17T14:15:32Z",
+          "headline": "com.azure.resourcemanager+azure-resourcemanager-appservice_2.58.0",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-java",
+          "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-appservice_2.58.0"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-python"
+        },
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-net"
+        },
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-dev"
+        },
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-js"
+        },
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-go"
+        }
+      ]
+    },
+    {
+      "event_count": 63,
+      "noisy_event_count": 13,
+      "notable_event_count": 46,
+      "product_area": "Unmapped Activity",
+      "release_count": 2,
+      "repo_count": 23,
+      "security_event_count": 5,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-17T17:32:58Z",
+          "headline": "Change 'ID' to 'Name' in keyword dictionary instructions",
+          "notability_score": 100,
+          "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
+          "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/160"
+        },
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-17T11:22:04Z",
+          "headline": "fix(lab1-ex3): align label publishing and validation prerequisites",
+          "notability_score": 100,
+          "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
+          "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/151"
+        },
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-17T11:09:00Z",
+          "headline": "fix(lab2-ex1): accept Medium-confidence employee ID matches",
+          "notability_score": 100,
+          "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
+          "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/148"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/SupportArticles-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/learn"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/onnxruntime"
+        }
+      ]
+    },
+    {
+      "event_count": 25,
+      "noisy_event_count": 4,
+      "notable_event_count": 17,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 9,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-17T18:24:58Z",
+          "headline": "Repair Javadoc import leftovers (part 4 of 4: Java.Util.Concurrent.Atomic to Javax.Security.Cert)",
+          "notability_score": 100,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2159"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-17T11:15:45Z",
+          "headline": "Fix SQL Server Contains false positives for parameter collections",
+          "notability_score": 90,
+          "repo": "dotnet/efcore",
+          "url": "https://github.com/dotnet/efcore/pull/39879"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-17T05:34:09Z",
+          "headline": "Fix documentation claims in Java.Util methods (part 3 of 3)",
+          "notability_score": 90,
+          "repo": "dotnet/android-api-docs",
+          "url": "https://github.com/dotnet/android-api-docs/pull/2148"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/runtime"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/roslyn"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/efcore"
+        },
+        {
+          "event_count": 3,
+          "repo": "dotnet/android-api-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "dotnet/AspNetCore.Docs"
+        }
+      ]
+    },
+    {
+      "event_count": 11,
+      "noisy_event_count": 4,
+      "notable_event_count": 11,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-16T20:36:32Z",
+          "headline": "Add Android support to secure enterprise browser documentation (#15326)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/bedd9d9f3fba02bc8a8e76343484d2e9569f4cae"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-17T13:03:46Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/dynamics\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dynamics365smb-docs",
+          "url": "https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/dbbaec22a55ae1d8b488c34d3cd54463c155ec1c"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-17T09:44:19Z",
+          "headline": "Clarify that bookmarks follow saved view changes (#5347)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/dynamics365smb-docs",
+          "url": "https://github.com/MicrosoftDocs/dynamics365smb-docs/commit/574dbe2fbf186b3e9d17dec9aae28854b5747d51"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/entra-docs"
+        },
+        {
+          "event_count": 4,
+          "repo": "MicrosoftDocs/dynamics365smb-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/dynamics365smb-devitpro-pb"
+        }
+      ]
+    },
+    {
+      "event_count": 46,
+      "noisy_event_count": 41,
+      "notable_event_count": 10,
+      "product_area": "Microsoft Graph",
+      "release_count": 1,
+      "repo_count": 12,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-16T21:16:32Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 100,
+          "repo": "microsoftgraph/microsoft-graph-docs-contrib",
+          "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10143"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-17T01:47:05Z",
+          "headline": "v1.40.0",
+          "notability_score": 100,
+          "repo": "microsoft/kiota",
+          "url": "https://github.com/microsoft/kiota/releases/tag/v1.40.0"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-16T21:36:30Z",
+          "headline": "- bumps version for release of 1.40.0",
+          "notability_score": 100,
+          "repo": "microsoft/kiota",
+          "url": "https://github.com/microsoft/kiota/pull/8755"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "microsoft/kiota"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoftgraph/microsoft-graph-docs-contrib"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoftgraph/msgraph-snippets-typescript"
+        },
+        {
+          "event_count": 4,
+          "repo": "microsoft/kiota-serialization-multipart-go"
+        },
+        {
+          "event_count": 4,
+          "repo": "microsoft/kiota-serialization-text-go"
+        }
+      ]
+    },
+    {
+      "event_count": 14,
+      "noisy_event_count": 3,
+      "notable_event_count": 10,
+      "product_area": "Microsoft 365",
+      "release_count": 0,
+      "repo_count": 7,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-17T18:25:42Z",
+          "headline": "Allow rerunning the SDF Lockbox job and turn off debug logging in the SDF release",
+          "notability_score": 100,
+          "repo": "OfficeDev/microsoft-teams-library-js",
+          "url": "https://github.com/OfficeDev/microsoft-teams-library-js/pull/3244"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-17T18:26:30Z",
+          "headline": "Fix escaped and malformed links in Microsoft Forms articles",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/VBA-Docs",
+          "url": "https://github.com/MicrosoftDocs/VBA-Docs/pull/1986"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-16T23:13:10Z",
+          "headline": "Fix terminology in copilot sample",
+          "notability_score": 90,
+          "repo": "OfficeDev/Office-Add-in-samples",
+          "url": "https://github.com/OfficeDev/Office-Add-in-samples/pull/1666"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/m365copilot-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "OfficeDev/office-js-docs-pr"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/atlas-design"
+        },
+        {
+          "event_count": 1,
+          "repo": "MicrosoftDocs/VBA-Docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "OfficeDev/microsoft-teams-library-js"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 0,
+      "notable_event_count": 5,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-17T15:01:57Z",
+          "headline": "Update Insiders release notes",
+          "notability_score": 100,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10953"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-17T15:45:53Z",
+          "headline": "Update AI concepts docs and add automations concepts article",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10952"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-17T14:37:50Z",
+          "headline": "Update agent sandboxing docs for VS Code 1.151 accuracy",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10951"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 3,
+      "noisy_event_count": 1,
+      "notable_event_count": 3,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-17T13:41:37Z",
+          "headline": "Fix Deployment::APITests and ABForward::FunctionalTests under test publisher identity",
+          "notability_score": 90,
+          "repo": "microsoft/WindowsAppSDK",
+          "url": "https://github.com/microsoft/WindowsAppSDK/pull/7063"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-16T18:34:30Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/windowss\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windowsserverdocs",
+          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/bb5a3389815f73303059d2dd3778c9a74b2b5f6c"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-16T18:33:26Z",
+          "headline": "Merge pull request #10797 from MicrosoftDocs/main",
+          "notability_score": 70,
+          "repo": "MicrosoftDocs/windowsserverdocs",
+          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/abe76ecfd9c53a25f6834865edf50799401f53cd"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/windowsserverdocs"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/WindowsAppSDK"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "e6014d0e30bac5f255f4217dee1d559f526ccd7f",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "50126762890",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/50126762890"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "dotnet/android-api-docs",
+      "url": "https://github.com/dotnet/android-api-docs/pull/2159",
+      "why": "Security-related change: Repair Javadoc import leftovers (part 4 of 4: Java.Util.Concurrent.Atomic to Javax.Security.Cert)"
+    },
+    {
+      "priority": 2,
+      "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
+      "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/160",
+      "why": "Security-related change: Change 'ID' to 'Name' in keyword dictionary instructions"
+    },
+    {
+      "priority": 3,
+      "repo": "microsoftgraph/microsoft-graph-docs-contrib",
+      "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10143",
+      "why": "Security-related change: Repo sync for protected branch"
+    },
+    {
+      "priority": 4,
+      "repo": "OfficeDev/microsoft-teams-library-js",
+      "url": "https://github.com/OfficeDev/microsoft-teams-library-js/pull/3244",
+      "why": "Release activity: Allow rerunning the SDF Lockbox job and turn off debug logging in the SDF release"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure/LogicAppsUX",
+      "url": "https://github.com/Azure/LogicAppsUX/releases/tag/v5.1032.0",
+      "why": "Release activity: Release v5.1032.0"
+    },
+    {
+      "priority": 6,
+      "repo": "Azure/homebrew-azd",
+      "url": "https://github.com/Azure/homebrew-azd/commit/4529936ad277357d472d4a0a2359e95880318d8b",
+      "why": "Release activity: Update for azd release 1.42.0-beta.1-daily.7196705"
+    },
+    {
+      "priority": 7,
+      "repo": "microsoft/vscode-docs",
+      "url": "https://github.com/microsoft/vscode-docs/pull/10953",
+      "why": "Release activity: Update Insiders release notes"
+    },
+    {
+      "priority": 8,
+      "repo": "Azure/azure-sdk-for-java",
+      "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-appservice_2.58.0",
+      "why": "Release activity: com.azure.resourcemanager+azure-resourcemanager-appservice_2.58.0"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 161,
+    "default_branch_commits": 665,
+    "filtered_repos": 2464,
+    "inventory_repos": 16803,
+    "pushed_at_candidate_repos": 161,
+    "release_count": 33,
+    "repos_with_movement": 99,
+    "repos_with_releases": 10
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-16T18:31:18.590880Z",
+    "state_window_enabled": true,
+    "until": "2026-12-17T18:31:18.590880Z"
+  }
+}
