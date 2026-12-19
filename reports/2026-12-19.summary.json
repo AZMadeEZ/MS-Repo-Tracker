@@ -1,0 +1,554 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-19.consumer.md",
+    "dated_event_stream": "reports/2026-12-19.events.ndjson",
+    "dated_markdown": "reports/2026-12-19.md",
+    "dated_report_json": "reports/2026-12-19.json",
+    "dated_summary_json": "reports/2026-12-19.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 157,
+    "dated_path": "reports/2026-12-19.events.ndjson",
+    "event_count": 165,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 8,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-19T17:43:41.425494Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 16,
+      "bot": 25,
+      "human": 2
+    },
+    "change_types": {
+      "bug_fix": 3,
+      "ci_infra": 1,
+      "dependency_update": 7,
+      "docs_update": 27,
+      "release": 1,
+      "sdk_generation": 4
+    },
+    "event_count": 43,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure/azure-sdk-for-net"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoft/dragon-copilot-extension-samples"
+      },
+      {
+        "event_count": 4,
+        "repo": "MicrosoftDocs/azure-docs"
+      },
+      {
+        "event_count": 4,
+        "repo": "MicrosoftDocs/azure-stack-docs"
+      },
+      {
+        "event_count": 3,
+        "repo": "MicrosoftDocs/sql-docs"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, Identity led the visible product-area activity in this window.",
+    "8 release item(s) were detected during the window.",
+    "Security-related changes appeared in MicrosoftLearning/SC-401T00-Information-Security-Administrator, microsoftgraph/microsoft-graph-docs-contrib.",
+    "Start with human-authored changes in MicrosoftLearning/SC-401T00-Information-Security-Administrator, microsoftgraph/microsoft-graph-docs-contrib, microsoft/vscode-docs, microsoft/voice-agent.",
+    "43 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 71,
+      "noisy_event_count": 21,
+      "notable_event_count": 63,
+      "product_area": "Azure",
+      "release_count": 8,
+      "repo_count": 25,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-19T02:30:21Z",
+          "headline": "azure_data_cosmos@1.1.2",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-rust",
+          "url": "https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos%401.1.2"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-19T02:30:11Z",
+          "headline": "azure_data_cosmos_driver@1.1.2",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-rust",
+          "url": "https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos_driver%401.1.2"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-19T00:54:44Z",
+          "headline": "com.azure.resourcemanager+azure-resourcemanager-compute-recommender_1.0.0",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-java",
+          "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute-recommender_1.0.0"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 7,
+          "repo": "Azure/azure-sdk-for-net"
+        },
+        {
+          "event_count": 6,
+          "repo": "Azure/azure-sdk-for-rust"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/sql-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-stack-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 45,
+      "noisy_event_count": 12,
+      "notable_event_count": 28,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 18,
+      "security_event_count": 2,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-18T18:22:08Z",
+          "headline": "Update scope label description for clarity",
+          "notability_score": 100,
+          "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
+          "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/161"
+        },
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-18T21:24:33Z",
+          "headline": "Add \"Prepare for post-quantum cryptography\"",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/edge-developer",
+          "url": "https://github.com/MicrosoftDocs/edge-developer/pull/4048"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-18T20:40:59Z",
+          "headline": "Fix trial overflow handling and update Modern chat widget setup",
+          "notability_score": 90,
+          "repo": "MicrosoftLearning/AB-250T00_transform_contact_center_with_ai_in_d365",
+          "url": "https://github.com/MicrosoftLearning/AB-250T00_transform_contact_center_with_ai_in_d365/pull/29"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/onnxruntime"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/SupportArticles-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/learn"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/dragon-copilot-extension-samples"
+        }
+      ]
+    },
+    {
+      "event_count": 12,
+      "noisy_event_count": 3,
+      "notable_event_count": 12,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-19T00:42:41Z",
+          "headline": "Add section on blocking high-risk service principals",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/52e2f83b080705c1c4005af2e10c407f20fb51f0"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T00:43:11Z",
+          "headline": "Merge branch 'MicrosoftDocs:main' into main",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/cda2400eb5864694a7821b476c81faccbd775abc"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T00:24:38Z",
+          "headline": "Cloud Firewall: GA for Windows and mobile clients; macOS remains in p\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/7df325d1b7f1421030d46e2b972e3ae4dfea859b"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/entra-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/entrabot"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/dynamics365smb-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 12,
+      "noisy_event_count": 1,
+      "notable_event_count": 8,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 5,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T01:04:04Z",
+          "headline": "Save group kind on evaluation result",
+          "notability_score": 90,
+          "repo": "dotnet/roslyn",
+          "url": "https://github.com/dotnet/roslyn/pull/86708"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T18:06:24Z",
+          "headline": "Remove timeout from GenericInheritanceCascade_VisualBasic",
+          "notability_score": 90,
+          "repo": "dotnet/roslyn",
+          "url": "https://github.com/dotnet/roslyn/pull/86895"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T17:26:28Z",
+          "headline": "Delete Rope test",
+          "notability_score": 90,
+          "repo": "dotnet/roslyn",
+          "url": "https://github.com/dotnet/roslyn/pull/86903"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/runtime"
+        },
+        {
+          "event_count": 4,
+          "repo": "dotnet/roslyn"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/efcore"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/SkiaSharp-API-docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/android-api-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 4,
+      "notable_event_count": 8,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T19:22:27Z",
+          "headline": "Remove Microsoft.VisualStudio.Workload.ManagedDesktop requirement",
+          "notability_score": 90,
+          "repo": "microsoft/WindowsAppSDK",
+          "url": "https://github.com/microsoft/WindowsAppSDK/pull/7072"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T18:33:52Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/windowss\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windowsserverdocs",
+          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/2bba87e96cb3fca7eecb177c4a75686160c4742d"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T18:23:41Z",
+          "headline": "Improve accessibility in top scan articles (#3347)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windows-driver-docs",
+          "url": "https://github.com/MicrosoftDocs/windows-driver-docs/commit/c779498a4d68206f49527dabb499ebb5b8e429f2"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 4,
+          "repo": "MicrosoftDocs/windows-driver-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/windowsserverdocs"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/WindowsAppSDK"
+        }
+      ]
+    },
+    {
+      "event_count": 6,
+      "noisy_event_count": 2,
+      "notable_event_count": 6,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-18T16:18:43Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 100,
+          "repo": "microsoftgraph/microsoft-graph-docs-contrib",
+          "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10146"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-18T19:32:36Z",
+          "headline": "Fixed vcpkg build issues. Added a memory bounds check.",
+          "notability_score": 90,
+          "repo": "microsoft/DirectX-Graphics-Samples",
+          "url": "https://github.com/microsoft/DirectX-Graphics-Samples/commit/507cdb6fc9bed39639579fa359ec886fab1e5f4d"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoftgraph/microsoft-graph-docs-contrib"
+        },
+        {
+          "event_count": 1,
+          "repo": "microsoft/DirectX-Graphics-Samples"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 0,
+      "notable_event_count": 5,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-19T02:25:18Z",
+          "headline": "Add recovery release 1.151.1",
+          "notability_score": 100,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10959"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-18T19:04:19Z",
+          "headline": "Use the Python: prefix for Python Environments commands in environments.md",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10954"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T18:31:51Z",
+          "headline": "Clarify when VS Code instances share installed extensions",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10955"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 3,
+      "noisy_event_count": 0,
+      "notable_event_count": 3,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T12:16:00Z",
+          "headline": "Alphabetize Archive TOC groups before standalone pages",
+          "notability_score": 90,
+          "repo": "SharePoint/sp-dev-docs",
+          "url": "https://github.com/SharePoint/sp-dev-docs/commit/e0375f150d630b516be7e9c6c44c4fe041a21b3c"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T17:20:16Z",
+          "headline": "Archive legacy TOC guidance and restore root API navigation",
+          "notability_score": 90,
+          "repo": "SharePoint/sp-dev-docs",
+          "url": "https://github.com/SharePoint/sp-dev-docs/commit/efe7205b7c9e691bab849d99645edf40528bd989"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-18T16:43:43Z",
+          "headline": "Refresh SPFx guidance and organize dashboard extensibility under SPFx",
+          "notability_score": 90,
+          "repo": "SharePoint/sp-dev-docs",
+          "url": "https://github.com/SharePoint/sp-dev-docs/commit/36d380121244d96587176ea0dfadce1e3a2e09e0"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "SharePoint/sp-dev-docs"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "b2614d7679c16dba7d7988cb18fb9e3d4a6fb1da",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "50518901276",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/50518901276"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
+      "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/161",
+      "why": "Security-related change: Update scope label description for clarity"
+    },
+    {
+      "priority": 2,
+      "repo": "microsoftgraph/microsoft-graph-docs-contrib",
+      "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10146",
+      "why": "Security-related change: Repo sync for protected branch"
+    },
+    {
+      "priority": 3,
+      "repo": "Azure/azure-sdk-for-rust",
+      "url": "https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos%401.1.2",
+      "why": "Release activity: azure_data_cosmos@1.1.2"
+    },
+    {
+      "priority": 4,
+      "repo": "microsoft/vscode-docs",
+      "url": "https://github.com/microsoft/vscode-docs/pull/10959",
+      "why": "Release activity: Add recovery release 1.151.1"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure/azure-sdk-for-java",
+      "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute-recommender_1.0.0",
+      "why": "Release activity: com.azure.resourcemanager+azure-resourcemanager-compute-recommender_1.0.0"
+    },
+    {
+      "priority": 6,
+      "repo": "Azure/azure-sdk-for-net",
+      "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.1.0",
+      "why": "Release activity: Azure.AI.Projects_3.1.0"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/LogicAppsUX",
+      "url": "https://github.com/Azure/LogicAppsUX/releases/tag/v5.1033.0",
+      "why": "Release activity: Release v5.1033.0"
+    },
+    {
+      "priority": 8,
+      "repo": "Azure/azure-sdk-for-js",
+      "url": "https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-computerecommender_2.0.0",
+      "why": "Release activity: @azure/arm-computerecommender_2.0.0"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 102,
+    "default_branch_commits": 288,
+    "filtered_repos": 2466,
+    "inventory_repos": 16810,
+    "pushed_at_candidate_repos": 102,
+    "release_count": 8,
+    "repos_with_movement": 60,
+    "repos_with_releases": 5
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-18T16:13:04.558600Z",
+    "state_window_enabled": true,
+    "until": "2026-12-19T17:43:41.425494Z"
+  }
+}
