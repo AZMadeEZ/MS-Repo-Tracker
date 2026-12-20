@@ -1,0 +1,2744 @@
+{
+  "activities": [
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 14,
+      "commits": [
+        {
+          "author": "Olivier Cochard-Labb\u00e9 (@ocochard)",
+          "committed_date": "2026-12-20T15:08:27Z",
+          "headline": "Use libc inotify on FreeBSD 15+ instead of libinotify (#139647)",
+          "oid": "e5b08ac13dd7eb3331d60c3d603547980f4ab67d",
+          "pr_number": 139647,
+          "pr_title": "Use libc inotify on FreeBSD 15+ instead of libinotify",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139647",
+          "url": "https://github.com/dotnet/runtime/commit/e5b08ac13dd7eb3331d60c3d603547980f4ab67d"
+        },
+        {
+          "author": "Theodore Tsirpanis (@teo-tsirpanis)",
+          "committed_date": "2026-12-20T04:04:53Z",
+          "headline": "Remove unused file. (#139634)",
+          "oid": "4f100e6164ab14c53ca01d398cbfa174200e8e2b",
+          "pr_number": 139634,
+          "pr_title": "Remove unused file.",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139634",
+          "url": "https://github.com/dotnet/runtime/commit/4f100e6164ab14c53ca01d398cbfa174200e8e2b"
+        },
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-12-20T02:15:45Z",
+          "headline": "JIT: stop loop cloning for inner jagged array indices (#134153)",
+          "oid": "33fd695440c7f79eae76d1eac7071aa5f93b4fad",
+          "pr_number": 134153,
+          "pr_title": "JIT: stop loop cloning for inner jagged array indices",
+          "pr_url": "https://github.com/dotnet/runtime/pull/134153",
+          "url": "https://github.com/dotnet/runtime/commit/33fd695440c7f79eae76d1eac7071aa5f93b4fad"
+        },
+        {
+          "author": "Michal Strehovsk\u00fd (@MichalStrehovsky)",
+          "committed_date": "2026-12-20T02:15:42Z",
+          "headline": "Fix NativeAOT WASM signatures for async instantiating thunks (#139490)",
+          "oid": "0da201ec38c64be6e9089bd839d23bbe44f1c61f",
+          "pr_number": 139490,
+          "pr_title": "Fix NativeAOT WASM signatures for async instantiating thunks",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139490",
+          "url": "https://github.com/dotnet/runtime/commit/0da201ec38c64be6e9089bd839d23bbe44f1c61f"
+        },
+        {
+          "author": "Egor Bogatov (@EgorBo)",
+          "committed_date": "2026-12-20T00:16:49Z",
+          "headline": "JIT: Propagate IsNeverNegative to CSE temps (#139521)",
+          "oid": "cf18522a2cf51d324baccc840e9e38655644ca83",
+          "pr_number": 139521,
+          "pr_title": "JIT: Propagate IsNeverNegative to CSE temps",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139521",
+          "url": "https://github.com/dotnet/runtime/commit/cf18522a2cf51d324baccc840e9e38655644ca83"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-12-20T15:08:27Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 54,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 10,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-20T12:43:02Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "f7b00714dc559976c34e092517f43fa29f577669",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T12:39:49Z",
+          "headline": "Merge pull request #323863 from MicrosoftDocs/main",
+          "oid": "859bf6923b1c6ef9571c93b337028b8564109703",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/859bf6923b1c6ef9571c93b337028b8564109703"
+        },
+        {
+          "author": "Andy Serfass (@aserfass-msft)",
+          "committed_date": "2026-12-20T09:40:39Z",
+          "headline": "Standardize service catalog deploy guides and prereqs (#323598)",
+          "oid": "50c3e798dab5331d4e67b4818ce04f4f15b364bb",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/50c3e798dab5331d4e67b4818ce04f4f15b364bb"
+        },
+        {
+          "author": "Harold Campos (@haroldcampos)",
+          "committed_date": "2026-12-20T08:25:25Z",
+          "headline": "Update built-in connectors and BizTalk/Migration Agent docs (#323858)",
+          "oid": "533c82ceae03db363de09722c086b934d195e8c7",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/533c82ceae03db363de09722c086b934d195e8c7"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-20T06:15:03Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "1daaf02d9bdc3728203842822a38a2b65f1c1d72",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/1daaf02d9bdc3728203842822a38a2b65f1c1d72"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-12-20T12:43:02Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 85,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "migration"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 6,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T12:10:29Z",
+          "headline": "Merge pull request #3622 from MicrosoftDocs/main639333654141255105syn\u2026",
+          "oid": "14e1a8eb6abaf794b0bdd9bb7806344b1f9e9a9a",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/14e1a8eb6abaf794b0bdd9bb7806344b1f9e9a9a"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-20T12:10:11Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "6516c63cc784e05bde0555480ebc58869068465d",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/6516c63cc784e05bde0555480ebc58869068465d"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T12:07:03Z",
+          "headline": "Merge pull request #17918 from MicrosoftDocs/main",
+          "oid": "9d21459e01840b9e6d8ba3d59e52bd7bd6b91b06",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/9d21459e01840b9e6d8ba3d59e52bd7bd6b91b06"
+        },
+        {
+          "author": "Xu JIANG (@xujxu)",
+          "committed_date": "2026-12-20T08:34:28Z",
+          "headline": "Eventstream: Align Cribl source docs with current UI (#17907)",
+          "oid": "6a26b9973890b04b34f94276978caf229f4e243f",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/6a26b9973890b04b34f94276978caf229f4e243f"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-20T07:13:45Z",
+          "headline": "Merge pull request #17916 from xujxu/sap-datasphere-source-settings",
+          "oid": "f3b9dac7d2a86848353229c19a9a540e8f6e25f2",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/f3b9dac7d2a86848353229c19a9a540e8f6e25f2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-12-20T12:10:29Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 81,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:platform;fallback:Unknown;keyword:training",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "Jiajia Qin (@qjia7)",
+          "committed_date": "2026-12-20T16:42:49Z",
+          "headline": "webgpu: Optimize QLoRA prefill projections (#34692)",
+          "oid": "09a12c73848b969f551ce741c1f718cb3f2a424b",
+          "pr_number": 34692,
+          "pr_title": "webgpu: Optimize QLoRA prefill projections",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34692",
+          "url": "https://github.com/microsoft/onnxruntime/commit/09a12c73848b969f551ce741c1f718cb3f2a424b"
+        },
+        {
+          "author": "Rithik Sharma (@SharmaRithik)",
+          "committed_date": "2026-12-20T12:15:07Z",
+          "headline": "[WebGPU] Add a MatMulNBits program for two to eight rows (#34719)",
+          "oid": "175530440e9a0dd52424419c09aa697a7a25e278",
+          "pr_number": 34719,
+          "pr_title": "[WebGPU] Add a MatMulNBits program for two to eight rows",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34719",
+          "url": "https://github.com/microsoft/onnxruntime/commit/175530440e9a0dd52424419c09aa697a7a25e278"
+        },
+        {
+          "author": "Silu Panda (@SiluPanda)",
+          "committed_date": "2026-12-20T08:19:06Z",
+          "headline": "[Web] Rebind external GPU tensors under graph capture and fix IO-bind\u2026",
+          "oid": "71f18a1d7e9d8f1bd1a785e83f8bc5b7c2730f27",
+          "pr_number": 34672,
+          "pr_title": "[Web] Rebind external GPU tensors under graph capture and fix IO-binding lifecycle",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34672",
+          "url": "https://github.com/microsoft/onnxruntime/commit/71f18a1d7e9d8f1bd1a785e83f8bc5b7c2730f27"
+        },
+        {
+          "author": "Rithik Sharma (@SharmaRithik)",
+          "committed_date": "2026-12-20T03:32:13Z",
+          "headline": "[WebGPU] Speed up chunked GatedDeltaNet prefill on Apple GPUs (#34687)",
+          "oid": "c1e201d0438b410391d68ca4a42a118f0a3e47e3",
+          "pr_number": 34687,
+          "pr_title": "[WebGPU] Speed up chunked GatedDeltaNet prefill on Apple GPUs",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34687",
+          "url": "https://github.com/microsoft/onnxruntime/commit/c1e201d0438b410391d68ca4a42a118f0a3e47e3"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/onnxruntime",
+      "name": "onnxruntime",
+      "newest_commit_date": "2026-12-20T16:42:49Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 4,
+        "score": 79,
+        "tags": [
+          "human-authored",
+          "product:Microsoft Graph",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.93",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;category:docs;keyword:windows;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Craig Loewen (@craigloewen-msft)",
+          "committed_date": "2026-12-19T23:39:16Z",
+          "headline": "The \"IPv6 access\" section in \"Networking considerations\" seems irrele\u2026",
+          "oid": "95d0037cf581993b2fc713826993f752e5c80deb",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/95d0037cf581993b2fc713826993f752e5c80deb"
+        },
+        {
+          "author": "Craig Loewen (@craigloewen-msft)",
+          "committed_date": "2026-12-19T23:39:16Z",
+          "headline": "Clarify whether the \"Windows Subsystem for Linux\" optional component \u2026",
+          "oid": "b9df216a615c9d9951453b775125488956e1e55f",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/b9df216a615c9d9951453b775125488956e1e55f"
+        },
+        {
+          "author": "Craig Loewen (@craigloewen-msft)",
+          "committed_date": "2026-12-19T23:39:16Z",
+          "headline": "WSL2 RAM fix issue tracking followup",
+          "oid": "205392b9813482b32282bcb93e7c0f3442124dff",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/WSL",
+      "name": "WSL",
+      "newest_commit_date": "2026-12-19T23:39:16Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Windows",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:entra;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T13:40:16Z",
+          "headline": "Merge pull request #15362 from MicrosoftDocs/main",
+          "oid": "b38714994adddaa78114e6550c2adaa5c6c340df",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/b38714994adddaa78114e6550c2adaa5c6c340df"
+        },
+        {
+          "author": "kerenSemel (@kerenSemel)",
+          "committed_date": "2026-12-20T10:02:28Z",
+          "headline": "Add MCP server discovery concept article and AI discovery and insight\u2026",
+          "oid": "ec057a9946d350f2d7eccd3e2c5670350c14af09",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/entra-docs",
+      "name": "entra-docs",
+      "newest_commit_date": "2026-12-20T13:40:16Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Identity",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "entra"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-20T17:23:50Z",
+          "headline": "Bump the github-actions group with 2 updates (#634)",
+          "oid": "80c0d570a339469d21eefd5011ac31ac22494af4",
+          "pr_number": 634,
+          "pr_title": "Bump the github-actions group with 2 updates",
+          "pr_url": "https://github.com/Azure-Samples/iot-edge-opc-plc/pull/634",
+          "url": "https://github.com/Azure-Samples/iot-edge-opc-plc/commit/80c0d570a339469d21eefd5011ac31ac22494af4"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/iot-edge-opc-plc",
+      "name": "iot-edge-opc-plc",
+      "newest_commit_date": "2026-12-20T17:23:50Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "admin",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;category:docs;keyword:powershell;keyword:powershell",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Harminder Singh (@HarminderSethi)",
+          "committed_date": "2026-12-20T12:08:21Z",
+          "headline": "Spfx1.24.2 update (#11113)",
+          "oid": "c086d84c9938496d63eee8fc947413ba5306ad8b",
+          "pr_number": 11113,
+          "pr_title": "Spfx1.24.2 update",
+          "pr_url": "https://github.com/SharePoint/sp-dev-docs/pull/11113",
+          "url": "https://github.com/SharePoint/sp-dev-docs/commit/c086d84c9938496d63eee8fc947413ba5306ad8b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "SharePoint/sp-dev-docs",
+      "name": "sp-dev-docs",
+      "newest_commit_date": "2026-12-20T12:08:21Z",
+      "org": "SharePoint",
+      "product_area": "PowerShell",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:PowerShell",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "powershell"
+          ],
+          "products": [
+            "PowerShell"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:vscode;keyword:vscode;keyword:code",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Nick Trogh (@ntrogh)",
+          "committed_date": "2026-12-20T08:38:27Z",
+          "headline": "Merge pull request #10960 from microsoft/docs/clarify-agent-harnesses",
+          "oid": "625eb6c838d963fe8e080e6119e39fd2aab766d1",
+          "pr_number": 10960,
+          "pr_title": "Clarify agent harness concepts",
+          "pr_url": "https://github.com/microsoft/vscode-docs/pull/10960",
+          "url": "https://github.com/microsoft/vscode-docs/commit/625eb6c838d963fe8e080e6119e39fd2aab766d1"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/vscode-docs",
+      "name": "vscode-docs",
+      "newest_commit_date": "2026-12-20T08:38:27Z",
+      "org": "microsoft",
+      "product_area": "Developer Tools",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "microsoft/vscode-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-20T00:20:51Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "5457cafe0579260a8e5263f023528715cdcd7363",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/5457cafe0579260a8e5263f023528715cdcd7363"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-12-20T00:20:51Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 26,
+        "tags": [
+          "bot-only",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;keyword:bicep;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-19T22:13:44Z",
+          "headline": "Merge pull request #106 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "04beac532423243feb351f0ff6b0e523b8b4cfe4",
+          "pr_number": 106,
+          "pr_title": "Bump semver in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/106",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/04beac532423243feb351f0ff6b0e523b8b4cfe4"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/semantic-kernel-customer-assistant-demo-java",
+      "name": "semantic-kernel-customer-assistant-demo-java",
+      "newest_commit_date": "2026-12-19T22:13:44Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;keyword:graph;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Jesse Natalie (@jenatali)",
+          "committed_date": "2026-12-19T18:20:40Z",
+          "headline": "Merge pull request #983 from YSL93/patch-1",
+          "oid": "6cbc15a09be3cfda26a02791e9f9321ba5e62b4e",
+          "pr_number": 983,
+          "pr_title": "D3D12nBodyGravity: fix render/compute fence race that deadlocks both \u2026",
+          "pr_url": "https://github.com/microsoft/DirectX-Graphics-Samples/pull/983",
+          "url": "https://github.com/microsoft/DirectX-Graphics-Samples/commit/6cbc15a09be3cfda26a02791e9f9321ba5e62b4e"
+        }
+      ],
+      "default_branch": "master",
+      "full_name": "microsoft/DirectX-Graphics-Samples",
+      "name": "DirectX-Graphics-Samples",
+      "newest_commit_date": "2026-12-19T18:20:40Z",
+      "org": "microsoft",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "human-authored",
+          "product:Microsoft Graph",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    }
+  ],
+  "artifact_type": "tracker-report",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 30,
+    "dated_path": "reports/2026-12-20.events.ndjson",
+    "event_count": 30,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 0,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "events_calibration": {},
+  "events_prefilter": {
+    "enabled": false,
+    "mode": "off"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "generated_at": "2026-12-20T17:51:29.262182Z",
+  "graphql": {
+    "batch_size": 35,
+    "candidate_repos": 38,
+    "count_batches": 2,
+    "detail_batches": 1,
+    "max_commits": 5,
+    "mode": "two-stage",
+    "remaining_at_start": 5000,
+    "repos_counted": 38,
+    "repos_enriched": 12,
+    "repos_with_count": 12,
+    "repos_with_movement": 12,
+    "requested_batch_size": 0,
+    "stage_one_total_commits": 45,
+    "strategy": "balanced"
+  },
+  "lifecycle": {
+    "archived_changed": [],
+    "available": true,
+    "category_changed": [],
+    "completed_at": "2026-12-20T17:50:52.302748Z",
+    "counts": {
+      "archived_changed": 0,
+      "category_changed": 0,
+      "default_branch_changed": 0,
+      "fork_changed": 0,
+      "new_repos": 0,
+      "removed_repos": 0
+    },
+    "default_branch_changed": [],
+    "fork_changed": [],
+    "mode": "incremental",
+    "new_repos": [],
+    "orgs_completed": [
+      "Azure",
+      "Azure-Samples",
+      "MicrosoftDocs",
+      "MicrosoftLearning",
+      "OfficeDev",
+      "PowerShell",
+      "SharePoint",
+      "aspnet",
+      "dotnet",
+      "microsoft",
+      "microsoftgraph"
+    ],
+    "removed_repos": []
+  },
+  "noise_summary": {
+    "actor_types": {
+      "automation": 5,
+      "bot": 2,
+      "human": 1
+    },
+    "change_types": {
+      "dependency_update": 2,
+      "docs_update": 6
+    },
+    "event_count": 8,
+    "top_repos": [
+      {
+        "event_count": 3,
+        "repo": "MicrosoftDocs/fabric-docs"
+      },
+      {
+        "event_count": 1,
+        "repo": "Azure-Samples/iot-edge-opc-plc"
+      },
+      {
+        "event_count": 1,
+        "repo": "MicrosoftDocs/entra-docs"
+      },
+      {
+        "event_count": 1,
+        "repo": "MicrosoftDocs/azure-docs"
+      },
+      {
+        "event_count": 1,
+        "repo": "Azure/AI-Landing-Zones"
+      }
+    ]
+  },
+  "notable_changes": [
+    {
+      "actor_type": "human",
+      "author": "Rithik Sharma (@SharmaRithik)",
+      "category": "samples",
+      "change_type": "feature",
+      "commit_url": "https://github.com/microsoft/onnxruntime/commit/175530440e9a0dd52424419c09aa697a7a25e278",
+      "committed_at": "2026-12-20T12:15:07Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/onnxruntime:175530440e9a0dd52424419c09aa697a7a25e278",
+      "headline": "[WebGPU] Add a MatMulNBits program for two to eight rows (#34719)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 34719,
+      "pr_title": "[WebGPU] Add a MatMulNBits program for two to eight rows",
+      "pr_url": "https://github.com/microsoft/onnxruntime/pull/34719",
+      "product_area": "Unknown",
+      "repo": "microsoft/onnxruntime"
+    },
+    {
+      "actor_type": "human",
+      "author": "kerenSemel (@kerenSemel)",
+      "category": "docs",
+      "change_type": "feature",
+      "commit_url": "https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09",
+      "committed_at": "2026-12-20T10:02:28Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/entra-docs:ec057a9946d350f2d7eccd3e2c5670350c14af09",
+      "headline": "Add MCP server discovery concept article and AI discovery and insight\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Identity",
+      "repo": "MicrosoftDocs/entra-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Silu Panda (@SiluPanda)",
+      "category": "samples",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/microsoft/onnxruntime/commit/71f18a1d7e9d8f1bd1a785e83f8bc5b7c2730f27",
+      "committed_at": "2026-12-20T08:19:06Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/onnxruntime:71f18a1d7e9d8f1bd1a785e83f8bc5b7c2730f27",
+      "headline": "[Web] Rebind external GPU tensors under graph capture and fix IO-bind\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 34672,
+      "pr_title": "[Web] Rebind external GPU tensors under graph capture and fix IO-binding lifecycle",
+      "pr_url": "https://github.com/microsoft/onnxruntime/pull/34672",
+      "product_area": "Unknown",
+      "repo": "microsoft/onnxruntime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Craig Loewen (@craigloewen-msft)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff",
+      "committed_at": "2026-12-19T23:39:16Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/WSL:205392b9813482b32282bcb93e7c0f3442124dff",
+      "headline": "WSL2 RAM fix issue tracking followup",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Windows",
+      "repo": "MicrosoftDocs/WSL"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jesse Natalie (@jenatali)",
+      "category": "samples",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/microsoft/DirectX-Graphics-Samples/commit/6cbc15a09be3cfda26a02791e9f9321ba5e62b4e",
+      "committed_at": "2026-12-19T18:20:40Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/DirectX-Graphics-Samples:6cbc15a09be3cfda26a02791e9f9321ba5e62b4e",
+      "headline": "Merge pull request #983 from YSL93/patch-1",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 983,
+      "pr_title": "D3D12nBodyGravity: fix render/compute fence race that deadlocks both \u2026",
+      "pr_url": "https://github.com/microsoft/DirectX-Graphics-Samples/pull/983",
+      "product_area": "Microsoft Graph",
+      "repo": "microsoft/DirectX-Graphics-Samples"
+    },
+    {
+      "actor_type": "human",
+      "author": "Jiajia Qin (@qjia7)",
+      "category": "samples",
+      "change_type": "sample_update",
+      "commit_url": "https://github.com/microsoft/onnxruntime/commit/09a12c73848b969f551ce741c1f718cb3f2a424b",
+      "committed_at": "2026-12-20T16:42:49Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/onnxruntime:09a12c73848b969f551ce741c1f718cb3f2a424b",
+      "headline": "webgpu: Optimize QLoRA prefill projections (#34692)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 34692,
+      "pr_title": "webgpu: Optimize QLoRA prefill projections",
+      "pr_url": "https://github.com/microsoft/onnxruntime/pull/34692",
+      "product_area": "Unknown",
+      "repo": "microsoft/onnxruntime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669",
+      "committed_at": "2026-12-20T12:43:02Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:f7b00714dc559976c34e092517f43fa29f577669",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/fabric-docs/commit/6516c63cc784e05bde0555480ebc58869068465d",
+      "committed_at": "2026-12-20T12:10:11Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/fabric-docs:6516c63cc784e05bde0555480ebc58869068465d",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 3622,
+      "pr_title": "Repo sync for protected branch",
+      "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/fabric-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Harminder Singh (@HarminderSethi)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/SharePoint/sp-dev-docs/commit/c086d84c9938496d63eee8fc947413ba5306ad8b",
+      "committed_at": "2026-12-20T12:08:21Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:SharePoint/sp-dev-docs:c086d84c9938496d63eee8fc947413ba5306ad8b",
+      "headline": "Spfx1.24.2 update (#11113)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 11113,
+      "pr_title": "Spfx1.24.2 update",
+      "pr_url": "https://github.com/SharePoint/sp-dev-docs/pull/11113",
+      "product_area": "PowerShell",
+      "repo": "SharePoint/sp-dev-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Andy Serfass (@aserfass-msft)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/50c3e798dab5331d4e67b4818ce04f4f15b364bb",
+      "committed_at": "2026-12-20T09:40:39Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:50c3e798dab5331d4e67b4818ce04f4f15b364bb",
+      "headline": "Standardize service catalog deploy guides and prereqs (#323598)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Nick Trogh (@ntrogh)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/microsoft/vscode-docs/commit/625eb6c838d963fe8e080e6119e39fd2aab766d1",
+      "committed_at": "2026-12-20T08:38:27Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/vscode-docs:625eb6c838d963fe8e080e6119e39fd2aab766d1",
+      "headline": "Merge pull request #10960 from microsoft/docs/clarify-agent-harnesses",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 10960,
+      "pr_title": "Clarify agent harness concepts",
+      "pr_url": "https://github.com/microsoft/vscode-docs/pull/10960",
+      "product_area": "Developer Tools",
+      "repo": "microsoft/vscode-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Harold Campos (@haroldcampos)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/533c82ceae03db363de09722c086b934d195e8c7",
+      "committed_at": "2026-12-20T08:25:25Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:533c82ceae03db363de09722c086b934d195e8c7",
+      "headline": "Update built-in connectors and BizTalk/Migration Agent docs (#323858)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/1daaf02d9bdc3728203842822a38a2b65f1c1d72",
+      "committed_at": "2026-12-20T06:15:03Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:1daaf02d9bdc3728203842822a38a2b65f1c1d72",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Rithik Sharma (@SharmaRithik)",
+      "category": "samples",
+      "change_type": "sample_update",
+      "commit_url": "https://github.com/microsoft/onnxruntime/commit/c1e201d0438b410391d68ca4a42a118f0a3e47e3",
+      "committed_at": "2026-12-20T03:32:13Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/onnxruntime:c1e201d0438b410391d68ca4a42a118f0a3e47e3",
+      "headline": "[WebGPU] Speed up chunked GatedDeltaNet prefill on Apple GPUs (#34687)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 34687,
+      "pr_title": "[WebGPU] Speed up chunked GatedDeltaNet prefill on Apple GPUs",
+      "pr_url": "https://github.com/microsoft/onnxruntime/pull/34687",
+      "product_area": "Unknown",
+      "repo": "microsoft/onnxruntime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Craig Loewen (@craigloewen-msft)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/WSL/commit/b9df216a615c9d9951453b775125488956e1e55f",
+      "committed_at": "2026-12-19T23:39:16Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/WSL:b9df216a615c9d9951453b775125488956e1e55f",
+      "headline": "Clarify whether the \"Windows Subsystem for Linux\" optional component \u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Windows",
+      "repo": "MicrosoftDocs/WSL"
+    },
+    {
+      "actor_type": "human",
+      "author": "Craig Loewen (@craigloewen-msft)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/WSL/commit/95d0037cf581993b2fc713826993f752e5c80deb",
+      "committed_at": "2026-12-19T23:39:16Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/WSL:95d0037cf581993b2fc713826993f752e5c80deb",
+      "headline": "The \"IPv6 access\" section in \"Networking considerations\" seems irrele\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Windows",
+      "repo": "MicrosoftDocs/WSL"
+    },
+    {
+      "actor_type": "automation",
+      "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/entra-docs/commit/b38714994adddaa78114e6550c2adaa5c6c340df",
+      "committed_at": "2026-12-20T13:40:16Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/entra-docs:b38714994adddaa78114e6550c2adaa5c6c340df",
+      "headline": "Merge pull request #15362 from MicrosoftDocs/main",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Identity",
+      "repo": "MicrosoftDocs/entra-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Michal Strehovsk\u00fd (@MichalStrehovsky)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/runtime/commit/0da201ec38c64be6e9089bd839d23bbe44f1c61f",
+      "committed_at": "2026-12-20T02:15:42Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:0da201ec38c64be6e9089bd839d23bbe44f1c61f",
+      "headline": "Fix NativeAOT WASM signatures for async instantiating thunks (#139490)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 64,
+      "pr_number": 139490,
+      "pr_title": "Fix NativeAOT WASM signatures for async instantiating thunks",
+      "pr_url": "https://github.com/dotnet/runtime/pull/139490",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Olivier Cochard-Labb\u00e9 (@ocochard)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/dotnet/runtime/commit/e5b08ac13dd7eb3331d60c3d603547980f4ab67d",
+      "committed_at": "2026-12-20T15:08:27Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:e5b08ac13dd7eb3331d60c3d603547980f4ab67d",
+      "headline": "Use libc inotify on FreeBSD 15+ instead of libinotify (#139647)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 64,
+      "pr_number": 139647,
+      "pr_title": "Use libc inotify on FreeBSD 15+ instead of libinotify",
+      "pr_url": "https://github.com/dotnet/runtime/pull/139647",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Theodore Tsirpanis (@teo-tsirpanis)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/dotnet/runtime/commit/4f100e6164ab14c53ca01d398cbfa174200e8e2b",
+      "committed_at": "2026-12-20T04:04:53Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:4f100e6164ab14c53ca01d398cbfa174200e8e2b",
+      "headline": "Remove unused file. (#139634)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 64,
+      "pr_number": 139634,
+      "pr_title": "Remove unused file.",
+      "pr_url": "https://github.com/dotnet/runtime/pull/139634",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    },
+    {
+      "actor_type": "human",
+      "author": "Andy Ayers (@AndyAyersMS)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/dotnet/runtime/commit/33fd695440c7f79eae76d1eac7071aa5f93b4fad",
+      "committed_at": "2026-12-20T02:15:45Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/runtime:33fd695440c7f79eae76d1eac7071aa5f93b4fad",
+      "headline": "JIT: stop loop cloning for inner jagged array indices (#134153)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 64,
+      "pr_number": 134153,
+      "pr_title": "JIT: stop loop cloning for inner jagged array indices",
+      "pr_url": "https://github.com/dotnet/runtime/pull/134153",
+      "product_area": ".NET",
+      "repo": "dotnet/runtime"
+    }
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 9,
+      "noisy_event_count": 3,
+      "notable_event_count": 9,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-20T12:15:07Z",
+          "headline": "[WebGPU] Add a MatMulNBits program for two to eight rows",
+          "notability_score": 90,
+          "repo": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime/pull/34719"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-20T08:19:06Z",
+          "headline": "[Web] Rebind external GPU tensors under graph capture and fix IO-binding lifecycle",
+          "notability_score": 90,
+          "repo": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime/pull/34672"
+        },
+        {
+          "change_type": "sample_update",
+          "committed_at": "2026-12-20T16:42:49Z",
+          "headline": "webgpu: Optimize QLoRA prefill projections",
+          "notability_score": 90,
+          "repo": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime/pull/34692"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 4,
+          "repo": "microsoft/onnxruntime"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 4,
+      "notable_event_count": 5,
+      "product_area": "Azure",
+      "release_count": 0,
+      "repo_count": 4,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T12:43:02Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T09:40:39Z",
+          "headline": "Standardize service catalog deploy guides and prereqs (#323598)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/50c3e798dab5331d4e67b4818ce04f4f15b364bb"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T08:25:25Z",
+          "headline": "Update built-in connectors and BizTalk/Migration Agent docs (#323858)",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/533c82ceae03db363de09722c086b934d195e8c7"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure-Samples/iot-edge-opc-plc"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure/AI-Landing-Zones"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure-Samples/semantic-kernel-customer-assistant-demo-java"
+        }
+      ]
+    },
+    {
+      "event_count": 3,
+      "noisy_event_count": 0,
+      "notable_event_count": 3,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-19T23:39:16Z",
+          "headline": "WSL2 RAM fix issue tracking followup",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/WSL",
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T23:39:16Z",
+          "headline": "Clarify whether the \"Windows Subsystem for Linux\" optional component \u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/WSL",
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/b9df216a615c9d9951453b775125488956e1e55f"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T23:39:16Z",
+          "headline": "The \"IPv6 access\" section in \"Networking considerations\" seems irrele\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/WSL",
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/95d0037cf581993b2fc713826993f752e5c80deb"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/WSL"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 1,
+      "notable_event_count": 2,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-20T10:02:28Z",
+          "headline": "Add MCP server discovery concept article and AI discovery and insight\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T13:40:16Z",
+          "headline": "Merge pull request #15362 from MicrosoftDocs/main",
+          "notability_score": 70,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/b38714994adddaa78114e6550c2adaa5c6c340df"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/entra-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 0,
+      "notable_event_count": 1,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T12:08:21Z",
+          "headline": "Spfx1.24.2 update",
+          "notability_score": 90,
+          "repo": "SharePoint/sp-dev-docs",
+          "url": "https://github.com/SharePoint/sp-dev-docs/pull/11113"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "SharePoint/sp-dev-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 0,
+      "notable_event_count": 1,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T08:38:27Z",
+          "headline": "Clarify agent harness concepts",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10960"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "microsoft/vscode-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 0,
+      "notable_event_count": 1,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-19T18:20:40Z",
+          "headline": "D3D12nBodyGravity: fix render/compute fence race that deadlocks both \u2026",
+          "notability_score": 90,
+          "repo": "microsoft/DirectX-Graphics-Samples",
+          "url": "https://github.com/microsoft/DirectX-Graphics-Samples/pull/983"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "microsoft/DirectX-Graphics-Samples"
+        }
+      ]
+    },
+    {
+      "event_count": 5,
+      "noisy_event_count": 0,
+      "notable_event_count": 0,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/runtime"
+        }
+      ]
+    }
+  ],
+  "recent_repo_creations": [],
+  "releases": {
+    "items": [],
+    "summary": {
+      "candidate_repo_cap": 150,
+      "enabled": true,
+      "error_count": 0,
+      "errors": [],
+      "max_releases_per_repo": 5,
+      "mode": "candidates-and-watched",
+      "repos_checked": 150,
+      "repos_with_releases": 0,
+      "requests_changed": 150,
+      "requests_checked": 150,
+      "requests_not_modified": 0
+    }
+  },
+  "schema_url": "schemas/report.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "21194ecede9eeedd0177040fa493748a1cd7f893",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "50659168982",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/50659168982"
+  },
+  "summaries": {
+    "by_category": {
+      "docs": 8,
+      "samples": 4
+    },
+    "by_org": {
+      "Azure": 1,
+      "Azure-Samples": 2,
+      "MicrosoftDocs": 4,
+      "SharePoint": 1,
+      "dotnet": 1,
+      "microsoft": 3
+    },
+    "signals": {
+      "bot_or_dependency_noise": [
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 26,
+          "tags": [
+            "bot-only",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/iot-edge-opc-plc",
+          "score": 0,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples"
+          ],
+          "watchlist_matches": {}
+        }
+      ],
+      "high_signal": [
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 85,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "migration"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 81,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/onnxruntime",
+          "score": 79,
+          "tags": [
+            "human-authored",
+            "product:Microsoft Graph",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/WSL",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/entra-docs",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "entra"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/vscode-docs",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "microsoft/vscode-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/DirectX-Graphics-Samples",
+          "score": 76,
+          "tags": [
+            "human-authored",
+            "product:Microsoft Graph",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "SharePoint/sp-dev-docs",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:PowerShell",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "powershell"
+            ],
+            "products": [
+              "PowerShell"
+            ]
+          }
+        },
+        {
+          "full_name": "dotnet/runtime",
+          "score": 54,
+          "tags": [
+            "docs",
+            "human-authored"
+          ],
+          "watchlist_matches": {}
+        }
+      ],
+      "tag_counts": {
+        "bot-only": 2,
+        "dependency-noise": 1,
+        "docs": 8,
+        "human-authored": 10,
+        "product:Azure AI": 2,
+        "product:Microsoft Graph": 2,
+        "product:PowerShell": 1,
+        "samples": 4,
+        "watchlist": 9
+      },
+      "watched": [
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 85,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "migration"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 81,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/onnxruntime",
+          "score": 79,
+          "tags": [
+            "human-authored",
+            "product:Microsoft Graph",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/WSL",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/entra-docs",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "entra"
+            ],
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/vscode-docs",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "microsoft/vscode-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/DirectX-Graphics-Samples",
+          "score": 76,
+          "tags": [
+            "human-authored",
+            "product:Microsoft Graph",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "graph"
+            ],
+            "products": [
+              "Microsoft Graph"
+            ]
+          }
+        },
+        {
+          "full_name": "SharePoint/sp-dev-docs",
+          "score": 76,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:PowerShell",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "powershell"
+            ],
+            "products": [
+              "PowerShell"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 26,
+          "tags": [
+            "bot-only",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime/pull/34719",
+      "why": "Feature or capability signal: [WebGPU] Add a MatMulNBits program for two to eight rows"
+    },
+    {
+      "priority": 2,
+      "repo": "MicrosoftDocs/entra-docs",
+      "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09",
+      "why": "Feature or capability signal: Add MCP server discovery concept article and AI discovery and insight\u2026"
+    },
+    {
+      "priority": 3,
+      "repo": "MicrosoftDocs/WSL",
+      "url": "https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff",
+      "why": "Fix signal: WSL2 RAM fix issue tracking followup"
+    },
+    {
+      "priority": 4,
+      "repo": "microsoft/DirectX-Graphics-Samples",
+      "url": "https://github.com/microsoft/DirectX-Graphics-Samples/pull/983",
+      "why": "Fix signal: D3D12nBodyGravity: fix render/compute fence race that deadlocks both \u2026"
+    },
+    {
+      "priority": 5,
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669",
+      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+      "why": "Docs update: Repo sync for protected branch"
+    },
+    {
+      "priority": 7,
+      "repo": "SharePoint/sp-dev-docs",
+      "url": "https://github.com/SharePoint/sp-dev-docs/pull/11113",
+      "why": "Docs update: Spfx1.24.2 update"
+    },
+    {
+      "priority": 8,
+      "repo": "microsoft/vscode-docs",
+      "url": "https://github.com/microsoft/vscode-docs/pull/10960",
+      "why": "Docs update: Clarify agent harness concepts"
+    }
+  ],
+  "top_repos": [
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 10,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-20T12:43:02Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "f7b00714dc559976c34e092517f43fa29f577669",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T12:39:49Z",
+          "headline": "Merge pull request #323863 from MicrosoftDocs/main",
+          "oid": "859bf6923b1c6ef9571c93b337028b8564109703",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/859bf6923b1c6ef9571c93b337028b8564109703"
+        },
+        {
+          "author": "Andy Serfass (@aserfass-msft)",
+          "committed_date": "2026-12-20T09:40:39Z",
+          "headline": "Standardize service catalog deploy guides and prereqs (#323598)",
+          "oid": "50c3e798dab5331d4e67b4818ce04f4f15b364bb",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/50c3e798dab5331d4e67b4818ce04f4f15b364bb"
+        },
+        {
+          "author": "Harold Campos (@haroldcampos)",
+          "committed_date": "2026-12-20T08:25:25Z",
+          "headline": "Update built-in connectors and BizTalk/Migration Agent docs (#323858)",
+          "oid": "533c82ceae03db363de09722c086b934d195e8c7",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/533c82ceae03db363de09722c086b934d195e8c7"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-20T06:15:03Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "1daaf02d9bdc3728203842822a38a2b65f1c1d72",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/1daaf02d9bdc3728203842822a38a2b65f1c1d72"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-12-20T12:43:02Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 85,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "migration"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 6,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T12:10:29Z",
+          "headline": "Merge pull request #3622 from MicrosoftDocs/main639333654141255105syn\u2026",
+          "oid": "14e1a8eb6abaf794b0bdd9bb7806344b1f9e9a9a",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/14e1a8eb6abaf794b0bdd9bb7806344b1f9e9a9a"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-20T12:10:11Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "6516c63cc784e05bde0555480ebc58869068465d",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/6516c63cc784e05bde0555480ebc58869068465d"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T12:07:03Z",
+          "headline": "Merge pull request #17918 from MicrosoftDocs/main",
+          "oid": "9d21459e01840b9e6d8ba3d59e52bd7bd6b91b06",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/9d21459e01840b9e6d8ba3d59e52bd7bd6b91b06"
+        },
+        {
+          "author": "Xu JIANG (@xujxu)",
+          "committed_date": "2026-12-20T08:34:28Z",
+          "headline": "Eventstream: Align Cribl source docs with current UI (#17907)",
+          "oid": "6a26b9973890b04b34f94276978caf229f4e243f",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/6a26b9973890b04b34f94276978caf229f4e243f"
+        },
+        {
+          "author": "prmerger-automator[bot] (@prmerger-automator[bot])",
+          "committed_date": "2026-12-20T07:13:45Z",
+          "headline": "Merge pull request #17916 from xujxu/sap-datasphere-source-settings",
+          "oid": "f3b9dac7d2a86848353229c19a9a540e8f6e25f2",
+          "pr_number": 3622,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/f3b9dac7d2a86848353229c19a9a540e8f6e25f2"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-12-20T12:10:29Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 2,
+        "score": 81,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:platform;fallback:Unknown;keyword:training",
+      "classification_version": "2026-06-08",
+      "commit_count": 4,
+      "commits": [
+        {
+          "author": "Jiajia Qin (@qjia7)",
+          "committed_date": "2026-12-20T16:42:49Z",
+          "headline": "webgpu: Optimize QLoRA prefill projections (#34692)",
+          "oid": "09a12c73848b969f551ce741c1f718cb3f2a424b",
+          "pr_number": 34692,
+          "pr_title": "webgpu: Optimize QLoRA prefill projections",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34692",
+          "url": "https://github.com/microsoft/onnxruntime/commit/09a12c73848b969f551ce741c1f718cb3f2a424b"
+        },
+        {
+          "author": "Rithik Sharma (@SharmaRithik)",
+          "committed_date": "2026-12-20T12:15:07Z",
+          "headline": "[WebGPU] Add a MatMulNBits program for two to eight rows (#34719)",
+          "oid": "175530440e9a0dd52424419c09aa697a7a25e278",
+          "pr_number": 34719,
+          "pr_title": "[WebGPU] Add a MatMulNBits program for two to eight rows",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34719",
+          "url": "https://github.com/microsoft/onnxruntime/commit/175530440e9a0dd52424419c09aa697a7a25e278"
+        },
+        {
+          "author": "Silu Panda (@SiluPanda)",
+          "committed_date": "2026-12-20T08:19:06Z",
+          "headline": "[Web] Rebind external GPU tensors under graph capture and fix IO-bind\u2026",
+          "oid": "71f18a1d7e9d8f1bd1a785e83f8bc5b7c2730f27",
+          "pr_number": 34672,
+          "pr_title": "[Web] Rebind external GPU tensors under graph capture and fix IO-binding lifecycle",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34672",
+          "url": "https://github.com/microsoft/onnxruntime/commit/71f18a1d7e9d8f1bd1a785e83f8bc5b7c2730f27"
+        },
+        {
+          "author": "Rithik Sharma (@SharmaRithik)",
+          "committed_date": "2026-12-20T03:32:13Z",
+          "headline": "[WebGPU] Speed up chunked GatedDeltaNet prefill on Apple GPUs (#34687)",
+          "oid": "c1e201d0438b410391d68ca4a42a118f0a3e47e3",
+          "pr_number": 34687,
+          "pr_title": "[WebGPU] Speed up chunked GatedDeltaNet prefill on Apple GPUs",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34687",
+          "url": "https://github.com/microsoft/onnxruntime/commit/c1e201d0438b410391d68ca4a42a118f0a3e47e3"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/onnxruntime",
+      "name": "onnxruntime",
+      "newest_commit_date": "2026-12-20T16:42:49Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 4,
+        "score": 79,
+        "tags": [
+          "human-authored",
+          "product:Microsoft Graph",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.93",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;category:docs;keyword:windows;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Craig Loewen (@craigloewen-msft)",
+          "committed_date": "2026-12-19T23:39:16Z",
+          "headline": "The \"IPv6 access\" section in \"Networking considerations\" seems irrele\u2026",
+          "oid": "95d0037cf581993b2fc713826993f752e5c80deb",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/95d0037cf581993b2fc713826993f752e5c80deb"
+        },
+        {
+          "author": "Craig Loewen (@craigloewen-msft)",
+          "committed_date": "2026-12-19T23:39:16Z",
+          "headline": "Clarify whether the \"Windows Subsystem for Linux\" optional component \u2026",
+          "oid": "b9df216a615c9d9951453b775125488956e1e55f",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/b9df216a615c9d9951453b775125488956e1e55f"
+        },
+        {
+          "author": "Craig Loewen (@craigloewen-msft)",
+          "committed_date": "2026-12-19T23:39:16Z",
+          "headline": "WSL2 RAM fix issue tracking followup",
+          "oid": "205392b9813482b32282bcb93e7c0f3442124dff",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/WSL",
+      "name": "WSL",
+      "newest_commit_date": "2026-12-19T23:39:16Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Windows",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 3,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:entra;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-20T13:40:16Z",
+          "headline": "Merge pull request #15362 from MicrosoftDocs/main",
+          "oid": "b38714994adddaa78114e6550c2adaa5c6c340df",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/b38714994adddaa78114e6550c2adaa5c6c340df"
+        },
+        {
+          "author": "kerenSemel (@kerenSemel)",
+          "committed_date": "2026-12-20T10:02:28Z",
+          "headline": "Add MCP server discovery concept article and AI discovery and insight\u2026",
+          "oid": "ec057a9946d350f2d7eccd3e2c5670350c14af09",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/entra-docs",
+      "name": "entra-docs",
+      "newest_commit_date": "2026-12-20T13:40:16Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Identity",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "entra"
+          ],
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "admin",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;category:docs;keyword:powershell;keyword:powershell",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Harminder Singh (@HarminderSethi)",
+          "committed_date": "2026-12-20T12:08:21Z",
+          "headline": "Spfx1.24.2 update (#11113)",
+          "oid": "c086d84c9938496d63eee8fc947413ba5306ad8b",
+          "pr_number": 11113,
+          "pr_title": "Spfx1.24.2 update",
+          "pr_url": "https://github.com/SharePoint/sp-dev-docs/pull/11113",
+          "url": "https://github.com/SharePoint/sp-dev-docs/commit/c086d84c9938496d63eee8fc947413ba5306ad8b"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "SharePoint/sp-dev-docs",
+      "name": "sp-dev-docs",
+      "newest_commit_date": "2026-12-20T12:08:21Z",
+      "org": "SharePoint",
+      "product_area": "PowerShell",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:PowerShell",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "powershell"
+          ],
+          "products": [
+            "PowerShell"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.4",
+      "classification_reason": "keyword:docs;name:docs;keyword:vscode;keyword:vscode;keyword:code",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Nick Trogh (@ntrogh)",
+          "committed_date": "2026-12-20T08:38:27Z",
+          "headline": "Merge pull request #10960 from microsoft/docs/clarify-agent-harnesses",
+          "oid": "625eb6c838d963fe8e080e6119e39fd2aab766d1",
+          "pr_number": 10960,
+          "pr_title": "Clarify agent harness concepts",
+          "pr_url": "https://github.com/microsoft/vscode-docs/pull/10960",
+          "url": "https://github.com/microsoft/vscode-docs/commit/625eb6c838d963fe8e080e6119e39fd2aab766d1"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/vscode-docs",
+      "name": "vscode-docs",
+      "newest_commit_date": "2026-12-20T08:38:27Z",
+      "org": "microsoft",
+      "product_area": "Developer Tools",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "microsoft/vscode-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:samples;name:samples;category:samples;keyword:graph;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Jesse Natalie (@jenatali)",
+          "committed_date": "2026-12-19T18:20:40Z",
+          "headline": "Merge pull request #983 from YSL93/patch-1",
+          "oid": "6cbc15a09be3cfda26a02791e9f9321ba5e62b4e",
+          "pr_number": 983,
+          "pr_title": "D3D12nBodyGravity: fix render/compute fence race that deadlocks both \u2026",
+          "pr_url": "https://github.com/microsoft/DirectX-Graphics-Samples/pull/983",
+          "url": "https://github.com/microsoft/DirectX-Graphics-Samples/commit/6cbc15a09be3cfda26a02791e9f9321ba5e62b4e"
+        }
+      ],
+      "default_branch": "master",
+      "full_name": "microsoft/DirectX-Graphics-Samples",
+      "name": "DirectX-Graphics-Samples",
+      "newest_commit_date": "2026-12-19T18:20:40Z",
+      "org": "microsoft",
+      "product_area": "Microsoft Graph",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 76,
+        "tags": [
+          "human-authored",
+          "product:Microsoft Graph",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "graph"
+          ],
+          "products": [
+            "Microsoft Graph"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 14,
+      "commits": [
+        {
+          "author": "Olivier Cochard-Labb\u00e9 (@ocochard)",
+          "committed_date": "2026-12-20T15:08:27Z",
+          "headline": "Use libc inotify on FreeBSD 15+ instead of libinotify (#139647)",
+          "oid": "e5b08ac13dd7eb3331d60c3d603547980f4ab67d",
+          "pr_number": 139647,
+          "pr_title": "Use libc inotify on FreeBSD 15+ instead of libinotify",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139647",
+          "url": "https://github.com/dotnet/runtime/commit/e5b08ac13dd7eb3331d60c3d603547980f4ab67d"
+        },
+        {
+          "author": "Theodore Tsirpanis (@teo-tsirpanis)",
+          "committed_date": "2026-12-20T04:04:53Z",
+          "headline": "Remove unused file. (#139634)",
+          "oid": "4f100e6164ab14c53ca01d398cbfa174200e8e2b",
+          "pr_number": 139634,
+          "pr_title": "Remove unused file.",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139634",
+          "url": "https://github.com/dotnet/runtime/commit/4f100e6164ab14c53ca01d398cbfa174200e8e2b"
+        },
+        {
+          "author": "Andy Ayers (@AndyAyersMS)",
+          "committed_date": "2026-12-20T02:15:45Z",
+          "headline": "JIT: stop loop cloning for inner jagged array indices (#134153)",
+          "oid": "33fd695440c7f79eae76d1eac7071aa5f93b4fad",
+          "pr_number": 134153,
+          "pr_title": "JIT: stop loop cloning for inner jagged array indices",
+          "pr_url": "https://github.com/dotnet/runtime/pull/134153",
+          "url": "https://github.com/dotnet/runtime/commit/33fd695440c7f79eae76d1eac7071aa5f93b4fad"
+        },
+        {
+          "author": "Michal Strehovsk\u00fd (@MichalStrehovsky)",
+          "committed_date": "2026-12-20T02:15:42Z",
+          "headline": "Fix NativeAOT WASM signatures for async instantiating thunks (#139490)",
+          "oid": "0da201ec38c64be6e9089bd839d23bbe44f1c61f",
+          "pr_number": 139490,
+          "pr_title": "Fix NativeAOT WASM signatures for async instantiating thunks",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139490",
+          "url": "https://github.com/dotnet/runtime/commit/0da201ec38c64be6e9089bd839d23bbe44f1c61f"
+        },
+        {
+          "author": "Egor Bogatov (@EgorBo)",
+          "committed_date": "2026-12-20T00:16:49Z",
+          "headline": "JIT: Propagate IsNeverNegative to CSE temps (#139521)",
+          "oid": "cf18522a2cf51d324baccc840e9e38655644ca83",
+          "pr_number": 139521,
+          "pr_title": "JIT: Propagate IsNeverNegative to CSE temps",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139521",
+          "url": "https://github.com/dotnet/runtime/commit/cf18522a2cf51d324baccc840e9e38655644ca83"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-12-20T15:08:27Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 54,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;keyword:bicep;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Martijn Verburg (@karianna)",
+          "committed_date": "2026-12-19T22:13:44Z",
+          "headline": "Merge pull request #106 from Azure-Samples/dependabot/npm_and_yarn/sr\u2026",
+          "oid": "04beac532423243feb351f0ff6b0e523b8b4cfe4",
+          "pr_number": 106,
+          "pr_title": "Bump semver in /src/main/webapp",
+          "pr_url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/pull/106",
+          "url": "https://github.com/Azure-Samples/semantic-kernel-customer-assistant-demo-java/commit/04beac532423243feb351f0ff6b0e523b8b4cfe4"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/semantic-kernel-customer-assistant-demo-java",
+      "name": "semantic-kernel-customer-assistant-demo-java",
+      "newest_commit_date": "2026-12-19T22:13:44Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-20T00:20:51Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "5457cafe0579260a8e5263f023528715cdcd7363",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/5457cafe0579260a8e5263f023528715cdcd7363"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-12-20T00:20:51Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 26,
+        "tags": [
+          "bot-only",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-20T17:23:50Z",
+          "headline": "Bump the github-actions group with 2 updates (#634)",
+          "oid": "80c0d570a339469d21eefd5011ac31ac22494af4",
+          "pr_number": 634,
+          "pr_title": "Bump the github-actions group with 2 updates",
+          "pr_url": "https://github.com/Azure-Samples/iot-edge-opc-plc/pull/634",
+          "url": "https://github.com/Azure-Samples/iot-edge-opc-plc/commit/80c0d570a339469d21eefd5011ac31ac22494af4"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/iot-edge-opc-plc",
+      "name": "iot-edge-opc-plc",
+      "newest_commit_date": "2026-12-20T17:23:50Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    }
+  ],
+  "totals": {
+    "candidate_repos": 38,
+    "default_branch_commits": 45,
+    "filtered_repos": 2440,
+    "inventory_repos": 16788,
+    "pushed_at_candidate_repos": 38,
+    "release_count": 0,
+    "repos_with_movement": 12,
+    "repos_with_releases": 0
+  },
+  "watchlist": {
+    "keyword_count": 21,
+    "org_count": 5,
+    "products": [
+      "Azure AI",
+      "Microsoft Graph",
+      "PowerShell",
+      "Azure SDK"
+    ],
+    "repo_count": 17
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-19T15:43:41.425494Z",
+    "state_window_enabled": true,
+    "until": "2026-12-20T17:51:29.262182Z"
+  }
+}

@@ -1,10 +1,10 @@
 {
   "artifact_links": {
-    "dated_consumer_markdown": "reports/2026-12-19.consumer.md",
-    "dated_event_stream": "reports/2026-12-19.events.ndjson",
-    "dated_markdown": "reports/2026-12-19.md",
-    "dated_report_json": "reports/2026-12-19.json",
-    "dated_summary_json": "reports/2026-12-19.summary.json",
+    "dated_consumer_markdown": "reports/2026-12-20.consumer.md",
+    "dated_event_stream": "reports/2026-12-20.events.ndjson",
+    "dated_markdown": "reports/2026-12-20.md",
+    "dated_report_json": "reports/2026-12-20.json",
+    "dated_summary_json": "reports/2026-12-20.summary.json",
     "latest_consumer_markdown": "reports/latest.consumer.md",
     "latest_event_stream": "reports/latest.events.ndjson",
     "latest_markdown": "reports/latest.md",
@@ -15,11 +15,11 @@
   "artifact_type": "tracker-summary",
   "artifact_version": "1.0.0",
   "event_stream": {
-    "commit_event_count": 157,
-    "dated_path": "reports/2026-12-19.events.ndjson",
-    "event_count": 165,
+    "commit_event_count": 30,
+    "dated_path": "reports/2026-12-20.events.ndjson",
+    "event_count": 30,
     "latest_path": "reports/latest.events.ndjson",
-    "release_event_count": 8,
+    "release_event_count": 0,
     "schema_url": "schemas/event.v1.schema.json"
   },
   "filters": {
@@ -40,353 +40,288 @@
     "max_age_hours": 30,
     "state": "fresh"
   },
-  "generated_at": "2026-12-19T17:43:41.425494Z",
+  "generated_at": "2026-12-20T17:51:29.262182Z",
   "noise_summary": {
     "actor_types": {
-      "automation": 16,
-      "bot": 25,
-      "human": 2
+      "automation": 5,
+      "bot": 2,
+      "human": 1
     },
     "change_types": {
-      "bug_fix": 3,
-      "ci_infra": 1,
-      "dependency_update": 7,
-      "docs_update": 27,
-      "release": 1,
-      "sdk_generation": 4
+      "dependency_update": 2,
+      "docs_update": 6
     },
-    "event_count": 43,
+    "event_count": 8,
     "top_repos": [
       {
-        "event_count": 5,
-        "repo": "Azure/azure-sdk-for-net"
+        "event_count": 3,
+        "repo": "MicrosoftDocs/fabric-docs"
       },
       {
-        "event_count": 5,
-        "repo": "microsoft/dragon-copilot-extension-samples"
+        "event_count": 1,
+        "repo": "Azure-Samples/iot-edge-opc-plc"
       },
       {
-        "event_count": 4,
+        "event_count": 1,
+        "repo": "MicrosoftDocs/entra-docs"
+      },
+      {
+        "event_count": 1,
         "repo": "MicrosoftDocs/azure-docs"
       },
       {
-        "event_count": 4,
-        "repo": "MicrosoftDocs/azure-stack-docs"
-      },
-      {
-        "event_count": 3,
-        "repo": "MicrosoftDocs/sql-docs"
+        "event_count": 1,
+        "repo": "Azure/AI-Landing-Zones"
       }
     ]
   },
   "plain_english_summary": [
-    "Azure, Identity led the visible product-area activity in this window.",
-    "8 release item(s) were detected during the window.",
-    "Security-related changes appeared in MicrosoftLearning/SC-401T00-Information-Security-Administrator, microsoftgraph/microsoft-graph-docs-contrib.",
-    "Start with human-authored changes in MicrosoftLearning/SC-401T00-Information-Security-Administrator, microsoftgraph/microsoft-graph-docs-contrib, microsoft/vscode-docs, microsoft/voice-agent.",
-    "43 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+    "Azure, Windows led the visible product-area activity in this window.",
+    "Start with human-authored changes in microsoft/onnxruntime, MicrosoftDocs/entra-docs, MicrosoftDocs/WSL, microsoft/DirectX-Graphics-Samples.",
+    "8 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
   ],
   "product_area_summary": [
     {
-      "event_count": 71,
-      "noisy_event_count": 21,
-      "notable_event_count": 63,
-      "product_area": "Azure",
-      "release_count": 8,
-      "repo_count": 25,
+      "event_count": 9,
+      "noisy_event_count": 3,
+      "notable_event_count": 9,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 2,
       "security_event_count": 0,
       "top_events": [
         {
-          "change_type": "release",
-          "committed_at": "2026-12-19T02:30:21Z",
-          "headline": "azure_data_cosmos@1.1.2",
-          "notability_score": 100,
-          "repo": "Azure/azure-sdk-for-rust",
-          "url": "https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos%401.1.2"
-        },
-        {
-          "change_type": "release",
-          "committed_at": "2026-12-19T02:30:11Z",
-          "headline": "azure_data_cosmos_driver@1.1.2",
-          "notability_score": 100,
-          "repo": "Azure/azure-sdk-for-rust",
-          "url": "https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos_driver%401.1.2"
-        },
-        {
-          "change_type": "release",
-          "committed_at": "2026-12-19T00:54:44Z",
-          "headline": "com.azure.resourcemanager+azure-resourcemanager-compute-recommender_1.0.0",
-          "notability_score": 100,
-          "repo": "Azure/azure-sdk-for-java",
-          "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute-recommender_1.0.0"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 7,
-          "repo": "Azure/azure-sdk-for-net"
-        },
-        {
-          "event_count": 6,
-          "repo": "Azure/azure-sdk-for-rust"
-        },
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/azure-docs"
-        },
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/sql-docs"
-        },
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/azure-stack-docs"
-        }
-      ]
-    },
-    {
-      "event_count": 45,
-      "noisy_event_count": 12,
-      "notable_event_count": 28,
-      "product_area": "Unmapped Activity",
-      "release_count": 0,
-      "repo_count": 18,
-      "security_event_count": 2,
-      "top_events": [
-        {
-          "change_type": "security_fix",
-          "committed_at": "2026-12-18T18:22:08Z",
-          "headline": "Update scope label description for clarity",
-          "notability_score": 100,
-          "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
-          "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/161"
-        },
-        {
           "change_type": "feature",
-          "committed_at": "2026-12-18T21:24:33Z",
-          "headline": "Add \"Prepare for post-quantum cryptography\"",
+          "committed_at": "2026-12-20T12:15:07Z",
+          "headline": "[WebGPU] Add a MatMulNBits program for two to eight rows",
           "notability_score": 90,
-          "repo": "MicrosoftDocs/edge-developer",
-          "url": "https://github.com/MicrosoftDocs/edge-developer/pull/4048"
+          "repo": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime/pull/34719"
         },
         {
           "change_type": "bug_fix",
-          "committed_at": "2026-12-18T20:40:59Z",
-          "headline": "Fix trial overflow handling and update Modern chat widget setup",
+          "committed_at": "2026-12-20T08:19:06Z",
+          "headline": "[Web] Rebind external GPU tensors under graph capture and fix IO-binding lifecycle",
           "notability_score": 90,
-          "repo": "MicrosoftLearning/AB-250T00_transform_contact_center_with_ai_in_d365",
-          "url": "https://github.com/MicrosoftLearning/AB-250T00_transform_contact_center_with_ai_in_d365/pull/29"
+          "repo": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime/pull/34672"
+        },
+        {
+          "change_type": "sample_update",
+          "committed_at": "2026-12-20T16:42:49Z",
+          "headline": "webgpu: Optimize QLoRA prefill projections",
+          "notability_score": 90,
+          "repo": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime/pull/34692"
         }
       ],
       "top_repos": [
-        {
-          "event_count": 5,
-          "repo": "microsoft/onnxruntime"
-        },
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/SupportArticles-docs"
-        },
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/learn"
-        },
         {
           "event_count": 5,
           "repo": "MicrosoftDocs/fabric-docs"
         },
         {
-          "event_count": 5,
-          "repo": "microsoft/dragon-copilot-extension-samples"
-        }
-      ]
-    },
-    {
-      "event_count": 12,
-      "noisy_event_count": 3,
-      "notable_event_count": 12,
-      "product_area": "Identity",
-      "release_count": 0,
-      "repo_count": 3,
-      "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "feature",
-          "committed_at": "2026-12-19T00:42:41Z",
-          "headline": "Add section on blocking high-risk service principals",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/entra-docs",
-          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/52e2f83b080705c1c4005af2e10c407f20fb51f0"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-19T00:43:11Z",
-          "headline": "Merge branch 'MicrosoftDocs:main' into main",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/entra-docs",
-          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/cda2400eb5864694a7821b476c81faccbd775abc"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-19T00:24:38Z",
-          "headline": "Cloud Firewall: GA for Windows and mobile clients; macOS remains in p\u2026",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/entra-docs",
-          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/7df325d1b7f1421030d46e2b972e3ae4dfea859b"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/entra-docs"
-        },
-        {
-          "event_count": 5,
-          "repo": "microsoft/entrabot"
-        },
-        {
-          "event_count": 2,
-          "repo": "MicrosoftDocs/dynamics365smb-docs"
-        }
-      ]
-    },
-    {
-      "event_count": 12,
-      "noisy_event_count": 1,
-      "notable_event_count": 8,
-      "product_area": ".NET",
-      "release_count": 0,
-      "repo_count": 5,
-      "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-19T01:04:04Z",
-          "headline": "Save group kind on evaluation result",
-          "notability_score": 90,
-          "repo": "dotnet/roslyn",
-          "url": "https://github.com/dotnet/roslyn/pull/86708"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-18T18:06:24Z",
-          "headline": "Remove timeout from GenericInheritanceCascade_VisualBasic",
-          "notability_score": 90,
-          "repo": "dotnet/roslyn",
-          "url": "https://github.com/dotnet/roslyn/pull/86895"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-18T17:26:28Z",
-          "headline": "Delete Rope test",
-          "notability_score": 90,
-          "repo": "dotnet/roslyn",
-          "url": "https://github.com/dotnet/roslyn/pull/86903"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 5,
-          "repo": "dotnet/runtime"
-        },
-        {
           "event_count": 4,
-          "repo": "dotnet/roslyn"
-        },
-        {
-          "event_count": 1,
-          "repo": "dotnet/efcore"
-        },
-        {
-          "event_count": 1,
-          "repo": "dotnet/SkiaSharp-API-docs"
-        },
-        {
-          "event_count": 1,
-          "repo": "dotnet/android-api-docs"
+          "repo": "microsoft/onnxruntime"
         }
       ]
     },
     {
       "event_count": 8,
       "noisy_event_count": 4,
-      "notable_event_count": 8,
-      "product_area": "Windows",
+      "notable_event_count": 5,
+      "product_area": "Azure",
       "release_count": 0,
-      "repo_count": 3,
+      "repo_count": 4,
       "security_event_count": 0,
       "top_events": [
         {
           "change_type": "docs_update",
-          "committed_at": "2026-12-18T19:22:27Z",
-          "headline": "Remove Microsoft.VisualStudio.Workload.ManagedDesktop requirement",
+          "committed_at": "2026-12-20T12:43:02Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
           "notability_score": 90,
-          "repo": "microsoft/WindowsAppSDK",
-          "url": "https://github.com/microsoft/WindowsAppSDK/pull/7072"
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669"
         },
         {
           "change_type": "docs_update",
-          "committed_at": "2026-12-18T18:33:52Z",
-          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/windowss\u2026",
+          "committed_at": "2026-12-20T09:40:39Z",
+          "headline": "Standardize service catalog deploy guides and prereqs (#323598)",
           "notability_score": 90,
-          "repo": "MicrosoftDocs/windowsserverdocs",
-          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/2bba87e96cb3fca7eecb177c4a75686160c4742d"
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/50c3e798dab5331d4e67b4818ce04f4f15b364bb"
         },
         {
           "change_type": "docs_update",
-          "committed_at": "2026-12-18T18:23:41Z",
-          "headline": "Improve accessibility in top scan articles (#3347)",
+          "committed_at": "2026-12-20T08:25:25Z",
+          "headline": "Update built-in connectors and BizTalk/Migration Agent docs (#323858)",
           "notability_score": 90,
-          "repo": "MicrosoftDocs/windows-driver-docs",
-          "url": "https://github.com/MicrosoftDocs/windows-driver-docs/commit/c779498a4d68206f49527dabb499ebb5b8e429f2"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 4,
-          "repo": "MicrosoftDocs/windows-driver-docs"
-        },
-        {
-          "event_count": 3,
-          "repo": "MicrosoftDocs/windowsserverdocs"
-        },
-        {
-          "event_count": 1,
-          "repo": "microsoft/WindowsAppSDK"
-        }
-      ]
-    },
-    {
-      "event_count": 6,
-      "noisy_event_count": 2,
-      "notable_event_count": 6,
-      "product_area": "Microsoft Graph",
-      "release_count": 0,
-      "repo_count": 2,
-      "security_event_count": 1,
-      "top_events": [
-        {
-          "change_type": "security_fix",
-          "committed_at": "2026-12-18T16:18:43Z",
-          "headline": "Repo sync for protected branch",
-          "notability_score": 100,
-          "repo": "microsoftgraph/microsoft-graph-docs-contrib",
-          "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10146"
-        },
-        {
-          "change_type": "bug_fix",
-          "committed_at": "2026-12-18T19:32:36Z",
-          "headline": "Fixed vcpkg build issues. Added a memory bounds check.",
-          "notability_score": 90,
-          "repo": "microsoft/DirectX-Graphics-Samples",
-          "url": "https://github.com/microsoft/DirectX-Graphics-Samples/commit/507cdb6fc9bed39639579fa359ec886fab1e5f4d"
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/533c82ceae03db363de09722c086b934d195e8c7"
         }
       ],
       "top_repos": [
         {
           "event_count": 5,
-          "repo": "microsoftgraph/microsoft-graph-docs-contrib"
+          "repo": "MicrosoftDocs/azure-docs"
         },
+        {
+          "event_count": 1,
+          "repo": "Azure-Samples/iot-edge-opc-plc"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure/AI-Landing-Zones"
+        },
+        {
+          "event_count": 1,
+          "repo": "Azure-Samples/semantic-kernel-customer-assistant-demo-java"
+        }
+      ]
+    },
+    {
+      "event_count": 3,
+      "noisy_event_count": 0,
+      "notable_event_count": 3,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-19T23:39:16Z",
+          "headline": "WSL2 RAM fix issue tracking followup",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/WSL",
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T23:39:16Z",
+          "headline": "Clarify whether the \"Windows Subsystem for Linux\" optional component \u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/WSL",
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/b9df216a615c9d9951453b775125488956e1e55f"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-19T23:39:16Z",
+          "headline": "The \"IPv6 access\" section in \"Networking considerations\" seems irrele\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/WSL",
+          "url": "https://github.com/MicrosoftDocs/WSL/commit/95d0037cf581993b2fc713826993f752e5c80deb"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/WSL"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 1,
+      "notable_event_count": 2,
+      "product_area": "Identity",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "feature",
+          "committed_at": "2026-12-20T10:02:28Z",
+          "headline": "Add MCP server discovery concept article and AI discovery and insight\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T13:40:16Z",
+          "headline": "Merge pull request #15362 from MicrosoftDocs/main",
+          "notability_score": 70,
+          "repo": "MicrosoftDocs/entra-docs",
+          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/b38714994adddaa78114e6550c2adaa5c6c340df"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/entra-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 0,
+      "notable_event_count": 1,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T12:08:21Z",
+          "headline": "Spfx1.24.2 update",
+          "notability_score": 90,
+          "repo": "SharePoint/sp-dev-docs",
+          "url": "https://github.com/SharePoint/sp-dev-docs/pull/11113"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "SharePoint/sp-dev-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 0,
+      "notable_event_count": 1,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T08:38:27Z",
+          "headline": "Clarify agent harness concepts",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10960"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "microsoft/vscode-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 0,
+      "notable_event_count": 1,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-19T18:20:40Z",
+          "headline": "D3D12nBodyGravity: fix render/compute fence race that deadlocks both \u2026",
+          "notability_score": 90,
+          "repo": "microsoft/DirectX-Graphics-Samples",
+          "url": "https://github.com/microsoft/DirectX-Graphics-Samples/pull/983"
+        }
+      ],
+      "top_repos": [
         {
           "event_count": 1,
           "repo": "microsoft/DirectX-Graphics-Samples"
@@ -396,82 +331,16 @@
     {
       "event_count": 5,
       "noisy_event_count": 0,
-      "notable_event_count": 5,
-      "product_area": "Developer Tools",
+      "notable_event_count": 0,
+      "product_area": ".NET",
       "release_count": 0,
       "repo_count": 1,
       "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "release",
-          "committed_at": "2026-12-19T02:25:18Z",
-          "headline": "Add recovery release 1.151.1",
-          "notability_score": 100,
-          "repo": "microsoft/vscode-docs",
-          "url": "https://github.com/microsoft/vscode-docs/pull/10959"
-        },
-        {
-          "change_type": "bug_fix",
-          "committed_at": "2026-12-18T19:04:19Z",
-          "headline": "Use the Python: prefix for Python Environments commands in environments.md",
-          "notability_score": 90,
-          "repo": "microsoft/vscode-docs",
-          "url": "https://github.com/microsoft/vscode-docs/pull/10954"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-18T18:31:51Z",
-          "headline": "Clarify when VS Code instances share installed extensions",
-          "notability_score": 90,
-          "repo": "microsoft/vscode-docs",
-          "url": "https://github.com/microsoft/vscode-docs/pull/10955"
-        }
-      ],
+      "top_events": [],
       "top_repos": [
         {
           "event_count": 5,
-          "repo": "microsoft/vscode-docs"
-        }
-      ]
-    },
-    {
-      "event_count": 3,
-      "noisy_event_count": 0,
-      "notable_event_count": 3,
-      "product_area": "PowerShell",
-      "release_count": 0,
-      "repo_count": 1,
-      "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-19T12:16:00Z",
-          "headline": "Alphabetize Archive TOC groups before standalone pages",
-          "notability_score": 90,
-          "repo": "SharePoint/sp-dev-docs",
-          "url": "https://github.com/SharePoint/sp-dev-docs/commit/e0375f150d630b516be7e9c6c44c4fe041a21b3c"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-18T17:20:16Z",
-          "headline": "Archive legacy TOC guidance and restore root API navigation",
-          "notability_score": 90,
-          "repo": "SharePoint/sp-dev-docs",
-          "url": "https://github.com/SharePoint/sp-dev-docs/commit/efe7205b7c9e691bab849d99645edf40528bd989"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-18T16:43:43Z",
-          "headline": "Refresh SPFx guidance and organize dashboard extensibility under SPFx",
-          "notability_score": 90,
-          "repo": "SharePoint/sp-dev-docs",
-          "url": "https://github.com/SharePoint/sp-dev-docs/commit/36d380121244d96587176ea0dfadce1e3a2e09e0"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 3,
-          "repo": "SharePoint/sp-dev-docs"
+          "repo": "dotnet/runtime"
         }
       ]
     }
@@ -479,76 +348,76 @@
   "schema_url": "schemas/summary.v1.schema.json",
   "schema_version": 1,
   "source": {
-    "commit": "b2614d7679c16dba7d7988cb18fb9e3d4a6fb1da",
+    "commit": "21194ecede9eeedd0177040fa493748a1cd7f893",
     "repository": "AZMadeEZ/MS-Repo-Tracker",
     "workflow": "Microsoft Repo Change Digest",
-    "workflow_run_id": "50518901276",
-    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/50518901276"
+    "workflow_run_id": "50659168982",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/50659168982"
   },
   "top_links": [
     {
       "priority": 1,
-      "repo": "MicrosoftLearning/SC-401T00-Information-Security-Administrator",
-      "url": "https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/161",
-      "why": "Security-related change: Update scope label description for clarity"
+      "repo": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime/pull/34719",
+      "why": "Feature or capability signal: [WebGPU] Add a MatMulNBits program for two to eight rows"
     },
     {
       "priority": 2,
-      "repo": "microsoftgraph/microsoft-graph-docs-contrib",
-      "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10146",
-      "why": "Security-related change: Repo sync for protected branch"
+      "repo": "MicrosoftDocs/entra-docs",
+      "url": "https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09",
+      "why": "Feature or capability signal: Add MCP server discovery concept article and AI discovery and insight\u2026"
     },
     {
       "priority": 3,
-      "repo": "Azure/azure-sdk-for-rust",
-      "url": "https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos%401.1.2",
-      "why": "Release activity: azure_data_cosmos@1.1.2"
+      "repo": "MicrosoftDocs/WSL",
+      "url": "https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff",
+      "why": "Fix signal: WSL2 RAM fix issue tracking followup"
     },
     {
       "priority": 4,
-      "repo": "microsoft/vscode-docs",
-      "url": "https://github.com/microsoft/vscode-docs/pull/10959",
-      "why": "Release activity: Add recovery release 1.151.1"
+      "repo": "microsoft/DirectX-Graphics-Samples",
+      "url": "https://github.com/microsoft/DirectX-Graphics-Samples/pull/983",
+      "why": "Fix signal: D3D12nBodyGravity: fix render/compute fence race that deadlocks both \u2026"
     },
     {
       "priority": 5,
-      "repo": "Azure/azure-sdk-for-java",
-      "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute-recommender_1.0.0",
-      "why": "Release activity: com.azure.resourcemanager+azure-resourcemanager-compute-recommender_1.0.0"
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669",
+      "why": "Docs update: Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026"
     },
     {
       "priority": 6,
-      "repo": "Azure/azure-sdk-for-net",
-      "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.1.0",
-      "why": "Release activity: Azure.AI.Projects_3.1.0"
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3622",
+      "why": "Docs update: Repo sync for protected branch"
     },
     {
       "priority": 7,
-      "repo": "Azure/LogicAppsUX",
-      "url": "https://github.com/Azure/LogicAppsUX/releases/tag/v5.1033.0",
-      "why": "Release activity: Release v5.1033.0"
+      "repo": "SharePoint/sp-dev-docs",
+      "url": "https://github.com/SharePoint/sp-dev-docs/pull/11113",
+      "why": "Docs update: Spfx1.24.2 update"
     },
     {
       "priority": 8,
-      "repo": "Azure/azure-sdk-for-js",
-      "url": "https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-computerecommender_2.0.0",
-      "why": "Release activity: @azure/arm-computerecommender_2.0.0"
+      "repo": "microsoft/vscode-docs",
+      "url": "https://github.com/microsoft/vscode-docs/pull/10960",
+      "why": "Docs update: Clarify agent harness concepts"
     }
   ],
   "totals": {
-    "candidate_repos": 102,
-    "default_branch_commits": 288,
-    "filtered_repos": 2466,
-    "inventory_repos": 16810,
-    "pushed_at_candidate_repos": 102,
-    "release_count": 8,
-    "repos_with_movement": 60,
-    "repos_with_releases": 5
+    "candidate_repos": 38,
+    "default_branch_commits": 45,
+    "filtered_repos": 2440,
+    "inventory_repos": 16788,
+    "pushed_at_candidate_repos": 38,
+    "release_count": 0,
+    "repos_with_movement": 12,
+    "repos_with_releases": 0
   },
   "window": {
     "hours_requested": 24,
-    "since": "2026-12-18T16:13:04.558600Z",
+    "since": "2026-12-19T15:43:41.425494Z",
     "state_window_enabled": true,
-    "until": "2026-12-19T17:43:41.425494Z"
+    "until": "2026-12-20T17:51:29.262182Z"
   }
 }

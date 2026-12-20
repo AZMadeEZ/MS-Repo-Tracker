@@ -1,176 +1,156 @@
-# Microsoft Ecosystem Brief - 2026-12-19
+# Microsoft Ecosystem Brief - 2026-12-20
 
-> Fresh as of 2026-12-19 17:43 UTC. 60 repos moved, 288 commits, 8 releases, 165 tracked events.
+> Fresh as of 2026-12-20 17:51 UTC. 12 repos moved, 45 commits, 0 releases, 30 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: Update scope label description for clarity](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/161)
+### 1. [Feature or capability signal: [WebGPU] Add a MatMulNBits program for two to eight rows](https://github.com/microsoft/onnxruntime/pull/34719)
 
-- Repository: [MicrosoftLearning/SC-401T00-Information-Security-Administrator](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+- Repository: [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)
+- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
-### 2. [Security-related change: Repo sync for protected branch](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10146)
+### 2. [Feature or capability signal: Add MCP server discovery concept article and AI discovery and insight…](https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09)
 
-- Repository: [microsoftgraph/microsoft-graph-docs-contrib](https://github.com/microsoftgraph/microsoft-graph-docs-contrib)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+- Repository: [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs)
+- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
-### 3. [Release activity: azure_data_cosmos@1.1.2](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos%401.1.2)
+### 3. [Fix signal: WSL2 RAM fix issue tracking followup](https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff)
 
-- Repository: [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [MicrosoftDocs/WSL](https://github.com/MicrosoftDocs/WSL)
+- Why it matters: Review if you depend on this area; it may remove a known rough edge.
 
-### 4. [Release activity: Add recovery release 1.151.1](https://github.com/microsoft/vscode-docs/pull/10959)
+### 4. [Fix signal: D3D12nBodyGravity: fix render/compute fence race that deadlocks both …](https://github.com/microsoft/DirectX-Graphics-Samples/pull/983)
+
+- Repository: [microsoft/DirectX-Graphics-Samples](https://github.com/microsoft/DirectX-Graphics-Samples)
+- Why it matters: Review if you depend on this area; it may remove a known rough edge.
+
+### 5. [Docs update: Merging changes synced from https://github.com/MicrosoftDocs/azure-do…](https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669)
+
+- Repository: [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+
+### 6. [Docs update: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3622)
+
+- Repository: [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+
+### 7. [Docs update: Spfx1.24.2 update](https://github.com/SharePoint/sp-dev-docs/pull/11113)
+
+- Repository: [SharePoint/sp-dev-docs](https://github.com/SharePoint/sp-dev-docs)
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+
+### 8. [Docs update: Clarify agent harness concepts](https://github.com/microsoft/vscode-docs/pull/10960)
 
 - Repository: [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 5. [Release activity: com.azure.resourcemanager+azure-resourcemanager-compute-recommender_1.0.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute-recommender_1.0.0)
-
-- Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 6. [Release activity: Azure.AI.Projects_3.1.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.1.0)
-
-- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 7. [Release activity: Release v5.1033.0](https://github.com/Azure/LogicAppsUX/releases/tag/v5.1033.0)
-
-- Repository: [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 8. [Release activity: @azure/arm-computerecommender_2.0.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-computerecommender_2.0.0)
-
-- Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
 ## Product Area Briefings
 
-### Azure
-
-25 repos, 71 tracked events, 8 releases, 0 security/admin signals.
-
-- Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Start with releases; consumers may need version or sample awareness.
-- Most useful links:
-  - [azure_data_cosmos@1.1.2](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos%401.1.2) (Azure/azure-sdk-for-rust)
-  - [azure_data_cosmos_driver@1.1.2](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos_driver%401.1.2) (Azure/azure-sdk-for-rust)
-  - [com.azure.resourcemanager+azure-resourcemanager-compute-recommender_1.0.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute-recommender_1.0.0) (Azure/azure-sdk-for-java)
-
 ### Unmapped Activity
 
-18 repos, 45 tracked events, 0 releases, 2 security/admin signals.
+2 repos, 9 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners, General MS consumers, Developers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
-- Most useful links:
-  - [Update scope label description for clarity](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/161) (MicrosoftLearning/SC-401T00-Information-Security-Administrator)
-  - [Add "Prepare for post-quantum cryptography"](https://github.com/MicrosoftDocs/edge-developer/pull/4048) (MicrosoftDocs/edge-developer)
-  - [Fix trial overflow handling and update Modern chat widget setup](https://github.com/MicrosoftLearning/AB-250T00_transform_contact_center_with_ai_in_d365/pull/29) (MicrosoftLearning/AB-250T00_transform_contact_center_with_ai_in_d365)
-
-### Identity
-
-3 repos, 12 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Learners.
+- Likely audience: Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Add section on blocking high-risk service principals](https://github.com/MicrosoftDocs/entra-docs/commit/52e2f83b080705c1c4005af2e10c407f20fb51f0) (MicrosoftDocs/entra-docs)
-  - [Merge branch 'MicrosoftDocs:main' into main](https://github.com/MicrosoftDocs/entra-docs/commit/cda2400eb5864694a7821b476c81faccbd775abc) (MicrosoftDocs/entra-docs)
-  - [Cloud Firewall: GA for Windows and mobile clients; macOS remains in p…](https://github.com/MicrosoftDocs/entra-docs/commit/7df325d1b7f1421030d46e2b972e3ae4dfea859b) (MicrosoftDocs/entra-docs)
+  - [[WebGPU] Add a MatMulNBits program for two to eight rows](https://github.com/microsoft/onnxruntime/pull/34719) (microsoft/onnxruntime)
+  - [[Web] Rebind external GPU tensors under graph capture and fix IO-binding lifecycle](https://github.com/microsoft/onnxruntime/pull/34672) (microsoft/onnxruntime)
+  - [webgpu: Optimize QLoRA prefill projections](https://github.com/microsoft/onnxruntime/pull/34692) (microsoft/onnxruntime)
 
-### .NET
+### Azure
 
-5 repos, 12 tracked events, 0 releases, 0 security/admin signals.
+4 repos, 8 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers, General MS consumers, Learners.
+- Likely audience: Learners, Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Save group kind on evaluation result](https://github.com/dotnet/roslyn/pull/86708) (dotnet/roslyn)
-  - [Remove timeout from GenericInheritanceCascade_VisualBasic](https://github.com/dotnet/roslyn/pull/86895) (dotnet/roslyn)
-  - [Delete Rope test](https://github.com/dotnet/roslyn/pull/86903) (dotnet/roslyn)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/azure-do…](https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669) (MicrosoftDocs/azure-docs)
+  - [Standardize service catalog deploy guides and prereqs (#323598)](https://github.com/MicrosoftDocs/azure-docs/commit/50c3e798dab5331d4e67b4818ce04f4f15b364bb) (MicrosoftDocs/azure-docs)
+  - [Update built-in connectors and BizTalk/Migration Agent docs (#323858)](https://github.com/MicrosoftDocs/azure-docs/commit/533c82ceae03db363de09722c086b934d195e8c7) (MicrosoftDocs/azure-docs)
 
 ### Windows
 
-3 repos, 8 tracked events, 0 releases, 0 security/admin signals.
+1 repo, 3 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners, General MS consumers, Developers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Remove Microsoft.VisualStudio.Workload.ManagedDesktop requirement](https://github.com/microsoft/WindowsAppSDK/pull/7072) (microsoft/WindowsAppSDK)
-  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/2bba87e96cb3fca7eecb177c4a75686160c4742d) (MicrosoftDocs/windowsserverdocs)
-  - [Improve accessibility in top scan articles (#3347)](https://github.com/MicrosoftDocs/windows-driver-docs/commit/c779498a4d68206f49527dabb499ebb5b8e429f2) (MicrosoftDocs/windows-driver-docs)
-
-### Microsoft Graph
-
-2 repos, 6 tracked events, 0 releases, 1 security/admin signal.
-
-- Likely audience: Admins, Developers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
-- Most useful links:
-  - [Repo sync for protected branch](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10146) (microsoftgraph/microsoft-graph-docs-contrib)
-  - [Fixed vcpkg build issues. Added a memory bounds check.](https://github.com/microsoft/DirectX-Graphics-Samples/commit/507cdb6fc9bed39639579fa359ec886fab1e5f4d) (microsoft/DirectX-Graphics-Samples)
-
-### Developer Tools
-
-1 repo, 5 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Developers.
+- Likely audience: Learners.
 - Reader takeaway: Scan top links for meaningful guidance or sample movement.
 - Most useful links:
-  - [Add recovery release 1.151.1](https://github.com/microsoft/vscode-docs/pull/10959) (microsoft/vscode-docs)
-  - [Use the Python: prefix for Python Environments commands in environments.md](https://github.com/microsoft/vscode-docs/pull/10954) (microsoft/vscode-docs)
-  - [Clarify when VS Code instances share installed extensions](https://github.com/microsoft/vscode-docs/pull/10955) (microsoft/vscode-docs)
+  - [WSL2 RAM fix issue tracking followup](https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff) (MicrosoftDocs/WSL)
+  - [Clarify whether the "Windows Subsystem for Linux" optional component …](https://github.com/MicrosoftDocs/WSL/commit/b9df216a615c9d9951453b775125488956e1e55f) (MicrosoftDocs/WSL)
+  - [The "IPv6 access" section in "Networking considerations" seems irrele…](https://github.com/MicrosoftDocs/WSL/commit/95d0037cf581993b2fc713826993f752e5c80deb) (MicrosoftDocs/WSL)
+
+### Identity
+
+1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Add MCP server discovery concept article and AI discovery and insight…](https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09) (MicrosoftDocs/entra-docs)
+  - [Merge pull request #15362 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/b38714994adddaa78114e6550c2adaa5c6c340df) (MicrosoftDocs/entra-docs)
 
 ### PowerShell
 
-1 repo, 3 tracked events, 0 releases, 0 security/admin signals.
+1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
 
 - Likely audience: Admins.
 - Reader takeaway: Scan top links for meaningful guidance or sample movement.
 - Most useful links:
-  - [Alphabetize Archive TOC groups before standalone pages](https://github.com/SharePoint/sp-dev-docs/commit/e0375f150d630b516be7e9c6c44c4fe041a21b3c) (SharePoint/sp-dev-docs)
-  - [Archive legacy TOC guidance and restore root API navigation](https://github.com/SharePoint/sp-dev-docs/commit/efe7205b7c9e691bab849d99645edf40528bd989) (SharePoint/sp-dev-docs)
-  - [Refresh SPFx guidance and organize dashboard extensibility under SPFx](https://github.com/SharePoint/sp-dev-docs/commit/36d380121244d96587176ea0dfadce1e3a2e09e0) (SharePoint/sp-dev-docs)
+  - [Spfx1.24.2 update](https://github.com/SharePoint/sp-dev-docs/pull/11113) (SharePoint/sp-dev-docs)
+
+### Developer Tools
+
+1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Most useful links:
+  - [Clarify agent harness concepts](https://github.com/microsoft/vscode-docs/pull/10960) (microsoft/vscode-docs)
+
+### Microsoft Graph
+
+1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Most useful links:
+  - [D3D12nBodyGravity: fix render/compute fence race that deadlocks both …](https://github.com/microsoft/DirectX-Graphics-Samples/pull/983) (microsoft/DirectX-Graphics-Samples)
+
+### .NET
+
+1 repo, 5 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
 
 ## Release Radar
 
-| Product area | Repository | Release | Why it matters |
-| --- | --- | --- | --- |
-| Azure | [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust) | [azure_data_cosmos@1.1.2](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos%401.1.2) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust) | [azure_data_cosmos_driver@1.1.2](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_data_cosmos_driver%401.1.2) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-compute-recommender_1.0.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-compute-recommender_1.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-computerecommender_2.0.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-computerecommender_2.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.AI.Projects_3.1.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.AI.Projects_3.1.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.PostgreSql_1.5.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PostgreSql_1.5.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust) | [azure_messaging_eventhubs@0.17.1](https://github.com/Azure/azure-sdk-for-rust/releases/tag/azure_messaging_eventhubs%400.17.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX) | [Release v5.1033.0](https://github.com/Azure/LogicAppsUX/releases/tag/v5.1033.0) | New release available for consumers of this repo. |
+No release items were detected in this window.
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [MicrosoftLearning/SC-401T00-Information-Security-Administrator](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator): [Update scope label description for clarity](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/161)
-- [microsoftgraph/microsoft-graph-docs-contrib](https://github.com/microsoftgraph/microsoft-graph-docs-contrib): [Repo sync for protected branch](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10146)
+- No security/admin-sensitive notable changes were selected.
 
 ## What Was Mostly Noise
 
-43 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+8 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) - 5 events
-- [microsoft/dragon-copilot-extension-samples](https://github.com/microsoft/dragon-copilot-extension-samples) - 5 events
-- [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) - 4 events
-- [MicrosoftDocs/azure-stack-docs](https://github.com/MicrosoftDocs/azure-stack-docs) - 4 events
-- [MicrosoftDocs/sql-docs](https://github.com/MicrosoftDocs/sql-docs) - 3 events
+- [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) - 3 events
+- [Azure-Samples/iot-edge-opc-plc](https://github.com/Azure-Samples/iot-edge-opc-plc) - 1 event
+- [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) - 1 event
+- [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) - 1 event
+- [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) - 1 event
 
-Noise mix: Docs: 27, Dependency: 7, SDK: 4, Fix: 3, Release: 1, CI/Infra: 1.
+Noise mix: Docs: 6, Dependency: 2.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 25.5 hours from `2026-12-18T16:13:04.558600Z` to `2026-12-19T17:43:41.425494Z`.
-- Event stream: 157 commits, 8 releases.
+- Window: 26.1 hours from `2026-12-19T15:43:41.425494Z` to `2026-12-20T17:51:29.262182Z`.
+- Event stream: 30 commits, 0 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
