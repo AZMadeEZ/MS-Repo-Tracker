@@ -1,156 +1,171 @@
-# Microsoft Ecosystem Brief - 2026-12-20
+# Microsoft Ecosystem Brief - 2026-12-21
 
-> Fresh as of 2026-12-20 17:51 UTC. 12 repos moved, 45 commits, 0 releases, 30 tracked events.
+> Fresh as of 2026-12-21 21:44 UTC. 63 repos moved, 341 commits, 21 releases, 205 tracked events.
 
 ## What To Look At First
 
-### 1. [Feature or capability signal: [WebGPU] Add a MatMulNBits program for two to eight rows](https://github.com/microsoft/onnxruntime/pull/34719)
+### 1. [Security-related change: feat(gallery): add SC-500 Cloud and AI Security Lab](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179)
 
-- Repository: [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)
-- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
+- Repository: [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy)
+- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
 
-### 2. [Feature or capability signal: Add MCP server discovery concept article and AI discovery and insight…](https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09)
+### 2. [Security-related change: Endpoint DLP: separate read-only device visibility from setup access](https://github.com/microsoft/data-security-team-tech-time/pull/10)
 
-- Repository: [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs)
-- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
+- Repository: [microsoft/data-security-team-tech-time](https://github.com/microsoft/data-security-team-tech-time)
+- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
 
-### 3. [Fix signal: WSL2 RAM fix issue tracking followup](https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff)
+### 3. [Release activity: docs: prepare ingestion parent migration guidance](https://github.com/Azure/AI-Landing-Zones/pull/185)
 
-- Repository: [MicrosoftDocs/WSL](https://github.com/MicrosoftDocs/WSL)
-- Why it matters: Review if you depend on this area; it may remove a known rough edge.
+- Repository: [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 4. [Fix signal: D3D12nBodyGravity: fix render/compute fence race that deadlocks both …](https://github.com/microsoft/DirectX-Graphics-Samples/pull/983)
+### 4. [Release activity: Repo sync for protected branch](https://github.com/MicrosoftDocs/azure-stack-docs/pull/4614)
 
-- Repository: [microsoft/DirectX-Graphics-Samples](https://github.com/microsoft/DirectX-Graphics-Samples)
-- Why it matters: Review if you depend on this area; it may remove a known rough edge.
+- Repository: [MicrosoftDocs/azure-stack-docs](https://github.com/MicrosoftDocs/azure-stack-docs)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 5. [Docs update: Merging changes synced from https://github.com/MicrosoftDocs/azure-do…](https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669)
+### 5. [Release activity: azure-mgmt-costmanagementpriceestimation_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-costmanagementpriceestimation_1.0.0b1)
 
-- Repository: [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs)
-- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+- Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 6. [Docs update: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3622)
+### 6. [Release activity: @azure/arm-marketplacesaas_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-marketplacesaas_1.0.0-beta.1)
 
-- Repository: [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs)
-- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+- Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 7. [Docs update: Spfx1.24.2 update](https://github.com/SharePoint/sp-dev-docs/pull/11113)
+### 7. [Release activity: sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0)
 
-- Repository: [SharePoint/sp-dev-docs](https://github.com/SharePoint/sp-dev-docs)
-- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+- Repository: [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 8. [Docs update: Clarify agent harness concepts](https://github.com/microsoft/vscode-docs/pull/10960)
+### 8. [Release activity: ml 2.46.0](https://github.com/Azure/azure-cli-extensions/releases/tag/ml-2.46.0)
 
-- Repository: [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs)
-- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+- Repository: [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
 ## Product Area Briefings
 
-### Unmapped Activity
-
-2 repos, 9 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Learners.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [[WebGPU] Add a MatMulNBits program for two to eight rows](https://github.com/microsoft/onnxruntime/pull/34719) (microsoft/onnxruntime)
-  - [[Web] Rebind external GPU tensors under graph capture and fix IO-binding lifecycle](https://github.com/microsoft/onnxruntime/pull/34672) (microsoft/onnxruntime)
-  - [webgpu: Optimize QLoRA prefill projections](https://github.com/microsoft/onnxruntime/pull/34692) (microsoft/onnxruntime)
-
 ### Azure
 
-4 repos, 8 tracked events, 0 releases, 0 security/admin signals.
+29 repos, 103 tracked events, 19 releases, 1 security/admin signal.
 
-- Likely audience: Learners, Developers.
+- Likely audience: Developers, Learners, General MS consumers.
+- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Most useful links:
+  - [feat(gallery): add SC-500 Cloud and AI Security Lab](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179) (MicrosoftLearning/trainer-demo-deploy)
+  - [docs: prepare ingestion parent migration guidance](https://github.com/Azure/AI-Landing-Zones/pull/185) (Azure/AI-Landing-Zones)
+  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/azure-stack-docs/pull/4614) (MicrosoftDocs/azure-stack-docs)
+
+### Unmapped Activity
+
+14 repos, 47 tracked events, 2 releases, 3 security/admin signals.
+
+- Likely audience: Learners, General MS consumers, Developers.
+- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Most useful links:
+  - [Endpoint DLP: separate read-only device visibility from setup access](https://github.com/microsoft/data-security-team-tech-time/pull/10) (microsoft/data-security-team-tech-time)
+  - [USGS earthquake example connector 1.0.0](https://github.com/microsoft/fabric-event-streams/releases/tag/usgs-earthquakes-v1.0.0) (microsoft/fabric-event-streams)
+  - [Custom stream connector: CI for the starter kit and examples, and USGS example release packages](https://github.com/microsoft/fabric-event-streams/pull/25) (microsoft/fabric-event-streams)
+
+### .NET
+
+7 repos, 23 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers, General MS consumers, Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Merging changes synced from https://github.com/MicrosoftDocs/azure-do…](https://github.com/MicrosoftDocs/azure-docs/commit/f7b00714dc559976c34e092517f43fa29f577669) (MicrosoftDocs/azure-docs)
-  - [Standardize service catalog deploy guides and prereqs (#323598)](https://github.com/MicrosoftDocs/azure-docs/commit/50c3e798dab5331d4e67b4818ce04f4f15b364bb) (MicrosoftDocs/azure-docs)
-  - [Update built-in connectors and BizTalk/Migration Agent docs (#323858)](https://github.com/MicrosoftDocs/azure-docs/commit/533c82ceae03db363de09722c086b934d195e8c7) (MicrosoftDocs/azure-docs)
+  - [Use a stricter check for unprintable properties](https://github.com/dotnet/roslyn/pull/86942) (dotnet/roslyn)
+  - [[wasm] Deduplicate embedded time-zone data](https://github.com/dotnet/runtime/pull/139576) (dotnet/runtime)
+  - [GC: Do not commit a mark array range for a disjoint read-only segment](https://github.com/dotnet/runtime/pull/139621) (dotnet/runtime)
 
 ### Windows
 
-1 repo, 3 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 3 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Likely audience: General MS consumers, Learners.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [WSL2 RAM fix issue tracking followup](https://github.com/MicrosoftDocs/WSL/commit/205392b9813482b32282bcb93e7c0f3442124dff) (MicrosoftDocs/WSL)
-  - [Clarify whether the "Windows Subsystem for Linux" optional component …](https://github.com/MicrosoftDocs/WSL/commit/b9df216a615c9d9951453b775125488956e1e55f) (MicrosoftDocs/WSL)
-  - [The "IPv6 access" section in "Networking considerations" seems irrele…](https://github.com/MicrosoftDocs/WSL/commit/95d0037cf581993b2fc713826993f752e5c80deb) (MicrosoftDocs/WSL)
+  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/db40d428522dcc1565f485823e927190b391ca67) (MicrosoftDocs/windowsserverdocs)
+  - [Document WSL containers GA](https://github.com/MicrosoftDocs/WSL/pull/2629) (MicrosoftDocs/WSL)
+  - [Merge pull request #10814 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/windowsserverdocs/commit/861f56c2f00780fcdcba0eacdecd435f670267f4) (MicrosoftDocs/windowsserverdocs)
 
-### Identity
+### Microsoft Graph
+
+8 repos, 25 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Update to .NET 11](https://github.com/microsoftgraph/msgraph-snippets-dotnet/pull/251) (microsoftgraph/msgraph-snippets-dotnet)
+
+### Developer Tools
 
 1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Likely audience: Developers.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
 - Most useful links:
-  - [Add MCP server discovery concept article and AI discovery and insight…](https://github.com/MicrosoftDocs/entra-docs/commit/ec057a9946d350f2d7eccd3e2c5670350c14af09) (MicrosoftDocs/entra-docs)
-  - [Merge pull request #15362 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/b38714994adddaa78114e6550c2adaa5c6c340df) (MicrosoftDocs/entra-docs)
+  - [Show the commit message in the editor tutorial as an example](https://github.com/microsoft/vscode-docs/pull/10964) (microsoft/vscode-docs)
+  - [docs: show how to register a file system provider](https://github.com/microsoft/vscode-docs/pull/10961) (microsoft/vscode-docs)
+
+### Microsoft 365
+
+1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
+
+- Likely audience: Learners.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
 
 ### PowerShell
 
 1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
 
-- Likely audience: Admins.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
-- Most useful links:
-  - [Spfx1.24.2 update](https://github.com/SharePoint/sp-dev-docs/pull/11113) (SharePoint/sp-dev-docs)
-
-### Developer Tools
-
-1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
-
-- Likely audience: Developers.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
-- Most useful links:
-  - [Clarify agent harness concepts](https://github.com/microsoft/vscode-docs/pull/10960) (microsoft/vscode-docs)
-
-### Microsoft Graph
-
-1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
-
-- Likely audience: Developers.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
-- Most useful links:
-  - [D3D12nBodyGravity: fix render/compute fence race that deadlocks both …](https://github.com/microsoft/DirectX-Graphics-Samples/pull/983) (microsoft/DirectX-Graphics-Samples)
-
-### .NET
-
-1 repo, 5 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Likely audience: Learners.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 
 ## Release Radar
 
-No release items were detected in this window.
+| Product area | Repository | Release | Why it matters |
+| --- | --- | --- | --- |
+| Unknown | [microsoft/simplechat](https://github.com/microsoft/simplechat) | [SimpleChat 1.0.312](https://github.com/microsoft/simplechat/releases/tag/v1.0.312) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-costmanagementpriceestimation_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-costmanagementpriceestimation_1.0.0b1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-marketplaceprofessionalservice_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-marketplaceprofessionalservice_1.0.0b1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-marketplacesaas_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-marketplacesaas_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-costmanagementpriceestimation_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-costmanagementpriceestimation_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-marketplaceprofessionalservice_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-marketplaceprofessionalservice_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/costmanagement/armcostmanagementpriceestimation/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/costmanagement/armcostmanagementpriceestimation/v0.1.0) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/marketplace/armmarketplaceprofessionalservice/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/marketplace/armmarketplaceprofessionalservice/v0.1.0) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [ml 2.46.0](https://github.com/Azure/azure-cli-extensions/releases/tag/ml-2.46.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.IotOperations_1.3.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.IotOperations_1.3.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/migrate/armmigratecontainerappsassessments/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/migrate/armmigratecontainerappsassessments/v0.1.0) | Pre-release; inspect before adopting broadly. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- No security/admin-sensitive notable changes were selected.
+- [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy): [feat(gallery): add SC-500 Cloud and AI Security Lab](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179)
+- [microsoft/data-security-team-tech-time](https://github.com/microsoft/data-security-team-tech-time): [Endpoint DLP: separate read-only device visibility from setup access](https://github.com/microsoft/data-security-team-tech-time/pull/10)
+- [microsoft/BuildXL](https://github.com/microsoft/BuildXL): [Merged PR 987229: Gate fingerprint-store events on credential scan co…](https://github.com/microsoft/BuildXL/commit/53103d8e5cba32efcd6658ffa038ca7957302838)
 
 ## What Was Mostly Noise
 
-8 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+86 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) - 3 events
-- [Azure-Samples/iot-edge-opc-plc](https://github.com/Azure-Samples/iot-edge-opc-plc) - 1 event
-- [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) - 1 event
-- [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) - 1 event
-- [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones) - 1 event
+- [Azure/dacs](https://github.com/Azure/dacs) - 5 events
+- [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) - 5 events
+- [microsoft/kiota](https://github.com/microsoft/kiota) - 5 events
+- [microsoft/kiota-ruby](https://github.com/microsoft/kiota-ruby) - 5 events
+- [dotnet/docs](https://github.com/dotnet/docs) - 5 events
 
-Noise mix: Docs: 6, Dependency: 2.
+Noise mix: Dependency: 48, Docs: 18, SDK: 12, Release: 4, CI/Infra: 4.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 26.1 hours from `2026-12-19T15:43:41.425494Z` to `2026-12-20T17:51:29.262182Z`.
-- Event stream: 30 commits, 0 releases.
+- Window: 29.9 hours from `2026-12-20T15:51:29.262182Z` to `2026-12-21T21:44:44.279062Z`.
+- Event stream: 184 commits, 21 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).

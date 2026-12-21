@@ -1,0 +1,487 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-21.consumer.md",
+    "dated_event_stream": "reports/2026-12-21.events.ndjson",
+    "dated_markdown": "reports/2026-12-21.md",
+    "dated_report_json": "reports/2026-12-21.json",
+    "dated_summary_json": "reports/2026-12-21.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 184,
+    "dated_path": "reports/2026-12-21.events.ndjson",
+    "event_count": 205,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 21,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-21T21:44:44.279062Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 15,
+      "bot": 57,
+      "human": 14
+    },
+    "change_types": {
+      "ci_infra": 4,
+      "dependency_update": 48,
+      "docs_update": 18,
+      "release": 4,
+      "sdk_generation": 12
+    },
+    "event_count": 86,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure/dacs"
+      },
+      {
+        "event_count": 5,
+        "repo": "Azure/azure-sdk-for-js"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoft/kiota"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoft/kiota-ruby"
+      },
+      {
+        "event_count": 5,
+        "repo": "dotnet/docs"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, .NET led the visible product-area activity in this window.",
+    "21 release item(s) were detected during the window.",
+    "Security-related changes appeared in MicrosoftLearning/trainer-demo-deploy, microsoft/data-security-team-tech-time, microsoft/BuildXL.",
+    "Start with human-authored changes in MicrosoftLearning/trainer-demo-deploy, microsoft/data-security-team-tech-time, Azure/AI-Landing-Zones, MicrosoftDocs/azure-stack-docs.",
+    "86 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 103,
+      "noisy_event_count": 40,
+      "notable_event_count": 76,
+      "product_area": "Azure",
+      "release_count": 19,
+      "repo_count": 29,
+      "security_event_count": 1,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-21T17:36:19Z",
+          "headline": "feat(gallery): add SC-500 Cloud and AI Security Lab",
+          "notability_score": 100,
+          "repo": "MicrosoftLearning/trainer-demo-deploy",
+          "url": "https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-21T19:15:56Z",
+          "headline": "docs: prepare ingestion parent migration guidance",
+          "notability_score": 100,
+          "repo": "Azure/AI-Landing-Zones",
+          "url": "https://github.com/Azure/AI-Landing-Zones/pull/185"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-21T17:36:31Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 100,
+          "repo": "MicrosoftDocs/azure-stack-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-stack-docs/pull/4614"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-net"
+        },
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-js"
+        },
+        {
+          "event_count": 10,
+          "repo": "Azure/azure-sdk-for-go"
+        },
+        {
+          "event_count": 7,
+          "repo": "Azure/azure-sdk-for-python"
+        },
+        {
+          "event_count": 6,
+          "repo": "Azure/azure-sdk-for-java"
+        }
+      ]
+    },
+    {
+      "event_count": 47,
+      "noisy_event_count": 11,
+      "notable_event_count": 39,
+      "product_area": "Unmapped Activity",
+      "release_count": 2,
+      "repo_count": 14,
+      "security_event_count": 3,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-21T09:41:16Z",
+          "headline": "Endpoint DLP: separate read-only device visibility from setup access",
+          "notability_score": 100,
+          "repo": "microsoft/data-security-team-tech-time",
+          "url": "https://github.com/microsoft/data-security-team-tech-time/pull/10"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-21T05:14:28Z",
+          "headline": "USGS earthquake example connector 1.0.0",
+          "notability_score": 100,
+          "repo": "microsoft/fabric-event-streams",
+          "url": "https://github.com/microsoft/fabric-event-streams/releases/tag/usgs-earthquakes-v1.0.0"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-21T04:44:57Z",
+          "headline": "Custom stream connector: CI for the starter kit and examples, and USGS example release packages",
+          "notability_score": 100,
+          "repo": "microsoft/fabric-event-streams",
+          "url": "https://github.com/microsoft/fabric-event-streams/pull/25"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "microsoft/simplechat"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/onnxruntime"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/SupportArticles-docs"
+        },
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/Xandr-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 23,
+      "noisy_event_count": 10,
+      "notable_event_count": 6,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 7,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-21T20:04:19Z",
+          "headline": "Use a stricter check for unprintable properties",
+          "notability_score": 90,
+          "repo": "dotnet/roslyn",
+          "url": "https://github.com/dotnet/roslyn/pull/86942"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-21T21:15:25Z",
+          "headline": "[wasm] Deduplicate embedded time-zone data",
+          "notability_score": 72,
+          "repo": "dotnet/runtime",
+          "url": "https://github.com/dotnet/runtime/pull/139576"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-21T21:04:57Z",
+          "headline": "GC: Do not commit a mark array range for a disjoint read-only segment",
+          "notability_score": 72,
+          "repo": "dotnet/runtime",
+          "url": "https://github.com/dotnet/runtime/pull/139621"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/runtime"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/efcore"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/msbuild"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/docs"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/roslyn"
+        }
+      ]
+    },
+    {
+      "event_count": 3,
+      "noisy_event_count": 1,
+      "notable_event_count": 3,
+      "product_area": "Windows",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-21T18:35:09Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/windowss\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/windowsserverdocs",
+          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/db40d428522dcc1565f485823e927190b391ca67"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-21T15:47:02Z",
+          "headline": "Document WSL containers GA",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/WSL",
+          "url": "https://github.com/MicrosoftDocs/WSL/pull/2629"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-21T18:33:51Z",
+          "headline": "Merge pull request #10814 from MicrosoftDocs/main",
+          "notability_score": 70,
+          "repo": "MicrosoftDocs/windowsserverdocs",
+          "url": "https://github.com/MicrosoftDocs/windowsserverdocs/commit/861f56c2f00780fcdcba0eacdecd435f670267f4"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/windowsserverdocs"
+        },
+        {
+          "event_count": 1,
+          "repo": "MicrosoftDocs/WSL"
+        }
+      ]
+    },
+    {
+      "event_count": 25,
+      "noisy_event_count": 23,
+      "notable_event_count": 2,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 8,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-21T19:46:15Z",
+          "headline": "Update to .NET 11",
+          "notability_score": 90,
+          "repo": "microsoftgraph/msgraph-snippets-dotnet",
+          "url": "https://github.com/microsoftgraph/msgraph-snippets-dotnet/pull/251"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/kiota"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/kiota-ruby"
+        },
+        {
+          "event_count": 4,
+          "repo": "microsoftgraph/msgraph-snippets-dotnet"
+        },
+        {
+          "event_count": 4,
+          "repo": "microsoftgraph/github-issue-manager"
+        },
+        {
+          "event_count": 3,
+          "repo": "microsoft/kiota-java"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 0,
+      "notable_event_count": 2,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T20:52:11Z",
+          "headline": "Show the commit message in the editor tutorial as an example",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10964"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-20T20:52:06Z",
+          "headline": "docs: show how to register a file system provider",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-docs",
+          "url": "https://github.com/microsoft/vscode-docs/pull/10961"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "microsoft/vscode-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 0,
+      "notable_event_count": 0,
+      "product_area": "Microsoft 365",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "OfficeDev/office-js-docs-pr"
+        }
+      ]
+    },
+    {
+      "event_count": 1,
+      "noisy_event_count": 1,
+      "notable_event_count": 0,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 1,
+          "repo": "microsoft/finops-toolkit"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "4424a95c2818c5c7d20a2c45abe9fe46c82d84a7",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "50906254260",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/50906254260"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "MicrosoftLearning/trainer-demo-deploy",
+      "url": "https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179",
+      "why": "Security-related change: feat(gallery): add SC-500 Cloud and AI Security Lab"
+    },
+    {
+      "priority": 2,
+      "repo": "microsoft/data-security-team-tech-time",
+      "url": "https://github.com/microsoft/data-security-team-tech-time/pull/10",
+      "why": "Security-related change: Endpoint DLP: separate read-only device visibility from setup access"
+    },
+    {
+      "priority": 3,
+      "repo": "Azure/AI-Landing-Zones",
+      "url": "https://github.com/Azure/AI-Landing-Zones/pull/185",
+      "why": "Release activity: docs: prepare ingestion parent migration guidance"
+    },
+    {
+      "priority": 4,
+      "repo": "MicrosoftDocs/azure-stack-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-stack-docs/pull/4614",
+      "why": "Release activity: Repo sync for protected branch"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure/azure-sdk-for-python",
+      "url": "https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-costmanagementpriceestimation_1.0.0b1",
+      "why": "Release activity: azure-mgmt-costmanagementpriceestimation_1.0.0b1"
+    },
+    {
+      "priority": 6,
+      "repo": "Azure/azure-sdk-for-js",
+      "url": "https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-marketplacesaas_1.0.0-beta.1",
+      "why": "Release activity: @azure/arm-marketplacesaas_1.0.0-beta.1"
+    },
+    {
+      "priority": 7,
+      "repo": "Azure/azure-sdk-for-go",
+      "url": "https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0",
+      "why": "Release activity: sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0"
+    },
+    {
+      "priority": 8,
+      "repo": "Azure/azure-cli-extensions",
+      "url": "https://github.com/Azure/azure-cli-extensions/releases/tag/ml-2.46.0",
+      "why": "Release activity: ml 2.46.0"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 131,
+    "default_branch_commits": 341,
+    "filtered_repos": 2440,
+    "inventory_repos": 16789,
+    "pushed_at_candidate_repos": 131,
+    "release_count": 21,
+    "repos_with_movement": 63,
+    "repos_with_releases": 8
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-20T15:51:29.262182Z",
+    "state_window_enabled": true,
+    "until": "2026-12-21T21:44:44.279062Z"
+  }
+}
