@@ -1,171 +1,177 @@
-# Microsoft Ecosystem Brief - 2026-12-21
+# Microsoft Ecosystem Brief - 2026-12-22
 
-> Fresh as of 2026-12-21 21:44 UTC. 63 repos moved, 341 commits, 21 releases, 205 tracked events.
+> Fresh as of 2026-12-22 19:57 UTC. 81 repos moved, 360 commits, 12 releases, 222 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: feat(gallery): add SC-500 Cloud and AI Security Lab](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179)
+### 1. [Security-related change: fix(lab4-ex2): guard unavailable Adaptive Protection integration](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/154)
 
-- Repository: [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy)
+- Repository: [MicrosoftLearning/SC-401T00-Information-Security-Administrator](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator)
 - Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
 
-### 2. [Security-related change: Endpoint DLP: separate read-only device visibility from setup access](https://github.com/microsoft/data-security-team-tech-time/pull/10)
+### 2. [Security-related change: Remediate reported security findings](https://github.com/Azure/certlc/pull/3)
 
-- Repository: [microsoft/data-security-team-tech-time](https://github.com/microsoft/data-security-team-tech-time)
+- Repository: [Azure/certlc](https://github.com/Azure/certlc)
 - Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
 
-### 3. [Release activity: docs: prepare ingestion parent migration guidance](https://github.com/Azure/AI-Landing-Zones/pull/185)
+### 3. [Security-related change: [VoiceLive] Keep MCP credentials out of OpenTelemetry traces](https://github.com/Azure/azure-sdk-for-net/pull/65825)
 
-- Repository: [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
+- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
 
-### 4. [Release activity: Repo sync for protected branch](https://github.com/MicrosoftDocs/azure-stack-docs/pull/4614)
+### 4. [Release activity: Repo sync for protected branch](https://github.com/MicrosoftDocs/azure-stack-docs/pull/4618)
 
 - Repository: [MicrosoftDocs/azure-stack-docs](https://github.com/MicrosoftDocs/azure-stack-docs)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 5. [Release activity: azure-mgmt-costmanagementpriceestimation_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-costmanagementpriceestimation_1.0.0b1)
+### 5. [Release activity: nodejs: pin Azure Monitor exporter to last OTel 2.x release across Node samples (fix CI ERESOLVE)](https://github.com/microsoft/Agent365-Samples/pull/368)
 
-- Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
+- Repository: [microsoft/Agent365-Samples](https://github.com/microsoft/Agent365-Samples)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 6. [Release activity: @azure/arm-marketplacesaas_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-marketplacesaas_1.0.0-beta.1)
+### 6. [Release activity: Update for azd release 1.42.0-beta.1-daily.7209987](https://github.com/Azure/homebrew-azd/commit/fade83aecb86481e48a3bf3be1831377719a8569)
+
+- Repository: [Azure/homebrew-azd](https://github.com/Azure/homebrew-azd)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 7. [Release activity: [js-sdk-release-tool]format changelog API version strings to use backticks for better readability](https://github.com/Azure/azure-sdk-for-js/pull/41192)
 
 - Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 7. [Release activity: sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0)
+### 8. [Release activity: sdk/resourcemanager/datatransfer/armdatatransfer/v0.2.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/datatransfer/armdatatransfer/v0.2.0)
 
 - Repository: [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 8. [Release activity: ml 2.46.0](https://github.com/Azure/azure-cli-extensions/releases/tag/ml-2.46.0)
-
-- Repository: [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
 ## Product Area Briefings
 
 ### Azure
 
-29 repos, 103 tracked events, 19 releases, 1 security/admin signal.
+33 repos, 95 tracked events, 12 releases, 2 security/admin signals.
 
 - Likely audience: Developers, Learners, General MS consumers.
 - Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
 - Most useful links:
-  - [feat(gallery): add SC-500 Cloud and AI Security Lab](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179) (MicrosoftLearning/trainer-demo-deploy)
-  - [docs: prepare ingestion parent migration guidance](https://github.com/Azure/AI-Landing-Zones/pull/185) (Azure/AI-Landing-Zones)
-  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/azure-stack-docs/pull/4614) (MicrosoftDocs/azure-stack-docs)
+  - [Remediate reported security findings](https://github.com/Azure/certlc/pull/3) (Azure/certlc)
+  - [[VoiceLive] Keep MCP credentials out of OpenTelemetry traces](https://github.com/Azure/azure-sdk-for-net/pull/65825) (Azure/azure-sdk-for-net)
+  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/azure-stack-docs/pull/4618) (MicrosoftDocs/azure-stack-docs)
 
 ### Unmapped Activity
 
-14 repos, 47 tracked events, 2 releases, 3 security/admin signals.
+22 repos, 50 tracked events, 0 releases, 5 security/admin signals.
 
-- Likely audience: Learners, General MS consumers, Developers.
+- Likely audience: General MS consumers, Learners, Developers.
 - Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
 - Most useful links:
-  - [Endpoint DLP: separate read-only device visibility from setup access](https://github.com/microsoft/data-security-team-tech-time/pull/10) (microsoft/data-security-team-tech-time)
-  - [USGS earthquake example connector 1.0.0](https://github.com/microsoft/fabric-event-streams/releases/tag/usgs-earthquakes-v1.0.0) (microsoft/fabric-event-streams)
-  - [Custom stream connector: CI for the starter kit and examples, and USGS example release packages](https://github.com/microsoft/fabric-event-streams/pull/25) (microsoft/fabric-event-streams)
+  - [fix(lab4-ex2): guard unavailable Adaptive Protection integration](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/154) (MicrosoftLearning/SC-401T00-Information-Security-Administrator)
+  - [fix(lab2-ex1): replace deprecated minConfidence with ConfidenceLevel](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/162) (MicrosoftLearning/SC-401T00-Information-Security-Administrator)
+  - [Update instructions for adaptive policy application](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/163) (MicrosoftLearning/SC-401T00-Information-Security-Administrator)
 
 ### .NET
 
-7 repos, 23 tracked events, 0 releases, 0 security/admin signals.
+9 repos, 25 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers, General MS consumers, Learners.
+- Likely audience: General MS consumers, Learners, Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Use a stricter check for unprintable properties](https://github.com/dotnet/roslyn/pull/86942) (dotnet/roslyn)
-  - [[wasm] Deduplicate embedded time-zone data](https://github.com/dotnet/runtime/pull/139576) (dotnet/runtime)
-  - [GC: Do not commit a mark array range for a disjoint read-only segment](https://github.com/dotnet/runtime/pull/139621) (dotnet/runtime)
+  - [Fix scalar ExecuteUpdate setter query precompilation](https://github.com/dotnet/efcore/pull/39307) (dotnet/efcore)
+  - [Preserve compiler response-file arguments in ProjectData caches](https://github.com/dotnet/roslyn/pull/86947) (dotnet/roslyn)
+  - [Don't translate string.Join/Concat aggregates over non-string elements](https://github.com/dotnet/efcore/pull/40112) (dotnet/efcore)
+
+### Identity
+
+2 repos, 10 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Update release date for Entra private network connector](https://github.com/MicrosoftDocs/entra-docs/commit/4bda51f848a316c288c6715e685c518ac3475fd8) (MicrosoftDocs/entra-docs)
+  - [Update home network support documentation for GA (#15381)](https://github.com/MicrosoftDocs/entra-docs/commit/e56221487dd493f872cfb6acfccc3a0ed5720574) (MicrosoftDocs/entra-docs)
+  - [Merge pull request #15384 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/e8287e624d4b970e42c4cd281183090797db134b) (MicrosoftDocs/entra-docs)
 
 ### Windows
-
-2 repos, 3 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Learners.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/db40d428522dcc1565f485823e927190b391ca67) (MicrosoftDocs/windowsserverdocs)
-  - [Document WSL containers GA](https://github.com/MicrosoftDocs/WSL/pull/2629) (MicrosoftDocs/WSL)
-  - [Merge pull request #10814 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/windowsserverdocs/commit/861f56c2f00780fcdcba0eacdecd435f670267f4) (MicrosoftDocs/windowsserverdocs)
-
-### Microsoft Graph
-
-8 repos, 25 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Developers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Update to .NET 11](https://github.com/microsoftgraph/msgraph-snippets-dotnet/pull/251) (microsoftgraph/msgraph-snippets-dotnet)
-
-### Developer Tools
 
 1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Developers.
 - Reader takeaway: Scan top links for meaningful guidance or sample movement.
 - Most useful links:
-  - [Show the commit message in the editor tutorial as an example](https://github.com/microsoft/vscode-docs/pull/10964) (microsoft/vscode-docs)
-  - [docs: show how to register a file system provider](https://github.com/microsoft/vscode-docs/pull/10961) (microsoft/vscode-docs)
+  - [MSIX Manifest Change Request template](https://github.com/microsoft/WindowsAppSDK/pull/7076) (microsoft/WindowsAppSDK)
+  - [Reactor templates: float Microsoft.UI.Reactor to the latest prerelease](https://github.com/microsoft/WindowsAppSDK/pull/7079) (microsoft/WindowsAppSDK)
+
+### Microsoft Graph
+
+11 repos, 37 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers, General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Update to .NET 11](https://github.com/microsoftgraph/msgraph-snippets-dotnet/pull/251) (microsoftgraph/msgraph-snippets-dotnet)
 
 ### Microsoft 365
 
-1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
+2 repos, 2 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners.
+- Likely audience: General MS consumers, Developers.
 - Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Most useful links:
+  - [Announce TeamsJS releases in the channel CONTRIBUTING.md names](https://github.com/OfficeDev/microsoft-teams-library-js/pull/3239) (OfficeDev/microsoft-teams-library-js)
 
 ### PowerShell
 
 1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Likely audience: Admins.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Most useful links:
+  - [Add SPFx SPA preview documentation baseline](https://github.com/SharePoint/sp-dev-docs/commit/1ca5b6d5b30e9977280affb6ba894f762df80d5b) (SharePoint/sp-dev-docs)
 
 ## Release Radar
 
 | Product area | Repository | Release | Why it matters |
 | --- | --- | --- | --- |
-| Unknown | [microsoft/simplechat](https://github.com/microsoft/simplechat) | [SimpleChat 1.0.312](https://github.com/microsoft/simplechat/releases/tag/v1.0.312) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-costmanagementpriceestimation_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-costmanagementpriceestimation_1.0.0b1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-marketplaceprofessionalservice_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-marketplaceprofessionalservice_1.0.0b1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-marketplacesaas_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-marketplacesaas_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/marketplace/armmarketplacesaas/v0.1.0) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-costmanagementpriceestimation_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-costmanagementpriceestimation_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-marketplaceprofessionalservice_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-marketplaceprofessionalservice_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/costmanagement/armcostmanagementpriceestimation/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/costmanagement/armcostmanagementpriceestimation/v0.1.0) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/marketplace/armmarketplaceprofessionalservice/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/marketplace/armmarketplaceprofessionalservice/v0.1.0) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [ml 2.46.0](https://github.com/Azure/azure-cli-extensions/releases/tag/ml-2.46.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.IotOperations_1.3.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.IotOperations_1.3.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/migrate/armmigratecontainerappsassessments/v0.1.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/migrate/armmigratecontainerappsassessments/v0.1.0) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.WorkloadOrchestration_1.1.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/datatransfer/armdatatransfer/v0.2.0](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/datatransfer/armdatatransfer/v0.2.0) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-dev](https://github.com/Azure/azure-dev) | [azd-ext-azure-ai-models_0.0.8-preview](https://github.com/Azure/azure-dev/releases/tag/azd-ext-azure-ai-models_0.0.8-preview) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-datatransfer_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-datatransfer_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-migratecontainerappsassessments_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-migratecontainerappsassessments_1.0.0b1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-datatransfer_1.0.0-beta.3](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-datatransfer_1.0.0-beta.3) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-maps_3.0.0](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-maps_3.0.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-messaging-webpubsubservice_1.3.1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-messaging-webpubsubservice_1.3.1) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-ai-voicelive_1.3.2](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-ai-voicelive_1.3.2) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-marketplacesaas_1.0.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-marketplacesaas_1.0.0b1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure-Samples/azuresandbox](https://github.com/Azure-Samples/azuresandbox) | [Azure Sandbox v6.5.3](https://github.com/Azure-Samples/azuresandbox/releases/tag/v6.5.3) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-messaging-webpubsub_1.6.3](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-messaging-webpubsub_1.6.3) | New release available for consumers of this repo. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy): [feat(gallery): add SC-500 Cloud and AI Security Lab](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/179)
-- [microsoft/data-security-team-tech-time](https://github.com/microsoft/data-security-team-tech-time): [Endpoint DLP: separate read-only device visibility from setup access](https://github.com/microsoft/data-security-team-tech-time/pull/10)
-- [microsoft/BuildXL](https://github.com/microsoft/BuildXL): [Merged PR 987229: Gate fingerprint-store events on credential scan co…](https://github.com/microsoft/BuildXL/commit/53103d8e5cba32efcd6658ffa038ca7957302838)
+- [MicrosoftLearning/SC-401T00-Information-Security-Administrator](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator): [fix(lab4-ex2): guard unavailable Adaptive Protection integration](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/154)
+- [MicrosoftLearning/SC-401T00-Information-Security-Administrator](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator): [fix(lab2-ex1): replace deprecated minConfidence with ConfidenceLevel](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/162)
+- [MicrosoftLearning/SC-401T00-Information-Security-Administrator](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator): [Update instructions for adaptive policy application](https://github.com/MicrosoftLearning/SC-401T00-Information-Security-Administrator/pull/163)
+- [Azure/certlc](https://github.com/Azure/certlc): [Remediate reported security findings](https://github.com/Azure/certlc/pull/3)
+- [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net): [[VoiceLive] Keep MCP credentials out of OpenTelemetry traces](https://github.com/Azure/azure-sdk-for-net/pull/65825)
 
 ## What Was Mostly Noise
 
-86 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+82 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [Azure/dacs](https://github.com/Azure/dacs) - 5 events
-- [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) - 5 events
-- [microsoft/kiota](https://github.com/microsoft/kiota) - 5 events
-- [microsoft/kiota-ruby](https://github.com/microsoft/kiota-ruby) - 5 events
-- [dotnet/docs](https://github.com/dotnet/docs) - 5 events
+- [microsoft/GlobalSecureAccess](https://github.com/microsoft/GlobalSecureAccess) - 5 events
+- [dotnet/dotnet-api-docs](https://github.com/dotnet/dotnet-api-docs) - 5 events
+- [microsoft/kiota-serialization-text-go](https://github.com/microsoft/kiota-serialization-text-go) - 4 events
+- [microsoft/kiota-serialization-multipart-go](https://github.com/microsoft/kiota-serialization-multipart-go) - 4 events
+- [microsoft/kiota-serialization-json-go](https://github.com/microsoft/kiota-serialization-json-go) - 4 events
 
-Noise mix: Dependency: 48, Docs: 18, SDK: 12, Release: 4, CI/Infra: 4.
+Noise mix: Dependency: 55, Docs: 16, SDK: 8, Release: 1, Sample: 1, CI/Infra: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 29.9 hours from `2026-12-20T15:51:29.262182Z` to `2026-12-21T21:44:44.279062Z`.
-- Event stream: 184 commits, 21 releases.
+- Window: 24.2 hours from `2026-12-21T19:44:44.279062Z` to `2026-12-22T19:57:46.720755Z`.
+- Event stream: 210 commits, 12 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
