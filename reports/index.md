@@ -1,6 +1,6 @@
 # Microsoft Ecosystem Change Reports
 
-Generated: `2026-12-24T19:36:27.573873Z`
+Generated: `2026-12-25T19:23:44.174322Z`
 
 ## Latest Brief
 
@@ -9,45 +9,43 @@ Generated: `2026-12-24T19:36:27.573873Z`
 ## Current Status
 
 - Status: Fresh at latest report generation. Current status lives in `status.json`.
-- Last generated: `2026-12-24 19:35 UTC`
+- Last generated: `2026-12-25 19:22 UTC`
 - Latest artifacts: [Daily brief](latest.md), [Consumer brief](latest.consumer.md), [JSON](latest.json), [Summary](latest.summary.json), [Events](latest.events.ndjson)
 
 ## 7-Day Snapshot
 
 - Reports: 7
-- Repositories with movement: 441
-- Default-branch commits: 2184
-- Releases: 104
+- Repositories with movement: 363
+- Default-branch commits: 1649
+- Releases: 72
 
 ## 30-Day Snapshot
 
 - Reports: 30
-- Repositories with movement: 2426
-- Default-branch commits: 13364
-- Releases: 547
+- Repositories with movement: 2438
+- Default-branch commits: 13393
+- Releases: 553
 
 ## Latest Product Areas
 
 | Product area | Signal | Repos | Events | Releases | Security |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Azure | 57 | 27 | 83 | 10 | 0 |
-| Unmapped Activity | 20 | 12 | 31 | 2 | 2 |
-| .NET | 8 | 6 | 12 | 0 | 1 |
-| Identity | 5 | 1 | 5 | 0 | 0 |
-| Microsoft Graph | 3 | 2 | 8 | 0 | 0 |
-| Windows | 2 | 2 | 2 | 0 | 0 |
+| Azure | 34 | 19 | 54 | 5 | 0 |
+| Unmapped Activity | 11 | 4 | 12 | 1 | 1 |
+| .NET | 0 | 4 | 7 | 0 | 0 |
+| Microsoft Graph | 0 | 1 | 2 | 0 | 0 |
 
 ## Most Active Product Areas
 
 | Product area | Activity score |
 | --- | ---: |
-| Azure | 29621 |
-| Unmapped Activity | 11525 |
-| Microsoft Graph | 5497 |
-| .NET | 4878 |
-| Azure SDK | 4647 |
+| Azure | 29674 |
+| Unmapped Activity | 11536 |
+| Microsoft Graph | 5502 |
+| .NET | 4889 |
+| Azure SDK | 4656 |
 | PowerShell | 3355 |
-| Azure AI | 2255 |
+| Azure AI | 2259 |
 | Identity | 1857 |
 | Microsoft 365 | 1737 |
 | Developer Tools | 1179 |
@@ -57,6 +55,7 @@ Generated: `2026-12-24T19:36:27.573873Z`
 
 | Date | Repositories | Commits | Releases | High-signal | Links |
 | --- | ---: | ---: | ---: | ---: | --- |
+| 2026-12-25 | 27 | 90 | 6 | 13 | [md](2026-12-25.md) / [json](2026-12-25.json) |
 | 2026-12-24 | 48 | 207 | 12 | 25 | [md](2026-12-24.md) / [json](2026-12-24.json) |
 | 2026-12-23 | 72 | 318 | 13 | 25 | [md](2026-12-23.md) / [json](2026-12-23.json) |
 | 2026-12-22 | 81 | 360 | 12 | 25 | [md](2026-12-22.md) / [json](2026-12-22.json) |
@@ -254,21 +253,21 @@ Generated: `2026-12-24T19:36:27.573873Z`
 
 | Repository | Reports |
 | --- | ---: |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 189 |
-| [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | 179 |
+| [dotnet/runtime](https://github.com/dotnet/runtime) | 190 |
+| [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | 180 |
 | [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 179 |
+| [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | 168 |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 168 |
-| [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | 167 |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 167 |
 | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | 166 |
-| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 166 |
-| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | 162 |
-| [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 160 |
+| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | 163 |
+| [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 161 |
 | [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) | 160 |
 | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | 159 |
 | [Azure/azure-dev](https://github.com/Azure/azure-dev) | 159 |
-| [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 158 |
-| [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 157 |
-| [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 157 |
+| [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 159 |
+| [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 158 |
+| [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 158 |
 | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | 151 |
 | [dotnet/docs](https://github.com/dotnet/docs) | 150 |
 | [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | 149 |
@@ -276,7 +275,7 @@ Generated: `2026-12-24T19:36:27.573873Z`
 | [dotnet/msbuild](https://github.com/dotnet/msbuild) | 144 |
 | [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) | 144 |
 | [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust) | 144 |
-| [dotnet/efcore](https://github.com/dotnet/efcore) | 140 |
-| [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | 140 |
-| [microsoft/TypeAgent](https://github.com/microsoft/TypeAgent) | 140 |
+| [dotnet/efcore](https://github.com/dotnet/efcore) | 141 |
+| [microsoft/TypeAgent](https://github.com/microsoft/TypeAgent) | 141 |
+| [dotnet/AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs) | 141 |
 
