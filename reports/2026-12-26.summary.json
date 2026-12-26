@@ -1,0 +1,358 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-26.consumer.md",
+    "dated_event_stream": "reports/2026-12-26.events.ndjson",
+    "dated_markdown": "reports/2026-12-26.md",
+    "dated_report_json": "reports/2026-12-26.json",
+    "dated_summary_json": "reports/2026-12-26.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 84,
+    "dated_path": "reports/2026-12-26.events.ndjson",
+    "event_count": 84,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 0,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-26T18:13:33.137787Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 5,
+      "bot": 13,
+      "human": 9
+    },
+    "change_types": {
+      "dependency_update": 22,
+      "docs_update": 3,
+      "sample_update": 2
+    },
+    "event_count": 27,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "microsoft/kiota-java"
+      },
+      {
+        "event_count": 5,
+        "repo": "microsoft/vscode-remote-try-node"
+      },
+      {
+        "event_count": 4,
+        "repo": "microsoft/kiota-serialization-form-go"
+      },
+      {
+        "event_count": 2,
+        "repo": "Azure-Samples/Spec2Cloud"
+      },
+      {
+        "event_count": 2,
+        "repo": "MicrosoftDocs/fabric-docs"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Developer Tools, Azure, .NET led the visible product-area activity in this window.",
+    "Security-related changes appeared in microsoft/vscode-remote-try-python, microsoft/vscode-remote-try-go, microsoft/vscode-remote-try-php.",
+    "Start with human-authored changes in microsoft/vscode-remote-try-python, microsoft/vscode-remote-try-go, microsoft/vscode-remote-try-php, microsoft/vscode-remote-try-rust.",
+    "27 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 35,
+      "noisy_event_count": 8,
+      "notable_event_count": 18,
+      "product_area": "Developer Tools",
+      "release_count": 0,
+      "repo_count": 7,
+      "security_event_count": 4,
+      "top_events": [
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-26T10:05:48Z",
+          "headline": "devcontainer: use managed Python image",
+          "notability_score": 100,
+          "repo": "microsoft/vscode-remote-try-python",
+          "url": "https://github.com/microsoft/vscode-remote-try-python/pull/191"
+        },
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-26T10:05:33Z",
+          "headline": "build: Validate Dev Container in CI",
+          "notability_score": 100,
+          "repo": "microsoft/vscode-remote-try-go",
+          "url": "https://github.com/microsoft/vscode-remote-try-go/pull/66"
+        },
+        {
+          "change_type": "security_fix",
+          "committed_at": "2026-12-26T10:05:20Z",
+          "headline": "build: Validate Dev Container in CI",
+          "notability_score": 100,
+          "repo": "microsoft/vscode-remote-try-php",
+          "url": "https://github.com/microsoft/vscode-remote-try-php/pull/55"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-remote-try-python"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-remote-try-go"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-remote-try-php"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-remote-try-rust"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-remote-try-cpp"
+        }
+      ]
+    },
+    {
+      "event_count": 20,
+      "noisy_event_count": 7,
+      "notable_event_count": 13,
+      "product_area": "Azure",
+      "release_count": 0,
+      "repo_count": 13,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-26T13:07:20Z",
+          "headline": "Stop the release gate from failing at random",
+          "notability_score": 100,
+          "repo": "Azure-Samples/azure-finops-agent",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/pull/209"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-26T07:25:20Z",
+          "headline": "Fix a duplicated word and a misspelling in SQL Server docs",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/sql-docs",
+          "url": "https://github.com/MicrosoftDocs/sql-docs/pull/10546"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-26T02:11:57Z",
+          "headline": "Fix the defects the review of #207 found",
+          "notability_score": 90,
+          "repo": "Azure-Samples/azure-finops-agent",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/pull/208"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 4,
+          "repo": "Azure-Samples/azure-finops-agent"
+        },
+        {
+          "event_count": 2,
+          "repo": "Azure-Samples/Spec2Cloud"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/azure-docs-sdk-python"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/azure-docs-sdk-node"
+        }
+      ]
+    },
+    {
+      "event_count": 12,
+      "noisy_event_count": 1,
+      "notable_event_count": 4,
+      "product_area": ".NET",
+      "release_count": 0,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "sample_update",
+          "committed_at": "2026-12-26T04:21:34Z",
+          "headline": "devcontainer: update and validate .NET tooling",
+          "notability_score": 90,
+          "repo": "microsoft/vscode-remote-try-dotnet",
+          "url": "https://github.com/microsoft/vscode-remote-try-dotnet/pull/64"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "dotnet/roslynator"
+        },
+        {
+          "event_count": 5,
+          "repo": "microsoft/vscode-remote-try-dotnet"
+        },
+        {
+          "event_count": 2,
+          "repo": "dotnet/runtime"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 2,
+      "notable_event_count": 3,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-25T18:06:02Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/fabric-docs",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3641"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/onnxruntime"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/fabric-docs"
+        }
+      ]
+    },
+    {
+      "event_count": 9,
+      "noisy_event_count": 9,
+      "notable_event_count": 0,
+      "product_area": "Microsoft Graph",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "microsoft/kiota-java"
+        },
+        {
+          "event_count": 4,
+          "repo": "microsoft/kiota-serialization-form-go"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "3ea0ed9c54e892fba749e6bdfb3f922b3fc96e96",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "51987972754",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/51987972754"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "microsoft/vscode-remote-try-python",
+      "url": "https://github.com/microsoft/vscode-remote-try-python/pull/191",
+      "why": "Security-related change: devcontainer: use managed Python image"
+    },
+    {
+      "priority": 2,
+      "repo": "microsoft/vscode-remote-try-go",
+      "url": "https://github.com/microsoft/vscode-remote-try-go/pull/66",
+      "why": "Security-related change: build: Validate Dev Container in CI"
+    },
+    {
+      "priority": 3,
+      "repo": "microsoft/vscode-remote-try-php",
+      "url": "https://github.com/microsoft/vscode-remote-try-php/pull/55",
+      "why": "Security-related change: build: Validate Dev Container in CI"
+    },
+    {
+      "priority": 4,
+      "repo": "microsoft/vscode-remote-try-rust",
+      "url": "https://github.com/microsoft/vscode-remote-try-rust/pull/41",
+      "why": "Security-related change: build: validate Dev Container in CI"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure-Samples/azure-finops-agent",
+      "url": "https://github.com/Azure-Samples/azure-finops-agent/pull/209",
+      "why": "Release activity: Stop the release gate from failing at random"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftDocs/sql-docs",
+      "url": "https://github.com/MicrosoftDocs/sql-docs/pull/10546",
+      "why": "Fix signal: Fix a duplicated word and a misspelling in SQL Server docs"
+    },
+    {
+      "priority": 7,
+      "repo": "microsoft/vscode-remote-try-dotnet",
+      "url": "https://github.com/microsoft/vscode-remote-try-dotnet/pull/64",
+      "why": "Sample update: devcontainer: update and validate .NET tooling"
+    },
+    {
+      "priority": 8,
+      "repo": "MicrosoftDocs/azure-docs-sdk-python",
+      "url": "https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/3b6a9c86b1ca86f8bbd2c6d465bc84840d14afc9",
+      "why": "Docs update: CI Update"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 64,
+    "default_branch_commits": 126,
+    "filtered_repos": 2442,
+    "inventory_repos": 16791,
+    "pushed_at_candidate_repos": 64,
+    "release_count": 0,
+    "repos_with_movement": 27,
+    "repos_with_releases": 0
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-25T17:22:58.242682Z",
+    "state_window_enabled": true,
+    "until": "2026-12-26T18:13:33.137787Z"
+  }
+}

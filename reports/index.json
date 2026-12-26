@@ -1931,91 +1931,183 @@
       "report_json": "2026-12-25.json",
       "report_md": "2026-12-25.md",
       "repos_with_movement": 27
+    },
+    {
+      "date": "2026-12-26",
+      "default_branch_commits": 126,
+      "generated_at": "2026-12-26T18:13:33.137787Z",
+      "high_signal_count": 14,
+      "release_count": 0,
+      "report_json": "2026-12-26.json",
+      "report_md": "2026-12-26.md",
+      "repos_with_movement": 27
     }
   ],
-  "generated_at": "2026-12-25T19:23:44.174322Z",
+  "generated_at": "2026-12-26T18:14:47.562312Z",
   "latest": {
     "consumer_md": "latest.consumer.md",
-    "date": "2026-12-25",
-    "default_branch_commits": 90,
+    "date": "2026-12-26",
+    "default_branch_commits": 126,
     "event_stream": "latest.events.ndjson",
-    "generated_at": "2026-12-25T19:22:58.242682Z",
-    "high_signal_count": 13,
+    "generated_at": "2026-12-26T18:13:33.137787Z",
+    "high_signal_count": 14,
     "product_area_summary": [
       {
-        "event_count": 54,
-        "noisy_event_count": 24,
-        "notable_event_count": 34,
-        "product_area": "Azure",
-        "release_count": 5,
-        "repo_count": 19,
-        "security_event_count": 0,
+        "event_count": 35,
+        "noisy_event_count": 8,
+        "notable_event_count": 18,
+        "product_area": "Developer Tools",
+        "release_count": 0,
+        "repo_count": 7,
+        "security_event_count": 4,
         "top_events": [
           {
-            "change_type": "release",
-            "committed_at": "2026-12-25T06:31:59Z",
-            "headline": "Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1",
+            "change_type": "security_fix",
+            "committed_at": "2026-12-26T10:05:48Z",
+            "headline": "devcontainer: use managed Python image",
             "notability_score": 100,
-            "repo": "Azure/azure-sdk-for-net",
-            "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.AppService.SreAgent_1.0.0-beta.1"
+            "repo": "microsoft/vscode-remote-try-python",
+            "url": "https://github.com/microsoft/vscode-remote-try-python/pull/191"
           },
           {
-            "change_type": "release",
-            "committed_at": "2026-12-25T03:32:10Z",
-            "headline": "Azure.ResourceManager.Commerce_1.0.0-beta.1",
+            "change_type": "security_fix",
+            "committed_at": "2026-12-26T10:05:33Z",
+            "headline": "build: Validate Dev Container in CI",
             "notability_score": 100,
-            "repo": "Azure/azure-sdk-for-net",
-            "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Commerce_1.0.0-beta.1"
+            "repo": "microsoft/vscode-remote-try-go",
+            "url": "https://github.com/microsoft/vscode-remote-try-go/pull/66"
           },
           {
-            "change_type": "release",
-            "committed_at": "2026-12-25T03:32:07Z",
-            "headline": "Azure.ResourceManager.Resources.Deployments_1.1.0",
+            "change_type": "security_fix",
+            "committed_at": "2026-12-26T10:05:20Z",
+            "headline": "build: Validate Dev Container in CI",
             "notability_score": 100,
-            "repo": "Azure/azure-sdk-for-net",
-            "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Resources.Deployments_1.1.0"
+            "repo": "microsoft/vscode-remote-try-php",
+            "url": "https://github.com/microsoft/vscode-remote-try-php/pull/55"
           }
         ],
         "top_repos": [
           {
-            "event_count": 10,
-            "repo": "Azure/azure-sdk-for-net"
+            "event_count": 5,
+            "repo": "microsoft/vscode-remote-try-python"
           },
           {
             "event_count": 5,
-            "repo": "Azure/terraform-ai-gateway-landing-zone"
+            "repo": "microsoft/vscode-remote-try-go"
           },
           {
             "event_count": 5,
+            "repo": "microsoft/vscode-remote-try-php"
+          },
+          {
+            "event_count": 5,
+            "repo": "microsoft/vscode-remote-try-rust"
+          },
+          {
+            "event_count": 5,
+            "repo": "microsoft/vscode-remote-try-cpp"
+          }
+        ]
+      },
+      {
+        "event_count": 20,
+        "noisy_event_count": 7,
+        "notable_event_count": 13,
+        "product_area": "Azure",
+        "release_count": 0,
+        "repo_count": 13,
+        "security_event_count": 0,
+        "top_events": [
+          {
+            "change_type": "release",
+            "committed_at": "2026-12-26T13:07:20Z",
+            "headline": "Stop the release gate from failing at random",
+            "notability_score": 100,
+            "repo": "Azure-Samples/azure-finops-agent",
+            "url": "https://github.com/Azure-Samples/azure-finops-agent/pull/209"
+          },
+          {
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-26T07:25:20Z",
+            "headline": "Fix a duplicated word and a misspelling in SQL Server docs",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/sql-docs",
+            "url": "https://github.com/MicrosoftDocs/sql-docs/pull/10546"
+          },
+          {
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-26T02:11:57Z",
+            "headline": "Fix the defects the review of #207 found",
+            "notability_score": 90,
+            "repo": "Azure-Samples/azure-finops-agent",
+            "url": "https://github.com/Azure-Samples/azure-finops-agent/pull/208"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 4,
+            "repo": "Azure-Samples/azure-finops-agent"
+          },
+          {
+            "event_count": 2,
             "repo": "Azure-Samples/Spec2Cloud"
           },
           {
-            "event_count": 5,
+            "event_count": 2,
+            "repo": "MicrosoftDocs/azure-docs-sdk-python"
+          },
+          {
+            "event_count": 2,
             "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
           },
           {
-            "event_count": 5,
-            "repo": "microsoft/sql-server-samples"
+            "event_count": 2,
+            "repo": "MicrosoftDocs/azure-docs-sdk-node"
           }
         ]
       },
       {
         "event_count": 12,
-        "noisy_event_count": 3,
-        "notable_event_count": 11,
-        "product_area": "Unmapped Activity",
-        "release_count": 1,
-        "repo_count": 4,
-        "security_event_count": 1,
+        "noisy_event_count": 1,
+        "notable_event_count": 4,
+        "product_area": ".NET",
+        "release_count": 0,
+        "repo_count": 3,
+        "security_event_count": 0,
         "top_events": [
           {
-            "change_type": "security_fix",
-            "committed_at": "2026-12-25T05:45:37Z",
-            "headline": "Patch Node 26 and Electron for CVE-2026-143945",
-            "notability_score": 100,
-            "repo": "microsoft/TypeAgent",
-            "url": "https://github.com/microsoft/TypeAgent/pull/3339"
+            "change_type": "sample_update",
+            "committed_at": "2026-12-26T04:21:34Z",
+            "headline": "devcontainer: update and validate .NET tooling",
+            "notability_score": 90,
+            "repo": "microsoft/vscode-remote-try-dotnet",
+            "url": "https://github.com/microsoft/vscode-remote-try-dotnet/pull/64"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 5,
+            "repo": "dotnet/roslynator"
           },
+          {
+            "event_count": 5,
+            "repo": "microsoft/vscode-remote-try-dotnet"
+          },
+          {
+            "event_count": 2,
+            "repo": "dotnet/runtime"
+          }
+        ]
+      },
+      {
+        "event_count": 8,
+        "noisy_event_count": 2,
+        "notable_event_count": 3,
+        "product_area": "Unmapped Activity",
+        "release_count": 0,
+        "repo_count": 2,
+        "security_event_count": 0,
+        "top_events": [
           {
             "change_type": "docs_update",
             "committed_at": "2026-12-25T18:06:02Z",
@@ -2023,109 +2115,69 @@
             "notability_score": 90,
             "repo": "MicrosoftDocs/fabric-docs",
             "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3641"
-          },
-          {
-            "change_type": "sample_update",
-            "committed_at": "2026-12-25T08:55:52Z",
-            "headline": "webgpu: Cache LoRA adapter inputs on the device per session",
-            "notability_score": 90,
-            "repo": "microsoft/onnxruntime",
-            "url": "https://github.com/microsoft/onnxruntime/pull/34480"
           }
         ],
         "top_repos": [
           {
             "event_count": 5,
-            "repo": "MicrosoftDocs/fabric-docs"
-          },
-          {
-            "event_count": 5,
             "repo": "microsoft/onnxruntime"
           },
           {
-            "event_count": 1,
-            "repo": "microsoft/TypeAgent"
-          },
-          {
-            "event_count": 1,
-            "repo": "Azure/azure-sdk-for-js"
+            "event_count": 3,
+            "repo": "MicrosoftDocs/fabric-docs"
           }
         ]
       },
       {
-        "event_count": 7,
-        "noisy_event_count": 1,
-        "notable_event_count": 0,
-        "product_area": ".NET",
-        "release_count": 0,
-        "repo_count": 4,
-        "security_event_count": 0,
-        "top_events": [],
-        "top_repos": [
-          {
-            "event_count": 4,
-            "repo": "dotnet/AspNetCore.Docs"
-          },
-          {
-            "event_count": 1,
-            "repo": "dotnet/efcore"
-          },
-          {
-            "event_count": 1,
-            "repo": "dotnet/runtime"
-          },
-          {
-            "event_count": 1,
-            "repo": "dotnet/blazor-samples"
-          }
-        ]
-      },
-      {
-        "event_count": 2,
-        "noisy_event_count": 2,
+        "event_count": 9,
+        "noisy_event_count": 9,
         "notable_event_count": 0,
         "product_area": "Microsoft Graph",
         "release_count": 0,
-        "repo_count": 1,
+        "repo_count": 2,
         "security_event_count": 0,
         "top_events": [],
         "top_repos": [
           {
-            "event_count": 2,
-            "repo": "microsoftgraph/msgraph-snippets-go"
+            "event_count": 5,
+            "repo": "microsoft/kiota-java"
+          },
+          {
+            "event_count": 4,
+            "repo": "microsoft/kiota-serialization-form-go"
           }
         ]
       }
     ],
-    "release_count": 6,
+    "release_count": 0,
     "report_json": "latest.json",
     "report_md": "latest.md",
     "repos_with_movement": 27,
     "summary_json": "latest.summary.json"
   },
-  "report_count": 193,
+  "report_count": 194,
   "schema_url": "schemas/report-index.v1.schema.json",
   "schema_version": 1,
   "top_products": [
     {
       "product": "Azure",
-      "report_count": 29674
+      "report_count": 29700
     },
     {
       "product": "Unmapped Activity",
-      "report_count": 11536
+      "report_count": 11539
     },
     {
       "product": "Microsoft Graph",
-      "report_count": 5502
+      "report_count": 5516
     },
     {
       "product": ".NET",
-      "report_count": 4889
+      "report_count": 4896
     },
     {
       "product": "Azure SDK",
-      "report_count": 4656
+      "report_count": 4665
     },
     {
       "product": "PowerShell",
@@ -2133,7 +2185,7 @@
     },
     {
       "product": "Azure AI",
-      "report_count": 2259
+      "report_count": 2262
     },
     {
       "product": "Identity",
@@ -2145,7 +2197,7 @@
     },
     {
       "product": "Developer Tools",
-      "report_count": 1179
+      "report_count": 1204
     },
     {
       "product": "Windows",
@@ -2155,7 +2207,7 @@
   "top_recurring_repos": [
     {
       "full_name": "dotnet/runtime",
-      "report_count": 190
+      "report_count": 191
     },
     {
       "full_name": "Azure/azure-sdk-for-net",
@@ -2175,7 +2227,7 @@
     },
     {
       "full_name": "MicrosoftDocs/fabric-docs",
-      "report_count": 167
+      "report_count": 168
     },
     {
       "full_name": "Azure/azure-sdk-for-python",
@@ -2183,11 +2235,15 @@
     },
     {
       "full_name": "microsoft/onnxruntime",
-      "report_count": 163
+      "report_count": 164
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-java",
-      "report_count": 161
+      "report_count": 162
+    },
+    {
+      "full_name": "MicrosoftDocs/azure-docs-sdk-node",
+      "report_count": 160
     },
     {
       "full_name": "MicrosoftDocs/entra-docs",
@@ -2202,16 +2258,12 @@
       "report_count": 159
     },
     {
-      "full_name": "MicrosoftDocs/azure-docs-sdk-node",
+      "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
       "report_count": 159
     },
     {
-      "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
-      "report_count": 158
-    },
-    {
       "full_name": "MicrosoftDocs/azure-docs-sdk-python",
-      "report_count": 158
+      "report_count": 159
     },
     {
       "full_name": "Azure/azure-sdk-for-go",
@@ -2256,16 +2308,16 @@
   ],
   "trends": {
     "last_30_days": {
-      "default_branch_commits": 13393,
-      "release_count": 553,
+      "default_branch_commits": 12813,
+      "release_count": 537,
       "report_count": 30,
-      "repos_with_movement": 2438
+      "repos_with_movement": 2330
     },
     "last_7_days": {
-      "default_branch_commits": 1649,
-      "release_count": 72,
+      "default_branch_commits": 1487,
+      "release_count": 64,
       "report_count": 7,
-      "repos_with_movement": 363
+      "repos_with_movement": 330
     }
   }
 }
