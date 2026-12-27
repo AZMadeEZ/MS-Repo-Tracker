@@ -1,0 +1,332 @@
+{
+  "artifact_links": {
+    "dated_consumer_markdown": "reports/2026-12-27.consumer.md",
+    "dated_event_stream": "reports/2026-12-27.events.ndjson",
+    "dated_markdown": "reports/2026-12-27.md",
+    "dated_report_json": "reports/2026-12-27.json",
+    "dated_summary_json": "reports/2026-12-27.summary.json",
+    "latest_consumer_markdown": "reports/latest.consumer.md",
+    "latest_event_stream": "reports/latest.events.ndjson",
+    "latest_markdown": "reports/latest.md",
+    "latest_report_json": "reports/latest.json",
+    "latest_summary_json": "reports/latest.summary.json",
+    "report_index": "reports/index.md"
+  },
+  "artifact_type": "tracker-summary",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 44,
+    "dated_path": "reports/2026-12-27.events.ndjson",
+    "event_count": 46,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 2,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "freshness": {
+    "age_hours": 0.0,
+    "latest_report_stale": false,
+    "max_age_hours": 30,
+    "state": "fresh"
+  },
+  "generated_at": "2026-12-27T18:31:22.617314Z",
+  "noise_summary": {
+    "actor_types": {
+      "automation": 10,
+      "bot": 9,
+      "human": 6
+    },
+    "change_types": {
+      "ci_infra": 1,
+      "dependency_update": 14,
+      "docs_update": 4,
+      "release": 1,
+      "sample_update": 5
+    },
+    "event_count": 25,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure-Samples/Spec2Cloud"
+      },
+      {
+        "event_count": 5,
+        "repo": "Azure-Samples/azure-finops-agent"
+      },
+      {
+        "event_count": 3,
+        "repo": "Azure/setup-azd"
+      },
+      {
+        "event_count": 3,
+        "repo": "Azure/awesome-azd"
+      },
+      {
+        "event_count": 2,
+        "repo": "Azure/agentops"
+      }
+    ]
+  },
+  "plain_english_summary": [
+    "Azure, .NET led the visible product-area activity in this window.",
+    "2 release item(s) were detected during the window.",
+    "Start with human-authored changes in Azure/agentops, microsoft/finops-toolkit, MicrosoftDocs/azure-docs, Azure/AI-Landing-Zones.",
+    "25 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 29,
+      "noisy_event_count": 22,
+      "notable_event_count": 10,
+      "product_area": "Azure",
+      "release_count": 1,
+      "repo_count": 9,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-27T17:57:08Z",
+          "headline": "v0.16.3",
+          "notability_score": 100,
+          "repo": "Azure/agentops",
+          "url": "https://github.com/Azure/agentops/releases/tag/v0.16.3"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-27T17:39:55Z",
+          "headline": "Release v0.16.3",
+          "notability_score": 100,
+          "repo": "Azure/agentops",
+          "url": "https://github.com/Azure/agentops/pull/563"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T09:22:24Z",
+          "headline": "Batch: fix the Azure CLI commands that create an account and change i\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "Azure/agentops"
+        },
+        {
+          "event_count": 5,
+          "repo": "Azure-Samples/Spec2Cloud"
+        },
+        {
+          "event_count": 5,
+          "repo": "Azure-Samples/azure-finops-agent"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "Azure/setup-azd"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 1,
+      "notable_event_count": 6,
+      "product_area": ".NET",
+      "release_count": 1,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-26T19:20:11Z",
+          "headline": "v5.1.1",
+          "notability_score": 90,
+          "repo": "dotnet/roslynator",
+          "url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T17:18:37Z",
+          "headline": "Fix RCS1174 to not report method with 'using' declaration in nested block",
+          "notability_score": 80,
+          "repo": "dotnet/roslynator",
+          "url": "https://github.com/dotnet/roslynator/pull/1945"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T17:12:30Z",
+          "headline": "Fix RCS1112 to not combine 'Where' calls that use index",
+          "notability_score": 80,
+          "repo": "dotnet/roslynator",
+          "url": "https://github.com/dotnet/roslynator/pull/1944"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "dotnet/roslynator"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/MQTTnet"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/runtime"
+        }
+      ]
+    },
+    {
+      "event_count": 7,
+      "noisy_event_count": 2,
+      "notable_event_count": 5,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-27T12:05:28Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/fabric-docs",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/onnxruntime"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 0,
+      "notable_event_count": 2,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T11:34:18Z",
+          "headline": "fix(hubs): Skip export files without data rows and keep data after a failed ingestion",
+          "notability_score": 90,
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2506"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-27T11:33:56Z",
+          "headline": "docs(finops-hub): Correct shared key access and Fabric upgrade guidance",
+          "notability_score": 90,
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2503"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "microsoft/finops-toolkit"
+        }
+      ]
+    }
+  ],
+  "schema_url": "schemas/summary.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "cbb3e5ac57480c6a38dc61aac9d42db7daeffbdc",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "52152741054",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/52152741054"
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "Azure/agentops",
+      "url": "https://github.com/Azure/agentops/releases/tag/v0.16.3",
+      "why": "Release activity: v0.16.3"
+    },
+    {
+      "priority": 2,
+      "repo": "dotnet/roslynator",
+      "url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1",
+      "why": "Release activity: v5.1.1"
+    },
+    {
+      "priority": 3,
+      "repo": "microsoft/finops-toolkit",
+      "url": "https://github.com/microsoft/finops-toolkit/pull/2506",
+      "why": "Fix signal: fix(hubs): Skip export files without data rows and keep data after a failed ingestion"
+    },
+    {
+      "priority": 4,
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6",
+      "why": "Fix signal: Batch: fix the Azure CLI commands that create an account and change i\u2026"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure/AI-Landing-Zones",
+      "url": "https://github.com/Azure/AI-Landing-Zones/pull/199",
+      "why": "Docs update: Document native Azure AI Gateway (v7.7.0)"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+      "why": "Docs update: Repo sync for protected branch"
+    },
+    {
+      "priority": 7,
+      "repo": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime/pull/34838",
+      "why": "Fix signal: [WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexing in Pad"
+    },
+    {
+      "priority": 8,
+      "repo": "dotnet/MQTTnet",
+      "url": "https://github.com/dotnet/MQTTnet/pull/2302",
+      "why": "Feature or capability signal: Add UseProxyProtocol() for Kestrel endpoints"
+    }
+  ],
+  "totals": {
+    "candidate_repos": 47,
+    "default_branch_commits": 118,
+    "filtered_repos": 2441,
+    "inventory_repos": 16791,
+    "pushed_at_candidate_repos": 47,
+    "release_count": 2,
+    "repos_with_movement": 15,
+    "repos_with_releases": 2
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-26T16:13:33.137787Z",
+    "state_window_enabled": true,
+    "until": "2026-12-27T18:31:22.617314Z"
+  }
+}

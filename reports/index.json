@@ -1941,168 +1941,137 @@
       "report_json": "2026-12-26.json",
       "report_md": "2026-12-26.md",
       "repos_with_movement": 27
+    },
+    {
+      "date": "2026-12-27",
+      "default_branch_commits": 118,
+      "generated_at": "2026-12-27T18:31:22.617314Z",
+      "high_signal_count": 7,
+      "release_count": 2,
+      "report_json": "2026-12-27.json",
+      "report_md": "2026-12-27.md",
+      "repos_with_movement": 15
     }
   ],
-  "generated_at": "2026-12-26T18:14:47.562312Z",
+  "generated_at": "2026-12-27T18:32:10.720719Z",
   "latest": {
     "consumer_md": "latest.consumer.md",
-    "date": "2026-12-26",
-    "default_branch_commits": 126,
+    "date": "2026-12-27",
+    "default_branch_commits": 118,
     "event_stream": "latest.events.ndjson",
-    "generated_at": "2026-12-26T18:13:33.137787Z",
-    "high_signal_count": 14,
+    "generated_at": "2026-12-27T18:31:22.617314Z",
+    "high_signal_count": 7,
     "product_area_summary": [
       {
-        "event_count": 35,
-        "noisy_event_count": 8,
-        "notable_event_count": 18,
-        "product_area": "Developer Tools",
-        "release_count": 0,
-        "repo_count": 7,
-        "security_event_count": 4,
-        "top_events": [
-          {
-            "change_type": "security_fix",
-            "committed_at": "2026-12-26T10:05:48Z",
-            "headline": "devcontainer: use managed Python image",
-            "notability_score": 100,
-            "repo": "microsoft/vscode-remote-try-python",
-            "url": "https://github.com/microsoft/vscode-remote-try-python/pull/191"
-          },
-          {
-            "change_type": "security_fix",
-            "committed_at": "2026-12-26T10:05:33Z",
-            "headline": "build: Validate Dev Container in CI",
-            "notability_score": 100,
-            "repo": "microsoft/vscode-remote-try-go",
-            "url": "https://github.com/microsoft/vscode-remote-try-go/pull/66"
-          },
-          {
-            "change_type": "security_fix",
-            "committed_at": "2026-12-26T10:05:20Z",
-            "headline": "build: Validate Dev Container in CI",
-            "notability_score": 100,
-            "repo": "microsoft/vscode-remote-try-php",
-            "url": "https://github.com/microsoft/vscode-remote-try-php/pull/55"
-          }
-        ],
-        "top_repos": [
-          {
-            "event_count": 5,
-            "repo": "microsoft/vscode-remote-try-python"
-          },
-          {
-            "event_count": 5,
-            "repo": "microsoft/vscode-remote-try-go"
-          },
-          {
-            "event_count": 5,
-            "repo": "microsoft/vscode-remote-try-php"
-          },
-          {
-            "event_count": 5,
-            "repo": "microsoft/vscode-remote-try-rust"
-          },
-          {
-            "event_count": 5,
-            "repo": "microsoft/vscode-remote-try-cpp"
-          }
-        ]
-      },
-      {
-        "event_count": 20,
-        "noisy_event_count": 7,
-        "notable_event_count": 13,
+        "event_count": 29,
+        "noisy_event_count": 22,
+        "notable_event_count": 10,
         "product_area": "Azure",
-        "release_count": 0,
-        "repo_count": 13,
+        "release_count": 1,
+        "repo_count": 9,
         "security_event_count": 0,
         "top_events": [
           {
             "change_type": "release",
-            "committed_at": "2026-12-26T13:07:20Z",
-            "headline": "Stop the release gate from failing at random",
+            "committed_at": "2026-12-27T17:57:08Z",
+            "headline": "v0.16.3",
             "notability_score": 100,
-            "repo": "Azure-Samples/azure-finops-agent",
-            "url": "https://github.com/Azure-Samples/azure-finops-agent/pull/209"
+            "repo": "Azure/agentops",
+            "url": "https://github.com/Azure/agentops/releases/tag/v0.16.3"
+          },
+          {
+            "change_type": "release",
+            "committed_at": "2026-12-27T17:39:55Z",
+            "headline": "Release v0.16.3",
+            "notability_score": 100,
+            "repo": "Azure/agentops",
+            "url": "https://github.com/Azure/agentops/pull/563"
           },
           {
             "change_type": "bug_fix",
-            "committed_at": "2026-12-26T07:25:20Z",
-            "headline": "Fix a duplicated word and a misspelling in SQL Server docs",
+            "committed_at": "2026-12-27T09:22:24Z",
+            "headline": "Batch: fix the Azure CLI commands that create an account and change i\u2026",
             "notability_score": 90,
-            "repo": "MicrosoftDocs/sql-docs",
-            "url": "https://github.com/MicrosoftDocs/sql-docs/pull/10546"
-          },
-          {
-            "change_type": "bug_fix",
-            "committed_at": "2026-12-26T02:11:57Z",
-            "headline": "Fix the defects the review of #207 found",
-            "notability_score": 90,
-            "repo": "Azure-Samples/azure-finops-agent",
-            "url": "https://github.com/Azure-Samples/azure-finops-agent/pull/208"
+            "repo": "MicrosoftDocs/azure-docs",
+            "url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6"
           }
         ],
         "top_repos": [
           {
-            "event_count": 4,
-            "repo": "Azure-Samples/azure-finops-agent"
+            "event_count": 6,
+            "repo": "Azure/agentops"
           },
           {
-            "event_count": 2,
+            "event_count": 5,
             "repo": "Azure-Samples/Spec2Cloud"
           },
           {
-            "event_count": 2,
-            "repo": "MicrosoftDocs/azure-docs-sdk-python"
-          },
-          {
-            "event_count": 2,
-            "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
-          },
-          {
-            "event_count": 2,
-            "repo": "MicrosoftDocs/azure-docs-sdk-node"
-          }
-        ]
-      },
-      {
-        "event_count": 12,
-        "noisy_event_count": 1,
-        "notable_event_count": 4,
-        "product_area": ".NET",
-        "release_count": 0,
-        "repo_count": 3,
-        "security_event_count": 0,
-        "top_events": [
-          {
-            "change_type": "sample_update",
-            "committed_at": "2026-12-26T04:21:34Z",
-            "headline": "devcontainer: update and validate .NET tooling",
-            "notability_score": 90,
-            "repo": "microsoft/vscode-remote-try-dotnet",
-            "url": "https://github.com/microsoft/vscode-remote-try-dotnet/pull/64"
-          }
-        ],
-        "top_repos": [
-          {
             "event_count": 5,
-            "repo": "dotnet/roslynator"
+            "repo": "Azure-Samples/azure-finops-agent"
           },
           {
-            "event_count": 5,
-            "repo": "microsoft/vscode-remote-try-dotnet"
+            "event_count": 3,
+            "repo": "MicrosoftDocs/azure-docs"
           },
           {
-            "event_count": 2,
-            "repo": "dotnet/runtime"
+            "event_count": 3,
+            "repo": "Azure/setup-azd"
           }
         ]
       },
       {
         "event_count": 8,
+        "noisy_event_count": 1,
+        "notable_event_count": 6,
+        "product_area": ".NET",
+        "release_count": 1,
+        "repo_count": 3,
+        "security_event_count": 0,
+        "top_events": [
+          {
+            "change_type": "release",
+            "committed_at": "2026-12-26T19:20:11Z",
+            "headline": "v5.1.1",
+            "notability_score": 90,
+            "repo": "dotnet/roslynator",
+            "url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1"
+          },
+          {
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-27T17:18:37Z",
+            "headline": "Fix RCS1174 to not report method with 'using' declaration in nested block",
+            "notability_score": 80,
+            "repo": "dotnet/roslynator",
+            "url": "https://github.com/dotnet/roslynator/pull/1945"
+          },
+          {
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-27T17:12:30Z",
+            "headline": "Fix RCS1112 to not combine 'Where' calls that use index",
+            "notability_score": 80,
+            "repo": "dotnet/roslynator",
+            "url": "https://github.com/dotnet/roslynator/pull/1944"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 6,
+            "repo": "dotnet/roslynator"
+          },
+          {
+            "event_count": 1,
+            "repo": "dotnet/MQTTnet"
+          },
+          {
+            "event_count": 1,
+            "repo": "dotnet/runtime"
+          }
+        ]
+      },
+      {
+        "event_count": 7,
         "noisy_event_count": 2,
-        "notable_event_count": 3,
+        "notable_event_count": 5,
         "product_area": "Unmapped Activity",
         "release_count": 0,
         "repo_count": 2,
@@ -2110,62 +2079,75 @@
         "top_events": [
           {
             "change_type": "docs_update",
-            "committed_at": "2026-12-25T18:06:02Z",
+            "committed_at": "2026-12-27T12:05:28Z",
             "headline": "Repo sync for protected branch",
             "notability_score": 90,
             "repo": "MicrosoftDocs/fabric-docs",
-            "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3641"
+            "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643"
           }
         ],
         "top_repos": [
           {
             "event_count": 5,
-            "repo": "microsoft/onnxruntime"
+            "repo": "MicrosoftDocs/fabric-docs"
           },
           {
-            "event_count": 3,
-            "repo": "MicrosoftDocs/fabric-docs"
+            "event_count": 2,
+            "repo": "microsoft/onnxruntime"
           }
         ]
       },
       {
-        "event_count": 9,
-        "noisy_event_count": 9,
-        "notable_event_count": 0,
-        "product_area": "Microsoft Graph",
+        "event_count": 2,
+        "noisy_event_count": 0,
+        "notable_event_count": 2,
+        "product_area": "PowerShell",
         "release_count": 0,
-        "repo_count": 2,
+        "repo_count": 1,
         "security_event_count": 0,
-        "top_events": [],
-        "top_repos": [
+        "top_events": [
           {
-            "event_count": 5,
-            "repo": "microsoft/kiota-java"
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-27T11:34:18Z",
+            "headline": "fix(hubs): Skip export files without data rows and keep data after a failed ingestion",
+            "notability_score": 90,
+            "repo": "microsoft/finops-toolkit",
+            "url": "https://github.com/microsoft/finops-toolkit/pull/2506"
           },
           {
-            "event_count": 4,
-            "repo": "microsoft/kiota-serialization-form-go"
+            "change_type": "docs_update",
+            "committed_at": "2026-12-27T11:33:56Z",
+            "headline": "docs(finops-hub): Correct shared key access and Fabric upgrade guidance",
+            "notability_score": 90,
+            "repo": "microsoft/finops-toolkit",
+            "url": "https://github.com/microsoft/finops-toolkit/pull/2503"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 2,
+            "repo": "microsoft/finops-toolkit"
           }
         ]
       }
     ],
-    "release_count": 0,
+    "release_count": 2,
     "report_json": "latest.json",
     "report_md": "latest.md",
-    "repos_with_movement": 27,
+    "repos_with_movement": 15,
     "summary_json": "latest.summary.json"
   },
-  "report_count": 194,
+  "report_count": 195,
   "schema_url": "schemas/report-index.v1.schema.json",
   "schema_version": 1,
   "top_products": [
     {
       "product": "Azure",
-      "report_count": 29700
+      "report_count": 29719
     },
     {
       "product": "Unmapped Activity",
-      "report_count": 11539
+      "report_count": 11544
     },
     {
       "product": "Microsoft Graph",
@@ -2173,7 +2155,7 @@
     },
     {
       "product": ".NET",
-      "report_count": 4896
+      "report_count": 4905
     },
     {
       "product": "Azure SDK",
@@ -2181,11 +2163,11 @@
     },
     {
       "product": "PowerShell",
-      "report_count": 3355
+      "report_count": 3359
     },
     {
       "product": "Azure AI",
-      "report_count": 2262
+      "report_count": 2266
     },
     {
       "product": "Identity",
@@ -2207,7 +2189,7 @@
   "top_recurring_repos": [
     {
       "full_name": "dotnet/runtime",
-      "report_count": 191
+      "report_count": 192
     },
     {
       "full_name": "Azure/azure-sdk-for-net",
@@ -2215,7 +2197,11 @@
     },
     {
       "full_name": "MicrosoftDocs/azure-docs",
-      "report_count": 179
+      "report_count": 180
+    },
+    {
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "report_count": 169
     },
     {
       "full_name": "Azure/azure-sdk-for-java",
@@ -2226,16 +2212,12 @@
       "report_count": 168
     },
     {
-      "full_name": "MicrosoftDocs/fabric-docs",
-      "report_count": 168
-    },
-    {
       "full_name": "Azure/azure-sdk-for-python",
       "report_count": 166
     },
     {
       "full_name": "microsoft/onnxruntime",
-      "report_count": 164
+      "report_count": 165
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-java",
@@ -2308,16 +2290,16 @@
   ],
   "trends": {
     "last_30_days": {
-      "default_branch_commits": 12813,
-      "release_count": 537,
+      "default_branch_commits": 12202,
+      "release_count": 528,
       "report_count": 30,
-      "repos_with_movement": 2330
+      "repos_with_movement": 2223
     },
     "last_7_days": {
-      "default_branch_commits": 1487,
-      "release_count": 64,
+      "default_branch_commits": 1560,
+      "release_count": 66,
       "report_count": 7,
-      "repos_with_movement": 330
+      "repos_with_movement": 333
     }
   }
 }

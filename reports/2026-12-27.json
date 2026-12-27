@@ -1,0 +1,3135 @@
+{
+  "activities": [
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:tool;org:dotnet;keyword:code",
+      "classification_version": "2026-06-08",
+      "commit_count": 45,
+      "commits": [
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:18:37Z",
+          "headline": "Fix RCS1174 to not report method with 'using' declaration in nested b\u2026",
+          "oid": "5e074fb8b6515ca141618030043e5413c36e4bf5",
+          "pr_number": 1945,
+          "pr_title": "Fix RCS1174 to not report method with 'using' declaration in nested block",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1945",
+          "url": "https://github.com/dotnet/roslynator/commit/5e074fb8b6515ca141618030043e5413c36e4bf5"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:12:30Z",
+          "headline": "Fix RCS1112 to not combine 'Where' calls that use index (#1944)",
+          "oid": "24145655d165463fad06c4e536f93b26a38e6756",
+          "pr_number": 1944,
+          "pr_title": "Fix RCS1112 to not combine 'Where' calls that use index",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1944",
+          "url": "https://github.com/dotnet/roslynator/commit/24145655d165463fad06c4e536f93b26a38e6756"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:03:40Z",
+          "headline": "Fix code fix for RCS1257 to not throw or change the value (#1942)",
+          "oid": "ea09eeaf150aefc47d45406e1825075943971408",
+          "pr_number": 1942,
+          "pr_title": "Fix code fix for RCS1257 to not throw or change the value",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1942",
+          "url": "https://github.com/dotnet/roslynator/commit/ea09eeaf150aefc47d45406e1825075943971408"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:03:34Z",
+          "headline": "Fix code fix for RCS1124 when the variable has an anonymous type (#1940)",
+          "oid": "be6efc1767aefa154416e8630b28ddc579a3d78a",
+          "pr_number": 1940,
+          "pr_title": "Fix code fix for RCS1124 when the variable has an anonymous type",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1940",
+          "url": "https://github.com/dotnet/roslynator/commit/be6efc1767aefa154416e8630b28ddc579a3d78a"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:03:22Z",
+          "headline": "Fix RCS1211 to not report 'else' in top-level statements (#1941)",
+          "oid": "71cad4d90e04892a2392a3b02941336a4114f2e8",
+          "pr_number": 1941,
+          "pr_title": "Fix RCS1211 to not report 'else' in top-level statements",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1941",
+          "url": "https://github.com/dotnet/roslynator/commit/71cad4d90e04892a2392a3b02941336a4114f2e8"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/roslynator",
+      "name": "roslynator",
+      "newest_commit_date": "2026-12-27T17:18:37Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [
+        {
+          "draft": false,
+          "html_url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1",
+          "name": "v5.1.1",
+          "prerelease": false,
+          "published_at": "2026-12-26T19:20:11Z",
+          "repo_full_name": "dotnet/roslynator",
+          "tag_name": "v5.1.1"
+        }
+      ],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 105,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 22,
+      "commits": [
+        {
+          "author": "Ali Reza Farahnak (@alfarahn)",
+          "committed_date": "2026-12-27T11:10:09Z",
+          "headline": "Merge pull request #215 from Azure-Samples/dependabot/github_actions/\u2026",
+          "oid": "e11850231d77e5d4dfb376072f75be2de32eb06e",
+          "pr_number": 215,
+          "pr_title": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/215",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/e11850231d77e5d4dfb376072f75be2de32eb06e"
+        },
+        {
+          "author": "alfarahn (@alfarahn)",
+          "committed_date": "2026-12-27T11:03:22Z",
+          "headline": "Record the action-gh-release 3.1.0 update",
+          "oid": "4a0d429351f707cca4d0acf83d8eac05b62d19ce",
+          "pr_number": 215,
+          "pr_title": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/215",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/4a0d429351f707cca4d0acf83d8eac05b62d19ce"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-27T11:02:07Z",
+          "headline": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "oid": "a2112bd22461ba6a168bc2c51677e6b5bbcb4003",
+          "pr_number": 215,
+          "pr_title": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/215",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/a2112bd22461ba6a168bc2c51677e6b5bbcb4003"
+        },
+        {
+          "author": "Ali Reza Farahnak (@alfarahn)",
+          "committed_date": "2026-12-27T10:41:57Z",
+          "headline": "Merge pull request #214 from Azure-Samples/chore/dependency-updates",
+          "oid": "6fe4e9b4030b44880de59191954d47eaee50574d",
+          "pr_number": 214,
+          "pr_title": "Merge the twelve open dependency updates",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/214",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/6fe4e9b4030b44880de59191954d47eaee50574d"
+        },
+        {
+          "author": "alfarahn (@alfarahn)",
+          "committed_date": "2026-12-27T10:14:31Z",
+          "headline": "Pin the CodeQL action to 4.39.7, which fixes GHSA-r4rr-x8p7-qv2x",
+          "oid": "0488ee62a23205b1b83b06744d670c9c715f7cc9",
+          "pr_number": 214,
+          "pr_title": "Merge the twelve open dependency updates",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/214",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/0488ee62a23205b1b83b06744d670c9c715f7cc9"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/azure-finops-agent",
+      "name": "azure-finops-agent",
+      "newest_commit_date": "2026-12-27T11:10:09Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 107,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "release-language",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "release"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "operator",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:cli;org:Azure;keyword:monitor",
+      "classification_version": "2026-06-08",
+      "commit_count": 20,
+      "commits": [
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:39:55Z",
+          "headline": "Merge pull request #563 from Azure/release/v0.16.3",
+          "oid": "91b49bbee46eb4440dabae5974d564eb5e459a21",
+          "pr_number": 563,
+          "pr_title": "Release v0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/563",
+          "url": "https://github.com/Azure/agentops/commit/91b49bbee46eb4440dabae5974d564eb5e459a21"
+        },
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:32:29Z",
+          "headline": "docs(changelog): list build and CI dependency bumps in 0.16.3",
+          "oid": "593b1cabc36b239521bf228048fada7ab4b4b229",
+          "pr_number": 563,
+          "pr_title": "Release v0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/563",
+          "url": "https://github.com/Azure/agentops/commit/593b1cabc36b239521bf228048fada7ab4b4b229"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T17:31:37Z",
+          "headline": "chore: prepare release 0.16.3",
+          "oid": "a30fb9ba97e40e95d746b7f9974f2e18a371b634",
+          "pr_number": 563,
+          "pr_title": "Release v0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/563",
+          "url": "https://github.com/Azure/agentops/commit/a30fb9ba97e40e95d746b7f9974f2e18a371b634"
+        },
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:24:48Z",
+          "headline": "Merge pull request #562 from Azure/sync-main-into-develop",
+          "oid": "01707e61aac0c29a53accdef96c06ea84b6e14e1",
+          "pr_number": 562,
+          "pr_title": "chore: sync main into develop before 0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/562",
+          "url": "https://github.com/Azure/agentops/commit/01707e61aac0c29a53accdef96c06ea84b6e14e1"
+        },
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:18:41Z",
+          "headline": "chore: sync main into develop before 0.16.3",
+          "oid": "836100b48c258fabd86d9be6b3e3e2f341771692",
+          "pr_number": 562,
+          "pr_title": "chore: sync main into develop before 0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/562",
+          "url": "https://github.com/Azure/agentops/commit/836100b48c258fabd86d9be6b3e3e2f341771692"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/agentops",
+      "name": "agentops",
+      "newest_commit_date": "2026-12-27T17:39:55Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [
+        {
+          "draft": false,
+          "html_url": "https://github.com/Azure/agentops/releases/tag/v0.16.3",
+          "name": "v0.16.3",
+          "prerelease": false,
+          "published_at": "2026-12-27T17:57:08Z",
+          "repo_full_name": "Azure/agentops",
+          "tag_name": "v0.16.3"
+        }
+      ],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 145,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "release",
+          "release-language",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "release"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "Azure/agentops"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;keyword:tool;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 7,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T18:05:04Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "98f7860d1ee1fd8beec3454be8d65ebcf120e37d",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/98f7860d1ee1fd8beec3454be8d65ebcf120e37d"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T16:04:19Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "1e9bacafd9db368e9921e0151136c82cf079d9b5",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/1e9bacafd9db368e9921e0151136c82cf079d9b5"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T15:03:54Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "75972c69b46a560c15bd833892972ce66eacd114",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/75972c69b46a560c15bd833892972ce66eacd114"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T13:03:58Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "820af0b5993c45d051cb684cbd01cf9e6e3ce7ad",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/820af0b5993c45d051cb684cbd01cf9e6e3ce7ad"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T12:06:31Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "e4ab9e321abe89498bad6c14a373e588a1ce1536",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/e4ab9e321abe89498bad6c14a373e588a1ce1536"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/Spec2Cloud",
+      "name": "Spec2Cloud",
+      "newest_commit_date": "2026-12-27T18:05:04Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 5,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 5,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-27T12:05:47Z",
+          "headline": "Merge pull request #3643 from MicrosoftDocs/main639339699312897960syn\u2026",
+          "oid": "3e586af9b47c8c49647dd736a2a029cc58a75960",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/3e586af9b47c8c49647dd736a2a029cc58a75960"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-27T12:05:28Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "23c42957840f3c587cdc207917f84bfad14d0d72",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/23c42957840f3c587cdc207917f84bfad14d0d72"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-27T12:02:19Z",
+          "headline": "Merge pull request #17987 from MicrosoftDocs/main",
+          "oid": "8912e0fdeea6e715efdacafd3873f166daf76143",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/8912e0fdeea6e715efdacafd3873f166daf76143"
+        },
+        {
+          "author": "Xu JIANG (@xujxu)",
+          "committed_date": "2026-12-27T08:29:52Z",
+          "headline": "Remove outdated MQTT data preview and source CI/CD limitations (#17983)",
+          "oid": "2e72217d5b3b5397a13bdc158de9ceda7d960dc5",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/2e72217d5b3b5397a13bdc158de9ceda7d960dc5"
+        },
+        {
+          "author": "NanditaSa (@NanditaSa)",
+          "committed_date": "2026-12-27T08:29:24Z",
+          "headline": "Topn filter (#17970)",
+          "oid": "4b4efa9f511e006c7c94af4296e87cba1c45707a",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/4b4efa9f511e006c7c94af4296e87cba1c45707a"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-12-27T12:05:47Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 3,
+        "score": 90,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release-language",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-27T12:37:57Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "1c70df976690543481b719cf55038106e6eb177b",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/1c70df976690543481b719cf55038106e6eb177b"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-27T12:37:11Z",
+          "headline": "Merge pull request #323950 from MicrosoftDocs/main",
+          "oid": "781629a743a6c3c9ffce9c0f169827b6a5b4cc18",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/781629a743a6c3c9ffce9c0f169827b6a5b4cc18"
+        },
+        {
+          "author": "Keyan Song (@mskeyansong)",
+          "committed_date": "2026-12-27T09:22:24Z",
+          "headline": "Batch: fix the Azure CLI commands that create an account and change i\u2026",
+          "oid": "0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-12-27T12:37:57Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 2,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:cli;org:Azure;keyword:developer",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:44:49Z",
+          "headline": "Bump the \"all-dependencies\" group with 1 update across multiple ecosy\u2026",
+          "oid": "c6e3fcf4ddb5df0f57e060ca6eb3b4440577397a",
+          "pr_number": 665,
+          "pr_title": "Bump the \"all-dependencies\" group with 1 update across multiple ecosystems",
+          "pr_url": "https://github.com/Azure/setup-azd/pull/665",
+          "url": "https://github.com/Azure/setup-azd/commit/c6e3fcf4ddb5df0f57e060ca6eb3b4440577397a"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:38:44Z",
+          "headline": "build(deps-dev): bump semver from 6.3.1 to 6.3.2 (#666)",
+          "oid": "36b1f8f89a0e195d3cf8ca99cb2ee43f35a6e1ca",
+          "pr_number": 666,
+          "pr_title": "build(deps-dev): bump semver from 6.3.1 to 6.3.2",
+          "pr_url": "https://github.com/Azure/setup-azd/pull/666",
+          "url": "https://github.com/Azure/setup-azd/commit/36b1f8f89a0e195d3cf8ca99cb2ee43f35a6e1ca"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:38:23Z",
+          "headline": "build(deps): bump the all-dependencies group across 1 directory with \u2026",
+          "oid": "16da30e1067dec3daa482087ea27b5b0293538cb",
+          "pr_number": 668,
+          "pr_title": "Bump the \"all-dependencies\" group with 1 update across multiple ecosystems",
+          "pr_url": "https://github.com/Azure/setup-azd/pull/668",
+          "url": "https://github.com/Azure/setup-azd/commit/16da30e1067dec3daa482087ea27b5b0293538cb"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/setup-azd",
+      "name": "setup-azd",
+      "newest_commit_date": "2026-12-26T22:44:49Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 0,
+        "score": 18,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:cli;org:Azure;keyword:developer",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:37:43Z",
+          "headline": "chore(deps): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4\u2026",
+          "oid": "618994a0f91ea44ff98978311b5739b52848b915",
+          "pr_number": 1162,
+          "pr_title": "chore(deps): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4",
+          "pr_url": "https://github.com/Azure/awesome-azd/pull/1162",
+          "url": "https://github.com/Azure/awesome-azd/commit/618994a0f91ea44ff98978311b5739b52848b915"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:37:22Z",
+          "headline": "chore(deps-dev): bump http-cache-semantics in /website (#1163)",
+          "oid": "57507bbb1c3ba06669e03bb570c568478e46c103",
+          "pr_number": 1163,
+          "pr_title": "chore(deps-dev): bump http-cache-semantics from 4.2.0 to 4.3.0 in /website",
+          "pr_url": "https://github.com/Azure/awesome-azd/pull/1163",
+          "url": "https://github.com/Azure/awesome-azd/commit/57507bbb1c3ba06669e03bb570c568478e46c103"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:37:07Z",
+          "headline": "chore(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 (\u2026",
+          "oid": "24a1a8e7c4851965a74f55dd8dbc8ddc476ba444",
+          "pr_number": 1164,
+          "pr_title": "chore(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1",
+          "pr_url": "https://github.com/Azure/awesome-azd/pull/1164",
+          "url": "https://github.com/Azure/awesome-azd/commit/24a1a8e7c4851965a74f55dd8dbc8ddc476ba444"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/awesome-azd",
+      "name": "awesome-azd",
+      "newest_commit_date": "2026-12-26T22:37:43Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 0,
+        "score": 18,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:platform;fallback:Unknown;keyword:training",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "TheWindOfPartingIsAlwaysCold (@tinymonster123)",
+          "committed_date": "2026-12-27T15:24:06Z",
+          "headline": "[WebGPU] Tile MatMulNBitsSmallM along M to avoid WideTile cliff and n\u2026",
+          "oid": "eb6af0d87a696dd96d7b93b01f301a8be3f2e26e",
+          "pr_number": 34921,
+          "pr_title": "[WebGPU] Tile MatMulNBitsSmallM along M to avoid WideTile cliff and narrow-N starvation",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34921",
+          "url": "https://github.com/microsoft/onnxruntime/commit/eb6af0d87a696dd96d7b93b01f301a8be3f2e26e"
+        },
+        {
+          "author": "Yang Gu (@gyagp)",
+          "committed_date": "2026-12-26T16:19:50Z",
+          "headline": "[WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexin\u2026",
+          "oid": "5a90d7fbcb34ff9e7429925d316dbd75916e185f",
+          "pr_number": 34838,
+          "pr_title": "[WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexing in Pad",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34838",
+          "url": "https://github.com/microsoft/onnxruntime/commit/5a90d7fbcb34ff9e7429925d316dbd75916e185f"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/onnxruntime",
+      "name": "onnxruntime",
+      "newest_commit_date": "2026-12-27T15:24:06Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T14:29:32Z",
+          "headline": "Document native Azure AI Gateway (v7.7.0) (#199)",
+          "oid": "fd25e51ef5cac4703b42448376366bdee9460b84",
+          "pr_number": 199,
+          "pr_title": "Document native Azure AI Gateway (v7.7.0)",
+          "pr_url": "https://github.com/Azure/AI-Landing-Zones/pull/199",
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/fd25e51ef5cac4703b42448376366bdee9460b84"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T00:21:57Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "7a10b3be3ed1a6978396d89b66f0e6ee501bd867",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/7a10b3be3ed1a6978396d89b66f0e6ee501bd867"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-12-27T14:29:32Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "azure ai"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:tool;keyword:powershell;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Roland Krummenacher (@RolandKrummenacher)",
+          "committed_date": "2026-12-27T11:34:18Z",
+          "headline": "fix(hubs): Skip export files without data rows and keep data after a \u2026",
+          "oid": "2d606dec7d98a7e2f2321f5a95cfed61c9e35085",
+          "pr_number": 2506,
+          "pr_title": "fix(hubs): Skip export files without data rows and keep data after a failed ingestion",
+          "pr_url": "https://github.com/microsoft/finops-toolkit/pull/2506",
+          "url": "https://github.com/microsoft/finops-toolkit/commit/2d606dec7d98a7e2f2321f5a95cfed61c9e35085"
+        },
+        {
+          "author": "Roland Krummenacher (@RolandKrummenacher)",
+          "committed_date": "2026-12-27T11:33:56Z",
+          "headline": "docs(finops-hub): Correct shared key access and Fabric upgrade guidan\u2026",
+          "oid": "b19225bddb1773ae6bbcaf0d69efda01e010eec7",
+          "pr_number": 2503,
+          "pr_title": "docs(finops-hub): Correct shared key access and Fabric upgrade guidance",
+          "pr_url": "https://github.com/microsoft/finops-toolkit/pull/2503",
+          "url": "https://github.com/microsoft/finops-toolkit/commit/b19225bddb1773ae6bbcaf0d69efda01e010eec7"
+        }
+      ],
+      "default_branch": "dev",
+      "full_name": "microsoft/finops-toolkit",
+      "name": "finops-toolkit",
+      "newest_commit_date": "2026-12-27T11:34:18Z",
+      "org": "microsoft",
+      "product_area": "PowerShell",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:PowerShell",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "powershell"
+          ],
+          "products": [
+            "PowerShell"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;keyword:api;org:Azure-Samples;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-27T08:03:01Z",
+          "headline": "chore(deps-dev): bump sharp from 0.34.3 to 0.35.5 in /src/pizza-data \u2026",
+          "oid": "d81ecd220da723e97e225027197051d3f6811dfe",
+          "pr_number": 178,
+          "pr_title": "chore(deps-dev): bump sharp from 0.34.3 to 0.35.5 in /src/pizza-data",
+          "pr_url": "https://github.com/Azure-Samples/pizza-mcp-agents/pull/178",
+          "url": "https://github.com/Azure-Samples/pizza-mcp-agents/commit/d81ecd220da723e97e225027197051d3f6811dfe"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/pizza-mcp-agents",
+      "name": "pizza-mcp-agents",
+      "newest_commit_date": "2026-12-27T08:03:01Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "product:Azure AI",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:cli;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "SeppPenner (@SeppPenner)",
+          "committed_date": "2026-12-26T20:15:59Z",
+          "headline": "Add UseProxyProtocol() for Kestrel endpoints (#2302)",
+          "oid": "5ad7e35e21ece3f68dea13d85d28b7f114b2b637",
+          "pr_number": 2302,
+          "pr_title": "Add UseProxyProtocol() for Kestrel endpoints",
+          "pr_url": "https://github.com/dotnet/MQTTnet/pull/2302",
+          "url": "https://github.com/dotnet/MQTTnet/commit/5ad7e35e21ece3f68dea13d85d28b7f114b2b637"
+        }
+      ],
+      "default_branch": "master",
+      "full_name": "dotnet/MQTTnet",
+      "name": "MQTTnet",
+      "newest_commit_date": "2026-12-26T20:15:59Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Matt Mitchell (@mmitche)",
+          "committed_date": "2026-12-26T18:44:14Z",
+          "headline": "Use the Helix job monitor for JIT outerloop and related test pipeline\u2026",
+          "oid": "83d6db9706cf44e29cf650e0c08e571d9fe7a773",
+          "pr_number": 139837,
+          "pr_title": "Use the Helix job monitor for JIT outerloop and related test pipelines",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139837",
+          "url": "https://github.com/dotnet/runtime/commit/83d6db9706cf44e29cf650e0c08e571d9fe7a773"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-12-26T18:44:14Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;category:samples;org:Azure-Samples;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T16:52:15Z",
+          "headline": "chore(deps): bump actions/upload-pages-artifact (#169)",
+          "oid": "1eb8920e0e60222c48f3ed7f7583b959d1d424c0",
+          "pr_number": 169,
+          "pr_title": "chore(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 in the github-actions group",
+          "pr_url": "https://github.com/Azure-Samples/sherpa/pull/169",
+          "url": "https://github.com/Azure-Samples/sherpa/commit/1eb8920e0e60222c48f3ed7f7583b959d1d424c0"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/sherpa",
+      "name": "sherpa",
+      "newest_commit_date": "2026-12-26T16:52:15Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    }
+  ],
+  "artifact_type": "tracker-report",
+  "artifact_version": "1.0.0",
+  "event_stream": {
+    "commit_event_count": 44,
+    "dated_path": "reports/2026-12-27.events.ndjson",
+    "event_count": 46,
+    "latest_path": "reports/latest.events.ndjson",
+    "release_event_count": 2,
+    "schema_url": "schemas/event.v1.schema.json"
+  },
+  "events_calibration": {},
+  "events_prefilter": {
+    "enabled": false,
+    "mode": "off"
+  },
+  "filters": {
+    "categories": [
+      "docs",
+      "reference",
+      "samples",
+      "training"
+    ],
+    "events_prefilter_mode": "off",
+    "include_archived": false,
+    "include_forks": false,
+    "include_other": false
+  },
+  "generated_at": "2026-12-27T18:31:22.617314Z",
+  "graphql": {
+    "batch_size": 35,
+    "candidate_repos": 47,
+    "count_batches": 2,
+    "detail_batches": 1,
+    "max_commits": 5,
+    "mode": "two-stage",
+    "remaining_at_start": 5000,
+    "repos_counted": 47,
+    "repos_enriched": 15,
+    "repos_with_count": 15,
+    "repos_with_movement": 15,
+    "requested_batch_size": 0,
+    "stage_one_total_commits": 118,
+    "strategy": "balanced"
+  },
+  "lifecycle": {
+    "archived_changed": [],
+    "available": true,
+    "category_changed": [],
+    "completed_at": "2026-12-27T18:30:57.252052Z",
+    "counts": {
+      "archived_changed": 0,
+      "category_changed": 0,
+      "default_branch_changed": 0,
+      "fork_changed": 0,
+      "new_repos": 0,
+      "removed_repos": 0
+    },
+    "default_branch_changed": [],
+    "fork_changed": [],
+    "mode": "incremental",
+    "new_repos": [],
+    "orgs_completed": [
+      "Azure",
+      "Azure-Samples",
+      "MicrosoftDocs",
+      "MicrosoftLearning",
+      "OfficeDev",
+      "PowerShell",
+      "SharePoint",
+      "aspnet",
+      "dotnet",
+      "microsoft",
+      "microsoftgraph"
+    ],
+    "removed_repos": []
+  },
+  "noise_summary": {
+    "actor_types": {
+      "automation": 10,
+      "bot": 9,
+      "human": 6
+    },
+    "change_types": {
+      "ci_infra": 1,
+      "dependency_update": 14,
+      "docs_update": 4,
+      "release": 1,
+      "sample_update": 5
+    },
+    "event_count": 25,
+    "top_repos": [
+      {
+        "event_count": 5,
+        "repo": "Azure-Samples/Spec2Cloud"
+      },
+      {
+        "event_count": 5,
+        "repo": "Azure-Samples/azure-finops-agent"
+      },
+      {
+        "event_count": 3,
+        "repo": "Azure/setup-azd"
+      },
+      {
+        "event_count": 3,
+        "repo": "Azure/awesome-azd"
+      },
+      {
+        "event_count": 2,
+        "repo": "Azure/agentops"
+      }
+    ]
+  },
+  "notable_changes": [
+    {
+      "actor_type": "unknown",
+      "author": "",
+      "category": "samples",
+      "change_type": "release",
+      "commit_url": "https://github.com/Azure/agentops/releases/tag/v0.16.3",
+      "committed_at": "2026-12-27T17:57:08Z",
+      "customer_visible": "true",
+      "event_id": "github_release:Azure/agentops:v0.16.3",
+      "headline": "v0.16.3",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "release"
+      ],
+      "notability_score": 100,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "Azure/agentops"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paulo Lacerda (@placerda)",
+      "category": "samples",
+      "change_type": "release",
+      "commit_url": "https://github.com/Azure/agentops/commit/91b49bbee46eb4440dabae5974d564eb5e459a21",
+      "committed_at": "2026-12-27T17:39:55Z",
+      "customer_visible": "true",
+      "event_id": "github_commit:Azure/agentops:91b49bbee46eb4440dabae5974d564eb5e459a21",
+      "headline": "Merge pull request #563 from Azure/release/v0.16.3",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "release",
+        "human_authored"
+      ],
+      "notability_score": 100,
+      "pr_number": 563,
+      "pr_title": "Release v0.16.3",
+      "pr_url": "https://github.com/Azure/agentops/pull/563",
+      "product_area": "Azure",
+      "repo": "Azure/agentops"
+    },
+    {
+      "actor_type": "unknown",
+      "author": "",
+      "category": "docs",
+      "change_type": "release",
+      "commit_url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1",
+      "committed_at": "2026-12-26T19:20:11Z",
+      "customer_visible": "true",
+      "event_id": "github_release:dotnet/roslynator:v5.1.1",
+      "headline": "v5.1.1",
+      "noise_level": "low",
+      "notability_reason": [
+        "release"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": ".NET",
+      "repo": "dotnet/roslynator"
+    },
+    {
+      "actor_type": "human",
+      "author": "Roland Krummenacher (@RolandKrummenacher)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/microsoft/finops-toolkit/commit/2d606dec7d98a7e2f2321f5a95cfed61c9e35085",
+      "committed_at": "2026-12-27T11:34:18Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/finops-toolkit:2d606dec7d98a7e2f2321f5a95cfed61c9e35085",
+      "headline": "fix(hubs): Skip export files without data rows and keep data after a \u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 2506,
+      "pr_title": "fix(hubs): Skip export files without data rows and keep data after a failed ingestion",
+      "pr_url": "https://github.com/microsoft/finops-toolkit/pull/2506",
+      "product_area": "PowerShell",
+      "repo": "microsoft/finops-toolkit"
+    },
+    {
+      "actor_type": "human",
+      "author": "Keyan Song (@mskeyansong)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6",
+      "committed_at": "2026-12-27T09:22:24Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6",
+      "headline": "Batch: fix the Azure CLI commands that create an account and change i\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paulo Lacerda (@placerda)",
+      "category": "samples",
+      "change_type": "sample_update",
+      "commit_url": "https://github.com/Azure/agentops/commit/01707e61aac0c29a53accdef96c06ea84b6e14e1",
+      "committed_at": "2026-12-27T17:24:48Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure/agentops:01707e61aac0c29a53accdef96c06ea84b6e14e1",
+      "headline": "Merge pull request #562 from Azure/sync-main-into-develop",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 562,
+      "pr_title": "chore: sync main into develop before 0.16.3",
+      "pr_url": "https://github.com/Azure/agentops/pull/562",
+      "product_area": "Azure",
+      "repo": "Azure/agentops"
+    },
+    {
+      "actor_type": "human",
+      "author": "Paulo Lacerda (@placerda)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/Azure/AI-Landing-Zones/commit/fd25e51ef5cac4703b42448376366bdee9460b84",
+      "committed_at": "2026-12-27T14:29:32Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure/AI-Landing-Zones:fd25e51ef5cac4703b42448376366bdee9460b84",
+      "headline": "Document native Azure AI Gateway (v7.7.0) (#199)",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 199,
+      "pr_title": "Document native Azure AI Gateway (v7.7.0)",
+      "pr_url": "https://github.com/Azure/AI-Landing-Zones/pull/199",
+      "product_area": "Azure",
+      "repo": "Azure/AI-Landing-Zones"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/1c70df976690543481b719cf55038106e6eb177b",
+      "committed_at": "2026-12-27T12:37:57Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:1c70df976690543481b719cf55038106e6eb177b",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Learn Build Service GitHub App",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/fabric-docs/commit/23c42957840f3c587cdc207917f84bfad14d0d72",
+      "committed_at": "2026-12-27T12:05:28Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/fabric-docs:23c42957840f3c587cdc207917f84bfad14d0d72",
+      "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 3643,
+      "pr_title": "Repo sync for protected branch",
+      "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+      "product_area": "Unknown",
+      "repo": "MicrosoftDocs/fabric-docs"
+    },
+    {
+      "actor_type": "human",
+      "author": "Roland Krummenacher (@RolandKrummenacher)",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/microsoft/finops-toolkit/commit/b19225bddb1773ae6bbcaf0d69efda01e010eec7",
+      "committed_at": "2026-12-27T11:33:56Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/finops-toolkit:b19225bddb1773ae6bbcaf0d69efda01e010eec7",
+      "headline": "docs(finops-hub): Correct shared key access and Fabric upgrade guidan\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "watchlist",
+        "human_authored"
+      ],
+      "notability_score": 90,
+      "pr_number": 2503,
+      "pr_title": "docs(finops-hub): Correct shared key access and Fabric upgrade guidance",
+      "pr_url": "https://github.com/microsoft/finops-toolkit/pull/2503",
+      "product_area": "PowerShell",
+      "repo": "microsoft/finops-toolkit"
+    },
+    {
+      "actor_type": "human",
+      "author": "Josef Pihrt (@josefpihrt)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/roslynator/commit/5e074fb8b6515ca141618030043e5413c36e4bf5",
+      "committed_at": "2026-12-27T17:18:37Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/roslynator:5e074fb8b6515ca141618030043e5413c36e4bf5",
+      "headline": "Fix RCS1174 to not report method with 'using' declaration in nested b\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 80,
+      "pr_number": 1945,
+      "pr_title": "Fix RCS1174 to not report method with 'using' declaration in nested block",
+      "pr_url": "https://github.com/dotnet/roslynator/pull/1945",
+      "product_area": ".NET",
+      "repo": "dotnet/roslynator"
+    },
+    {
+      "actor_type": "human",
+      "author": "Josef Pihrt (@josefpihrt)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/roslynator/commit/24145655d165463fad06c4e536f93b26a38e6756",
+      "committed_at": "2026-12-27T17:12:30Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/roslynator:24145655d165463fad06c4e536f93b26a38e6756",
+      "headline": "Fix RCS1112 to not combine 'Where' calls that use index (#1944)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 80,
+      "pr_number": 1944,
+      "pr_title": "Fix RCS1112 to not combine 'Where' calls that use index",
+      "pr_url": "https://github.com/dotnet/roslynator/pull/1944",
+      "product_area": ".NET",
+      "repo": "dotnet/roslynator"
+    },
+    {
+      "actor_type": "human",
+      "author": "Josef Pihrt (@josefpihrt)",
+      "category": "docs",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/dotnet/roslynator/commit/ea09eeaf150aefc47d45406e1825075943971408",
+      "committed_at": "2026-12-27T17:03:40Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/roslynator:ea09eeaf150aefc47d45406e1825075943971408",
+      "headline": "Fix code fix for RCS1257 to not throw or change the value (#1942)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 80,
+      "pr_number": 1942,
+      "pr_title": "Fix code fix for RCS1257 to not throw or change the value",
+      "pr_url": "https://github.com/dotnet/roslynator/pull/1942",
+      "product_area": ".NET",
+      "repo": "dotnet/roslynator"
+    },
+    {
+      "actor_type": "automation",
+      "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/MicrosoftDocs/azure-docs/commit/781629a743a6c3c9ffce9c0f169827b6a5b4cc18",
+      "committed_at": "2026-12-27T12:37:11Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:MicrosoftDocs/azure-docs:781629a743a6c3c9ffce9c0f169827b6a5b4cc18",
+      "headline": "Merge pull request #323950 from MicrosoftDocs/main",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "MicrosoftDocs/azure-docs"
+    },
+    {
+      "actor_type": "automation",
+      "author": "github-actions[bot] (@github-actions[bot])",
+      "category": "docs",
+      "change_type": "docs_update",
+      "commit_url": "https://github.com/Azure/AI-Landing-Zones/commit/7a10b3be3ed1a6978396d89b66f0e6ee501bd867",
+      "committed_at": "2026-12-27T00:21:57Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:Azure/AI-Landing-Zones:7a10b3be3ed1a6978396d89b66f0e6ee501bd867",
+      "headline": "docs: refresh validated planner prices",
+      "noise_level": "medium",
+      "notability_reason": [
+        "watchlist",
+        "automation_or_bot"
+      ],
+      "notability_score": 70,
+      "pr_number": null,
+      "pr_title": null,
+      "pr_url": null,
+      "product_area": "Azure",
+      "repo": "Azure/AI-Landing-Zones"
+    },
+    {
+      "actor_type": "human",
+      "author": "Yang Gu (@gyagp)",
+      "category": "samples",
+      "change_type": "bug_fix",
+      "commit_url": "https://github.com/microsoft/onnxruntime/commit/5a90d7fbcb34ff9e7429925d316dbd75916e185f",
+      "committed_at": "2026-12-26T16:19:50Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/onnxruntime:5a90d7fbcb34ff9e7429925d316dbd75916e185f",
+      "headline": "[WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexin\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 52,
+      "pr_number": 34838,
+      "pr_title": "[WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexing in Pad",
+      "pr_url": "https://github.com/microsoft/onnxruntime/pull/34838",
+      "product_area": "Unknown",
+      "repo": "microsoft/onnxruntime"
+    },
+    {
+      "actor_type": "human",
+      "author": "TheWindOfPartingIsAlwaysCold (@tinymonster123)",
+      "category": "samples",
+      "change_type": "sample_update",
+      "commit_url": "https://github.com/microsoft/onnxruntime/commit/eb6af0d87a696dd96d7b93b01f301a8be3f2e26e",
+      "committed_at": "2026-12-27T15:24:06Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:microsoft/onnxruntime:eb6af0d87a696dd96d7b93b01f301a8be3f2e26e",
+      "headline": "[WebGPU] Tile MatMulNBitsSmallM along M to avoid WideTile cliff and n\u2026",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 52,
+      "pr_number": 34921,
+      "pr_title": "[WebGPU] Tile MatMulNBitsSmallM along M to avoid WideTile cliff and narrow-N starvation",
+      "pr_url": "https://github.com/microsoft/onnxruntime/pull/34921",
+      "product_area": "Unknown",
+      "repo": "microsoft/onnxruntime"
+    },
+    {
+      "actor_type": "human",
+      "author": "SeppPenner (@SeppPenner)",
+      "category": "docs",
+      "change_type": "feature",
+      "commit_url": "https://github.com/dotnet/MQTTnet/commit/5ad7e35e21ece3f68dea13d85d28b7f114b2b637",
+      "committed_at": "2026-12-26T20:15:59Z",
+      "customer_visible": "unknown",
+      "event_id": "github_commit:dotnet/MQTTnet:5ad7e35e21ece3f68dea13d85d28b7f114b2b637",
+      "headline": "Add UseProxyProtocol() for Kestrel endpoints (#2302)",
+      "noise_level": "low",
+      "notability_reason": [
+        "human_authored"
+      ],
+      "notability_score": 51,
+      "pr_number": 2302,
+      "pr_title": "Add UseProxyProtocol() for Kestrel endpoints",
+      "pr_url": "https://github.com/dotnet/MQTTnet/pull/2302",
+      "product_area": ".NET",
+      "repo": "dotnet/MQTTnet"
+    }
+  ],
+  "product_area_summary": [
+    {
+      "event_count": 29,
+      "noisy_event_count": 22,
+      "notable_event_count": 10,
+      "product_area": "Azure",
+      "release_count": 1,
+      "repo_count": 9,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-27T17:57:08Z",
+          "headline": "v0.16.3",
+          "notability_score": 100,
+          "repo": "Azure/agentops",
+          "url": "https://github.com/Azure/agentops/releases/tag/v0.16.3"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-27T17:39:55Z",
+          "headline": "Release v0.16.3",
+          "notability_score": 100,
+          "repo": "Azure/agentops",
+          "url": "https://github.com/Azure/agentops/pull/563"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T09:22:24Z",
+          "headline": "Batch: fix the Azure CLI commands that create an account and change i\u2026",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/azure-docs",
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "Azure/agentops"
+        },
+        {
+          "event_count": 5,
+          "repo": "Azure-Samples/Spec2Cloud"
+        },
+        {
+          "event_count": 5,
+          "repo": "Azure-Samples/azure-finops-agent"
+        },
+        {
+          "event_count": 3,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "Azure/setup-azd"
+        }
+      ]
+    },
+    {
+      "event_count": 8,
+      "noisy_event_count": 1,
+      "notable_event_count": 6,
+      "product_area": ".NET",
+      "release_count": 1,
+      "repo_count": 3,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-26T19:20:11Z",
+          "headline": "v5.1.1",
+          "notability_score": 90,
+          "repo": "dotnet/roslynator",
+          "url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T17:18:37Z",
+          "headline": "Fix RCS1174 to not report method with 'using' declaration in nested block",
+          "notability_score": 80,
+          "repo": "dotnet/roslynator",
+          "url": "https://github.com/dotnet/roslynator/pull/1945"
+        },
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T17:12:30Z",
+          "headline": "Fix RCS1112 to not combine 'Where' calls that use index",
+          "notability_score": 80,
+          "repo": "dotnet/roslynator",
+          "url": "https://github.com/dotnet/roslynator/pull/1944"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 6,
+          "repo": "dotnet/roslynator"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/MQTTnet"
+        },
+        {
+          "event_count": 1,
+          "repo": "dotnet/runtime"
+        }
+      ]
+    },
+    {
+      "event_count": 7,
+      "noisy_event_count": 2,
+      "notable_event_count": 5,
+      "product_area": "Unmapped Activity",
+      "release_count": 0,
+      "repo_count": 2,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-27T12:05:28Z",
+          "headline": "Repo sync for protected branch",
+          "notability_score": 90,
+          "repo": "MicrosoftDocs/fabric-docs",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/fabric-docs"
+        },
+        {
+          "event_count": 2,
+          "repo": "microsoft/onnxruntime"
+        }
+      ]
+    },
+    {
+      "event_count": 2,
+      "noisy_event_count": 0,
+      "notable_event_count": 2,
+      "product_area": "PowerShell",
+      "release_count": 0,
+      "repo_count": 1,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2026-12-27T11:34:18Z",
+          "headline": "fix(hubs): Skip export files without data rows and keep data after a failed ingestion",
+          "notability_score": 90,
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2506"
+        },
+        {
+          "change_type": "docs_update",
+          "committed_at": "2026-12-27T11:33:56Z",
+          "headline": "docs(finops-hub): Correct shared key access and Fabric upgrade guidance",
+          "notability_score": 90,
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2503"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 2,
+          "repo": "microsoft/finops-toolkit"
+        }
+      ]
+    }
+  ],
+  "recent_repo_creations": [],
+  "releases": {
+    "items": [
+      {
+        "draft": false,
+        "html_url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1",
+        "name": "v5.1.1",
+        "prerelease": false,
+        "published_at": "2026-12-26T19:20:11Z",
+        "repo_full_name": "dotnet/roslynator",
+        "tag_name": "v5.1.1"
+      },
+      {
+        "draft": false,
+        "html_url": "https://github.com/Azure/agentops/releases/tag/v0.16.3",
+        "name": "v0.16.3",
+        "prerelease": false,
+        "published_at": "2026-12-27T17:57:08Z",
+        "repo_full_name": "Azure/agentops",
+        "tag_name": "v0.16.3"
+      }
+    ],
+    "summary": {
+      "candidate_repo_cap": 150,
+      "enabled": true,
+      "error_count": 0,
+      "errors": [],
+      "max_releases_per_repo": 5,
+      "mode": "candidates-and-watched",
+      "repos_checked": 150,
+      "repos_with_releases": 2,
+      "requests_changed": 150,
+      "requests_checked": 150,
+      "requests_not_modified": 0
+    }
+  },
+  "schema_url": "schemas/report.v1.schema.json",
+  "schema_version": 1,
+  "source": {
+    "commit": "cbb3e5ac57480c6a38dc61aac9d42db7daeffbdc",
+    "repository": "AZMadeEZ/MS-Repo-Tracker",
+    "workflow": "Microsoft Repo Change Digest",
+    "workflow_run_id": "52152741054",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/52152741054"
+  },
+  "summaries": {
+    "by_category": {
+      "docs": 8,
+      "samples": 7
+    },
+    "by_org": {
+      "Azure": 4,
+      "Azure-Samples": 4,
+      "MicrosoftDocs": 2,
+      "dotnet": 3,
+      "microsoft": 2
+    },
+    "signals": {
+      "bot_or_dependency_noise": [
+        {
+          "full_name": "Azure/setup-azd",
+          "score": 18,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/awesome-azd",
+          "score": 18,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/pizza-mcp-agents",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "product:Azure AI",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/sherpa",
+          "score": 0,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples"
+          ],
+          "watchlist_matches": {}
+        },
+        {
+          "full_name": "Azure-Samples/Spec2Cloud",
+          "score": 0,
+          "tags": [
+            "bot-only",
+            "samples"
+          ],
+          "watchlist_matches": {}
+        }
+      ],
+      "high_signal": [
+        {
+          "full_name": "Azure/agentops",
+          "score": 145,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "release",
+            "release-language",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "release"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "Azure/agentops"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/azure-finops-agent",
+          "score": 107,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "release-language",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "release"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "dotnet/roslynator",
+          "score": 105,
+          "tags": [
+            "docs",
+            "human-authored",
+            "release"
+          ],
+          "watchlist_matches": {}
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 90,
+          "tags": [
+            "docs",
+            "human-authored",
+            "release-language",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/finops-toolkit",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:PowerShell",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "powershell"
+            ],
+            "products": [
+              "PowerShell"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "azure ai"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        }
+      ],
+      "tag_counts": {
+        "bot-only": 5,
+        "dependency-noise": 4,
+        "docs": 8,
+        "human-authored": 10,
+        "product:Azure AI": 4,
+        "product:PowerShell": 1,
+        "release": 2,
+        "release-language": 3,
+        "samples": 7,
+        "watchlist": 9
+      },
+      "watched": [
+        {
+          "full_name": "Azure/agentops",
+          "score": 145,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "release",
+            "release-language",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "release"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure AI"
+            ],
+            "repos": [
+              "Azure/agentops"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/azure-finops-agent",
+          "score": 107,
+          "tags": [
+            "human-authored",
+            "product:Azure AI",
+            "release-language",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent",
+              "release"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/fabric-docs",
+          "score": 90,
+          "tags": [
+            "docs",
+            "human-authored",
+            "release-language",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ]
+          }
+        },
+        {
+          "full_name": "MicrosoftDocs/azure-docs",
+          "score": 78,
+          "tags": [
+            "docs",
+            "human-authored",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "MicrosoftDocs"
+            ],
+            "repos": [
+              "MicrosoftDocs/azure-docs"
+            ]
+          }
+        },
+        {
+          "full_name": "microsoft/finops-toolkit",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:PowerShell",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "powershell"
+            ],
+            "products": [
+              "PowerShell"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/AI-Landing-Zones",
+          "score": 77,
+          "tags": [
+            "docs",
+            "human-authored",
+            "product:Azure AI",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "azure ai"
+            ],
+            "orgs": [
+              "Azure"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/setup-azd",
+          "score": 18,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure/awesome-azd",
+          "score": 18,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "docs",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "orgs": [
+              "Azure"
+            ]
+          }
+        },
+        {
+          "full_name": "Azure-Samples/pizza-mcp-agents",
+          "score": 16,
+          "tags": [
+            "bot-only",
+            "dependency-noise",
+            "product:Azure AI",
+            "samples",
+            "watchlist"
+          ],
+          "watchlist_matches": {
+            "keywords": [
+              "agent"
+            ],
+            "products": [
+              "Azure AI"
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "top_links": [
+    {
+      "priority": 1,
+      "repo": "Azure/agentops",
+      "url": "https://github.com/Azure/agentops/releases/tag/v0.16.3",
+      "why": "Release activity: v0.16.3"
+    },
+    {
+      "priority": 2,
+      "repo": "dotnet/roslynator",
+      "url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1",
+      "why": "Release activity: v5.1.1"
+    },
+    {
+      "priority": 3,
+      "repo": "microsoft/finops-toolkit",
+      "url": "https://github.com/microsoft/finops-toolkit/pull/2506",
+      "why": "Fix signal: fix(hubs): Skip export files without data rows and keep data after a failed ingestion"
+    },
+    {
+      "priority": 4,
+      "repo": "MicrosoftDocs/azure-docs",
+      "url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6",
+      "why": "Fix signal: Batch: fix the Azure CLI commands that create an account and change i\u2026"
+    },
+    {
+      "priority": 5,
+      "repo": "Azure/AI-Landing-Zones",
+      "url": "https://github.com/Azure/AI-Landing-Zones/pull/199",
+      "why": "Docs update: Document native Azure AI Gateway (v7.7.0)"
+    },
+    {
+      "priority": 6,
+      "repo": "MicrosoftDocs/fabric-docs",
+      "url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+      "why": "Docs update: Repo sync for protected branch"
+    },
+    {
+      "priority": 7,
+      "repo": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime/pull/34838",
+      "why": "Fix signal: [WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexing in Pad"
+    },
+    {
+      "priority": 8,
+      "repo": "dotnet/MQTTnet",
+      "url": "https://github.com/dotnet/MQTTnet/pull/2302",
+      "why": "Feature or capability signal: Add UseProxyProtocol() for Kestrel endpoints"
+    }
+  ],
+  "top_repos": [
+    {
+      "audience": "operator",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:cli;org:Azure;keyword:monitor",
+      "classification_version": "2026-06-08",
+      "commit_count": 20,
+      "commits": [
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:39:55Z",
+          "headline": "Merge pull request #563 from Azure/release/v0.16.3",
+          "oid": "91b49bbee46eb4440dabae5974d564eb5e459a21",
+          "pr_number": 563,
+          "pr_title": "Release v0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/563",
+          "url": "https://github.com/Azure/agentops/commit/91b49bbee46eb4440dabae5974d564eb5e459a21"
+        },
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:32:29Z",
+          "headline": "docs(changelog): list build and CI dependency bumps in 0.16.3",
+          "oid": "593b1cabc36b239521bf228048fada7ab4b4b229",
+          "pr_number": 563,
+          "pr_title": "Release v0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/563",
+          "url": "https://github.com/Azure/agentops/commit/593b1cabc36b239521bf228048fada7ab4b4b229"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T17:31:37Z",
+          "headline": "chore: prepare release 0.16.3",
+          "oid": "a30fb9ba97e40e95d746b7f9974f2e18a371b634",
+          "pr_number": 563,
+          "pr_title": "Release v0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/563",
+          "url": "https://github.com/Azure/agentops/commit/a30fb9ba97e40e95d746b7f9974f2e18a371b634"
+        },
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:24:48Z",
+          "headline": "Merge pull request #562 from Azure/sync-main-into-develop",
+          "oid": "01707e61aac0c29a53accdef96c06ea84b6e14e1",
+          "pr_number": 562,
+          "pr_title": "chore: sync main into develop before 0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/562",
+          "url": "https://github.com/Azure/agentops/commit/01707e61aac0c29a53accdef96c06ea84b6e14e1"
+        },
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T17:18:41Z",
+          "headline": "chore: sync main into develop before 0.16.3",
+          "oid": "836100b48c258fabd86d9be6b3e3e2f341771692",
+          "pr_number": 562,
+          "pr_title": "chore: sync main into develop before 0.16.3",
+          "pr_url": "https://github.com/Azure/agentops/pull/562",
+          "url": "https://github.com/Azure/agentops/commit/836100b48c258fabd86d9be6b3e3e2f341771692"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/agentops",
+      "name": "agentops",
+      "newest_commit_date": "2026-12-27T17:39:55Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [
+        {
+          "draft": false,
+          "html_url": "https://github.com/Azure/agentops/releases/tag/v0.16.3",
+          "name": "v0.16.3",
+          "prerelease": false,
+          "published_at": "2026-12-27T17:57:08Z",
+          "repo_full_name": "Azure/agentops",
+          "tag_name": "v0.16.3"
+        }
+      ],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 145,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "release",
+          "release-language",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "release"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure AI"
+          ],
+          "repos": [
+            "Azure/agentops"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;category:samples;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 22,
+      "commits": [
+        {
+          "author": "Ali Reza Farahnak (@alfarahn)",
+          "committed_date": "2026-12-27T11:10:09Z",
+          "headline": "Merge pull request #215 from Azure-Samples/dependabot/github_actions/\u2026",
+          "oid": "e11850231d77e5d4dfb376072f75be2de32eb06e",
+          "pr_number": 215,
+          "pr_title": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/215",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/e11850231d77e5d4dfb376072f75be2de32eb06e"
+        },
+        {
+          "author": "alfarahn (@alfarahn)",
+          "committed_date": "2026-12-27T11:03:22Z",
+          "headline": "Record the action-gh-release 3.1.0 update",
+          "oid": "4a0d429351f707cca4d0acf83d8eac05b62d19ce",
+          "pr_number": 215,
+          "pr_title": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/215",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/4a0d429351f707cca4d0acf83d8eac05b62d19ce"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-27T11:02:07Z",
+          "headline": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "oid": "a2112bd22461ba6a168bc2c51677e6b5bbcb4003",
+          "pr_number": 215,
+          "pr_title": "Bump softprops/action-gh-release from 3.0.6 to 3.1.0",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/215",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/a2112bd22461ba6a168bc2c51677e6b5bbcb4003"
+        },
+        {
+          "author": "Ali Reza Farahnak (@alfarahn)",
+          "committed_date": "2026-12-27T10:41:57Z",
+          "headline": "Merge pull request #214 from Azure-Samples/chore/dependency-updates",
+          "oid": "6fe4e9b4030b44880de59191954d47eaee50574d",
+          "pr_number": 214,
+          "pr_title": "Merge the twelve open dependency updates",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/214",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/6fe4e9b4030b44880de59191954d47eaee50574d"
+        },
+        {
+          "author": "alfarahn (@alfarahn)",
+          "committed_date": "2026-12-27T10:14:31Z",
+          "headline": "Pin the CodeQL action to 4.39.7, which fixes GHSA-r4rr-x8p7-qv2x",
+          "oid": "0488ee62a23205b1b83b06744d670c9c715f7cc9",
+          "pr_number": 214,
+          "pr_title": "Merge the twelve open dependency updates",
+          "pr_url": "https://github.com/Azure-Samples/azure-finops-agent/pull/214",
+          "url": "https://github.com/Azure-Samples/azure-finops-agent/commit/0488ee62a23205b1b83b06744d670c9c715f7cc9"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/azure-finops-agent",
+      "name": "azure-finops-agent",
+      "newest_commit_date": "2026-12-27T11:10:09Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 4,
+        "score": 107,
+        "tags": [
+          "human-authored",
+          "product:Azure AI",
+          "release-language",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent",
+            "release"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:tool;org:dotnet;keyword:code",
+      "classification_version": "2026-06-08",
+      "commit_count": 45,
+      "commits": [
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:18:37Z",
+          "headline": "Fix RCS1174 to not report method with 'using' declaration in nested b\u2026",
+          "oid": "5e074fb8b6515ca141618030043e5413c36e4bf5",
+          "pr_number": 1945,
+          "pr_title": "Fix RCS1174 to not report method with 'using' declaration in nested block",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1945",
+          "url": "https://github.com/dotnet/roslynator/commit/5e074fb8b6515ca141618030043e5413c36e4bf5"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:12:30Z",
+          "headline": "Fix RCS1112 to not combine 'Where' calls that use index (#1944)",
+          "oid": "24145655d165463fad06c4e536f93b26a38e6756",
+          "pr_number": 1944,
+          "pr_title": "Fix RCS1112 to not combine 'Where' calls that use index",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1944",
+          "url": "https://github.com/dotnet/roslynator/commit/24145655d165463fad06c4e536f93b26a38e6756"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:03:40Z",
+          "headline": "Fix code fix for RCS1257 to not throw or change the value (#1942)",
+          "oid": "ea09eeaf150aefc47d45406e1825075943971408",
+          "pr_number": 1942,
+          "pr_title": "Fix code fix for RCS1257 to not throw or change the value",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1942",
+          "url": "https://github.com/dotnet/roslynator/commit/ea09eeaf150aefc47d45406e1825075943971408"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:03:34Z",
+          "headline": "Fix code fix for RCS1124 when the variable has an anonymous type (#1940)",
+          "oid": "be6efc1767aefa154416e8630b28ddc579a3d78a",
+          "pr_number": 1940,
+          "pr_title": "Fix code fix for RCS1124 when the variable has an anonymous type",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1940",
+          "url": "https://github.com/dotnet/roslynator/commit/be6efc1767aefa154416e8630b28ddc579a3d78a"
+        },
+        {
+          "author": "Josef Pihrt (@josefpihrt)",
+          "committed_date": "2026-12-27T17:03:22Z",
+          "headline": "Fix RCS1211 to not report 'else' in top-level statements (#1941)",
+          "oid": "71cad4d90e04892a2392a3b02941336a4114f2e8",
+          "pr_number": 1941,
+          "pr_title": "Fix RCS1211 to not report 'else' in top-level statements",
+          "pr_url": "https://github.com/dotnet/roslynator/pull/1941",
+          "url": "https://github.com/dotnet/roslynator/commit/71cad4d90e04892a2392a3b02941336a4114f2e8"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/roslynator",
+      "name": "roslynator",
+      "newest_commit_date": "2026-12-27T17:18:37Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [
+        {
+          "draft": false,
+          "html_url": "https://github.com/dotnet/roslynator/releases/tag/v5.1.1",
+          "name": "v5.1.1",
+          "prerelease": false,
+          "published_at": "2026-12-26T19:20:11Z",
+          "repo_full_name": "dotnet/roslynator",
+          "tag_name": "v5.1.1"
+        }
+      ],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 5,
+        "score": 105,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;fallback:Unknown;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 5,
+      "commits": [
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-27T12:05:47Z",
+          "headline": "Merge pull request #3643 from MicrosoftDocs/main639339699312897960syn\u2026",
+          "oid": "3e586af9b47c8c49647dd736a2a029cc58a75960",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/3e586af9b47c8c49647dd736a2a029cc58a75960"
+        },
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-27T12:05:28Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/fabric-d\u2026",
+          "oid": "23c42957840f3c587cdc207917f84bfad14d0d72",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/23c42957840f3c587cdc207917f84bfad14d0d72"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-27T12:02:19Z",
+          "headline": "Merge pull request #17987 from MicrosoftDocs/main",
+          "oid": "8912e0fdeea6e715efdacafd3873f166daf76143",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/8912e0fdeea6e715efdacafd3873f166daf76143"
+        },
+        {
+          "author": "Xu JIANG (@xujxu)",
+          "committed_date": "2026-12-27T08:29:52Z",
+          "headline": "Remove outdated MQTT data preview and source CI/CD limitations (#17983)",
+          "oid": "2e72217d5b3b5397a13bdc158de9ceda7d960dc5",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/2e72217d5b3b5397a13bdc158de9ceda7d960dc5"
+        },
+        {
+          "author": "NanditaSa (@NanditaSa)",
+          "committed_date": "2026-12-27T08:29:24Z",
+          "headline": "Topn filter (#17970)",
+          "oid": "4b4efa9f511e006c7c94af4296e87cba1c45707a",
+          "pr_number": 3643,
+          "pr_title": "Repo sync for protected branch",
+          "pr_url": "https://github.com/MicrosoftDocs/fabric-docs/pull/3643",
+          "url": "https://github.com/MicrosoftDocs/fabric-docs/commit/4b4efa9f511e006c7c94af4296e87cba1c45707a"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/fabric-docs",
+      "name": "fabric-docs",
+      "newest_commit_date": "2026-12-27T12:05:47Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 2,
+        "human_commit_count": 3,
+        "score": 90,
+        "tags": [
+          "docs",
+          "human-authored",
+          "release-language",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "1.0",
+      "classification_reason": "org:MicrosoftDocs;keyword:docs;name:docs;category:docs;keyword:azure;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "Learn Build Service GitHub App",
+          "committed_date": "2026-12-27T12:37:57Z",
+          "headline": "Merging changes synced from https://github.com/MicrosoftDocs/azure-do\u2026",
+          "oid": "1c70df976690543481b719cf55038106e6eb177b",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/1c70df976690543481b719cf55038106e6eb177b"
+        },
+        {
+          "author": "learn-build-service-prod[bot] (@learn-build-service-prod[bot])",
+          "committed_date": "2026-12-27T12:37:11Z",
+          "headline": "Merge pull request #323950 from MicrosoftDocs/main",
+          "oid": "781629a743a6c3c9ffce9c0f169827b6a5b4cc18",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/781629a743a6c3c9ffce9c0f169827b6a5b4cc18"
+        },
+        {
+          "author": "Keyan Song (@mskeyansong)",
+          "committed_date": "2026-12-27T09:22:24Z",
+          "headline": "Batch: fix the Azure CLI commands that create an account and change i\u2026",
+          "oid": "0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "MicrosoftDocs/azure-docs",
+      "name": "azure-docs",
+      "newest_commit_date": "2026-12-27T12:37:57Z",
+      "org": "MicrosoftDocs",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "docs",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 2,
+        "score": 78,
+        "tags": [
+          "docs",
+          "human-authored",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "MicrosoftDocs"
+          ],
+          "repos": [
+            "MicrosoftDocs/azure-docs"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:terraform;org:Azure;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Paulo Lacerda (@placerda)",
+          "committed_date": "2026-12-27T14:29:32Z",
+          "headline": "Document native Azure AI Gateway (v7.7.0) (#199)",
+          "oid": "fd25e51ef5cac4703b42448376366bdee9460b84",
+          "pr_number": 199,
+          "pr_title": "Document native Azure AI Gateway (v7.7.0)",
+          "pr_url": "https://github.com/Azure/AI-Landing-Zones/pull/199",
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/fd25e51ef5cac4703b42448376366bdee9460b84"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T00:21:57Z",
+          "headline": "docs: refresh validated planner prices",
+          "oid": "7a10b3be3ed1a6978396d89b66f0e6ee501bd867",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure/AI-Landing-Zones/commit/7a10b3be3ed1a6978396d89b66f0e6ee501bd867"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/AI-Landing-Zones",
+      "name": "AI-Landing-Zones",
+      "newest_commit_date": "2026-12-27T14:29:32Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "infra",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 1,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:Azure AI",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "azure ai"
+          ],
+          "orgs": [
+            "Azure"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:tool;keyword:powershell;keyword:learn",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "Roland Krummenacher (@RolandKrummenacher)",
+          "committed_date": "2026-12-27T11:34:18Z",
+          "headline": "fix(hubs): Skip export files without data rows and keep data after a \u2026",
+          "oid": "2d606dec7d98a7e2f2321f5a95cfed61c9e35085",
+          "pr_number": 2506,
+          "pr_title": "fix(hubs): Skip export files without data rows and keep data after a failed ingestion",
+          "pr_url": "https://github.com/microsoft/finops-toolkit/pull/2506",
+          "url": "https://github.com/microsoft/finops-toolkit/commit/2d606dec7d98a7e2f2321f5a95cfed61c9e35085"
+        },
+        {
+          "author": "Roland Krummenacher (@RolandKrummenacher)",
+          "committed_date": "2026-12-27T11:33:56Z",
+          "headline": "docs(finops-hub): Correct shared key access and Fabric upgrade guidan\u2026",
+          "oid": "b19225bddb1773ae6bbcaf0d69efda01e010eec7",
+          "pr_number": 2503,
+          "pr_title": "docs(finops-hub): Correct shared key access and Fabric upgrade guidance",
+          "pr_url": "https://github.com/microsoft/finops-toolkit/pull/2503",
+          "url": "https://github.com/microsoft/finops-toolkit/commit/b19225bddb1773ae6bbcaf0d69efda01e010eec7"
+        }
+      ],
+      "default_branch": "dev",
+      "full_name": "microsoft/finops-toolkit",
+      "name": "finops-toolkit",
+      "newest_commit_date": "2026-12-27T11:34:18Z",
+      "org": "microsoft",
+      "product_area": "PowerShell",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 77,
+        "tags": [
+          "docs",
+          "human-authored",
+          "product:PowerShell",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "powershell"
+          ],
+          "products": [
+            "PowerShell"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:platform;fallback:Unknown;keyword:training",
+      "classification_version": "2026-06-08",
+      "commit_count": 2,
+      "commits": [
+        {
+          "author": "TheWindOfPartingIsAlwaysCold (@tinymonster123)",
+          "committed_date": "2026-12-27T15:24:06Z",
+          "headline": "[WebGPU] Tile MatMulNBitsSmallM along M to avoid WideTile cliff and n\u2026",
+          "oid": "eb6af0d87a696dd96d7b93b01f301a8be3f2e26e",
+          "pr_number": 34921,
+          "pr_title": "[WebGPU] Tile MatMulNBitsSmallM along M to avoid WideTile cliff and narrow-N starvation",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34921",
+          "url": "https://github.com/microsoft/onnxruntime/commit/eb6af0d87a696dd96d7b93b01f301a8be3f2e26e"
+        },
+        {
+          "author": "Yang Gu (@gyagp)",
+          "committed_date": "2026-12-26T16:19:50Z",
+          "headline": "[WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexin\u2026",
+          "oid": "5a90d7fbcb34ff9e7429925d316dbd75916e185f",
+          "pr_number": 34838,
+          "pr_title": "[WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexing in Pad",
+          "pr_url": "https://github.com/microsoft/onnxruntime/pull/34838",
+          "url": "https://github.com/microsoft/onnxruntime/commit/5a90d7fbcb34ff9e7429925d316dbd75916e185f"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "microsoft/onnxruntime",
+      "name": "onnxruntime",
+      "newest_commit_date": "2026-12-27T15:24:06Z",
+      "org": "microsoft",
+      "product_area": "Unknown",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 2,
+        "score": 42,
+        "tags": [
+          "human-authored",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:cli;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "SeppPenner (@SeppPenner)",
+          "committed_date": "2026-12-26T20:15:59Z",
+          "headline": "Add UseProxyProtocol() for Kestrel endpoints (#2302)",
+          "oid": "5ad7e35e21ece3f68dea13d85d28b7f114b2b637",
+          "pr_number": 2302,
+          "pr_title": "Add UseProxyProtocol() for Kestrel endpoints",
+          "pr_url": "https://github.com/dotnet/MQTTnet/pull/2302",
+          "url": "https://github.com/dotnet/MQTTnet/commit/5ad7e35e21ece3f68dea13d85d28b7f114b2b637"
+        }
+      ],
+      "default_branch": "master",
+      "full_name": "dotnet/MQTTnet",
+      "name": "MQTTnet",
+      "newest_commit_date": "2026-12-26T20:15:59Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "unknown",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:platform;org:dotnet;fallback:unknown",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "Matt Mitchell (@mmitche)",
+          "committed_date": "2026-12-26T18:44:14Z",
+          "headline": "Use the Helix job monitor for JIT outerloop and related test pipeline\u2026",
+          "oid": "83d6db9706cf44e29cf650e0c08e571d9fe7a773",
+          "pr_number": 139837,
+          "pr_title": "Use the Helix job monitor for JIT outerloop and related test pipelines",
+          "pr_url": "https://github.com/dotnet/runtime/pull/139837",
+          "url": "https://github.com/dotnet/runtime/commit/83d6db9706cf44e29cf650e0c08e571d9fe7a773"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "dotnet/runtime",
+      "name": "runtime",
+      "newest_commit_date": "2026-12-26T18:44:14Z",
+      "org": "dotnet",
+      "product_area": ".NET",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 0,
+        "human_commit_count": 1,
+        "score": 41,
+        "tags": [
+          "docs",
+          "human-authored"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.17",
+      "classification_reason": "keyword:samples;keyword:cli;org:Azure;keyword:developer",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:44:49Z",
+          "headline": "Bump the \"all-dependencies\" group with 1 update across multiple ecosy\u2026",
+          "oid": "c6e3fcf4ddb5df0f57e060ca6eb3b4440577397a",
+          "pr_number": 665,
+          "pr_title": "Bump the \"all-dependencies\" group with 1 update across multiple ecosystems",
+          "pr_url": "https://github.com/Azure/setup-azd/pull/665",
+          "url": "https://github.com/Azure/setup-azd/commit/c6e3fcf4ddb5df0f57e060ca6eb3b4440577397a"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:38:44Z",
+          "headline": "build(deps-dev): bump semver from 6.3.1 to 6.3.2 (#666)",
+          "oid": "36b1f8f89a0e195d3cf8ca99cb2ee43f35a6e1ca",
+          "pr_number": 666,
+          "pr_title": "build(deps-dev): bump semver from 6.3.1 to 6.3.2",
+          "pr_url": "https://github.com/Azure/setup-azd/pull/666",
+          "url": "https://github.com/Azure/setup-azd/commit/36b1f8f89a0e195d3cf8ca99cb2ee43f35a6e1ca"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:38:23Z",
+          "headline": "build(deps): bump the all-dependencies group across 1 directory with \u2026",
+          "oid": "16da30e1067dec3daa482087ea27b5b0293538cb",
+          "pr_number": 668,
+          "pr_title": "Bump the \"all-dependencies\" group with 1 update across multiple ecosystems",
+          "pr_url": "https://github.com/Azure/setup-azd/pull/668",
+          "url": "https://github.com/Azure/setup-azd/commit/16da30e1067dec3daa482087ea27b5b0293538cb"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/setup-azd",
+      "name": "setup-azd",
+      "newest_commit_date": "2026-12-26T22:44:49Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 0,
+        "score": 18,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "docs",
+      "classification_confidence": "0.27",
+      "classification_reason": "keyword:docs;keyword:cli;org:Azure;keyword:developer",
+      "classification_version": "2026-06-08",
+      "commit_count": 3,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:37:43Z",
+          "headline": "chore(deps): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4\u2026",
+          "oid": "618994a0f91ea44ff98978311b5739b52848b915",
+          "pr_number": 1162,
+          "pr_title": "chore(deps): bump peter-evans/create-pull-request from 8.1.3 to 8.1.4",
+          "pr_url": "https://github.com/Azure/awesome-azd/pull/1162",
+          "url": "https://github.com/Azure/awesome-azd/commit/618994a0f91ea44ff98978311b5739b52848b915"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:37:22Z",
+          "headline": "chore(deps-dev): bump http-cache-semantics in /website (#1163)",
+          "oid": "57507bbb1c3ba06669e03bb570c568478e46c103",
+          "pr_number": 1163,
+          "pr_title": "chore(deps-dev): bump http-cache-semantics from 4.2.0 to 4.3.0 in /website",
+          "pr_url": "https://github.com/Azure/awesome-azd/pull/1163",
+          "url": "https://github.com/Azure/awesome-azd/commit/57507bbb1c3ba06669e03bb570c568478e46c103"
+        },
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T22:37:07Z",
+          "headline": "chore(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 (\u2026",
+          "oid": "24a1a8e7c4851965a74f55dd8dbc8ddc476ba444",
+          "pr_number": 1164,
+          "pr_title": "chore(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1",
+          "pr_url": "https://github.com/Azure/awesome-azd/pull/1164",
+          "url": "https://github.com/Azure/awesome-azd/commit/24a1a8e7c4851965a74f55dd8dbc8ddc476ba444"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure/awesome-azd",
+      "name": "awesome-azd",
+      "newest_commit_date": "2026-12-26T22:37:43Z",
+      "org": "Azure",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 3,
+        "human_commit_count": 0,
+        "score": 18,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "docs",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "orgs": [
+            "Azure"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;keyword:api;org:Azure-Samples;keyword:api",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-27T08:03:01Z",
+          "headline": "chore(deps-dev): bump sharp from 0.34.3 to 0.35.5 in /src/pizza-data \u2026",
+          "oid": "d81ecd220da723e97e225027197051d3f6811dfe",
+          "pr_number": 178,
+          "pr_title": "chore(deps-dev): bump sharp from 0.34.3 to 0.35.5 in /src/pizza-data",
+          "pr_url": "https://github.com/Azure-Samples/pizza-mcp-agents/pull/178",
+          "url": "https://github.com/Azure-Samples/pizza-mcp-agents/commit/d81ecd220da723e97e225027197051d3f6811dfe"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/pizza-mcp-agents",
+      "name": "pizza-mcp-agents",
+      "newest_commit_date": "2026-12-27T08:03:01Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "service",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 16,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "product:Azure AI",
+          "samples",
+          "watchlist"
+        ],
+        "watchlist_matches": {
+          "keywords": [
+            "agent"
+          ],
+          "products": [
+            "Azure AI"
+          ]
+        }
+      }
+    },
+    {
+      "audience": "developer",
+      "category": "samples",
+      "classification_confidence": "0.67",
+      "classification_reason": "org:Azure-Samples;keyword:tool;org:Azure-Samples;keyword:sample",
+      "classification_version": "2026-06-08",
+      "commit_count": 7,
+      "commits": [
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T18:05:04Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "98f7860d1ee1fd8beec3454be8d65ebcf120e37d",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/98f7860d1ee1fd8beec3454be8d65ebcf120e37d"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T16:04:19Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "1e9bacafd9db368e9921e0151136c82cf079d9b5",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/1e9bacafd9db368e9921e0151136c82cf079d9b5"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T15:03:54Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "75972c69b46a560c15bd833892972ce66eacd114",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/75972c69b46a560c15bd833892972ce66eacd114"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T13:03:58Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "820af0b5993c45d051cb684cbd01cf9e6e3ce7ad",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/820af0b5993c45d051cb684cbd01cf9e6e3ce7ad"
+        },
+        {
+          "author": "github-actions[bot] (@github-actions[bot])",
+          "committed_date": "2026-12-27T12:06:31Z",
+          "headline": "Update templates.json [automated]",
+          "oid": "e4ab9e321abe89498bad6c14a373e588a1ce1536",
+          "pr_number": null,
+          "pr_title": null,
+          "pr_url": null,
+          "url": "https://github.com/Azure-Samples/Spec2Cloud/commit/e4ab9e321abe89498bad6c14a373e588a1ce1536"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/Spec2Cloud",
+      "name": "Spec2Cloud",
+      "newest_commit_date": "2026-12-27T18:05:04Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "tool",
+      "signal": {
+        "bot_commit_count": 5,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    },
+    {
+      "audience": "learner",
+      "category": "samples",
+      "classification_confidence": "0.83",
+      "classification_reason": "org:Azure-Samples;keyword:samples;category:samples;org:Azure-Samples;keyword:lab",
+      "classification_version": "2026-06-08",
+      "commit_count": 1,
+      "commits": [
+        {
+          "author": "dependabot[bot] (@dependabot[bot])",
+          "committed_date": "2026-12-26T16:52:15Z",
+          "headline": "chore(deps): bump actions/upload-pages-artifact (#169)",
+          "oid": "1eb8920e0e60222c48f3ed7f7583b959d1d424c0",
+          "pr_number": 169,
+          "pr_title": "chore(deps): bump actions/upload-pages-artifact from 5.0.0 to 5.0.1 in the github-actions group",
+          "pr_url": "https://github.com/Azure-Samples/sherpa/pull/169",
+          "url": "https://github.com/Azure-Samples/sherpa/commit/1eb8920e0e60222c48f3ed7f7583b959d1d424c0"
+        }
+      ],
+      "default_branch": "main",
+      "full_name": "Azure-Samples/sherpa",
+      "name": "sherpa",
+      "newest_commit_date": "2026-12-26T16:52:15Z",
+      "org": "Azure-Samples",
+      "product_area": "Azure",
+      "releases": [],
+      "repo_type": "samples",
+      "signal": {
+        "bot_commit_count": 1,
+        "human_commit_count": 0,
+        "score": 0,
+        "tags": [
+          "bot-only",
+          "dependency-noise",
+          "samples"
+        ],
+        "watchlist_matches": {}
+      }
+    }
+  ],
+  "totals": {
+    "candidate_repos": 47,
+    "default_branch_commits": 118,
+    "filtered_repos": 2441,
+    "inventory_repos": 16791,
+    "pushed_at_candidate_repos": 47,
+    "release_count": 2,
+    "repos_with_movement": 15,
+    "repos_with_releases": 2
+  },
+  "watchlist": {
+    "keyword_count": 21,
+    "org_count": 5,
+    "products": [
+      "Azure AI",
+      "Microsoft Graph",
+      "PowerShell",
+      "Azure SDK"
+    ],
+    "repo_count": 17
+  },
+  "window": {
+    "hours_requested": 24,
+    "since": "2026-12-26T16:13:33.137787Z",
+    "state_window_enabled": true,
+    "until": "2026-12-27T18:31:22.617314Z"
+  }
+}

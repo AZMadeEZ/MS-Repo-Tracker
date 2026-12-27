@@ -1,6 +1,6 @@
 # Microsoft Ecosystem Change Reports
 
-Generated: `2026-12-26T18:14:47.562312Z`
+Generated: `2026-12-27T18:32:10.720719Z`
 
 ## Latest Brief
 
@@ -9,44 +9,43 @@ Generated: `2026-12-26T18:14:47.562312Z`
 ## Current Status
 
 - Status: Fresh at latest report generation. Current status lives in `status.json`.
-- Last generated: `2026-12-26 18:13 UTC`
+- Last generated: `2026-12-27 18:31 UTC`
 - Latest artifacts: [Daily brief](latest.md), [Consumer brief](latest.consumer.md), [JSON](latest.json), [Summary](latest.summary.json), [Events](latest.events.ndjson)
 
 ## 7-Day Snapshot
 
 - Reports: 7
-- Repositories with movement: 330
-- Default-branch commits: 1487
-- Releases: 64
+- Repositories with movement: 333
+- Default-branch commits: 1560
+- Releases: 66
 
 ## 30-Day Snapshot
 
 - Reports: 30
-- Repositories with movement: 2330
-- Default-branch commits: 12813
-- Releases: 537
+- Repositories with movement: 2223
+- Default-branch commits: 12202
+- Releases: 528
 
 ## Latest Product Areas
 
 | Product area | Signal | Repos | Events | Releases | Security |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Developer Tools | 18 | 7 | 35 | 0 | 4 |
-| Azure | 13 | 13 | 20 | 0 | 0 |
-| .NET | 4 | 3 | 12 | 0 | 0 |
-| Unmapped Activity | 3 | 2 | 8 | 0 | 0 |
-| Microsoft Graph | 0 | 2 | 9 | 0 | 0 |
+| Azure | 10 | 9 | 29 | 1 | 0 |
+| .NET | 6 | 3 | 8 | 1 | 0 |
+| Unmapped Activity | 5 | 2 | 7 | 0 | 0 |
+| PowerShell | 2 | 1 | 2 | 0 | 0 |
 
 ## Most Active Product Areas
 
 | Product area | Activity score |
 | --- | ---: |
-| Azure | 29700 |
-| Unmapped Activity | 11539 |
+| Azure | 29719 |
+| Unmapped Activity | 11544 |
 | Microsoft Graph | 5516 |
-| .NET | 4896 |
+| .NET | 4905 |
 | Azure SDK | 4665 |
-| PowerShell | 3355 |
-| Azure AI | 2262 |
+| PowerShell | 3359 |
+| Azure AI | 2266 |
 | Identity | 1857 |
 | Microsoft 365 | 1737 |
 | Developer Tools | 1204 |
@@ -56,6 +55,7 @@ Generated: `2026-12-26T18:14:47.562312Z`
 
 | Date | Repositories | Commits | Releases | High-signal | Links |
 | --- | ---: | ---: | ---: | ---: | --- |
+| 2026-12-27 | 15 | 118 | 2 | 7 | [md](2026-12-27.md) / [json](2026-12-27.json) |
 | 2026-12-26 | 27 | 126 | 0 | 14 | [md](2026-12-26.md) / [json](2026-12-26.json) |
 | 2026-12-25 | 27 | 90 | 6 | 13 | [md](2026-12-25.md) / [json](2026-12-25.json) |
 | 2026-12-24 | 48 | 207 | 12 | 25 | [md](2026-12-24.md) / [json](2026-12-24.json) |
@@ -255,14 +255,14 @@ Generated: `2026-12-26T18:14:47.562312Z`
 
 | Repository | Reports |
 | --- | ---: |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 191 |
+| [dotnet/runtime](https://github.com/dotnet/runtime) | 192 |
 | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | 180 |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 179 |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 180 |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 169 |
 | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | 168 |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 168 |
-| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 168 |
 | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | 166 |
-| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | 164 |
+| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | 165 |
 | [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 162 |
 | [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 160 |
 | [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) | 160 |

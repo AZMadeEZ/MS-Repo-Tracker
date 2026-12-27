@@ -1,129 +1,123 @@
-# Microsoft Ecosystem Brief - 2026-12-26
+# Microsoft Ecosystem Brief - 2026-12-27
 
-> Fresh as of 2026-12-26 18:13 UTC. 27 repos moved, 126 commits, 0 releases, 84 tracked events.
+> Fresh as of 2026-12-27 18:31 UTC. 15 repos moved, 118 commits, 2 releases, 46 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: devcontainer: use managed Python image](https://github.com/microsoft/vscode-remote-try-python/pull/191)
+### 1. [Release activity: v0.16.3](https://github.com/Azure/agentops/releases/tag/v0.16.3)
 
-- Repository: [microsoft/vscode-remote-try-python](https://github.com/microsoft/vscode-remote-try-python)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
-
-### 2. [Security-related change: build: Validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-go/pull/66)
-
-- Repository: [microsoft/vscode-remote-try-go](https://github.com/microsoft/vscode-remote-try-go)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
-
-### 3. [Security-related change: build: Validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-php/pull/55)
-
-- Repository: [microsoft/vscode-remote-try-php](https://github.com/microsoft/vscode-remote-try-php)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
-
-### 4. [Security-related change: build: validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-rust/pull/41)
-
-- Repository: [microsoft/vscode-remote-try-rust](https://github.com/microsoft/vscode-remote-try-rust)
-- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
-
-### 5. [Release activity: Stop the release gate from failing at random](https://github.com/Azure-Samples/azure-finops-agent/pull/209)
-
-- Repository: [Azure-Samples/azure-finops-agent](https://github.com/Azure-Samples/azure-finops-agent)
+- Repository: [Azure/agentops](https://github.com/Azure/agentops)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 6. [Fix signal: Fix a duplicated word and a misspelling in SQL Server docs](https://github.com/MicrosoftDocs/sql-docs/pull/10546)
+### 2. [Release activity: v5.1.1](https://github.com/dotnet/roslynator/releases/tag/v5.1.1)
 
-- Repository: [MicrosoftDocs/sql-docs](https://github.com/MicrosoftDocs/sql-docs)
+- Repository: [dotnet/roslynator](https://github.com/dotnet/roslynator)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 3. [Fix signal: fix(hubs): Skip export files without data rows and keep data after a failed ingestion](https://github.com/microsoft/finops-toolkit/pull/2506)
+
+- Repository: [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit)
 - Why it matters: Review if you depend on this area; it may remove a known rough edge.
 
-### 7. [Sample update: devcontainer: update and validate .NET tooling](https://github.com/microsoft/vscode-remote-try-dotnet/pull/64)
+### 4. [Fix signal: Batch: fix the Azure CLI commands that create an account and change i…](https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6)
 
-- Repository: [microsoft/vscode-remote-try-dotnet](https://github.com/microsoft/vscode-remote-try-dotnet)
+- Repository: [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs)
+- Why it matters: Review if you depend on this area; it may remove a known rough edge.
+
+### 5. [Docs update: Document native Azure AI Gateway (v7.7.0)](https://github.com/Azure/AI-Landing-Zones/pull/199)
+
+- Repository: [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
 - Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
 
-### 8. [Docs update: CI Update](https://github.com/MicrosoftDocs/azure-docs-sdk-python/commit/3b6a9c86b1ca86f8bbd2c6d465bc84840d14afc9)
+### 6. [Docs update: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3643)
 
-- Repository: [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python)
+- Repository: [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs)
 - Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
+
+### 7. [Fix signal: [WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexing in Pad](https://github.com/microsoft/onnxruntime/pull/34838)
+
+- Repository: [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)
+- Why it matters: Review if you depend on this area; it may remove a known rough edge.
+
+### 8. [Feature or capability signal: Add UseProxyProtocol() for Kestrel endpoints](https://github.com/dotnet/MQTTnet/pull/2302)
+
+- Repository: [dotnet/MQTTnet](https://github.com/dotnet/MQTTnet)
+- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
 ## Product Area Briefings
 
-### Developer Tools
-
-7 repos, 35 tracked events, 0 releases, 4 security/admin signals.
-
-- Likely audience: Developers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
-- Most useful links:
-  - [devcontainer: use managed Python image](https://github.com/microsoft/vscode-remote-try-python/pull/191) (microsoft/vscode-remote-try-python)
-  - [build: Validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-go/pull/66) (microsoft/vscode-remote-try-go)
-  - [build: Validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-php/pull/55) (microsoft/vscode-remote-try-php)
-
 ### Azure
 
-13 repos, 20 tracked events, 0 releases, 0 security/admin signals.
+9 repos, 29 tracked events, 1 release, 0 security/admin signals.
 
-- Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Likely audience: Developers, Learners, Operators.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [Stop the release gate from failing at random](https://github.com/Azure-Samples/azure-finops-agent/pull/209) (Azure-Samples/azure-finops-agent)
-  - [Fix a duplicated word and a misspelling in SQL Server docs](https://github.com/MicrosoftDocs/sql-docs/pull/10546) (MicrosoftDocs/sql-docs)
-  - [Fix the defects the review of #207 found](https://github.com/Azure-Samples/azure-finops-agent/pull/208) (Azure-Samples/azure-finops-agent)
+  - [v0.16.3](https://github.com/Azure/agentops/releases/tag/v0.16.3) (Azure/agentops)
+  - [Release v0.16.3](https://github.com/Azure/agentops/pull/563) (Azure/agentops)
+  - [Batch: fix the Azure CLI commands that create an account and change i…](https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6) (MicrosoftDocs/azure-docs)
 
 ### .NET
 
-3 repos, 12 tracked events, 0 releases, 0 security/admin signals.
+3 repos, 8 tracked events, 1 release, 0 security/admin signals.
 
-- Likely audience: Developers, General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Likely audience: General MS consumers, Developers.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [devcontainer: update and validate .NET tooling](https://github.com/microsoft/vscode-remote-try-dotnet/pull/64) (microsoft/vscode-remote-try-dotnet)
+  - [v5.1.1](https://github.com/dotnet/roslynator/releases/tag/v5.1.1) (dotnet/roslynator)
+  - [Fix RCS1174 to not report method with 'using' declaration in nested block](https://github.com/dotnet/roslynator/pull/1945) (dotnet/roslynator)
+  - [Fix RCS1112 to not combine 'Where' calls that use index](https://github.com/dotnet/roslynator/pull/1944) (dotnet/roslynator)
 
 ### Unmapped Activity
 
-2 repos, 8 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 7 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3641) (MicrosoftDocs/fabric-docs)
+  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3643) (MicrosoftDocs/fabric-docs)
 
-### Microsoft Graph
+### PowerShell
 
-2 repos, 9 tracked events, 0 releases, 0 security/admin signals.
+1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Likely audience: Learners.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Most useful links:
+  - [fix(hubs): Skip export files without data rows and keep data after a failed ingestion](https://github.com/microsoft/finops-toolkit/pull/2506) (microsoft/finops-toolkit)
+  - [docs(finops-hub): Correct shared key access and Fabric upgrade guidance](https://github.com/microsoft/finops-toolkit/pull/2503) (microsoft/finops-toolkit)
 
 ## Release Radar
 
-No release items were detected in this window.
+| Product area | Repository | Release | Why it matters |
+| --- | --- | --- | --- |
+| Azure | [Azure/agentops](https://github.com/Azure/agentops) | [v0.16.3](https://github.com/Azure/agentops/releases/tag/v0.16.3) | New release available for consumers of this repo. |
+| .NET | [dotnet/roslynator](https://github.com/dotnet/roslynator) | [v5.1.1](https://github.com/dotnet/roslynator/releases/tag/v5.1.1) | New release available for consumers of this repo. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [microsoft/vscode-remote-try-python](https://github.com/microsoft/vscode-remote-try-python): [devcontainer: use managed Python image](https://github.com/microsoft/vscode-remote-try-python/pull/191)
-- [microsoft/vscode-remote-try-go](https://github.com/microsoft/vscode-remote-try-go): [build: Validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-go/pull/66)
-- [microsoft/vscode-remote-try-php](https://github.com/microsoft/vscode-remote-try-php): [build: Validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-php/pull/55)
-- [microsoft/vscode-remote-try-rust](https://github.com/microsoft/vscode-remote-try-rust): [build: validate Dev Container in CI](https://github.com/microsoft/vscode-remote-try-rust/pull/41)
+- No security/admin-sensitive notable changes were selected.
 
 ## What Was Mostly Noise
 
-27 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+25 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [microsoft/kiota-java](https://github.com/microsoft/kiota-java) - 5 events
-- [microsoft/vscode-remote-try-node](https://github.com/microsoft/vscode-remote-try-node) - 5 events
-- [microsoft/kiota-serialization-form-go](https://github.com/microsoft/kiota-serialization-form-go) - 4 events
-- [Azure-Samples/Spec2Cloud](https://github.com/Azure-Samples/Spec2Cloud) - 2 events
-- [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) - 2 events
+- [Azure-Samples/Spec2Cloud](https://github.com/Azure-Samples/Spec2Cloud) - 5 events
+- [Azure-Samples/azure-finops-agent](https://github.com/Azure-Samples/azure-finops-agent) - 5 events
+- [Azure/setup-azd](https://github.com/Azure/setup-azd) - 3 events
+- [Azure/awesome-azd](https://github.com/Azure/awesome-azd) - 3 events
+- [Azure/agentops](https://github.com/Azure/agentops) - 2 events
 
-Noise mix: Dependency: 22, Docs: 3, Sample: 2.
+Noise mix: Dependency: 14, Sample: 5, Docs: 4, Release: 1, CI/Infra: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 24.8 hours from `2026-12-25T17:22:58.242682Z` to `2026-12-26T18:13:33.137787Z`.
-- Event stream: 84 commits, 0 releases.
+- Window: 26.3 hours from `2026-12-26T16:13:33.137787Z` to `2026-12-27T18:31:22.617314Z`.
+- Event stream: 44 commits, 2 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
