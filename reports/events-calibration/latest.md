@@ -1,104 +1,104 @@
-# Events API Calibration - 2026-12-21
+# Events API Calibration - 2026-12-28
 
-Generated: `2026-12-21T22:15:21.616249Z`
+Generated: `2026-12-28T23:58:09.955538Z`
 
-Window since: `2026-12-20T22:15:21.616249Z`
+Window since: `2026-12-27T23:58:09.955538Z`
 
 ## Summary
 
 | Metric | Value |
 | --- | ---: |
-| Inventory repositories | 16789 |
-| Filtered repositories | 2440 |
-| `pushed_at` candidates | 127 |
-| Events candidates in report scope | 155 |
-| Events candidates outside report scope | 145 |
-| Intersection candidates | 54 |
-| Union candidates | 228 |
-| Intersect candidate savings | 73 |
-| Intersect potential misses | 73 |
+| Inventory repositories | 16791 |
+| Filtered repositories | 2441 |
+| `pushed_at` candidates | 125 |
+| Events candidates in report scope | 145 |
+| Events candidates outside report scope | 131 |
+| Intersection candidates | 65 |
+| Union candidates | 205 |
+| Intersect candidate savings | 60 |
+| Intersect potential misses | 60 |
 
 ## Pushed-Only Sample
 
 - [Azure-Samples/Durable-Task-Scheduler](https://github.com/Azure-Samples/Durable-Task-Scheduler)
-- [Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample)
-- [Azure-Samples/azure_support_ticket_mcp](https://github.com/Azure-Samples/azure_support_ticket_mcp)
 - [Azure-Samples/claude](https://github.com/Azure-Samples/claude)
-- [Azure-Samples/simple-foundry-hosted-agent-dotnet-aigateway](https://github.com/Azure-Samples/simple-foundry-hosted-agent-dotnet-aigateway)
+- [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
+- [Azure/AKS-Construction](https://github.com/Azure/AKS-Construction)
 - [Azure/ALZ-Bicep](https://github.com/Azure/ALZ-Bicep)
 - [Azure/AppConfiguration](https://github.com/Azure/AppConfiguration)
+- [Azure/LogicAppsUX](https://github.com/Azure/LogicAppsUX)
+- [Azure/PSDocs.Azure](https://github.com/Azure/PSDocs.Azure)
 - [Azure/aca-dotnet-workshop](https://github.com/Azure/aca-dotnet-workshop)
-- [Azure/awesome-azd](https://github.com/Azure/awesome-azd)
+- [Azure/accelerator-bootstrap-modules](https://github.com/Azure/accelerator-bootstrap-modules)
+- [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions)
 - [Azure/azure-dev](https://github.com/Azure/azure-dev)
-- [Azure/azure-sdk](https://github.com/Azure/azure-sdk)
-- [Azure/azure-sdk-for-cpp](https://github.com/Azure/azure-sdk-for-cpp)
-- [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)
-- [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust)
-- [Azure/certlc](https://github.com/Azure/certlc)
-- [Azure/data-api-builder](https://github.com/Azure/data-api-builder)
-- [Azure/iot-operations-sdks](https://github.com/Azure/iot-operations-sdks)
+- [Azure/azure-functions-openai-extension](https://github.com/Azure/azure-functions-openai-extension)
+- [Azure/azure-quickstart-templates](https://github.com/Azure/azure-quickstart-templates)
+- [Azure/azure-relay](https://github.com/Azure/azure-relay)
+- [Azure/dacs](https://github.com/Azure/dacs)
 - [Azure/kars](https://github.com/Azure/kars)
-- [Azure/mygreeterv3-demo](https://github.com/Azure/mygreeterv3-demo)
 - [Azure/sap-automation](https://github.com/Azure/sap-automation)
-- [Azure/sap-edge-integration-cell-on-azure-accelerator](https://github.com/Azure/sap-edge-integration-cell-on-azure-accelerator)
-- [Azure/template-reference-generator](https://github.com/Azure/template-reference-generator)
-- [Azure/terraform-ai-gateway-landing-zone](https://github.com/Azure/terraform-ai-gateway-landing-zone)
-- [MicrosoftDocs/Xandr-docs](https://github.com/MicrosoftDocs/Xandr-docs)
-- [MicrosoftDocs/azure-docs-cli](https://github.com/MicrosoftDocs/azure-docs-cli)
+- [MicrosoftDocs/azure-docs-sdk-cpp](https://github.com/MicrosoftDocs/azure-docs-sdk-cpp)
+- [MicrosoftDocs/edge-developer](https://github.com/MicrosoftDocs/edge-developer)
+- [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs)
+- [MicrosoftDocs/quantum-docs](https://github.com/MicrosoftDocs/quantum-docs)
+- [dotnet/docs](https://github.com/dotnet/docs)
+- [dotnet/eShop](https://github.com/dotnet/eShop)
+- [dotnet/ef6](https://github.com/dotnet/ef6)
 
 ## Events-Only Sample
 
-- [Azure-Samples/AI-Gateway](https://github.com/Azure-Samples/AI-Gateway)
-- [Azure-Samples/Cosmic-Food-RAG-app](https://github.com/Azure-Samples/Cosmic-Food-RAG-app)
-- [Azure-Samples/Legacy-Modernization-Agents](https://github.com/Azure-Samples/Legacy-Modernization-Agents)
-- [Azure-Samples/Phi-3MiniSamples](https://github.com/Azure-Samples/Phi-3MiniSamples)
-- [Azure-Samples/active-directory-verifiable-credentials-dotnet](https://github.com/Azure-Samples/active-directory-verifiable-credentials-dotnet)
-- [Azure-Samples/azure-ai-travel-agents](https://github.com/Azure-Samples/azure-ai-travel-agents)
-- [Azure-Samples/azure-container-apps-sandboxes](https://github.com/Azure-Samples/azure-container-apps-sandboxes)
-- [Azure-Samples/azure-openai-assistant-javascript](https://github.com/Azure-Samples/azure-openai-assistant-javascript)
-- [Azure-Samples/azure-openai-keyless-js](https://github.com/Azure-Samples/azure-openai-keyless-js)
-- [Azure-Samples/azure-sql-db-vector-search](https://github.com/Azure-Samples/azure-sql-db-vector-search)
-- [Azure-Samples/chat-with-your-data-solution-accelerator](https://github.com/Azure-Samples/chat-with-your-data-solution-accelerator)
-- [Azure-Samples/cognitive-services-speech-sdk](https://github.com/Azure-Samples/cognitive-services-speech-sdk)
-- [Azure-Samples/explore-iot-operations](https://github.com/Azure-Samples/explore-iot-operations)
-- [Azure-Samples/iot-middleware-freertos-samples](https://github.com/Azure-Samples/iot-middleware-freertos-samples)
-- [Azure-Samples/java-microservices-aks-lab](https://github.com/Azure-Samples/java-microservices-aks-lab)
-- [Azure-Samples/java-on-aca](https://github.com/Azure-Samples/java-on-aca)
-- [Azure-Samples/msdocs-python-fastapi-webapp-quickstart](https://github.com/Azure-Samples/msdocs-python-fastapi-webapp-quickstart)
-- [Azure-Samples/msdocs-python-flask-webapp-quickstart](https://github.com/Azure-Samples/msdocs-python-flask-webapp-quickstart)
-- [Azure-Samples/nodejs-docs-hello-world](https://github.com/Azure-Samples/nodejs-docs-hello-world)
+- [Azure-Samples/Apim-Samples](https://github.com/Azure-Samples/Apim-Samples)
+- [Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample](https://github.com/Azure-Samples/ExternalPhoneProvider-AzureFunction-Sample)
+- [Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2](https://github.com/Azure-Samples/active-directory-aspnetcore-webapp-openidconnect-v2)
+- [Azure-Samples/ai-hub-gateway-solution-accelerator](https://github.com/Azure-Samples/ai-hub-gateway-solution-accelerator)
+- [Azure-Samples/aks-store-demo](https://github.com/Azure-Samples/aks-store-demo)
+- [Azure-Samples/azure-files-samples](https://github.com/Azure-Samples/azure-files-samples)
+- [Azure-Samples/azure-iot-accelerator-workload-for-fabric-rti](https://github.com/Azure-Samples/azure-iot-accelerator-workload-for-fabric-rti)
+- [Azure-Samples/azure-search-dotnet-utilities](https://github.com/Azure-Samples/azure-search-dotnet-utilities)
+- [Azure-Samples/azure-search-openai-javascript](https://github.com/Azure-Samples/azure-search-openai-javascript)
+- [Azure-Samples/document-intelligence-code-samples](https://github.com/Azure-Samples/document-intelligence-code-samples)
+- [Azure-Samples/dotnetcore-docs-hello-world](https://github.com/Azure-Samples/dotnetcore-docs-hello-world)
+- [Azure-Samples/eShopLite](https://github.com/Azure-Samples/eShopLite)
+- [Azure-Samples/eventgrid-viewer-blazor](https://github.com/Azure-Samples/eventgrid-viewer-blazor)
+- [Azure-Samples/functions-connectors-net](https://github.com/Azure-Samples/functions-connectors-net)
+- [Azure-Samples/langchain-agent-python](https://github.com/Azure-Samples/langchain-agent-python)
 - [Azure-Samples/octocat-supply](https://github.com/Azure-Samples/octocat-supply)
-- [Azure-Samples/openai](https://github.com/Azure-Samples/openai)
-- [Azure-Samples/openai-chat-app-quickstart](https://github.com/Azure-Samples/openai-chat-app-quickstart)
-- [Azure-Samples/openai-secure-ui-js](https://github.com/Azure-Samples/openai-secure-ui-js)
-- [Azure-Samples/pghacker-mcp](https://github.com/Azure-Samples/pghacker-mcp)
-- [Azure-Samples/rag-postgres-openai-python](https://github.com/Azure-Samples/rag-postgres-openai-python)
+- [Azure-Samples/postgres-agentic-shop](https://github.com/Azure-Samples/postgres-agentic-shop)
+- [MicrosoftDocs/Agent-Skills](https://github.com/MicrosoftDocs/Agent-Skills)
+- [MicrosoftDocs/PowerShell-Docs](https://github.com/MicrosoftDocs/PowerShell-Docs)
+- [MicrosoftDocs/VBA-Docs](https://github.com/MicrosoftDocs/VBA-Docs)
+- [MicrosoftDocs/WDAC-Toolkit](https://github.com/MicrosoftDocs/WDAC-Toolkit)
+- [MicrosoftDocs/data-tools](https://github.com/MicrosoftDocs/data-tools)
+- [MicrosoftDocs/mcp](https://github.com/MicrosoftDocs/mcp)
+- [MicrosoftDocs/minecraft-creator](https://github.com/MicrosoftDocs/minecraft-creator)
+- [MicrosoftDocs/mslearn-advanced-copilot](https://github.com/MicrosoftDocs/mslearn-advanced-copilot)
 
 ## Events Outside Report Scope Sample
 
-- [Azure-Samples/YouTubeGPT](https://github.com/Azure-Samples/YouTubeGPT)
-- [Azure-Samples/genai-gateway-apim](https://github.com/Azure-Samples/genai-gateway-apim)
+- [Azure-Samples/agent-openai-python-banking-assistant](https://github.com/Azure-Samples/agent-openai-python-banking-assistant)
+- [Azure-Samples/azure-cosmos-db-cassandra-java-getting-started](https://github.com/Azure-Samples/azure-cosmos-db-cassandra-java-getting-started)
+- [Azure-Samples/azure-cosmos-db-mongodb-golang-getting-started](https://github.com/Azure-Samples/azure-cosmos-db-mongodb-golang-getting-started)
+- [Azure-Samples/modern-data-warehouse-dataops](https://github.com/Azure-Samples/modern-data-warehouse-dataops)
+- [Azure-Samples/search-dotnet-asp-net-mvc-jobs](https://github.com/Azure-Samples/search-dotnet-asp-net-mvc-jobs)
+- [Azure/AKSFlexNode](https://github.com/Azure/AKSFlexNode)
 - [Azure/ARO-HCP](https://github.com/Azure/ARO-HCP)
 - [Azure/AgentBaker](https://github.com/Azure/AgentBaker)
-- [Azure/Azure-Verified-Modules](https://github.com/Azure/Azure-Verified-Modules)
+- [Azure/AppConfiguration-JavaScriptProvider](https://github.com/Azure/AppConfiguration-JavaScriptProvider)
+- [Azure/AppService](https://github.com/Azure/AppService)
 - [Azure/FederalAVD](https://github.com/Azure/FederalAVD)
-- [Azure/GuestProxyAgent](https://github.com/Azure/GuestProxyAgent)
-- [Azure/RVToolsAnalyzer](https://github.com/Azure/RVToolsAnalyzer)
-- [Azure/SAIL](https://github.com/Azure/SAIL)
-- [Azure/adx-mon](https://github.com/Azure/adx-mon)
-- [Azure/aigateway](https://github.com/Azure/aigateway)
 - [Azure/aks-desktop](https://github.com/Azure/aks-desktop)
+- [Azure/azure-cli](https://github.com/Azure/azure-cli)
 - [Azure/azure-container-networking](https://github.com/Azure/azure-container-networking)
-- [Azure/azure-cosmos-dotnet-v3](https://github.com/Azure/azure-cosmos-dotnet-v3)
 - [Azure/azure-functions-core-tools](https://github.com/Azure/azure-functions-core-tools)
-- [Azure/azure-functions-durable-extension](https://github.com/Azure/azure-functions-durable-extension)
-- [Azure/azure-functions-golang-worker](https://github.com/Azure/azure-functions-golang-worker)
-- [Azure/azure-functions-skills](https://github.com/Azure/azure-functions-skills)
-- [Azure/azure-guest-attestation-sdk](https://github.com/Azure/azure-guest-attestation-sdk)
-- [Azure/azure-iot-sdk-c](https://github.com/Azure/azure-iot-sdk-c)
+- [Azure/azure-functions-python-worker](https://github.com/Azure/azure-functions-python-worker)
 - [Azure/azure-powershell](https://github.com/Azure/azure-powershell)
 - [Azure/azure-rest-api-specs](https://github.com/Azure/azure-rest-api-specs)
-- [Azure/azure-rest-api-specs-examples](https://github.com/Azure/azure-rest-api-specs-examples)
-- [Azure/azure-sdk-for-sap-odata](https://github.com/Azure/azure-sdk-for-sap-odata)
-- [Azure/azure-storage-azcopy](https://github.com/Azure/azure-storage-azcopy)
+- [Azure/azureml-assets](https://github.com/Azure/azureml-assets)
+- [Azure/bicep](https://github.com/Azure/bicep)
+- [Azure/bicep-registry-modules](https://github.com/Azure/bicep-registry-modules)
+- [Azure/double](https://github.com/Azure/double)
+- [Azure/kubelogin](https://github.com/Azure/kubelogin)
+- [Azure/osdu-spi-entitlements](https://github.com/Azure/osdu-spi-entitlements)
+- [Azure/osdu-spi-file](https://github.com/Azure/osdu-spi-file)
 
