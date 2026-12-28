@@ -1,98 +1,137 @@
-# Microsoft Ecosystem Brief - 2026-12-27
+# Microsoft Ecosystem Brief - 2026-12-28
 
-> Fresh as of 2026-12-27 18:31 UTC. 15 repos moved, 118 commits, 2 releases, 46 tracked events.
+> Fresh as of 2026-12-28 23:26 UTC. 49 repos moved, 256 commits, 6 releases, 146 tracked events.
 
 ## What To Look At First
 
-### 1. [Release activity: v0.16.3](https://github.com/Azure/agentops/releases/tag/v0.16.3)
+### 1. [Release activity: v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0)
 
 - Repository: [Azure/agentops](https://github.com/Azure/agentops)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 2. [Release activity: v5.1.1](https://github.com/dotnet/roslynator/releases/tag/v5.1.1)
-
-- Repository: [dotnet/roslynator](https://github.com/dotnet/roslynator)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 3. [Fix signal: fix(hubs): Skip export files without data rows and keep data after a failed ingestion](https://github.com/microsoft/finops-toolkit/pull/2506)
-
-- Repository: [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit)
-- Why it matters: Review if you depend on this area; it may remove a known rough edge.
-
-### 4. [Fix signal: Batch: fix the Azure CLI commands that create an account and change i…](https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6)
-
-- Repository: [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs)
-- Why it matters: Review if you depend on this area; it may remove a known rough edge.
-
-### 5. [Docs update: Document native Azure AI Gateway (v7.7.0)](https://github.com/Azure/AI-Landing-Zones/pull/199)
-
-- Repository: [Azure/AI-Landing-Zones](https://github.com/Azure/AI-Landing-Zones)
-- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
-
-### 6. [Docs update: Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3643)
-
-- Repository: [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs)
-- Why it matters: Review for guidance, learning, reference, or sample changes that may affect downstream readers.
-
-### 7. [Fix signal: [WebGPU] Validate post-crop extents and fix wrap/reflect/edge indexing in Pad](https://github.com/microsoft/onnxruntime/pull/34838)
-
-- Repository: [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime)
-- Why it matters: Review if you depend on this area; it may remove a known rough edge.
-
-### 8. [Feature or capability signal: Add UseProxyProtocol() for Kestrel endpoints](https://github.com/dotnet/MQTTnet/pull/2302)
+### 2. [Release activity: Update release notes for changes since 5.2.0](https://github.com/dotnet/MQTTnet/pull/2323)
 
 - Repository: [dotnet/MQTTnet](https://github.com/dotnet/MQTTnet)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 3. [Release activity: Keep Control Center online during Stop Lab and simplify resource group confirmation](https://github.com/Azure-Samples/azure-monitor-lab/pull/106)
+
+- Repository: [Azure-Samples/azure-monitor-lab](https://github.com/Azure-Samples/azure-monitor-lab)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 4. [Release activity: neuroshield 1.0.0b2](https://github.com/Azure/azure-cli-extensions/releases/tag/neuroshield-1.0.0b2)
+
+- Repository: [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 5. [Release activity: @azure/arm-network_40.0.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-network_40.0.0)
+
+- Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 6. [Release activity: Fix grammar in SPFx release notes and webpack article](https://github.com/SharePoint/sp-dev-docs/pull/11127)
+
+- Repository: [SharePoint/sp-dev-docs](https://github.com/SharePoint/sp-dev-docs)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 7. [Release activity: [Spring] Update release version mappings for 7.6.0](https://github.com/Azure/azure-sdk-for-java/pull/51835)
+
+- Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 8. [Feature or capability signal: Add Code Owner and update YamlDotnet](https://github.com/Azure/data-api-builder/pull/3974)
+
+- Repository: [Azure/data-api-builder](https://github.com/Azure/data-api-builder)
 - Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
 ## Product Area Briefings
 
 ### Azure
 
-9 repos, 29 tracked events, 1 release, 0 security/admin signals.
+25 repos, 73 tracked events, 6 releases, 0 security/admin signals.
 
-- Likely audience: Developers, Learners, Operators.
+- Likely audience: Developers, Learners, General MS consumers.
 - Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [v0.16.3](https://github.com/Azure/agentops/releases/tag/v0.16.3) (Azure/agentops)
-  - [Release v0.16.3](https://github.com/Azure/agentops/pull/563) (Azure/agentops)
-  - [Batch: fix the Azure CLI commands that create an account and change i…](https://github.com/MicrosoftDocs/azure-docs/commit/0310ab68f74524c88e1a4bbb4b0d203c02d2b4a6) (MicrosoftDocs/azure-docs)
-
-### .NET
-
-3 repos, 8 tracked events, 1 release, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Developers.
-- Reader takeaway: Start with releases; consumers may need version or sample awareness.
-- Most useful links:
-  - [v5.1.1](https://github.com/dotnet/roslynator/releases/tag/v5.1.1) (dotnet/roslynator)
-  - [Fix RCS1174 to not report method with 'using' declaration in nested block](https://github.com/dotnet/roslynator/pull/1945) (dotnet/roslynator)
-  - [Fix RCS1112 to not combine 'Where' calls that use index](https://github.com/dotnet/roslynator/pull/1944) (dotnet/roslynator)
+  - [v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0) (Azure/agentops)
+  - [Release v1.0.0](https://github.com/Azure/agentops/pull/572) (Azure/agentops)
+  - [Keep Control Center online during Stop Lab and simplify resource group confirmation](https://github.com/Azure-Samples/azure-monitor-lab/pull/106) (Azure-Samples/azure-monitor-lab)
 
 ### Unmapped Activity
 
-2 repos, 7 tracked events, 0 releases, 0 security/admin signals.
+7 repos, 28 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners.
+- Likely audience: Learners, Developers, General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3643) (MicrosoftDocs/fabric-docs)
+  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3644) (MicrosoftDocs/fabric-docs)
+  - [Fix SE Bug 201412 developer self-service guidance (#57209)](https://github.com/MicrosoftDocs/learn/commit/962d470ee800408c0444b66fc9d699a49222eb99) (MicrosoftDocs/learn)
+  - [Clarify multi-agent incident debugging guidance (#57210)](https://github.com/MicrosoftDocs/learn/commit/cc107a9ec998256afcaf94798284dbc7429b5226) (MicrosoftDocs/learn)
+
+### .NET
+
+8 repos, 21 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Learners, General MS consumers, Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Update release notes for changes since 5.2.0](https://github.com/dotnet/MQTTnet/pull/2323) (dotnet/MQTTnet)
+  - [Organize the .NET MAUI Markup Docs by Control, Layout and Feature](https://github.com/MicrosoftDocs/CommunityToolkit/pull/715) (MicrosoftDocs/CommunityToolkit)
+  - [Client: Fix connect failure when LingerState is null](https://github.com/dotnet/MQTTnet/pull/2311) (dotnet/MQTTnet)
+
+### Windows
+
+2 repos, 7 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers, Learners.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/766062c97d25b51ec8961b5ddae27ddef76bd827) (MicrosoftDocs/windowsserverdocs)
+  - [Merge pull request #10804 from kendaleiv/kendale/fix-learn-callout-sy…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/1834a10d2901c2b1be4a8eb9617220ced96ecb42) (MicrosoftDocs/windowsserverdocs)
+  - [Merge pull request #10805 from kendaleiv/kendale/fix-learn-link-markup](https://github.com/MicrosoftDocs/windowsserverdocs/commit/28d3b605a00213ffaf73560e2e0fd80d4baa21f0) (MicrosoftDocs/windowsserverdocs)
 
 ### PowerShell
 
-1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
+2 repos, 3 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Learners.
+- Likely audience: Admins, Learners.
 - Reader takeaway: Scan top links for meaningful guidance or sample movement.
 - Most useful links:
-  - [fix(hubs): Skip export files without data rows and keep data after a failed ingestion](https://github.com/microsoft/finops-toolkit/pull/2506) (microsoft/finops-toolkit)
-  - [docs(finops-hub): Correct shared key access and Fabric upgrade guidance](https://github.com/microsoft/finops-toolkit/pull/2503) (microsoft/finops-toolkit)
+  - [Fix grammar in SPFx release notes and webpack article](https://github.com/SharePoint/sp-dev-docs/pull/11127) (SharePoint/sp-dev-docs)
+  - [Fix/documentation spelling](https://github.com/SharePoint/sp-dev-docs/pull/11128) (SharePoint/sp-dev-docs)
+  - [update to dotnet 10 in az cli command](https://github.com/MicrosoftLearning/mslearn-devops/commit/e95db92760b8ee6c42fd1c918bcab7cbe53f3c2e) (MicrosoftLearning/mslearn-devops)
+
+### Microsoft Graph
+
+2 repos, 6 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+
+### Identity
+
+2 repos, 6 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+
+### Microsoft 365
+
+1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 
 ## Release Radar
 
 | Product area | Repository | Release | Why it matters |
 | --- | --- | --- | --- |
+| Azure | [Azure/agentops](https://github.com/Azure/agentops) | [v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [neuroshield 1.0.0b2](https://github.com/Azure/azure-cli-extensions/releases/tag/neuroshield-1.0.0b2) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [managedcleanroom 1.0.0b12](https://github.com/Azure/azure-cli-extensions/releases/tag/managedcleanroom-1.0.0b12) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [appnet 1.0.1](https://github.com/Azure/azure-cli-extensions/releases/tag/appnet-1.0.1) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-network_40.0.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-network_40.0.0) | New release available for consumers of this repo. |
 | Azure | [Azure/agentops](https://github.com/Azure/agentops) | [v0.16.3](https://github.com/Azure/agentops/releases/tag/v0.16.3) | New release available for consumers of this repo. |
-| .NET | [dotnet/roslynator](https://github.com/dotnet/roslynator) | [v5.1.1](https://github.com/dotnet/roslynator/releases/tag/v5.1.1) | New release available for consumers of this repo. |
 
 ## Security And Admin Attention
 
@@ -102,22 +141,22 @@ These are not automatically vulnerabilities; they are items with security/admin-
 
 ## What Was Mostly Noise
 
-25 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+65 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [Azure-Samples/Spec2Cloud](https://github.com/Azure-Samples/Spec2Cloud) - 5 events
-- [Azure-Samples/azure-finops-agent](https://github.com/Azure-Samples/azure-finops-agent) - 5 events
-- [Azure/setup-azd](https://github.com/Azure/setup-azd) - 3 events
-- [Azure/awesome-azd](https://github.com/Azure/awesome-azd) - 3 events
-- [Azure/agentops](https://github.com/Azure/agentops) - 2 events
+- [microsoft/dragon-copilot-extension-samples](https://github.com/microsoft/dragon-copilot-extension-samples) - 5 events
+- [microsoft/terraform-provider-power-platform](https://github.com/microsoft/terraform-provider-power-platform) - 5 events
+- [MicrosoftDocs/azure-stack-docs](https://github.com/MicrosoftDocs/azure-stack-docs) - 4 events
+- [microsoftgraph/msgraph-sample-reactspa](https://github.com/microsoftgraph/msgraph-sample-reactspa) - 4 events
+- [MicrosoftDocs/windowsserverdocs](https://github.com/MicrosoftDocs/windowsserverdocs) - 4 events
 
-Noise mix: Dependency: 14, Sample: 5, Docs: 4, Release: 1, CI/Infra: 1.
+Noise mix: Dependency: 36, Docs: 17, Fix: 5, Sample: 4, Release: 1, CI/Infra: 1, SDK: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 26.3 hours from `2026-12-26T16:13:33.137787Z` to `2026-12-27T18:31:22.617314Z`.
-- Event stream: 44 commits, 2 releases.
+- Window: 30.9 hours from `2026-12-27T16:31:22.617314Z` to `2026-12-28T23:26:29.315226Z`.
+- Event stream: 140 commits, 6 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).

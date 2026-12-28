@@ -1,6 +1,6 @@
 # Microsoft Ecosystem Change Reports
 
-Generated: `2026-12-27T18:32:10.720719Z`
+Generated: `2026-12-28T23:27:26.419077Z`
 
 ## Latest Brief
 
@@ -9,52 +9,57 @@ Generated: `2026-12-27T18:32:10.720719Z`
 ## Current Status
 
 - Status: Fresh at latest report generation. Current status lives in `status.json`.
-- Last generated: `2026-12-27 18:31 UTC`
+- Last generated: `2026-12-28 23:26 UTC`
 - Latest artifacts: [Daily brief](latest.md), [Consumer brief](latest.consumer.md), [JSON](latest.json), [Summary](latest.summary.json), [Events](latest.events.ndjson)
 
 ## 7-Day Snapshot
 
 - Reports: 7
-- Repositories with movement: 333
-- Default-branch commits: 1560
-- Releases: 66
+- Repositories with movement: 319
+- Default-branch commits: 1475
+- Releases: 51
 
 ## 30-Day Snapshot
 
 - Reports: 30
-- Repositories with movement: 2223
-- Default-branch commits: 12202
-- Releases: 528
+- Repositories with movement: 2170
+- Default-branch commits: 11829
+- Releases: 497
 
 ## Latest Product Areas
 
 | Product area | Signal | Repos | Events | Releases | Security |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| Azure | 10 | 9 | 29 | 1 | 0 |
-| .NET | 6 | 3 | 8 | 1 | 0 |
-| Unmapped Activity | 5 | 2 | 7 | 0 | 0 |
-| PowerShell | 2 | 1 | 2 | 0 | 0 |
+| Azure | 51 | 25 | 73 | 6 | 0 |
+| Unmapped Activity | 15 | 7 | 28 | 0 | 0 |
+| .NET | 13 | 8 | 21 | 0 | 0 |
+| Windows | 5 | 2 | 7 | 0 | 0 |
+| PowerShell | 3 | 2 | 3 | 0 | 0 |
+| Microsoft Graph | 0 | 2 | 6 | 0 | 0 |
+| Identity | 0 | 2 | 6 | 0 | 0 |
+| Microsoft 365 | 0 | 1 | 2 | 0 | 0 |
 
 ## Most Active Product Areas
 
 | Product area | Activity score |
 | --- | ---: |
-| Azure | 29719 |
-| Unmapped Activity | 11544 |
-| Microsoft Graph | 5516 |
-| .NET | 4905 |
-| Azure SDK | 4665 |
-| PowerShell | 3359 |
-| Azure AI | 2266 |
-| Identity | 1857 |
-| Microsoft 365 | 1737 |
+| Azure | 29795 |
+| Unmapped Activity | 11559 |
+| Microsoft Graph | 5526 |
+| .NET | 4926 |
+| Azure SDK | 4674 |
+| PowerShell | 3366 |
+| Azure AI | 2271 |
+| Identity | 1865 |
+| Microsoft 365 | 1740 |
 | Developer Tools | 1204 |
-| Windows | 958 |
+| Windows | 965 |
 
 ## Daily Reports
 
 | Date | Repositories | Commits | Releases | High-signal | Links |
 | --- | ---: | ---: | ---: | ---: | --- |
+| 2026-12-28 | 49 | 256 | 6 | 25 | [md](2026-12-28.md) / [json](2026-12-28.json) |
 | 2026-12-27 | 15 | 118 | 2 | 7 | [md](2026-12-27.md) / [json](2026-12-27.json) |
 | 2026-12-26 | 27 | 126 | 0 | 14 | [md](2026-12-26.md) / [json](2026-12-26.json) |
 | 2026-12-25 | 27 | 90 | 6 | 13 | [md](2026-12-25.md) / [json](2026-12-25.json) |
@@ -255,29 +260,29 @@ Generated: `2026-12-27T18:32:10.720719Z`
 
 | Repository | Reports |
 | --- | ---: |
-| [dotnet/runtime](https://github.com/dotnet/runtime) | 192 |
-| [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | 180 |
-| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 180 |
-| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 169 |
-| [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | 168 |
+| [dotnet/runtime](https://github.com/dotnet/runtime) | 193 |
+| [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | 181 |
+| [MicrosoftDocs/azure-docs](https://github.com/MicrosoftDocs/azure-docs) | 181 |
+| [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) | 170 |
+| [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | 169 |
 | [dotnet/roslyn](https://github.com/dotnet/roslyn) | 168 |
-| [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | 166 |
-| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | 165 |
+| [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | 167 |
+| [microsoft/onnxruntime](https://github.com/microsoft/onnxruntime) | 166 |
 | [MicrosoftDocs/azure-docs-sdk-java](https://github.com/MicrosoftDocs/azure-docs-sdk-java) | 162 |
-| [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 160 |
-| [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) | 160 |
-| [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | 159 |
+| [MicrosoftDocs/azure-docs-sdk-node](https://github.com/MicrosoftDocs/azure-docs-sdk-node) | 161 |
+| [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) | 161 |
+| [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | 160 |
+| [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 160 |
 | [Azure/azure-dev](https://github.com/Azure/azure-dev) | 159 |
 | [MicrosoftDocs/azure-docs-sdk-dotnet](https://github.com/MicrosoftDocs/azure-docs-sdk-dotnet) | 159 |
-| [MicrosoftDocs/azure-docs-sdk-python](https://github.com/MicrosoftDocs/azure-docs-sdk-python) | 159 |
 | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | 151 |
-| [dotnet/docs](https://github.com/dotnet/docs) | 150 |
-| [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | 149 |
-| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 147 |
-| [dotnet/msbuild](https://github.com/dotnet/msbuild) | 144 |
+| [dotnet/docs](https://github.com/dotnet/docs) | 151 |
+| [MicrosoftDocs/learn](https://github.com/MicrosoftDocs/learn) | 150 |
+| [MicrosoftDocs/SupportArticles-docs](https://github.com/MicrosoftDocs/SupportArticles-docs) | 148 |
+| [dotnet/msbuild](https://github.com/dotnet/msbuild) | 145 |
 | [microsoft/vscode-docs](https://github.com/microsoft/vscode-docs) | 144 |
 | [Azure/azure-sdk-for-rust](https://github.com/Azure/azure-sdk-for-rust) | 144 |
-| [dotnet/efcore](https://github.com/dotnet/efcore) | 141 |
-| [microsoft/TypeAgent](https://github.com/microsoft/TypeAgent) | 141 |
-| [dotnet/AspNetCore.Docs](https://github.com/dotnet/AspNetCore.Docs) | 141 |
+| [dotnet/efcore](https://github.com/dotnet/efcore) | 142 |
+| [MicrosoftDocs/sql-docs](https://github.com/MicrosoftDocs/sql-docs) | 141 |
+| [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | 141 |
 
