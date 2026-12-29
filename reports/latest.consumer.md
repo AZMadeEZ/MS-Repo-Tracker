@@ -1,162 +1,167 @@
-# Microsoft Ecosystem Brief - 2026-12-28
+# Microsoft Ecosystem Brief - 2026-12-29
 
-> Fresh as of 2026-12-28 23:26 UTC. 49 repos moved, 256 commits, 6 releases, 146 tracked events.
+> Fresh as of 2026-12-29 20:52 UTC. 58 repos moved, 221 commits, 9 releases, 157 tracked events.
 
 ## What To Look At First
 
-### 1. [Release activity: v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0)
+### 1. [Security-related change: fix(deps): address awesome-azd npm security alerts](https://github.com/Azure/awesome-azd/pull/1165)
 
-- Repository: [Azure/agentops](https://github.com/Azure/agentops)
+- Repository: [Azure/awesome-azd](https://github.com/Azure/awesome-azd)
+- Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
+
+### 2. [Release activity: Add macOS client 1.1.26090806 release notes](https://github.com/MicrosoftDocs/entra-docs/commit/43c9c47a89ba2d97faa3372ed6f1a63c7f204fb9)
+
+- Repository: [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 2. [Release activity: Update release notes for changes since 5.2.0](https://github.com/dotnet/MQTTnet/pull/2323)
+### 3. [Release activity: Azure.ResourceManager.Network_1.19.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1)
 
-- Repository: [dotnet/MQTTnet](https://github.com/dotnet/MQTTnet)
+- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 3. [Release activity: Keep Control Center online during Stop Lab and simplify resource group confirmation](https://github.com/Azure-Samples/azure-monitor-lab/pull/106)
-
-- Repository: [Azure-Samples/azure-monitor-lab](https://github.com/Azure-Samples/azure-monitor-lab)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 4. [Release activity: neuroshield 1.0.0b2](https://github.com/Azure/azure-cli-extensions/releases/tag/neuroshield-1.0.0b2)
-
-- Repository: [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 5. [Release activity: @azure/arm-network_40.0.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-network_40.0.0)
-
-- Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 6. [Release activity: Fix grammar in SPFx release notes and webpack article](https://github.com/SharePoint/sp-dev-docs/pull/11127)
-
-- Repository: [SharePoint/sp-dev-docs](https://github.com/SharePoint/sp-dev-docs)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 7. [Release activity: [Spring] Update release version mappings for 7.6.0](https://github.com/Azure/azure-sdk-for-java/pull/51835)
+### 4. [Release activity: com.azure.resourcemanager+azure-resourcemanager-containerservice_2.69.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-containerservice_2.69.0-beta.1)
 
 - Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 8. [Feature or capability signal: Add Code Owner and update YamlDotnet](https://github.com/Azure/data-api-builder/pull/3974)
+### 5. [Release activity: azure-mgmt-containerservice_41.11.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-containerservice_41.11.0b1)
 
-- Repository: [Azure/data-api-builder](https://github.com/Azure/data-api-builder)
+- Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 6. [Release activity: v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0)
+
+- Repository: [Azure/agentops](https://github.com/Azure/agentops)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 7. [Feature or capability signal: Add GitHub stars to catalog cards](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/114)
+
+- Repository: [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy)
+- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
+
+### 8. [Feature or capability signal: Add API Management inventory mapping](https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway-terraform/pull/2)
+
+- Repository: [Azure-Samples/simple-foundry-hosted-agent-python-aigateway-terraform](https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway-terraform)
 - Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
 ## Product Area Briefings
 
 ### Azure
 
-25 repos, 73 tracked events, 6 releases, 0 security/admin signals.
+33 repos, 93 tracked events, 9 releases, 1 security/admin signal.
 
 - Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Start with releases; consumers may need version or sample awareness.
+- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
 - Most useful links:
-  - [v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0) (Azure/agentops)
-  - [Release v1.0.0](https://github.com/Azure/agentops/pull/572) (Azure/agentops)
-  - [Keep Control Center online during Stop Lab and simplify resource group confirmation](https://github.com/Azure-Samples/azure-monitor-lab/pull/106) (Azure-Samples/azure-monitor-lab)
+  - [fix(deps): address awesome-azd npm security alerts](https://github.com/Azure/awesome-azd/pull/1165) (Azure/awesome-azd)
+  - [Azure.ResourceManager.Network_1.19.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1) (Azure/azure-sdk-for-net)
+  - [com.azure.resourcemanager+azure-resourcemanager-containerservice_2.69.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-containerservice_2.69.0-beta.1) (Azure/azure-sdk-for-java)
 
 ### Unmapped Activity
 
-7 repos, 28 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Learners, Developers, General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Repo sync for protected branch](https://github.com/MicrosoftDocs/fabric-docs/pull/3644) (MicrosoftDocs/fabric-docs)
-  - [Fix SE Bug 201412 developer self-service guidance (#57209)](https://github.com/MicrosoftDocs/learn/commit/962d470ee800408c0444b66fc9d699a49222eb99) (MicrosoftDocs/learn)
-  - [Clarify multi-agent incident debugging guidance (#57210)](https://github.com/MicrosoftDocs/learn/commit/cc107a9ec998256afcaf94798284dbc7429b5226) (MicrosoftDocs/learn)
-
-### .NET
-
-8 repos, 21 tracked events, 0 releases, 0 security/admin signals.
+10 repos, 31 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: Learners, General MS consumers, Developers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Update release notes for changes since 5.2.0](https://github.com/dotnet/MQTTnet/pull/2323) (dotnet/MQTTnet)
-  - [Organize the .NET MAUI Markup Docs by Control, Layout and Feature](https://github.com/MicrosoftDocs/CommunityToolkit/pull/715) (MicrosoftDocs/CommunityToolkit)
-  - [Client: Fix connect failure when LingerState is null](https://github.com/dotnet/MQTTnet/pull/2311) (dotnet/MQTTnet)
-
-### Windows
-
-2 repos, 7 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Learners.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/766062c97d25b51ec8961b5ddae27ddef76bd827) (MicrosoftDocs/windowsserverdocs)
-  - [Merge pull request #10804 from kendaleiv/kendale/fix-learn-callout-sy…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/1834a10d2901c2b1be4a8eb9617220ced96ecb42) (MicrosoftDocs/windowsserverdocs)
-  - [Merge pull request #10805 from kendaleiv/kendale/fix-learn-link-markup](https://github.com/MicrosoftDocs/windowsserverdocs/commit/28d3b605a00213ffaf73560e2e0fd80d4baa21f0) (MicrosoftDocs/windowsserverdocs)
-
-### PowerShell
-
-2 repos, 3 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Admins, Learners.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
-- Most useful links:
-  - [Fix grammar in SPFx release notes and webpack article](https://github.com/SharePoint/sp-dev-docs/pull/11127) (SharePoint/sp-dev-docs)
-  - [Fix/documentation spelling](https://github.com/SharePoint/sp-dev-docs/pull/11128) (SharePoint/sp-dev-docs)
-  - [update to dotnet 10 in az cli command](https://github.com/MicrosoftLearning/mslearn-devops/commit/e95db92760b8ee6c42fd1c918bcab7cbe53f3c2e) (MicrosoftLearning/mslearn-devops)
-
-### Microsoft Graph
-
-2 repos, 6 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Developers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+  - [fix(media): scope apply_patch gate to patch results instead of entire request](https://github.com/microsoft/amplifier-module-provider-openai/pull/175) (microsoft/amplifier-module-provider-openai)
+  - [SE Bug 201498: [20261215] Explore Azure Automation with DevOps (#57211)](https://github.com/MicrosoftDocs/learn/commit/2f5a45e99882c94ef2c659d3f2a31ef59ae031f2) (MicrosoftDocs/learn)
+  - [Fix SE Bug 201490: refresh Learn guidance (#57215)](https://github.com/MicrosoftDocs/learn/commit/65fc302e14a2059ef16550e1bc3da0dac7cb35b2) (MicrosoftDocs/learn)
 
 ### Identity
 
-2 repos, 6 tracked events, 0 releases, 0 security/admin signals.
+1 repo, 4 tracked events, 0 releases, 0 security/admin signals.
 
 - Likely audience: General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Add macOS client 1.1.26090806 release notes](https://github.com/MicrosoftDocs/entra-docs/commit/43c9c47a89ba2d97faa3372ed6f1a63c7f204fb9) (MicrosoftDocs/entra-docs)
+  - [Merge pull request #15406 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/5810efe9af7691cca19805cec0205a54ba771c85) (MicrosoftDocs/entra-docs)
+  - [Merge pull request #15368 from Hamsika-45/lexmark-oidc](https://github.com/MicrosoftDocs/entra-docs/commit/2ce91f771dd9767db5d8d171edda8b2c5367780c) (MicrosoftDocs/entra-docs)
 
-### Microsoft 365
+### Microsoft Graph
+
+2 repos, 5 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Admins, Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Repo sync for protected branch](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10148) (microsoftgraph/microsoft-graph-docs-contrib)
+
+### PowerShell
+
+2 repos, 2 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Learners.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Most useful links:
+  - [Update PSScriptAnalyzer rules table formatting](https://github.com/MicrosoftDocs/PowerShell-Docs-Modules/pull/468) (MicrosoftDocs/PowerShell-Docs-Modules)
+  - [update to dotnet 10 in az cli command](https://github.com/MicrosoftLearning/mslearn-devops/commit/e95db92760b8ee6c42fd1c918bcab7cbe53f3c2e) (MicrosoftLearning/mslearn-devops)
+
+### Windows
 
 1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Developers.
+- Likely audience: General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/f4c48b0cffe4dcb73917d76365049a033c45aa5e) (MicrosoftDocs/windowsserverdocs)
+  - [Merge pull request #10817 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/windowsserverdocs/commit/fed1e11dd308079d150f3807718a3e1a7c0c7c02) (MicrosoftDocs/windowsserverdocs)
+
+### .NET
+
+8 repos, 19 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers, Learners, Developers.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
+- Most useful links:
+  - [Enhance publish task with runtime and configuration options](https://github.com/MicrosoftLearning/eShopOnWeb/commit/621f912485c7b4ba9588c0e338a68f740c67db2b) (MicrosoftLearning/eShopOnWeb)
+
+### Microsoft 365
+
+1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
+
+- Likely audience: Developers.
+- Reader takeaway: Scan top links for meaningful guidance or sample movement.
 
 ## Release Radar
 
 | Product area | Repository | Release | Why it matters |
 | --- | --- | --- | --- |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.Network_1.19.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-containerservice_2.69.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-containerservice_2.69.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-containerservice_41.11.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-containerservice_41.11.0b1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-marketplace-saas_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-marketplace-saas_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-maps_2.0.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-maps_2.0.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-marketplace-professionalservice_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-marketplace-professionalservice_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-migrate-containerappsassessments_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-migrate-containerappsassessments_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
 | Azure | [Azure/agentops](https://github.com/Azure/agentops) | [v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [neuroshield 1.0.0b2](https://github.com/Azure/azure-cli-extensions/releases/tag/neuroshield-1.0.0b2) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [managedcleanroom 1.0.0b12](https://github.com/Azure/azure-cli-extensions/releases/tag/managedcleanroom-1.0.0b12) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-cli-extensions](https://github.com/Azure/azure-cli-extensions) | [appnet 1.0.1](https://github.com/Azure/azure-cli-extensions/releases/tag/appnet-1.0.1) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-network_40.0.0](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-network_40.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/agentops](https://github.com/Azure/agentops) | [v0.16.3](https://github.com/Azure/agentops/releases/tag/v0.16.3) | New release available for consumers of this repo. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- No security/admin-sensitive notable changes were selected.
+- [Azure/awesome-azd](https://github.com/Azure/awesome-azd): [fix(deps): address awesome-azd npm security alerts](https://github.com/Azure/awesome-azd/pull/1165)
 
 ## What Was Mostly Noise
 
-65 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+56 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [microsoft/dragon-copilot-extension-samples](https://github.com/microsoft/dragon-copilot-extension-samples) - 5 events
-- [microsoft/terraform-provider-power-platform](https://github.com/microsoft/terraform-provider-power-platform) - 5 events
-- [MicrosoftDocs/azure-stack-docs](https://github.com/MicrosoftDocs/azure-stack-docs) - 4 events
-- [microsoftgraph/msgraph-sample-reactspa](https://github.com/microsoftgraph/msgraph-sample-reactspa) - 4 events
-- [MicrosoftDocs/windowsserverdocs](https://github.com/MicrosoftDocs/windowsserverdocs) - 4 events
+- [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) - 5 events
+- [microsoft/azure-ai-search-foundry-iq-live-knowledge-sources](https://github.com/microsoft/azure-ai-search-foundry-iq-live-knowledge-sources) - 4 events
+- [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) - 4 events
+- [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy) - 3 events
+- [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) - 3 events
 
-Noise mix: Dependency: 36, Docs: 17, Fix: 5, Sample: 4, Release: 1, CI/Infra: 1, SDK: 1.
+Noise mix: Docs: 27, Dependency: 19, SDK: 5, Release: 3, CI/Infra: 1, Fix: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 30.9 hours from `2026-12-27T16:31:22.617314Z` to `2026-12-28T23:26:29.315226Z`.
-- Event stream: 140 commits, 6 releases.
+- Window: 24 hours from `2026-12-28T20:52:28.631598Z` to `2026-12-29T20:52:28.631598Z`.
+- Event stream: 148 commits, 9 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
