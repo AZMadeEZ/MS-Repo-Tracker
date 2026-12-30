@@ -1,72 +1,83 @@
-# Microsoft Ecosystem Brief - 2026-12-29
+# Microsoft Ecosystem Brief - 2026-12-30
 
-> Fresh as of 2026-12-29 20:52 UTC. 58 repos moved, 221 commits, 9 releases, 157 tracked events.
+> Fresh as of 2026-12-30 23:49 UTC. 64 repos moved, 309 commits, 11 releases, 180 tracked events.
 
 ## What To Look At First
 
-### 1. [Security-related change: fix(deps): address awesome-azd npm security alerts](https://github.com/Azure/awesome-azd/pull/1165)
+### 1. [Security-related change: Merged PR 989150: Clean up credential scanner finalization and env lo…](https://github.com/microsoft/BuildXL/commit/65b06eb09df0c96bc75c4a53e2d9daf12aad385e)
 
-- Repository: [Azure/awesome-azd](https://github.com/Azure/awesome-azd)
+- Repository: [microsoft/BuildXL](https://github.com/microsoft/BuildXL)
 - Why it matters: Review for security, admin, or training impact; this may affect guidance consumers rely on.
 
-### 2. [Release activity: Add macOS client 1.1.26090806 release notes](https://github.com/MicrosoftDocs/entra-docs/commit/43c9c47a89ba2d97faa3372ed6f1a63c7f204fb9)
-
-- Repository: [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 3. [Release activity: Azure.ResourceManager.Network_1.19.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1)
-
-- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
-- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
-
-### 4. [Release activity: com.azure.resourcemanager+azure-resourcemanager-containerservice_2.69.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-containerservice_2.69.0-beta.1)
+### 2. [Release activity: com.azure+azure-sdk-template-three_1.0.0-beta.7232618](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7232618)
 
 - Repository: [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 5. [Release activity: azure-mgmt-containerservice_41.11.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-containerservice_41.11.0b1)
+### 3. [Release activity: azure-template-two_1.0.0b7230128](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-template-two_1.0.0b7230128)
 
 - Repository: [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 6. [Release activity: v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0)
+### 4. [Release activity: Azure.ResourceManager.PureStorageBlock_1.1.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PureStorageBlock_1.1.0)
 
-- Repository: [Azure/agentops](https://github.com/Azure/agentops)
+- Repository: [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net)
 - Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 7. [Feature or capability signal: Add GitHub stars to catalog cards](https://github.com/MicrosoftLearning/trainer-demo-deploy/pull/114)
+### 5. [Release activity: @azure/arm-containerservice_25.10.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-containerservice_25.10.0-beta.1)
 
-- Repository: [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy)
-- Why it matters: Scan for new capability or sample behavior that may be useful to builders.
+- Repository: [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
 
-### 8. [Feature or capability signal: Add API Management inventory mapping](https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway-terraform/pull/2)
+### 6. [Release activity: sdk/resourcemanager/containerservice/armcontainerservice/v10.1.0-beta.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/containerservice/armcontainerservice/v10.1.0-beta.1)
 
-- Repository: [Azure-Samples/simple-foundry-hosted-agent-python-aigateway-terraform](https://github.com/Azure-Samples/simple-foundry-hosted-agent-python-aigateway-terraform)
+- Repository: [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 7. [Release activity: Update for azd release 1.42.0-beta.1-daily.7229049](https://github.com/Azure/homebrew-azd/commit/cce33a965d77c74f121e7fa0595b333bec99e69a)
+
+- Repository: [Azure/homebrew-azd](https://github.com/Azure/homebrew-azd)
+- Why it matters: Check release notes or linked PRs if your team consumes this package, sample, SDK, or tool.
+
+### 8. [Feature or capability signal: docs: Add CostOptima to the FinOps toolkit ecosystem page](https://github.com/microsoft/finops-toolkit/pull/2519)
+
+- Repository: [microsoft/finops-toolkit](https://github.com/microsoft/finops-toolkit)
 - Why it matters: Scan for new capability or sample behavior that may be useful to builders.
 
 ## Product Area Briefings
 
 ### Azure
 
-33 repos, 93 tracked events, 9 releases, 1 security/admin signal.
+28 repos, 82 tracked events, 10 releases, 0 security/admin signals.
 
 - Likely audience: Developers, Learners, General MS consumers.
-- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Reader takeaway: Start with releases; consumers may need version or sample awareness.
 - Most useful links:
-  - [fix(deps): address awesome-azd npm security alerts](https://github.com/Azure/awesome-azd/pull/1165) (Azure/awesome-azd)
-  - [Azure.ResourceManager.Network_1.19.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1) (Azure/azure-sdk-for-net)
-  - [com.azure.resourcemanager+azure-resourcemanager-containerservice_2.69.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-containerservice_2.69.0-beta.1) (Azure/azure-sdk-for-java)
+  - [com.azure+azure-sdk-template-three_1.0.0-beta.7232618](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7232618) (Azure/azure-sdk-for-java)
+  - [com.azure+azure-sdk-template-two_1.0.0-beta.7232618](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-two_1.0.0-beta.7232618) (Azure/azure-sdk-for-java)
+  - [com.azure+azure-sdk-template_1.2.1-beta.7232618](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template_1.2.1-beta.7232618) (Azure/azure-sdk-for-java)
 
 ### Unmapped Activity
 
-10 repos, 31 tracked events, 0 releases, 0 security/admin signals.
+19 repos, 49 tracked events, 1 release, 1 security/admin signal.
 
-- Likely audience: Learners, General MS consumers, Developers.
+- Likely audience: General MS consumers, Learners, Operators.
+- Reader takeaway: Start with the security/admin-sensitive links, then scan releases.
+- Most useful links:
+  - [Merged PR 989150: Clean up credential scanner finalization and env lo…](https://github.com/microsoft/BuildXL/commit/65b06eb09df0c96bc75c4a53e2d9daf12aad385e) (microsoft/BuildXL)
+  - [Merged PR 988235: [DynamicGraph] Add a DirectGraph option for pips to…](https://github.com/microsoft/BuildXL/commit/835bfcd4b03da34f973fa0abe94ae3144f6fcba7) (microsoft/BuildXL)
+  - [Align Lab 3 refund threshold and simplify Lab 5 evaluation wording](https://github.com/MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio/pull/26) (MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio)
+
+### PowerShell
+
+3 repos, 11 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: Learners.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [fix(media): scope apply_patch gate to patch results instead of entire request](https://github.com/microsoft/amplifier-module-provider-openai/pull/175) (microsoft/amplifier-module-provider-openai)
-  - [SE Bug 201498: [20261215] Explore Azure Automation with DevOps (#57211)](https://github.com/MicrosoftDocs/learn/commit/2f5a45e99882c94ef2c659d3f2a31ef59ae031f2) (MicrosoftDocs/learn)
-  - [Fix SE Bug 201490: refresh Learn guidance (#57215)](https://github.com/MicrosoftDocs/learn/commit/65fc302e14a2059ef16550e1bc3da0dac7cb35b2) (MicrosoftDocs/learn)
+  - [docs: Add CostOptima to the FinOps toolkit ecosystem page](https://github.com/microsoft/finops-toolkit/pull/2519) (microsoft/finops-toolkit)
+  - [chore: Add Roland as a repo-wide code owner](https://github.com/microsoft/finops-toolkit/pull/2518) (microsoft/finops-toolkit)
+  - [fix(lab28): update Identity Protection policy selection label](https://github.com/MicrosoftLearning/SC-300-Identity-and-Access-Administrator/pull/278) (MicrosoftLearning/SC-300-Identity-and-Access-Administrator)
 
 ### Identity
 
@@ -75,93 +86,75 @@
 - Likely audience: General MS consumers.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Add macOS client 1.1.26090806 release notes](https://github.com/MicrosoftDocs/entra-docs/commit/43c9c47a89ba2d97faa3372ed6f1a63c7f204fb9) (MicrosoftDocs/entra-docs)
-  - [Merge pull request #15406 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/entra-docs/commit/5810efe9af7691cca19805cec0205a54ba771c85) (MicrosoftDocs/entra-docs)
-  - [Merge pull request #15368 from Hamsika-45/lexmark-oidc](https://github.com/MicrosoftDocs/entra-docs/commit/2ce91f771dd9767db5d8d171edda8b2c5367780c) (MicrosoftDocs/entra-docs)
+  - [Initialize Docs repository: https://github.com/MicrosoftDocs/entra-do…](https://github.com/MicrosoftDocs/entra-docs/commit/bbad98d6d0a8bc6e8e05cf891a1240bbea5eadfd) (MicrosoftDocs/entra-docs)
+  - [Initialize Docs repository: https://github.com/MicrosoftDocs/entra-do…](https://github.com/MicrosoftDocs/entra-docs/commit/d8142a88178ba35b2a38f90017ae70229fac4ed3) (MicrosoftDocs/entra-docs)
+  - [Retire obsolete PIM onboarding documentation (#15392)](https://github.com/MicrosoftDocs/entra-docs/commit/0c62abb1cca2b81cac1ec3128bd9ee4a31bf90bc) (MicrosoftDocs/entra-docs)
 
 ### Microsoft Graph
 
-2 repos, 5 tracked events, 0 releases, 0 security/admin signals.
+8 repos, 23 tracked events, 0 releases, 0 security/admin signals.
 
-- Likely audience: Admins, Developers.
+- Likely audience: Developers, General MS consumers, Admins.
 - Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 - Most useful links:
-  - [Repo sync for protected branch](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10148) (microsoftgraph/microsoft-graph-docs-contrib)
-
-### PowerShell
-
-2 repos, 2 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: Learners.
-- Reader takeaway: Scan top links for meaningful guidance or sample movement.
-- Most useful links:
-  - [Update PSScriptAnalyzer rules table formatting](https://github.com/MicrosoftDocs/PowerShell-Docs-Modules/pull/468) (MicrosoftDocs/PowerShell-Docs-Modules)
-  - [update to dotnet 10 in az cli command](https://github.com/MicrosoftLearning/mslearn-devops/commit/e95db92760b8ee6c42fd1c918bcab7cbe53f3c2e) (MicrosoftLearning/mslearn-devops)
+  - [Repo sync for protected branch](https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10149) (microsoftgraph/microsoft-graph-docs-contrib)
 
 ### Windows
-
-1 repo, 2 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Merging changes synced from https://github.com/MicrosoftDocs/windowss…](https://github.com/MicrosoftDocs/windowsserverdocs/commit/f4c48b0cffe4dcb73917d76365049a033c45aa5e) (MicrosoftDocs/windowsserverdocs)
-  - [Merge pull request #10817 from MicrosoftDocs/main](https://github.com/MicrosoftDocs/windowsserverdocs/commit/fed1e11dd308079d150f3807718a3e1a7c0c7c02) (MicrosoftDocs/windowsserverdocs)
-
-### .NET
-
-8 repos, 19 tracked events, 0 releases, 0 security/admin signals.
-
-- Likely audience: General MS consumers, Learners, Developers.
-- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
-- Most useful links:
-  - [Enhance publish task with runtime and configuration options](https://github.com/MicrosoftLearning/eShopOnWeb/commit/621f912485c7b4ba9588c0e338a68f740c67db2b) (MicrosoftLearning/eShopOnWeb)
-
-### Microsoft 365
 
 1 repo, 1 tracked event, 0 releases, 0 security/admin signals.
 
 - Likely audience: Developers.
 - Reader takeaway: Scan top links for meaningful guidance or sample movement.
+- Most useful links:
+  - [Update template AGENTS.md for WinApp CLI 0.9.0](https://github.com/microsoft/WindowsAppSDK/pull/7080) (microsoft/WindowsAppSDK)
+
+### .NET
+
+5 repos, 10 tracked events, 0 releases, 0 security/admin signals.
+
+- Likely audience: General MS consumers, Developers, Learners.
+- Reader takeaway: Use the top links first; some of the movement is likely generated or operational.
 
 ## Release Radar
 
 | Product area | Repository | Release | Why it matters |
 | --- | --- | --- | --- |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.Network_1.19.0-beta.1](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.Network_1.19.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-containerservice_2.69.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-containerservice_2.69.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-mgmt-containerservice_41.11.0b1](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-mgmt-containerservice_41.11.0b1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-marketplace-saas_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-marketplace-saas_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PaloAltoNetworks.Ngfw_1.3.0-beta.2) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-maps_2.0.0](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-maps_2.0.0) | New release available for consumers of this repo. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-marketplace-professionalservice_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-marketplace-professionalservice_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-migrate-containerappsassessments_1.0.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-migrate-containerappsassessments_1.0.0-beta.1) | Pre-release; inspect before adopting broadly. |
-| Azure | [Azure/agentops](https://github.com/Azure/agentops) | [v1.0.0](https://github.com/Azure/agentops/releases/tag/v1.0.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-sdk-template-three_1.0.0-beta.7232618](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7232618) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-sdk-template-two_1.0.0-beta.7232618](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-two_1.0.0-beta.7232618) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure+azure-sdk-template_1.2.1-beta.7232618](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template_1.2.1-beta.7232618) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-template-two_1.0.0b7230128](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-template-two_1.0.0b7230128) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) | [Azure.ResourceManager.PureStorageBlock_1.1.0](https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.ResourceManager.PureStorageBlock_1.1.0) | New release available for consumers of this repo. |
+| Azure | [Azure/azure-sdk-for-python](https://github.com/Azure/azure-sdk-for-python) | [azure-template_1.0.0b7230128](https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-template_1.0.0b7230128) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-sql_2.56.0-beta.1](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-sql_2.56.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) | [com.azure.resourcemanager+azure-resourcemanager-applicationinsights_1.2.0-beta.2](https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure.resourcemanager%2Bazure-resourcemanager-applicationinsights_1.2.0-beta.2) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-js](https://github.com/Azure/azure-sdk-for-js) | [@azure/arm-containerservice_25.10.0-beta.1](https://github.com/Azure/azure-sdk-for-js/releases/tag/%40azure/arm-containerservice_25.10.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Azure | [Azure/azure-sdk-for-go](https://github.com/Azure/azure-sdk-for-go) | [sdk/resourcemanager/containerservice/armcontainerservice/v10.1.0-beta.1](https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/resourcemanager/containerservice/armcontainerservice/v10.1.0-beta.1) | Pre-release; inspect before adopting broadly. |
+| Unmapped Activity | [microsoft/jaz](https://github.com/microsoft/jaz) | [v1.0.9](https://github.com/microsoft/jaz/releases/tag/v1.0.9) | New release available for consumers of this repo. |
 
 ## Security And Admin Attention
 
 These are not automatically vulnerabilities; they are items with security/admin-sensitive language or taxonomy.
 
-- [Azure/awesome-azd](https://github.com/Azure/awesome-azd): [fix(deps): address awesome-azd npm security alerts](https://github.com/Azure/awesome-azd/pull/1165)
+- [microsoft/BuildXL](https://github.com/microsoft/BuildXL): [Merged PR 989150: Clean up credential scanner finalization and env lo…](https://github.com/microsoft/BuildXL/commit/65b06eb09df0c96bc75c4a53e2d9daf12aad385e)
 
 ## What Was Mostly Noise
 
-56 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
+69 events looked automated, bot-heavy, dependency-related, generated, or medium/high-noise.
 
 Top noisy clusters:
 
-- [Azure/azure-sdk-for-net](https://github.com/Azure/azure-sdk-for-net) - 5 events
-- [microsoft/azure-ai-search-foundry-iq-live-knowledge-sources](https://github.com/microsoft/azure-ai-search-foundry-iq-live-knowledge-sources) - 4 events
+- [microsoftgraph/msgraph-snippets-typescript](https://github.com/microsoftgraph/msgraph-snippets-typescript) - 5 events
+- [microsoft/kiota-python](https://github.com/microsoft/kiota-python) - 5 events
+- [microsoft/powerplatform-msg-samples](https://github.com/microsoft/powerplatform-msg-samples) - 5 events
+- [MicrosoftDocs/fabric-docs](https://github.com/MicrosoftDocs/fabric-docs) - 4 events
 - [Azure/azure-sdk-for-java](https://github.com/Azure/azure-sdk-for-java) - 4 events
-- [MicrosoftLearning/trainer-demo-deploy](https://github.com/MicrosoftLearning/trainer-demo-deploy) - 3 events
-- [MicrosoftDocs/entra-docs](https://github.com/MicrosoftDocs/entra-docs) - 3 events
 
-Noise mix: Docs: 27, Dependency: 19, SDK: 5, Release: 3, CI/Infra: 1, Fix: 1.
+Noise mix: Dependency: 41, Docs: 19, Fix: 3, CI/Infra: 3, SDK: 2, Release: 1.
 
 ## Data Confidence
 
 - Source: GitHub scheduled/manual digest artifacts in this repository.
-- Window: 24 hours from `2026-12-28T20:52:28.631598Z` to `2026-12-29T20:52:28.631598Z`.
-- Event stream: 148 commits, 9 releases.
+- Window: 29 hours from `2026-12-29T18:52:28.631598Z` to `2026-12-30T23:49:43.978510Z`.
+- Event stream: 169 commits, 11 releases.
 - Freshness: tracked in [`reports/status.json`](status.json).
 - Full data: [`latest.summary.json`](latest.summary.json), [`latest.events.ndjson`](latest.events.ndjson), [`latest.json`](latest.json).
