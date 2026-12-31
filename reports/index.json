@@ -1981,26 +1981,101 @@
       "report_json": "2026-12-30.json",
       "report_md": "2026-12-30.md",
       "repos_with_movement": 64
+    },
+    {
+      "date": "2026-12-31",
+      "default_branch_commits": 208,
+      "generated_at": "2026-12-31T20:36:56.162869Z",
+      "high_signal_count": 25,
+      "release_count": 5,
+      "report_json": "2026-12-31.json",
+      "report_md": "2026-12-31.md",
+      "repos_with_movement": 53
     }
   ],
-  "generated_at": "2026-12-30T23:50:46.239380Z",
+  "generated_at": "2026-12-31T20:38:13.094751Z",
   "latest": {
     "consumer_md": "latest.consumer.md",
-    "date": "2026-12-30",
-    "default_branch_commits": 309,
+    "date": "2026-12-31",
+    "default_branch_commits": 208,
     "event_stream": "latest.events.ndjson",
-    "generated_at": "2026-12-30T23:49:43.978510Z",
+    "generated_at": "2026-12-31T20:36:56.162869Z",
     "high_signal_count": 25,
     "product_area_summary": [
       {
-        "event_count": 82,
-        "noisy_event_count": 27,
-        "notable_event_count": 69,
-        "product_area": "Azure",
-        "release_count": 10,
-        "repo_count": 28,
+        "event_count": 46,
+        "noisy_event_count": 6,
+        "notable_event_count": 35,
+        "product_area": "Unmapped Activity",
+        "release_count": 1,
+        "repo_count": 17,
         "security_event_count": 0,
         "top_events": [
+          {
+            "change_type": "release",
+            "committed_at": "2026-12-31T13:19:54Z",
+            "headline": "Consolidate release-operate-fabric-apps-environments labs into one ho\u2026",
+            "notability_score": 100,
+            "repo": "MicrosoftDocs/learn",
+            "url": "https://github.com/MicrosoftDocs/learn/commit/172a97ac0a05deb72a2365f15f9d670807acaaac"
+          },
+          {
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-31T14:29:43Z",
+            "headline": "Fix duplicated text in DevOps culture diagram (discover-devops unit 3\u2026",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/learn",
+            "url": "https://github.com/MicrosoftDocs/learn/commit/f1c312514e0ae1c4445f508e79b08c56420019d4"
+          },
+          {
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-30T22:16:36Z",
+            "headline": "Align Lab 3 refund threshold and simplify Lab 5 evaluation wording",
+            "notability_score": 90,
+            "repo": "MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio",
+            "url": "https://github.com/MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio/pull/26"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 5,
+            "repo": "microsoft/onnxruntime"
+          },
+          {
+            "event_count": 5,
+            "repo": "MicrosoftDocs/learn"
+          },
+          {
+            "event_count": 5,
+            "repo": "MicrosoftDocs/fabric-docs"
+          },
+          {
+            "event_count": 5,
+            "repo": "MicrosoftDocs/SupportArticles-docs"
+          },
+          {
+            "event_count": 4,
+            "repo": "MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio"
+          }
+        ]
+      },
+      {
+        "event_count": 46,
+        "noisy_event_count": 16,
+        "notable_event_count": 31,
+        "product_area": "Azure",
+        "release_count": 4,
+        "repo_count": 25,
+        "security_event_count": 1,
+        "top_events": [
+          {
+            "change_type": "release",
+            "committed_at": "2026-12-31T02:19:00Z",
+            "headline": "Azure.Template_1.0.3-beta.7232968",
+            "notability_score": 100,
+            "repo": "Azure/azure-sdk-for-net",
+            "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7232968"
+          },
           {
             "change_type": "release",
             "committed_at": "2026-12-30T22:51:27Z",
@@ -2016,148 +2091,181 @@
             "notability_score": 100,
             "repo": "Azure/azure-sdk-for-java",
             "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-two_1.0.0-beta.7232618"
-          },
-          {
-            "change_type": "release",
-            "committed_at": "2026-12-30T22:50:58Z",
-            "headline": "com.azure+azure-sdk-template_1.2.1-beta.7232618",
-            "notability_score": 100,
-            "repo": "Azure/azure-sdk-for-java",
-            "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template_1.2.1-beta.7232618"
           }
         ],
         "top_repos": [
           {
-            "event_count": 10,
-            "repo": "Azure/azure-sdk-for-java"
-          },
-          {
             "event_count": 6,
-            "repo": "Azure/azure-sdk-for-net"
-          },
-          {
-            "event_count": 5,
-            "repo": "MicrosoftDocs/azure-docs-sdk-java"
+            "repo": "Azure/azure-sdk-for-java"
           },
           {
             "event_count": 5,
             "repo": "MicrosoftDocs/azure-docs"
           },
           {
-            "event_count": 5,
-            "repo": "Azure/azure-sdk-for-go"
+            "event_count": 3,
+            "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
+          },
+          {
+            "event_count": 2,
+            "repo": "Azure-Samples/iot-edge-opc-plc"
+          },
+          {
+            "event_count": 2,
+            "repo": "Azure-Samples/portability-patterns-library"
           }
         ]
       },
       {
-        "event_count": 49,
-        "noisy_event_count": 15,
-        "notable_event_count": 33,
-        "product_area": "Unmapped Activity",
-        "release_count": 1,
-        "repo_count": 19,
-        "security_event_count": 1,
-        "top_events": [
-          {
-            "change_type": "security_fix",
-            "committed_at": "2026-12-30T18:33:18Z",
-            "headline": "Merged PR 989150: Clean up credential scanner finalization and env lo\u2026",
-            "notability_score": 100,
-            "repo": "microsoft/BuildXL",
-            "url": "https://github.com/microsoft/BuildXL/commit/65b06eb09df0c96bc75c4a53e2d9daf12aad385e"
-          },
-          {
-            "change_type": "feature",
-            "committed_at": "2026-12-30T01:08:29Z",
-            "headline": "Merged PR 988235: [DynamicGraph] Add a DirectGraph option for pips to\u2026",
-            "notability_score": 90,
-            "repo": "microsoft/BuildXL",
-            "url": "https://github.com/microsoft/BuildXL/commit/835bfcd4b03da34f973fa0abe94ae3144f6fcba7"
-          },
-          {
-            "change_type": "bug_fix",
-            "committed_at": "2026-12-30T22:16:36Z",
-            "headline": "Align Lab 3 refund threshold and simplify Lab 5 evaluation wording",
-            "notability_score": 90,
-            "repo": "MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio",
-            "url": "https://github.com/MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio/pull/26"
-          }
-        ],
-        "top_repos": [
-          {
-            "event_count": 5,
-            "repo": "MicrosoftDocs/learn"
-          },
-          {
-            "event_count": 5,
-            "repo": "microsoft/onnxruntime"
-          },
-          {
-            "event_count": 5,
-            "repo": "MicrosoftDocs/fabric-docs"
-          },
-          {
-            "event_count": 5,
-            "repo": "MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio"
-          },
-          {
-            "event_count": 5,
-            "repo": "MicrosoftDocs/Advertising"
-          }
-        ]
-      },
-      {
-        "event_count": 11,
-        "noisy_event_count": 1,
-        "notable_event_count": 10,
-        "product_area": "PowerShell",
+        "event_count": 19,
+        "noisy_event_count": 10,
+        "notable_event_count": 9,
+        "product_area": ".NET",
         "release_count": 0,
-        "repo_count": 3,
+        "repo_count": 6,
         "security_event_count": 0,
         "top_events": [
           {
-            "change_type": "feature",
-            "committed_at": "2026-12-30T19:08:55Z",
-            "headline": "docs: Add CostOptima to the FinOps toolkit ecosystem page",
-            "notability_score": 90,
-            "repo": "microsoft/finops-toolkit",
-            "url": "https://github.com/microsoft/finops-toolkit/pull/2519"
+            "change_type": "release",
+            "committed_at": "2026-12-31T12:44:45Z",
+            "headline": "Release checklist: verify the shipped build, drop SDK steps, order docs after NuGet",
+            "notability_score": 100,
+            "repo": "dotnet/msbuild",
+            "url": "https://github.com/dotnet/msbuild/pull/15829"
           },
           {
-            "change_type": "feature",
-            "committed_at": "2026-12-30T08:39:41Z",
-            "headline": "chore: Add Roland as a repo-wide code owner",
+            "change_type": "docs_update",
+            "committed_at": "2026-12-31T14:31:06Z",
+            "headline": "Rework AGENTS.md: shorter, corrected, and usable by weaker models",
             "notability_score": 90,
-            "repo": "microsoft/finops-toolkit",
-            "url": "https://github.com/microsoft/finops-toolkit/pull/2518"
+            "repo": "dotnet/msbuild",
+            "url": "https://github.com/dotnet/msbuild/pull/15966"
           },
           {
-            "change_type": "bug_fix",
-            "committed_at": "2026-12-30T14:28:57Z",
-            "headline": "fix(lab28): update Identity Protection policy selection label",
+            "change_type": "docs_update",
+            "committed_at": "2026-12-31T12:22:16Z",
+            "headline": "Improve MSBuild benchmark runs and upgrade BenchmarkDotNet",
             "notability_score": 90,
-            "repo": "MicrosoftLearning/SC-300-Identity-and-Access-Administrator",
-            "url": "https://github.com/MicrosoftLearning/SC-300-Identity-and-Access-Administrator/pull/278"
+            "repo": "dotnet/msbuild",
+            "url": "https://github.com/dotnet/msbuild/pull/15909"
           }
         ],
         "top_repos": [
           {
             "event_count": 5,
-            "repo": "microsoft/finops-toolkit"
+            "repo": "dotnet/runtime"
           },
           {
             "event_count": 5,
-            "repo": "MicrosoftLearning/SC-300-Identity-and-Access-Administrator"
+            "repo": "dotnet/msbuild"
+          },
+          {
+            "event_count": 4,
+            "repo": "dotnet/docs-actions"
+          },
+          {
+            "event_count": 2,
+            "repo": "dotnet/docs-tools"
+          },
+          {
+            "event_count": 2,
+            "repo": "dotnet/AspNetCore.Docs"
+          }
+        ]
+      },
+      {
+        "event_count": 6,
+        "noisy_event_count": 0,
+        "notable_event_count": 6,
+        "product_area": "Windows",
+        "release_count": 0,
+        "repo_count": 2,
+        "security_event_count": 0,
+        "top_events": [
+          {
+            "change_type": "bug_fix",
+            "committed_at": "2026-12-31T02:17:12Z",
+            "headline": "Consolidate remaining documentation fixes",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/WSL",
+            "url": "https://github.com/MicrosoftDocs/WSL/pull/2711"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-31T02:12:46Z",
+            "headline": "Unspecified vGPU driver link for Qualcomm GPU",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/WSL",
+            "url": "https://github.com/MicrosoftDocs/WSL/pull/2709"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-31T02:12:37Z",
+            "headline": "VMware compatibility with WSL2 (should raise awareness of limitations)",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/WSL",
+            "url": "https://github.com/MicrosoftDocs/WSL/pull/2708"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 5,
+            "repo": "MicrosoftDocs/WSL"
           },
           {
             "event_count": 1,
-            "repo": "MicrosoftLearning/mslearn-devops"
+            "repo": "microsoft/WindowsAppSDK"
           }
         ]
       },
       {
         "event_count": 4,
         "noisy_event_count": 1,
+        "notable_event_count": 4,
+        "product_area": "PowerShell",
+        "release_count": 0,
+        "repo_count": 2,
+        "security_event_count": 0,
+        "top_events": [
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-31T15:41:04Z",
+            "headline": "docs: link Copilot UX components Learn module",
+            "notability_score": 90,
+            "repo": "SharePoint/sp-dev-docs",
+            "url": "https://github.com/SharePoint/sp-dev-docs/pull/11130"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-31T12:32:02Z",
+            "headline": "Update the private package registry options for SPFx teams",
+            "notability_score": 90,
+            "repo": "SharePoint/sp-dev-docs",
+            "url": "https://github.com/SharePoint/sp-dev-docs/pull/11129"
+          },
+          {
+            "change_type": "training_update",
+            "committed_at": "2026-12-30T23:48:35Z",
+            "headline": "updating agentic instructions for CRLF, unwrapped paragraphs and inte\u2026",
+            "notability_score": 90,
+            "repo": "MicrosoftLearning/mslearn-devops",
+            "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/a2ad734a55a59a9b57252f31fa899d218e45c067"
+          }
+        ],
+        "top_repos": [
+          {
+            "event_count": 2,
+            "repo": "MicrosoftLearning/mslearn-devops"
+          },
+          {
+            "event_count": 2,
+            "repo": "SharePoint/sp-dev-docs"
+          }
+        ]
+      },
+      {
+        "event_count": 4,
+        "noisy_event_count": 0,
         "notable_event_count": 4,
         "product_area": "Identity",
         "release_count": 0,
@@ -2166,27 +2274,27 @@
         "top_events": [
           {
             "change_type": "docs_update",
+            "committed_at": "2026-12-31T17:51:19Z",
+            "headline": "Remove entra-docs-saas-apps docutune config file",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/entra-docs",
+            "url": "https://github.com/MicrosoftDocs/entra-docs/commit/d3ca8d973b7627d8a601ea6d3398593a99824b2f"
+          },
+          {
+            "change_type": "docs_update",
+            "committed_at": "2026-12-31T17:51:13Z",
+            "headline": "Remove entra-docs-saas-apps in .openpublishing.publish.config.json un\u2026",
+            "notability_score": 90,
+            "repo": "MicrosoftDocs/entra-docs",
+            "url": "https://github.com/MicrosoftDocs/entra-docs/commit/09056b5b966fa59423609ee72f8a09fcd4d7857b"
+          },
+          {
+            "change_type": "docs_update",
             "committed_at": "2026-12-30T22:02:47Z",
             "headline": "Initialize Docs repository: https://github.com/MicrosoftDocs/entra-do\u2026",
             "notability_score": 90,
             "repo": "MicrosoftDocs/entra-docs",
             "url": "https://github.com/MicrosoftDocs/entra-docs/commit/bbad98d6d0a8bc6e8e05cf891a1240bbea5eadfd"
-          },
-          {
-            "change_type": "docs_update",
-            "committed_at": "2026-12-30T22:02:15Z",
-            "headline": "Initialize Docs repository: https://github.com/MicrosoftDocs/entra-do\u2026",
-            "notability_score": 90,
-            "repo": "MicrosoftDocs/entra-docs",
-            "url": "https://github.com/MicrosoftDocs/entra-docs/commit/d8142a88178ba35b2a38f90017ae70229fac4ed3"
-          },
-          {
-            "change_type": "docs_update",
-            "committed_at": "2026-12-29T23:37:18Z",
-            "headline": "Retire obsolete PIM onboarding documentation (#15392)",
-            "notability_score": 90,
-            "repo": "MicrosoftDocs/entra-docs",
-            "url": "https://github.com/MicrosoftDocs/entra-docs/commit/0c62abb1cca2b81cac1ec3128bd9ee4a31bf90bc"
           }
         ],
         "top_repos": [
@@ -2197,145 +2305,63 @@
         ]
       },
       {
-        "event_count": 23,
-        "noisy_event_count": 22,
-        "notable_event_count": 3,
+        "event_count": 5,
+        "noisy_event_count": 5,
+        "notable_event_count": 0,
         "product_area": "Microsoft Graph",
         "release_count": 0,
-        "repo_count": 8,
-        "security_event_count": 0,
-        "top_events": [
-          {
-            "change_type": "docs_update",
-            "committed_at": "2026-12-30T00:41:44Z",
-            "headline": "Repo sync for protected branch",
-            "notability_score": 90,
-            "repo": "microsoftgraph/microsoft-graph-docs-contrib",
-            "url": "https://github.com/microsoftgraph/microsoft-graph-docs-contrib/pull/10149"
-          }
-        ],
-        "top_repos": [
-          {
-            "event_count": 5,
-            "repo": "microsoftgraph/msgraph-snippets-typescript"
-          },
-          {
-            "event_count": 5,
-            "repo": "microsoft/kiota-python"
-          },
-          {
-            "event_count": 3,
-            "repo": "microsoftgraph/microsoft-graph-docs-contrib"
-          },
-          {
-            "event_count": 2,
-            "repo": "microsoft/kiota-serialization-multipart-go"
-          },
-          {
-            "event_count": 2,
-            "repo": "microsoft/kiota-ruby"
-          }
-        ]
-      },
-      {
-        "event_count": 1,
-        "noisy_event_count": 0,
-        "notable_event_count": 1,
-        "product_area": "Windows",
-        "release_count": 0,
         "repo_count": 1,
-        "security_event_count": 0,
-        "top_events": [
-          {
-            "change_type": "docs_update",
-            "committed_at": "2026-12-30T20:45:53Z",
-            "headline": "Update template AGENTS.md for WinApp CLI 0.9.0",
-            "notability_score": 90,
-            "repo": "microsoft/WindowsAppSDK",
-            "url": "https://github.com/microsoft/WindowsAppSDK/pull/7080"
-          }
-        ],
-        "top_repos": [
-          {
-            "event_count": 1,
-            "repo": "microsoft/WindowsAppSDK"
-          }
-        ]
-      },
-      {
-        "event_count": 10,
-        "noisy_event_count": 3,
-        "notable_event_count": 0,
-        "product_area": ".NET",
-        "release_count": 0,
-        "repo_count": 5,
         "security_event_count": 0,
         "top_events": [],
         "top_repos": [
           {
             "event_count": 5,
-            "repo": "dotnet/runtime"
-          },
-          {
-            "event_count": 2,
-            "repo": "dotnet/msbuild"
-          },
-          {
-            "event_count": 1,
-            "repo": "dotnet/roslynator"
-          },
-          {
-            "event_count": 1,
-            "repo": "dotnet/docs-actions"
-          },
-          {
-            "event_count": 1,
-            "repo": "dotnet/AspNetDocs"
+            "repo": "microsoftgraph/msgraph-snippets-typescript"
           }
         ]
       }
     ],
-    "release_count": 11,
+    "release_count": 5,
     "report_json": "latest.json",
     "report_md": "latest.md",
-    "repos_with_movement": 64,
+    "repos_with_movement": 53,
     "summary_json": "latest.summary.json"
   },
-  "report_count": 198,
+  "report_count": 199,
   "schema_url": "schemas/report-index.v1.schema.json",
   "schema_version": 1,
   "top_products": [
     {
       "product": "Azure",
-      "report_count": 29997
+      "report_count": 30053
     },
     {
       "product": "Unmapped Activity",
-      "report_count": 11613
+      "report_count": 11648
     },
     {
       "product": "Microsoft Graph",
-      "report_count": 5554
+      "report_count": 5562
     },
     {
       "product": ".NET",
-      "report_count": 4950
+      "report_count": 4965
     },
     {
       "product": "Azure SDK",
-      "report_count": 4710
+      "report_count": 4725
     },
     {
       "product": "PowerShell",
-      "report_count": 3388
+      "report_count": 3396
     },
     {
       "product": "Azure AI",
-      "report_count": 2287
+      "report_count": 2297
     },
     {
       "product": "Identity",
-      "report_count": 1875
+      "report_count": 1880
     },
     {
       "product": "Microsoft 365",
@@ -2347,32 +2373,36 @@
     },
     {
       "product": "Windows",
-      "report_count": 970
+      "report_count": 978
     }
   ],
   "top_recurring_repos": [
     {
       "full_name": "dotnet/runtime",
-      "report_count": 195
+      "report_count": 196
     },
     {
       "full_name": "Azure/azure-sdk-for-net",
-      "report_count": 183
+      "report_count": 184
     },
     {
       "full_name": "MicrosoftDocs/azure-docs",
-      "report_count": 183
+      "report_count": 184
     },
     {
       "full_name": "MicrosoftDocs/fabric-docs",
-      "report_count": 172
+      "report_count": 173
     },
     {
       "full_name": "Azure/azure-sdk-for-java",
-      "report_count": 171
+      "report_count": 172
     },
     {
       "full_name": "Azure/azure-sdk-for-python",
+      "report_count": 170
+    },
+    {
+      "full_name": "microsoft/onnxruntime",
       "report_count": 169
     },
     {
@@ -2380,27 +2410,27 @@
       "report_count": 168
     },
     {
-      "full_name": "microsoft/onnxruntime",
-      "report_count": 168
-    },
-    {
       "full_name": "MicrosoftDocs/azure-docs-sdk-java",
-      "report_count": 164
+      "report_count": 165
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-node",
-      "report_count": 163
+      "report_count": 164
     },
     {
       "full_name": "MicrosoftDocs/entra-docs",
-      "report_count": 163
+      "report_count": 164
     },
     {
       "full_name": "Azure/azure-sdk-for-js",
-      "report_count": 162
+      "report_count": 163
     },
     {
       "full_name": "MicrosoftDocs/azure-docs-sdk-python",
+      "report_count": 163
+    },
+    {
+      "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
       "report_count": 162
     },
     {
@@ -2408,16 +2438,12 @@
       "report_count": 161
     },
     {
-      "full_name": "MicrosoftDocs/azure-docs-sdk-dotnet",
-      "report_count": 161
-    },
-    {
       "full_name": "Azure/azure-sdk-for-go",
-      "report_count": 153
+      "report_count": 154
     },
     {
       "full_name": "MicrosoftDocs/learn",
-      "report_count": 152
+      "report_count": 153
     },
     {
       "full_name": "dotnet/docs",
@@ -2425,11 +2451,11 @@
     },
     {
       "full_name": "MicrosoftDocs/SupportArticles-docs",
-      "report_count": 149
+      "report_count": 150
     },
     {
       "full_name": "dotnet/msbuild",
-      "report_count": 147
+      "report_count": 148
     },
     {
       "full_name": "Azure/azure-sdk-for-rust",
@@ -2444,26 +2470,26 @@
       "report_count": 143
     },
     {
-      "full_name": "Azure/azure-cli-extensions",
-      "report_count": 142
+      "full_name": "microsoft/TypeAgent",
+      "report_count": 143
     },
     {
-      "full_name": "microsoft/TypeAgent",
+      "full_name": "MicrosoftDocs/sql-docs",
       "report_count": 142
     }
   ],
   "trends": {
     "last_30_days": {
-      "default_branch_commits": 11999,
-      "release_count": 511,
+      "default_branch_commits": 12083,
+      "release_count": 516,
       "report_count": 30,
-      "repos_with_movement": 2201
+      "repos_with_movement": 2238
     },
     "last_7_days": {
-      "default_branch_commits": 1327,
-      "release_count": 46,
+      "default_branch_commits": 1328,
+      "release_count": 39,
       "report_count": 7,
-      "repos_with_movement": 288
+      "repos_with_movement": 293
     }
   }
 }
