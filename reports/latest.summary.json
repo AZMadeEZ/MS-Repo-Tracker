@@ -1,10 +1,10 @@
 {
   "artifact_links": {
-    "dated_consumer_markdown": "reports/2026-12-31.consumer.md",
-    "dated_event_stream": "reports/2026-12-31.events.ndjson",
-    "dated_markdown": "reports/2026-12-31.md",
-    "dated_report_json": "reports/2026-12-31.json",
-    "dated_summary_json": "reports/2026-12-31.summary.json",
+    "dated_consumer_markdown": "reports/2027-01-01.consumer.md",
+    "dated_event_stream": "reports/2027-01-01.events.ndjson",
+    "dated_markdown": "reports/2027-01-01.md",
+    "dated_report_json": "reports/2027-01-01.json",
+    "dated_summary_json": "reports/2027-01-01.summary.json",
     "latest_consumer_markdown": "reports/latest.consumer.md",
     "latest_event_stream": "reports/latest.events.ndjson",
     "latest_markdown": "reports/latest.md",
@@ -15,11 +15,11 @@
   "artifact_type": "tracker-summary",
   "artifact_version": "1.0.0",
   "event_stream": {
-    "commit_event_count": 125,
-    "dated_path": "reports/2026-12-31.events.ndjson",
-    "event_count": 130,
+    "commit_event_count": 64,
+    "dated_path": "reports/2027-01-01.events.ndjson",
+    "event_count": 67,
     "latest_path": "reports/latest.events.ndjson",
-    "release_event_count": 5,
+    "release_event_count": 3,
     "schema_url": "schemas/event.v1.schema.json"
   },
   "filters": {
@@ -40,27 +40,23 @@
     "max_age_hours": 30,
     "state": "fresh"
   },
-  "generated_at": "2026-12-31T20:36:56.162869Z",
+  "generated_at": "2027-01-01T20:56:09.008671Z",
   "noise_summary": {
     "actor_types": {
-      "automation": 10,
-      "bot": 20,
-      "human": 8
+      "automation": 5,
+      "bot": 12,
+      "human": 5
     },
     "change_types": {
-      "ci_infra": 5,
-      "dependency_update": 24,
-      "docs_update": 9
+      "ci_infra": 3,
+      "dependency_update": 12,
+      "docs_update": 7
     },
-    "event_count": 38,
+    "event_count": 22,
     "top_repos": [
       {
-        "event_count": 5,
-        "repo": "microsoftgraph/msgraph-snippets-typescript"
-      },
-      {
-        "event_count": 4,
-        "repo": "dotnet/docs-actions"
+        "event_count": 3,
+        "repo": "Azure-Samples/pizza-mcp-agents"
       },
       {
         "event_count": 3,
@@ -68,54 +64,114 @@
       },
       {
         "event_count": 2,
+        "repo": "Azure-Samples/Cosmic-Food-RAG-app"
+      },
+      {
+        "event_count": 2,
         "repo": "MicrosoftDocs/azure-docs"
       },
       {
         "event_count": 2,
-        "repo": "dotnet/msbuild"
+        "repo": "Azure/setup-azd"
       }
     ]
   },
   "plain_english_summary": [
-    "Azure, .NET led the visible product-area activity in this window.",
-    "5 release item(s) were detected during the window.",
-    "Security-related changes appeared in Azure-Samples/iot-edge-opc-plc.",
-    "Start with human-authored changes in MicrosoftDocs/learn, dotnet/msbuild, Azure-Samples/iot-edge-opc-plc, Azure/azure-sdk-for-go.",
-    "38 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
+    "Azure, PowerShell led the visible product-area activity in this window.",
+    "3 release item(s) were detected during the window.",
+    "Start with human-authored changes in Azure/data-api-builder, microsoft/finops-toolkit, microsoft/onnxruntime, Azure/azure-sdk-for-net.",
+    "22 event(s) look automated, bot-heavy, dependency, or generated; review the curated sections before raw volume."
   ],
   "product_area_summary": [
     {
-      "event_count": 46,
-      "noisy_event_count": 6,
-      "notable_event_count": 35,
-      "product_area": "Unmapped Activity",
-      "release_count": 1,
-      "repo_count": 17,
+      "event_count": 31,
+      "noisy_event_count": 13,
+      "notable_event_count": 22,
+      "product_area": "Azure",
+      "release_count": 2,
+      "repo_count": 18,
       "security_event_count": 0,
       "top_events": [
         {
           "change_type": "release",
-          "committed_at": "2026-12-31T13:19:54Z",
-          "headline": "Consolidate release-operate-fabric-apps-environments labs into one ho\u2026",
+          "committed_at": "2026-12-31T23:23:12Z",
+          "headline": "Turn on product telemetry in Microsoft release builds",
           "notability_score": 100,
-          "repo": "MicrosoftDocs/learn",
-          "url": "https://github.com/MicrosoftDocs/learn/commit/172a97ac0a05deb72a2365f15f9d670807acaaac"
+          "repo": "Azure/data-api-builder",
+          "url": "https://github.com/Azure/data-api-builder/pull/3953"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-31T22:43:54Z",
+          "headline": "azure-ai-voicelive_1.3.3",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-python",
+          "url": "https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-ai-voicelive_1.3.3"
+        },
+        {
+          "change_type": "release",
+          "committed_at": "2026-12-31T20:40:00Z",
+          "headline": "sdk/template/aztemplate/v0.6.7-beta.1",
+          "notability_score": 100,
+          "repo": "Azure/azure-sdk-for-go",
+          "url": "https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/template/aztemplate/v0.6.7-beta.1"
+        }
+      ],
+      "top_repos": [
+        {
+          "event_count": 5,
+          "repo": "MicrosoftDocs/azure-docs"
+        },
+        {
+          "event_count": 3,
+          "repo": "Azure-Samples/pizza-mcp-agents"
+        },
+        {
+          "event_count": 2,
+          "repo": "Azure-Samples/Cosmic-Food-RAG-app"
+        },
+        {
+          "event_count": 2,
+          "repo": "Azure/setup-azd"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
+        }
+      ]
+    },
+    {
+      "event_count": 22,
+      "noisy_event_count": 7,
+      "notable_event_count": 17,
+      "product_area": "Unmapped Activity",
+      "release_count": 1,
+      "repo_count": 8,
+      "security_event_count": 0,
+      "top_events": [
+        {
+          "change_type": "bug_fix",
+          "committed_at": "2027-01-01T12:22:21Z",
+          "headline": "Fix pooling with auto_pad=SAME_* when stride is larger than kernel",
+          "notability_score": 90,
+          "repo": "microsoft/onnxruntime",
+          "url": "https://github.com/microsoft/onnxruntime/pull/34864"
         },
         {
           "change_type": "bug_fix",
-          "committed_at": "2026-12-31T14:29:43Z",
-          "headline": "Fix duplicated text in DevOps culture diagram (discover-devops unit 3\u2026",
+          "committed_at": "2026-12-31T21:45:10Z",
+          "headline": "Fix broken Service Policies links in Invest and Monetize docs (#1590)",
           "notability_score": 90,
-          "repo": "MicrosoftDocs/learn",
-          "url": "https://github.com/MicrosoftDocs/learn/commit/f1c312514e0ae1c4445f508e79b08c56420019d4"
+          "repo": "MicrosoftDocs/Xandr-docs",
+          "url": "https://github.com/MicrosoftDocs/Xandr-docs/commit/5d2f5e1d121efdccbdab2ca2eef21cb81dacc613"
         },
         {
           "change_type": "bug_fix",
-          "committed_at": "2026-12-30T22:16:36Z",
-          "headline": "Align Lab 3 refund threshold and simplify Lab 5 evaluation wording",
+          "committed_at": "2026-12-31T20:56:34Z",
+          "headline": "Fixes (complete and partial) for Issues in public Advertising repo (#\u2026",
           "notability_score": 90,
-          "repo": "MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio",
-          "url": "https://github.com/MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio/pull/26"
+          "repo": "MicrosoftDocs/Advertising",
+          "url": "https://github.com/MicrosoftDocs/Advertising/commit/f20f0bc47f2239f0443d9c88316b5ef0980ecda9"
         }
       ],
       "top_repos": [
@@ -125,213 +181,54 @@
         },
         {
           "event_count": 5,
-          "repo": "MicrosoftDocs/learn"
-        },
-        {
-          "event_count": 5,
           "repo": "MicrosoftDocs/fabric-docs"
         },
         {
           "event_count": 5,
-          "repo": "MicrosoftDocs/SupportArticles-docs"
+          "repo": "MicrosoftDocs/Xandr-docs"
         },
         {
-          "event_count": 4,
-          "repo": "MicrosoftLearning/AB-620T00_build_integrated_ai_agents_in_copilot_studio"
+          "event_count": 2,
+          "repo": "microsoft/playwright.dev"
+        },
+        {
+          "event_count": 2,
+          "repo": "MicrosoftDocs/Advertising"
         }
       ]
     },
     {
-      "event_count": 46,
-      "noisy_event_count": 16,
-      "notable_event_count": 31,
-      "product_area": "Azure",
-      "release_count": 4,
-      "repo_count": 25,
-      "security_event_count": 1,
-      "top_events": [
-        {
-          "change_type": "release",
-          "committed_at": "2026-12-31T02:19:00Z",
-          "headline": "Azure.Template_1.0.3-beta.7232968",
-          "notability_score": 100,
-          "repo": "Azure/azure-sdk-for-net",
-          "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7232968"
-        },
-        {
-          "change_type": "release",
-          "committed_at": "2026-12-30T22:51:27Z",
-          "headline": "com.azure+azure-sdk-template-three_1.0.0-beta.7232618",
-          "notability_score": 100,
-          "repo": "Azure/azure-sdk-for-java",
-          "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7232618"
-        },
-        {
-          "change_type": "release",
-          "committed_at": "2026-12-30T22:51:12Z",
-          "headline": "com.azure+azure-sdk-template-two_1.0.0-beta.7232618",
-          "notability_score": 100,
-          "repo": "Azure/azure-sdk-for-java",
-          "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-two_1.0.0-beta.7232618"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 6,
-          "repo": "Azure/azure-sdk-for-java"
-        },
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/azure-docs"
-        },
-        {
-          "event_count": 3,
-          "repo": "MicrosoftDocs/azure-docs-sdk-dotnet"
-        },
-        {
-          "event_count": 2,
-          "repo": "Azure-Samples/iot-edge-opc-plc"
-        },
-        {
-          "event_count": 2,
-          "repo": "Azure-Samples/portability-patterns-library"
-        }
-      ]
-    },
-    {
-      "event_count": 19,
-      "noisy_event_count": 10,
-      "notable_event_count": 9,
-      "product_area": ".NET",
-      "release_count": 0,
-      "repo_count": 6,
-      "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "release",
-          "committed_at": "2026-12-31T12:44:45Z",
-          "headline": "Release checklist: verify the shipped build, drop SDK steps, order docs after NuGet",
-          "notability_score": 100,
-          "repo": "dotnet/msbuild",
-          "url": "https://github.com/dotnet/msbuild/pull/15829"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T14:31:06Z",
-          "headline": "Rework AGENTS.md: shorter, corrected, and usable by weaker models",
-          "notability_score": 90,
-          "repo": "dotnet/msbuild",
-          "url": "https://github.com/dotnet/msbuild/pull/15966"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T12:22:16Z",
-          "headline": "Improve MSBuild benchmark runs and upgrade BenchmarkDotNet",
-          "notability_score": 90,
-          "repo": "dotnet/msbuild",
-          "url": "https://github.com/dotnet/msbuild/pull/15909"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 5,
-          "repo": "dotnet/runtime"
-        },
-        {
-          "event_count": 5,
-          "repo": "dotnet/msbuild"
-        },
-        {
-          "event_count": 4,
-          "repo": "dotnet/docs-actions"
-        },
-        {
-          "event_count": 2,
-          "repo": "dotnet/docs-tools"
-        },
-        {
-          "event_count": 2,
-          "repo": "dotnet/AspNetCore.Docs"
-        }
-      ]
-    },
-    {
-      "event_count": 6,
-      "noisy_event_count": 0,
-      "notable_event_count": 6,
-      "product_area": "Windows",
-      "release_count": 0,
-      "repo_count": 2,
-      "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "bug_fix",
-          "committed_at": "2026-12-31T02:17:12Z",
-          "headline": "Consolidate remaining documentation fixes",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/WSL",
-          "url": "https://github.com/MicrosoftDocs/WSL/pull/2711"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T02:12:46Z",
-          "headline": "Unspecified vGPU driver link for Qualcomm GPU",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/WSL",
-          "url": "https://github.com/MicrosoftDocs/WSL/pull/2709"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T02:12:37Z",
-          "headline": "VMware compatibility with WSL2 (should raise awareness of limitations)",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/WSL",
-          "url": "https://github.com/MicrosoftDocs/WSL/pull/2708"
-        }
-      ],
-      "top_repos": [
-        {
-          "event_count": 5,
-          "repo": "MicrosoftDocs/WSL"
-        },
-        {
-          "event_count": 1,
-          "repo": "microsoft/WindowsAppSDK"
-        }
-      ]
-    },
-    {
-      "event_count": 4,
+      "event_count": 3,
       "noisy_event_count": 1,
-      "notable_event_count": 4,
+      "notable_event_count": 3,
       "product_area": "PowerShell",
       "release_count": 0,
       "repo_count": 2,
       "security_event_count": 0,
       "top_events": [
         {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T15:41:04Z",
-          "headline": "docs: link Copilot UX components Learn module",
+          "change_type": "bug_fix",
+          "committed_at": "2027-01-01T15:41:29Z",
+          "headline": "fix(ci): Detect template changes on large PRs",
           "notability_score": 90,
-          "repo": "SharePoint/sp-dev-docs",
-          "url": "https://github.com/SharePoint/sp-dev-docs/pull/11130"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T12:32:02Z",
-          "headline": "Update the private package registry options for SPFx teams",
-          "notability_score": 90,
-          "repo": "SharePoint/sp-dev-docs",
-          "url": "https://github.com/SharePoint/sp-dev-docs/pull/11129"
+          "repo": "microsoft/finops-toolkit",
+          "url": "https://github.com/microsoft/finops-toolkit/pull/2525"
         },
         {
           "change_type": "training_update",
-          "committed_at": "2026-12-30T23:48:35Z",
-          "headline": "updating agentic instructions for CRLF, unwrapped paragraphs and inte\u2026",
+          "committed_at": "2026-12-31T21:42:13Z",
+          "headline": "lab updated for web and chat - removed container CI",
           "notability_score": 90,
           "repo": "MicrosoftLearning/mslearn-devops",
-          "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/a2ad734a55a59a9b57252f31fa899d218e45c067"
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/dfd200500a509bdc781ddbfc964749c40748048c"
+        },
+        {
+          "change_type": "ci_infra",
+          "committed_at": "2026-12-31T19:30:14Z",
+          "headline": "Update Azure Pipelines Web and Chat build lab",
+          "notability_score": 80,
+          "repo": "MicrosoftLearning/mslearn-devops",
+          "url": "https://github.com/MicrosoftLearning/mslearn-devops/commit/53baa3a331af58e460f71b1fd04db391d2fd5e91"
         }
       ],
       "top_repos": [
@@ -340,65 +237,44 @@
           "repo": "MicrosoftLearning/mslearn-devops"
         },
         {
-          "event_count": 2,
-          "repo": "SharePoint/sp-dev-docs"
+          "event_count": 1,
+          "repo": "microsoft/finops-toolkit"
         }
       ]
     },
     {
-      "event_count": 4,
+      "event_count": 10,
       "noisy_event_count": 0,
-      "notable_event_count": 4,
-      "product_area": "Identity",
+      "notable_event_count": 0,
+      "product_area": ".NET",
       "release_count": 0,
-      "repo_count": 1,
+      "repo_count": 2,
       "security_event_count": 0,
-      "top_events": [
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T17:51:19Z",
-          "headline": "Remove entra-docs-saas-apps docutune config file",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/entra-docs",
-          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/d3ca8d973b7627d8a601ea6d3398593a99824b2f"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-31T17:51:13Z",
-          "headline": "Remove entra-docs-saas-apps in .openpublishing.publish.config.json un\u2026",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/entra-docs",
-          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/09056b5b966fa59423609ee72f8a09fcd4d7857b"
-        },
-        {
-          "change_type": "docs_update",
-          "committed_at": "2026-12-30T22:02:47Z",
-          "headline": "Initialize Docs repository: https://github.com/MicrosoftDocs/entra-do\u2026",
-          "notability_score": 90,
-          "repo": "MicrosoftDocs/entra-docs",
-          "url": "https://github.com/MicrosoftDocs/entra-docs/commit/bbad98d6d0a8bc6e8e05cf891a1240bbea5eadfd"
-        }
-      ],
+      "top_events": [],
       "top_repos": [
         {
-          "event_count": 4,
-          "repo": "MicrosoftDocs/entra-docs"
+          "event_count": 5,
+          "repo": "dotnet/roslynator"
+        },
+        {
+          "event_count": 5,
+          "repo": "dotnet/runtime"
         }
       ]
     },
     {
-      "event_count": 5,
-      "noisy_event_count": 5,
+      "event_count": 1,
+      "noisy_event_count": 1,
       "notable_event_count": 0,
-      "product_area": "Microsoft Graph",
+      "product_area": "Windows",
       "release_count": 0,
       "repo_count": 1,
       "security_event_count": 0,
       "top_events": [],
       "top_repos": [
         {
-          "event_count": 5,
-          "repo": "microsoftgraph/msgraph-snippets-typescript"
+          "event_count": 1,
+          "repo": "MicrosoftDocs/windows-iot-public"
         }
       ]
     }
@@ -406,76 +282,76 @@
   "schema_url": "schemas/summary.v1.schema.json",
   "schema_version": 1,
   "source": {
-    "commit": "e215bb2dd8965be7d98c0393f6154a39d726e286",
+    "commit": "6198db458da0f10c0add7ebe309e133d87e3c67d",
     "repository": "AZMadeEZ/MS-Repo-Tracker",
     "workflow": "Microsoft Repo Change Digest",
-    "workflow_run_id": "53034419652",
-    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/53034419652"
+    "workflow_run_id": "53198324858",
+    "workflow_run_url": "https://github.com/AZMadeEZ/MS-Repo-Tracker/actions/runs/53198324858"
   },
   "top_links": [
     {
       "priority": 1,
-      "repo": "MicrosoftDocs/learn",
-      "url": "https://github.com/MicrosoftDocs/learn/commit/172a97ac0a05deb72a2365f15f9d670807acaaac",
-      "why": "Release activity: Consolidate release-operate-fabric-apps-environments labs into one ho\u2026"
+      "repo": "Azure/data-api-builder",
+      "url": "https://github.com/Azure/data-api-builder/pull/3953",
+      "why": "Release activity: Turn on product telemetry in Microsoft release builds"
     },
     {
       "priority": 2,
-      "repo": "dotnet/msbuild",
-      "url": "https://github.com/dotnet/msbuild/pull/15829",
-      "why": "Release activity: Release checklist: verify the shipped build, drop SDK steps, order docs after NuGet"
+      "repo": "Azure/azure-sdk-for-python",
+      "url": "https://github.com/Azure/azure-sdk-for-python/releases/tag/azure-ai-voicelive_1.3.3",
+      "why": "Release activity: azure-ai-voicelive_1.3.3"
     },
     {
       "priority": 3,
-      "repo": "Azure/azure-sdk-for-net",
-      "url": "https://github.com/Azure/azure-sdk-for-net/releases/tag/Azure.Template_1.0.3-beta.7232968",
-      "why": "Release activity: Azure.Template_1.0.3-beta.7232968"
+      "repo": "Azure/azure-sdk-for-go",
+      "url": "https://github.com/Azure/azure-sdk-for-go/releases/tag/sdk/template/aztemplate/v0.6.7-beta.1",
+      "why": "Release activity: sdk/template/aztemplate/v0.6.7-beta.1"
     },
     {
       "priority": 4,
-      "repo": "Azure/azure-sdk-for-java",
-      "url": "https://github.com/Azure/azure-sdk-for-java/releases/tag/com.azure%2Bazure-sdk-template-three_1.0.0-beta.7232618",
-      "why": "Release activity: com.azure+azure-sdk-template-three_1.0.0-beta.7232618"
+      "repo": "microsoft/finops-toolkit",
+      "url": "https://github.com/microsoft/finops-toolkit/pull/2525",
+      "why": "Fix signal: fix(ci): Detect template changes on large PRs"
     },
     {
       "priority": 5,
-      "repo": "Azure-Samples/iot-edge-opc-plc",
-      "url": "https://github.com/Azure-Samples/iot-edge-opc-plc/pull/636",
-      "why": "Security-related change: Override vulnerable YamlDotNet with 18.1.2"
+      "repo": "microsoft/onnxruntime",
+      "url": "https://github.com/microsoft/onnxruntime/pull/34864",
+      "why": "Fix signal: Fix pooling with auto_pad=SAME_* when stride is larger than kernel"
     },
     {
       "priority": 6,
-      "repo": "Azure/azure-sdk-for-go",
-      "url": "https://github.com/Azure/azure-sdk-for-go/pull/28267",
-      "why": "Feature or capability signal: [App Configuration] Add nil check for response SyncToken"
+      "repo": "Azure/azure-sdk-for-net",
+      "url": "https://github.com/Azure/azure-sdk-for-net/pull/65930",
+      "why": "Fix signal: [Batch] Fix Shared Key signing for bodyless POST and DELETE"
     },
     {
       "priority": 7,
-      "repo": "MicrosoftDocs/azure-docs",
-      "url": "https://github.com/MicrosoftDocs/azure-docs/pull/129007",
-      "why": "Fix signal: Fix the spelling of compatibility in the NVA compatibility notes"
+      "repo": "MicrosoftDocs/Xandr-docs",
+      "url": "https://github.com/MicrosoftDocs/Xandr-docs/commit/5d2f5e1d121efdccbdab2ca2eef21cb81dacc613",
+      "why": "Fix signal: Fix broken Service Policies links in Invest and Monetize docs (#1590)"
     },
     {
       "priority": 8,
-      "repo": "MicrosoftDocs/WSL",
-      "url": "https://github.com/MicrosoftDocs/WSL/pull/2711",
-      "why": "Fix signal: Consolidate remaining documentation fixes"
+      "repo": "MicrosoftDocs/Advertising",
+      "url": "https://github.com/MicrosoftDocs/Advertising/commit/f20f0bc47f2239f0443d9c88316b5ef0980ecda9",
+      "why": "Fix signal: Fixes (complete and partial) for Issues in public Advertising repo (#\u2026"
     }
   ],
   "totals": {
-    "candidate_repos": 110,
-    "default_branch_commits": 208,
-    "filtered_repos": 2440,
+    "candidate_repos": 86,
+    "default_branch_commits": 97,
+    "filtered_repos": 2423,
     "inventory_repos": 16797,
-    "pushed_at_candidate_repos": 110,
-    "release_count": 5,
-    "repos_with_movement": 53,
+    "pushed_at_candidate_repos": 86,
+    "release_count": 3,
+    "repos_with_movement": 30,
     "repos_with_releases": 3
   },
   "window": {
     "hours_requested": 24,
-    "since": "2026-12-30T20:36:56.162869Z",
+    "since": "2026-12-31T18:36:56.162869Z",
     "state_window_enabled": true,
-    "until": "2026-12-31T20:36:56.162869Z"
+    "until": "2027-01-01T20:56:09.008671Z"
   }
 }
